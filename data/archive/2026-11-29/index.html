@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Intelligence Briefing – 2026-11-29</title>
+    <style>
+        :root {
+            --bg: #0f1115;
+            --card: #1a1d24;
+            --text: #e6e8ec;
+            --muted: #9ba1ad;
+            --accent: #3b82f6;
+            --border: #2a2e38;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; padding: 2rem 1rem; }
+        .container { max-width: 960px; margin: 0 auto; }
+        header { text-align: center; margin-bottom: 2rem; padding-bottom: 1.5rem; border-bottom: 1px solid var(--border); }
+        header h1 { font-size: 2.2rem; font-weight: 800; letter-spacing: -0.5px; margin-bottom: 0.4rem; color: #ffffff; }
+        header .date { color: var(--accent); font-size: 1rem; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; }
+        
+        .hero-image { width: 100%; border-radius: 16px; overflow: hidden; margin-bottom: 2.5rem; box-shadow: 0 16px 40px rgba(0, 0, 0, 0.6); border: 1px solid var(--border); background: #0b0f19; }
+        
+        /* Flexible Photo Collage Component */
+        .collage-wrapper { position: relative; width: 100%; }
+        .collage-header-pill {
+            position: absolute; top: 14px; left: 14px; z-index: 10;
+            background: rgba(15, 23, 42, 0.88); backdrop-filter: blur(8px);
+            border: 1px solid rgba(56, 189, 248, 0.35); color: #38bdf8;
+            padding: 5px 12px; border-radius: 999px; font-size: 11px; font-weight: 800;
+            letter-spacing: 0.5px; display: flex; align-items: center; gap: 6px; box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+        }
+        .collage-container {
+            display: grid; gap: 8px; background: #090d16; padding: 8px; border-radius: 16px; min-height: 280px;
+        }
+        .collage-container.collage-count-1 { grid-template-columns: 1fr; grid-template-rows: 360px; }
+        .collage-container.collage-count-1 .hero-tile { grid-row: auto; }
+
+        .collage-container.collage-count-2 { grid-template-columns: 1fr 1fr; grid-template-rows: 320px; }
+        .collage-container.collage-count-2 .hero-tile { grid-row: auto; }
+
+        .collage-container.collage-count-3 { grid-template-columns: 1.6fr 1fr; grid-template-rows: 170px 170px; }
+        .collage-container.collage-count-3 .hero-tile { grid-row: span 2; }
+
+        .collage-container.collage-count-4 { grid-template-columns: 1.6fr 1fr 1fr; grid-template-rows: 170px 170px; }
+        .collage-container.collage-count-4 .hero-tile { grid-row: span 2; }
+        .collage-container.collage-count-4 .collage-tile:nth-child(4) { grid-column: span 2; }
+
+        .collage-container.collage-count-5 { grid-template-columns: 1.8fr 1fr 1fr; grid-template-rows: 180px 180px; }
+        .collage-container.collage-count-5 .hero-tile { grid-row: span 2; }
+
+        @media (max-width: 768px) {
+            .collage-container,
+            .collage-container.collage-count-2,
+            .collage-container.collage-count-3,
+            .collage-container.collage-count-4,
+            .collage-container.collage-count-5 {
+                grid-template-columns: 1fr; grid-template-rows: auto;
+            }
+            .collage-tile, .hero-tile { min-height: 180px; }
+        }
+        .collage-tile {
+            position: relative; border-radius: 10px; overflow: hidden; background: #131927;
+            border: 1px solid rgba(255, 255, 255, 0.08); transition: transform 0.3s ease;
+        }
+        .collage-tile.hero-tile { grid-row: span 2; }
+        .collage-tile img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.4s ease; }
+        .collage-tile:hover img { transform: scale(1.06); }
+        .collage-overlay {
+            position: absolute; inset: 0;
+            background: linear-gradient(to top, rgba(11, 15, 23, 0.95) 0%, rgba(11, 15, 23, 0.2) 60%, transparent 100%);
+            display: flex; flex-direction: column; justify-content: flex-end; padding: 12px;
+        }
+        .collage-badge {
+            align-self: flex-start; background: rgba(56, 189, 248, 0.2); color: #38bdf8;
+            border: 1px solid rgba(56, 189, 248, 0.4); font-size: 10px; font-weight: 700;
+            text-transform: uppercase; padding: 2px 8px; border-radius: 999px; margin-bottom: 6px;
+        }
+        .collage-badge.hero-badge { background: rgba(16, 185, 129, 0.2); color: #34d399; border-color: rgba(16, 185, 129, 0.4); }
+        .collage-title { color: #ffffff; font-size: 12px; font-weight: 700; line-height: 1.35; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+        .hero-tile .collage-title { font-size: 17px; }
+
+        .stories { display: flex; flex-direction: column; gap: 1.5rem; margin-bottom: 3rem; }
+        .story { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 1.5rem; }
+        .story h2 { font-size: 1.25rem; font-weight: 700; margin-bottom: 0.75rem; color: #f1f3f5; }
+        .story-body { color: var(--muted); font-size: 0.98rem; overflow-wrap: anywhere; word-break: break-word; }
+        .story h2, .mini-card h3, .mini-card p { overflow-wrap: anywhere; }
+        .container { min-width: 0; max-width: 100%; }
+        .section-title { font-size: 1.3rem; font-weight: 800; color: var(--accent); margin: 2rem 0 1rem; border-bottom: 2px solid var(--border); padding-bottom: 0.5rem; }
+        .segmented-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; margin-bottom: 2rem; }
+        .mini-card { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 1rem; }
+        .mini-card.scraped { border-left: 3px solid #8b5cf6; }
+        .mini-card.rss { border-left: 3px solid #3b82f6; }
+        .source-tag { font-size: 0.75rem; font-weight: bold; color: var(--accent); margin-bottom: 0.4rem; }
+        .mini-card h3 { font-size: 0.95rem; font-weight: 700; margin-bottom: 0.4rem; }
+        .mini-card h3 a { color: #f1f3f5; text-decoration: none; }
+        .mini-card h3 a:hover { text-decoration: underline; color: var(--accent); }
+        .mini-card p { font-size: 0.82rem; color: var(--muted); line-height: 1.4; }
+        footer { text-align: center; margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.85rem; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="date">2026-11-29</div>
+            <h1>Daily Intelligence Briefing</h1>
+        </header>
+
+        <div class="hero-image">
+            
+                
+    <div class="collage-wrapper">
+        <div class="collage-header-pill">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7"/><path d="M16 5h5v5"/><path d="m21 5-9 9"/></svg>
+            <span>Parsed Feeds Mixed Photo Collage (5 Photos)</span>
+        </div>
+        <div class="collage-container collage-count-5">
+            <div class="collage-tile hero-tile">
+                <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7477/live/bada5500-eb5e-11f1-9cf7-135cfa88f02c.png" alt="Israeli leadership rivals discuss differences but no more talks planned, reports say" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+                <div class="collage-overlay">
+                    <span class="collage-badge hero-badge">BBC World News</span>
+                    <h3 class="collage-title hero-title">Israeli leadership rivals discuss differences but no more talks planned, reports say</h3>
+                </div>
+            </div>
+            
+        <div class="collage-tile">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/23db/live/6b57bb80-ebd1-11f1-b921-a7cc20e8a9fa.jpg" alt="Spaniards vote in general election with PM Sanchez in tight race" loading="lazy" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+            <div class="collage-overlay">
+                <span class="collage-badge">BBC World News</span>
+                <h4 class="collage-title">Spaniards vote in general election with PM Sanchez in tight race</h4>
+            </div>
+        </div>
+        
+        <div class="collage-tile">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6e29/live/615389e0-ea3f-11f1-9fc4-ef897a334b75.jpg" alt="&#x27;They just kept killing&#x27;: Ex-president&#x27;s murder trial to re-open memories of violent drug war" loading="lazy" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+            <div class="collage-overlay">
+                <span class="collage-badge">BBC World News</span>
+                <h4 class="collage-title">&#x27;They just kept killing&#x27;: Ex-president&#x27;s murder trial to re-open memories of violent drug war</h4>
+            </div>
+        </div>
+        
+        <div class="collage-tile">
+            <img src="https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Iran&#x27;s supreme leader orders intelligence ministry overhaul - Reuters" loading="lazy" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+            <div class="collage-overlay">
+                <span class="collage-badge">Reuters Top News</span>
+                <h4 class="collage-title">Iran&#x27;s supreme leader orders intelligence ministry overhaul - Reuters</h4>
+            </div>
+        </div>
+        
+        <div class="collage-tile">
+            <img src="https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Yemen war can end &#x27;tomorrow&#x27; if Houthis come to the table, Saudi-led coalition official says - Reuters" loading="lazy" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+            <div class="collage-overlay">
+                <span class="collage-badge">Reuters Top News</span>
+                <h4 class="collage-title">Yemen war can end &#x27;tomorrow&#x27; if Houthis come to the table, Saudi-led coalition official says - Reuters</h4>
+            </div>
+        </div>
+        
+        </div>
+    </div>
+    
+            
+        </div>
+
+        <main class="stories">
+            
+        <div class="story">
+            <h2>Israeli leadership rivals discuss differences but no more talks planned, reports say</h2>
+            <div class="story-body"><strong>Source:</strong> BBC World News<br><strong>Summary:</strong> Caretaker Prime Minister Benjamin Netanyahu and opposition figure Gadi Eisenkot held discussions aimed at resolving political divides. Despite attempts to bridge &quot;substantial differences&quot; between their factions, reports indicate no additional meetings are scheduled.<br><strong>Key Theme:</strong> Israeli Politics<br>---</div>
+        </div>
+        
+        <div class="story">
+            <h2>Spaniards vote in general election with PM Sanchez in tight race</h2>
+            <div class="story-body"><strong>Source:</strong> BBC World News<br><strong>Summary:</strong> Citizens in Spain voted in a general election called by Prime Minister Pedro Sánchez following the parliamentary rejection of proposed housing law reforms. Sánchez faces a close battle to retain office as election results unfold.<br><strong>Key Theme:</strong> Elections<br>---</div>
+        </div>
+        
+        <div class="story">
+            <h2>Iran&#x27;s supreme leader orders intelligence ministry overhaul</h2>
+            <div class="story-body"><strong>Source:</strong> Reuters Top News<br><strong>Summary:</strong> Iran&#x27;s Supreme Leader has officially mandated a major restructuring of the nation&#x27;s Intelligence Ministry. The directive calls for sweeping changes to the department&#x27;s operational framework, though specific reforms were not detailed.<br><strong>Key Theme:</strong> Security<br>---</div>
+        </div>
+        
+        <div class="story">
+            <h2>Yemen war can end &#x27;tomorrow&#x27; if Houthis come to the table, Saudi-led coalition official says</h2>
+            <div class="story-body"><strong>Source:</strong> Reuters Top News<br><strong>Summary:</strong> A representative for the Saudi-led coalition declared that the war in Yemen could end rapidly if Houthi forces agree to enter peace talks. The statement emphasizes that a diplomatic resolution depends on the rebels returning to formal negotiations.<br><strong>Key Theme:</strong> Diplomacy<br>---</div>
+        </div>
+        
+        <div class="story">
+            <h2>Refugee who fled Iran fearing for her life quits Amnesty International saying it is fixated on Palestine</h2>
+            <div class="story-body"><strong>Source:</strong> Daily Mail UK<br><strong>Summary:</strong> Sara Saei Joeghan, an Iranian human rights activist who sought asylum in the UK in 2015, has resigned from Amnesty International. She cited the organization&#x27;s heavy focus on Palestine as her reason for leaving. Her departure follows internal friction over comments made by a volunteer regarding Iran&#x27;s leadership.<br><strong>Key Theme:</strong> Human Rights<br>---</div>
+        </div>
+        
+        <div class="story">
+            <h2>Female police officers advised to dress modestly in Muslim households spark &#x27;two-tier policing&#x27; debate</h2>
+            <div class="story-body"><strong>Source:</strong> Daily Mail UK<br><strong>Summary:</strong> Guidance issued in a National Police Chiefs&#x27; Council (NPCC) faith kit advised female officers to dress modestly and refrain from speaking directly to men in Muslim households and mosques. Political figure Nigel Farage publicly criticized the advisory, claiming it demonstrates discriminatory &quot;two-tier policing.&quot;<br><strong>Key Theme:</strong> Law Enforcement<br>---</div>
+        </div>
+        
+        <div class="story">
+            <h2>Kalshi promo code NYPMAX55: Trade $25, get up to $55 bonus for Jets vs. Dolphins</h2>
+            <div class="story-body"><strong>Source:</strong> New York Post<br><strong>Summary:</strong> The publication details a promotional offer from the trading platform Kalshi ahead of an NFL matchup between the New York Jets and Miami Dolphins. Users entering a designated promo code while trading $25 can receive up to $55 in bonus funds.<br><strong>Key Theme:</strong> Promotions<br>---</div>
+        </div>
+        
+        <div class="story">
+            <h2>TV news hourly summary · Nov 29, 14:03 UTC</h2>
+            <div class="story-body"><strong>Source:</strong> Internet Archive TV News<br><strong>Summary:</strong> Nvidia CEO Jensen Huang is expected to testify on Capitol Hill amid discussions of a congressional inquiry. Meanwhile, coverage highlights House Democratic strategy debates, general elections in Spain, and ongoing coalition talks in Israel. Other top stories include a Supreme Court case regarding AR-15 bans and notable obituaries.<br><strong>Key Theme:</strong> News Roundup</div>
+        </div>
+        
+        </main>
+
+        
+        <div class='section-title'>Global &amp; Alternative RSS Feeds</div><div class='segmented-grid'>
+            <div class='mini-card rss'>
+                <div class='source-tag'>BBC World News</div>
+                <h3><a href='https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&amp;at_campaign=rss' target='_blank' rel='noopener'>Israeli leadership rivals discuss differences but no more talks planned, reports say</a></h3>
+                <p>Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the &quot;substantial differences&quot; between them....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>BBC World News</div>
+                <h3><a href='https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&amp;at_campaign=rss' target='_blank' rel='noopener'>Spaniards vote in general election with PM Sanchez in tight race</a></h3>
+                <p>The prime minister called a snap election after MPs rejected planned changes to the country&#x27;s housing laws....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>BBC World News</div>
+                <h3><a href='https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&amp;at_campaign=rss' target='_blank' rel='noopener'>&#x27;They just kept killing&#x27;: Ex-president&#x27;s murder trial to re-open memories of violent drug war</a></h3>
+                <p>It offers thousands of victims of Rodrigo Duterte&#x27;s anti-drug campaign the accountability denied since the killings began....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Reuters Top News</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMisgFBVV95cUxNem0tdVpsLUNBOTdVUXdSV181V05pSkgxNVl5eGp6M3luUnAwRlc4SXMxWkNSV0NrYWJqQmZsOHg2Ui1GYVBRVGJUY0JfcHVtaDV0eGhGSFN5VHN0M2VBZktyeHJ0Mk1kMkJHSDZQVWlDNmdVMF9WNkFCS0JkeHhZTWJuQUxCaHA2NExpbi1ldnZkM0dPNW5WZ3d2U2RGZ3BOa25XSTM5RVBiWEZEdGQwT253?oc=5' target='_blank' rel='noopener'>Iran&#x27;s supreme leader orders intelligence ministry overhaul - Reuters</a></h3>
+                <p>Iran&#x27;s supreme leader orders intelligence ministry overhaul Reuters...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Reuters Top News</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMiywFBVV95cUxPV21PbzhmclNPajRGeHd3Rk9BekIwOHMzREY2RERTT3V5d0JOZmdsM0NXVzM5YWljUXJvaHFLbG5Eck1hc1RjUUtrVGpWb3Fqei1RTmJ3RlgtR21zZFhaZUJhR01oRVBSVUNCXzZwQkd6MFhnWTRkbXdqNUlWS3ppVjdLQmZTZHFRcF90bDBNaXlHMU5SeTZnUkU4M25aT3RKWE9Wc3RrdlE1anVNUU9fMEFaaElnRWR5NFRLYWJNcG9QeFNRWUR1dDNMMA?oc=5' target='_blank' rel='noopener'>Yemen war can end &#x27;tomorrow&#x27; if Houthis come to the table, Saudi-led coalition official says - Reuters</a></h3>
+                <p>Yemen war can end &#x27;tomorrow&#x27; if Houthis come to the table, Saudi-led coalition official says Reuters...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Reuters Top News</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMiywFBVV95cUxOTlZHa0o4YTdXZkgwYlJwQ2lmQ3ZvQ3FGOHZxcVZ5T281WGl5YUI1RE83NExhSmxEOVM2UEpjakoxWDhhMkdFY205VjNycnZuSGVKTlhJcjFsTXpvblVWRnJVVmF0ankyQXFQY0NiNU13aVU1cks5WFZNS2x4clpxZ1VzRmVuWVhUSElHT1JqZV94MjMwcGpwaF9QamRXRWtKRE41T19yQnVRZzVsR292NUZTbFl0NjNsMzItS0N0QWlVQUoxc3dJeFJRSQ?oc=5' target='_blank' rel='noopener'>Houthis threaten Saudi Red Sea ports as coalition mounts &#x27;military response&#x27; - Reuters</a></h3>
+                <p>Houthis threaten Saudi Red Sea ports as coalition mounts &#x27;military response&#x27; Reuters...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Daily Mail UK</div>
+                <h3><a href='https://www.dailymail.com/news/article-16328547/refugee-Iran-Amnesty-Palestine-praise-ayatollah.html?ns_mchannel=rss&amp;ns_campaign=1490&amp;ito=1490' target='_blank' rel='noopener'>Refugee who fled Iran fearing for her life quits Amnesty International saying it is fixated on Palestine as group volunteer praises ayatollah&#x27;s &#x27;integrity and decency&#x27;</a></h3>
+                <p>Sara Saei Joeghan, 46, arrived in the UK as a refugee from Iran in 2015 after being arrested and interrogated by the regime for joining anti-death penalty protests....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Daily Mail UK</div>
+                <h3><a href='https://www.dailymail.com/news/article-16328669/Female-police-officers-Muslim-men-Nigel-Farage-two-tier-policing.html?ns_mchannel=rss&amp;ns_campaign=1490&amp;ito=1490' target='_blank' rel='noopener'>Female police officers should &#x27;dress modestly&#x27; and not talk to Muslim men, as Nigel Farage says advice is &#x27;proof of two-tier policing&#x27;</a></h3>
+                <p>In the police &#x27;faith kit&#x27; published by the NPCC, women officers were told to dress modestly and refrain from speaking to men in Muslim households and mosques....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Daily Mail UK</div>
+                <h3><a href='https://www.dailymail.com/news/article-16328809/Moment-female-pickpocket-steals-womans-phone-six-seconds.html?ns_mchannel=rss&amp;ns_campaign=1490&amp;ito=1490' target='_blank' rel='noopener'>Moment female pickpocket moves in to steal woman&#x27;s phone in just six seconds - but can you spot her sly theft?</a></h3>
+                <p>Even with the CCTV footage of the middle-aged female crook - dressed in a black coat and blue headscarf - it&#x27;s difficult to spot the moment she swipes her unsuspecting victim&#x27;s phone....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>New York Post</div>
+                <h3><a href='https://nypost.com/2026/11/29/betting/kalshi-promo-code-nypmax55-trade-25-get-up-to-55-bonus-for-jets-vs-dolphins/' target='_blank' rel='noopener'>Kalshi promo code NYPMAX55: Trade $25, get up to $55 bonus for Jets vs. Dolphins</a></h3>
+                <p>Traders can use the Kalshi promo code NYPMAX55 to trade $25, to get up to a $55 bonus for Jets vs. Dolphins...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>New York Post</div>
+                <h3><a href='https://nypost.com/2026/11/29/lifestyle/the-songs-dementia-couldnt-steal-inside-nycs-extraordinary-unforgettables-choir/' target='_blank' rel='noopener'>The songs dementia couldn’t steal: Inside NYC’s extraordinary ‘Unforgettables’ choir</a></h3>
+                <p>The chorus heals the hearts — and minds — of dementia patients and their caretakers....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>New York Post</div>
+                <h3><a href='https://nypost.com/2026/11/29/opinion/mamdanis-disbanded-srg-subdues-anti-israel-protest-letters/' target='_blank' rel='noopener'>Mamdani’s ‘disbanded’ SRG subdues anti-Israel protest: Letters to the Editor — Nov. 30, 2026</a></h3>
+                <p>The Issue: Mayor Mamdani sending the Strategic Response Group to quell a protest after disbanding it. A contemptible pro-Palestinian “Pal-Awda” mob terrorizes a peaceful gathering at a New York City d...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>100% Fed Up</div>
+                <h3><a href='https://100percentfedup.com/federal-regulators-seize-5-9-billion-bank-biggest/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=federal-regulators-seize-5-9-billion-bank-biggest' target='_blank' rel='noopener'>Federal Regulators Seize $5.9 Billion Bank In Biggest U.S. Failure Since 2024</a></h3>
+                <p>Federal regulators shut down United Fidelity Bank and transferred substantially all deposits and assets to First Citizens after the OCC found it unsafe or unsound....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>100% Fed Up</div>
+                <h3><a href='https://100percentfedup.com/pakistan-deploys-troops-saudi-arabia-as-houthi-threat/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=pakistan-deploys-troops-saudi-arabia-as-houthi-threat' target='_blank' rel='noopener'>Pakistan Deploys Troops To Saudi Arabia As Houthi Threat Forces Defense Pact Into Action</a></h3>
+                <p>Pakistan is deploying army troops to Saudi Arabia as Houthi attacks push the Makkah collective-defense pact into action....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>100% Fed Up</div>
+                <h3><a href='https://100percentfedup.com/virginia-democrat-law-forces-sheriff-end-ice-jail/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=virginia-democrat-law-forces-sheriff-end-ice-jail' target='_blank' rel='noopener'>Virginia Democrat Law Forces Sheriff To End ICE Jail Partnership After 330 Transfers</a></h3>
+                <p>Loudoun County&#x27;s sheriff is ending a jail-based ICE agreement after 330 transfers this year, following a Fourth Circuit ruling that revived Virginia&#x27;s restrictions....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Federalist</div>
+                <h3><a href='https://thefederalist.com/2026/11/27/propublica-magically-turns-every-story-into-a-sleazy-political-hit/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=propublica-magically-turns-every-story-into-a-sleazy-political-hit' target='_blank' rel='noopener'>ProPublica Magically Turns Every Story Into A Sleazy Political Hit</a></h3>
+                <p>The headline is about a SUSAN COLLINS BRIBERY SCANDAL, but the story is about &#x27;top lawmakers of both political parties.&#x27;...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Federalist</div>
+                <h3><a href='https://thefederalist.com/2026/11/27/scotus-prepares-to-scope-out-legality-of-devastating-ar-15-bans/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=scotus-prepares-to-scope-out-legality-of-devastating-ar-15-bans' target='_blank' rel='noopener'>SCOTUS Prepares To Scope Out Legality Of ‘Devastating’ AR-15 Bans</a></h3>
+                <p>The Democrat-led effort to ban these guns &#x27;is really not driven by numbers or harm. It&#x27;s driven by a political agenda that is just anti-gun in general.&#x27;...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Federalist</div>
+                <h3><a href='https://thefederalist.com/2026/11/27/the-u-k-is-trying-to-compel-american-tech-companies-to-censor-speech-again/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=the-u-k-is-trying-to-compel-american-tech-companies-to-censor-speech-again' target='_blank' rel='noopener'>The U.K. Is Trying To Compel American Tech Companies To Censor Speech Again</a></h3>
+                <p>London admits it can’t force U.S. tech companies to remove lawful speech. It’s already talking about a law that would....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Blaze</div>
+                <h3><a href='https://www.theblaze.com/columns/opinion/freedom-cannot-survive-our-silence' target='_blank' rel='noopener'>Freedom cannot survive our silence</a></h3>
+                <p>This Sunday begins Advent, when Christians prepare to commemorate the Incarnation — God becoming man to reconcile sinners to Himself. Through Jesus Christ, we have peace with God ( Romans 5:1 ). Yet J...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Blaze</div>
+                <h3><a href='https://www.theblaze.com/shows/stu-and-dave-do-america/thin-medical-records-leave-veterans-without-benefits-but-this-vet-says-ai-has-helped-him-win-80000-claims-against-the-va' target='_blank' rel='noopener'>Thin medical records leave veterans without benefits. This veteran is using AI to fight back.</a></h3>
+                <p>Many veterans leave the military with broken bodies and nearly empty medical records, and that gap can cost them the benefits they’ve earned — and sometimes even their lives. The problem is that many ...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Blaze</div>
+                <h3><a href='https://www.theblaze.com/lifestyle/auburns-mosque-debate-and-the-failure-of-christian-conviction' target='_blank' rel='noopener'>Auburn’s mosque debate and the failure of Christian conviction</a></h3>
+                <p>Auburn’s proposed Mill Creek mosque is not a test of neighborliness. It is a test of whether a prosperous college town in the Deep South will treat political ideology as faith, while its civic leaders...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Hot Air</div>
+                <h3><a href='https://hotair.com/headlines/2026/11/29/spacex-fcc-authorizes-1-million-satellites-for-data-centers-in-space-n3821382' target='_blank' rel='noopener'>SpaceX: FCC Authorizes 1 Million Satellites for Data Centers in Space</a></h3>
+                <p>SpaceX: FCC Authorizes 1 Million Satellites for Data Centers in Space...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Hot Air</div>
+                <h3><a href='https://hotair.com/john-stossel/2026/11/29/thank-you-capitalism-n3821390' target='_blank' rel='noopener'>Thank You, Capitalism</a></h3>
+                <p>Thank You, Capitalism...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Hot Air</div>
+                <h3><a href='https://hotair.com/headlines/2026/11/29/unilaterally-disarming-dems-fret-over-dncs-super-pac-pledge-n3821381' target='_blank' rel='noopener'>‘Unilaterally Disarming’: Dems Fret Over DNC’s Super PAC Pledge</a></h3>
+                <p>‘Unilaterally Disarming’: Dems Fret Over DNC’s Super PAC Pledge...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Judicial Watch</div>
+                <h3><a href='https://www.judicialwatch.org/ilhan-omar-search-warrant-records-released/' target='_blank' rel='noopener'>Ilhan Omar Search Warrant Records Released</a></h3>
+                <p>Unsealed Records Reveal Broad Criminal Probe of Rep. Ilhan Omar Judicial Watch Victory: Ilhan Omar Search Warrant Records…...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Judicial Watch</div>
+                <h3><a href='https://www.judicialwatch.org/unsealed-records-reveal-broad-federal-criminal-probe-of-rep-ilhan-omar-doj-still-withholding-warrant-records-already-in-omars-possession/' target='_blank' rel='noopener'>Judicial Watch: Unsealed Records Reveal Broad Federal Criminal Probe of Rep. Ilhan Omar; DOJ Still W...</a></h3>
+                <p>(Washington, DC) – Judicial Watch announced additional findings today that unsealed court records in its lawsuit over the…...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Judicial Watch</div>
+                <h3><a href='https://www.judicialwatch.org/unsealed-ilhan-omar-search-warrant-cites-alleged-immigration-fraud-dating-back-to-1980-crimes-over-decades/' target='_blank' rel='noopener'>Unsealed Ilhan Omar search warrant cites alleged immigration fraud dating back to 1980: ‘Crimes over...</a></h3>
+                <p>WASHINGTON — A heavily redacted search warrant executed at the DC home of Rep. Ilhan Omar was unsealed…...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>American Thinker</div>
+                <h3><a href='https://www.americanthinker.com/articles/2026/11/a-plague-of-leftist-billionaires/' target='_blank' rel='noopener'>A Plague Of Leftist Billionaires</a></h3>
+                <p>Photo Credit: Image via Pixabay . Pixabay License . Pixabay By David Walls-Kaufman If our billionaires were half-smart......</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>American Thinker</div>
+                <h3><a href='https://www.americanthinker.com/articles/2026/11/the-ghost-of-vietnam-in-modern-war-fighting/' target='_blank' rel='noopener'>The Ghost Of Vietnam In Modern War-Fighting</a></h3>
+                <p>Photo Credit: Image via Pxhere . Pxhere By Peter Nichols What a disappointment the Iran War has turned out to be....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>American Thinker</div>
+                <h3><a href='https://www.americanthinker.com/articles/2026/11/usaid-unmasked/' target='_blank' rel='noopener'>USAID Unmasked</a></h3>
+                <p>Photo Credit: Clarice F By Clarice Feldman USAID was feeding more global and domestic left-wing cronies than it was feeding starving children....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Epoch Times</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMiwAFBVV95cUxPV1JEd0hLaVJiMTE3bTgyT3JkaWJWZHYxZ3hGaU5nTE5RNEhNb19XNWFzS2JOZnZsVU56bTRPVXpKLWo4aWVyeVNrSTNpRDNibTJSU0ZPS0Y0b0daNFVYeEpEZjNnUWlwR3NqRU9rOGJCdHctWmNka2R0VFdHNnFXVzNfaXh6Tkg1cy1lQTJuRWxIVU1UMFc4aFFTOTlTRjFjV3Y1WkFTMEcxTWZrTnMzZWw2TG1tUFBoMHZHVS1MbzE?oc=5' target='_blank' rel='noopener'>Border Patrol Was Struggling With Recruitment. Here’s How They Turned It Around. - The Epoch Times</a></h3>
+                <p>Border Patrol Was Struggling With Recruitment. Here’s How They Turned It Around. The Epoch Times...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Epoch Times</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMitwFBVV95cUxOUzR3UWxFQXpzQkF2SkJxVFItY2k2a1NRWWwtbTlHSVhJdndXSjVpbnBkUmk5UEx6T3BYYXdodlZISnlOaGJEOW1QU29uUjkya1J6MDNxbWZoNzZ1QjU4NUpOb0k5LV85TG13Vkd1QnlOMmNLQjhuQzQ5LXdqZUhGTUt1QTJ3LW9QR3AxMmV6MktuT0VnUEtrSVdnSThndHA3SDVOTVpxdHM4YWU3NEN5TnRENGdoajQ?oc=5' target='_blank' rel='noopener'>Judge Unseals Redacted Records Related to Search Warrant for Rep. Ilhan Omar - The Epoch Times</a></h3>
+                <p>Judge Unseals Redacted Records Related to Search Warrant for Rep. Ilhan Omar The Epoch Times...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Epoch Times</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMiREFVX3lxTFBSU2dZLXZaX21HbzlKWGxkWnM1eEQwNEZ3VE4xUkJFWFJWSkJ3d0pSY2c4MTBKZXctUXdyWWdicWJQaklP?oc=5' target='_blank' rel='noopener'>The Epoch Times | Breaking News, Latest News, World News and Videos - The Epoch Times</a></h3>
+                <p>The Epoch Times | Breaking News, Latest News, World News and Videos The Epoch Times...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Internet Archive TV News (hourly summary)</div>
+                <h3><a href='https://mastodon.archive.org/@tv/117700099027970201' target='_blank' rel='noopener'>TV news hourly summary · Nov 29, 14:03 UTC</a></h3>
+                <p>Nvidia CEO Jensen Huang is set to testify on Capitol Hill as lawmakers weigh an investigation; Trump downplays the scandal. Democrats claim their largest House majority since 1992 and debate affordabi...</p>
+            </div>
+            </div>
+
+        <footer>
+            Automated Segmented Pipeline powered by HTML Scrapers, 11 Global RSS Feeds &amp; Google Gemini AI &bull; 2026-11-29
+        </footer>
+    </div>
+</body>
+</html>

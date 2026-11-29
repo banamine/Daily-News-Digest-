@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-11-29",
+    "timestamp": "2026-11-29T15:01:05.626682+00:00",
+    "stories_count": 8,
+    "headlines": [
+      "Israeli leadership rivals discuss differences but no more talks planned, reports say",
+      "Spaniards vote in general election with PM Sanchez in tight race",
+      "Iran's supreme leader orders intelligence ministry overhaul - Reuters",
+      "Yemen war can end 'tomorrow' if Houthis come to the table, Saudi-led coalition official says - Reuters",
+      "Refugee who fled Iran fearing for her life quits Amnesty International saying it is fixated on Palestine as group volunteer praises ayatollah's 'integrity and decency'"
+    ],
+    "archive_html_path": "data/archive/2026-11-29/index.html",
+    "data_json_path": "data/archive/2026-11-29/data.json"
+  },
+  {
     "date": "2026-11-28",
     "timestamp": "2026-11-28T15:00:21.785777+00:00",
     "stories_count": 8,
