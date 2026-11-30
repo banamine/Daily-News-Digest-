@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-11-30",
+    "timestamp": "2026-11-30T18:18:40.864269+00:00",
+    "stories_count": 8,
+    "headlines": [
+      "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
+      "Court rejects Sarkozy appeal in Libya campaign financing case",
+      "EXCLUSIVE: Anthropic plans announcement around the security of post-quantum encryption, sources say - Reuters",
+      "German cybersecurity agency examines claim RSA-2048 encryption was cracked - Reuters",
+      "Husband who admits drugging and raping wife over 20 years 'thought other men would admit their guilt'"
+    ],
+    "archive_html_path": "data/archive/2026-11-30/index.html",
+    "data_json_path": "data/archive/2026-11-30/data.json"
+  },
+  {
     "date": "2026-11-29",
     "timestamp": "2026-11-29T15:01:05.626682+00:00",
     "stories_count": 8,

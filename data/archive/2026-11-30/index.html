@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Intelligence Briefing – 2026-11-30</title>
+    <style>
+        :root {
+            --bg: #0f1115;
+            --card: #1a1d24;
+            --text: #e6e8ec;
+            --muted: #9ba1ad;
+            --accent: #3b82f6;
+            --border: #2a2e38;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; padding: 2rem 1rem; }
+        .container { max-width: 960px; margin: 0 auto; }
+        header { text-align: center; margin-bottom: 2rem; padding-bottom: 1.5rem; border-bottom: 1px solid var(--border); }
+        header h1 { font-size: 2.2rem; font-weight: 800; letter-spacing: -0.5px; margin-bottom: 0.4rem; color: #ffffff; }
+        header .date { color: var(--accent); font-size: 1rem; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; }
+        
+        .hero-image { width: 100%; border-radius: 16px; overflow: hidden; margin-bottom: 2.5rem; box-shadow: 0 16px 40px rgba(0, 0, 0, 0.6); border: 1px solid var(--border); background: #0b0f19; }
+        
+        /* Flexible Photo Collage Component */
+        .collage-wrapper { position: relative; width: 100%; }
+        .collage-header-pill {
+            position: absolute; top: 14px; left: 14px; z-index: 10;
+            background: rgba(15, 23, 42, 0.88); backdrop-filter: blur(8px);
+            border: 1px solid rgba(56, 189, 248, 0.35); color: #38bdf8;
+            padding: 5px 12px; border-radius: 999px; font-size: 11px; font-weight: 800;
+            letter-spacing: 0.5px; display: flex; align-items: center; gap: 6px; box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+        }
+        .collage-container {
+            display: grid; gap: 8px; background: #090d16; padding: 8px; border-radius: 16px; min-height: 280px;
+        }
+        .collage-container.collage-count-1 { grid-template-columns: 1fr; grid-template-rows: 360px; }
+        .collage-container.collage-count-1 .hero-tile { grid-row: auto; }
+
+        .collage-container.collage-count-2 { grid-template-columns: 1fr 1fr; grid-template-rows: 320px; }
+        .collage-container.collage-count-2 .hero-tile { grid-row: auto; }
+
+        .collage-container.collage-count-3 { grid-template-columns: 1.6fr 1fr; grid-template-rows: 170px 170px; }
+        .collage-container.collage-count-3 .hero-tile { grid-row: span 2; }
+
+        .collage-container.collage-count-4 { grid-template-columns: 1.6fr 1fr 1fr; grid-template-rows: 170px 170px; }
+        .collage-container.collage-count-4 .hero-tile { grid-row: span 2; }
+        .collage-container.collage-count-4 .collage-tile:nth-child(4) { grid-column: span 2; }
+
+        .collage-container.collage-count-5 { grid-template-columns: 1.8fr 1fr 1fr; grid-template-rows: 180px 180px; }
+        .collage-container.collage-count-5 .hero-tile { grid-row: span 2; }
+
+        @media (max-width: 768px) {
+            .collage-container,
+            .collage-container.collage-count-2,
+            .collage-container.collage-count-3,
+            .collage-container.collage-count-4,
+            .collage-container.collage-count-5 {
+                grid-template-columns: 1fr; grid-template-rows: auto;
+            }
+            .collage-tile, .hero-tile { min-height: 180px; }
+        }
+        .collage-tile {
+            position: relative; border-radius: 10px; overflow: hidden; background: #131927;
+            border: 1px solid rgba(255, 255, 255, 0.08); transition: transform 0.3s ease;
+        }
+        .collage-tile.hero-tile { grid-row: span 2; }
+        .collage-tile img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.4s ease; }
+        .collage-tile:hover img { transform: scale(1.06); }
+        .collage-overlay {
+            position: absolute; inset: 0;
+            background: linear-gradient(to top, rgba(11, 15, 23, 0.95) 0%, rgba(11, 15, 23, 0.2) 60%, transparent 100%);
+            display: flex; flex-direction: column; justify-content: flex-end; padding: 12px;
+        }
+        .collage-badge {
+            align-self: flex-start; background: rgba(56, 189, 248, 0.2); color: #38bdf8;
+            border: 1px solid rgba(56, 189, 248, 0.4); font-size: 10px; font-weight: 700;
+            text-transform: uppercase; padding: 2px 8px; border-radius: 999px; margin-bottom: 6px;
+        }
+        .collage-badge.hero-badge { background: rgba(16, 185, 129, 0.2); color: #34d399; border-color: rgba(16, 185, 129, 0.4); }
+        .collage-title { color: #ffffff; font-size: 12px; font-weight: 700; line-height: 1.35; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+        .hero-tile .collage-title { font-size: 17px; }
+
+        .stories { display: flex; flex-direction: column; gap: 1.5rem; margin-bottom: 3rem; }
+        .story { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 1.5rem; }
+        .story h2 { font-size: 1.25rem; font-weight: 700; margin-bottom: 0.75rem; color: #f1f3f5; }
+        .story-body { color: var(--muted); font-size: 0.98rem; overflow-wrap: anywhere; word-break: break-word; }
+        .story h2, .mini-card h3, .mini-card p { overflow-wrap: anywhere; }
+        .container { min-width: 0; max-width: 100%; }
+        .section-title { font-size: 1.3rem; font-weight: 800; color: var(--accent); margin: 2rem 0 1rem; border-bottom: 2px solid var(--border); padding-bottom: 0.5rem; }
+        .segmented-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; margin-bottom: 2rem; }
+        .mini-card { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 1rem; }
+        .mini-card.scraped { border-left: 3px solid #8b5cf6; }
+        .mini-card.rss { border-left: 3px solid #3b82f6; }
+        .source-tag { font-size: 0.75rem; font-weight: bold; color: var(--accent); margin-bottom: 0.4rem; }
+        .mini-card h3 { font-size: 0.95rem; font-weight: 700; margin-bottom: 0.4rem; }
+        .mini-card h3 a { color: #f1f3f5; text-decoration: none; }
+        .mini-card h3 a:hover { text-decoration: underline; color: var(--accent); }
+        .mini-card p { font-size: 0.82rem; color: var(--muted); line-height: 1.4; }
+        footer { text-align: center; margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.85rem; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="date">2026-11-30</div>
+            <h1>Daily Intelligence Briefing</h1>
+        </header>
+
+        <div class="hero-image">
+            
+                
+    <div class="collage-wrapper">
+        <div class="collage-header-pill">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7"/><path d="M16 5h5v5"/><path d="m21 5-9 9"/></svg>
+            <span>Parsed Feeds Mixed Photo Collage (5 Photos)</span>
+        </div>
+        <div class="collage-container collage-count-5">
+            <div class="collage-tile hero-tile">
+                <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ba17/live/1999d790-ecbe-11f1-99a1-253766e7ad8b.jpg" alt="Spain&#x27;s right wing seeks coalition as PM resigns as party leader over election loss" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+                <div class="collage-overlay">
+                    <span class="collage-badge hero-badge">BBC World News</span>
+                    <h3 class="collage-title hero-title">Spain&#x27;s right wing seeks coalition as PM resigns as party leader over election loss</h3>
+                </div>
+            </div>
+            
+        <div class="collage-tile">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e02e/live/cfe9fdc0-eccf-11f1-9bde-a990e3a760d4.jpg" alt="Court rejects Sarkozy appeal in Libya campaign financing case" loading="lazy" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+            <div class="collage-overlay">
+                <span class="collage-badge">BBC World News</span>
+                <h4 class="collage-title">Court rejects Sarkozy appeal in Libya campaign financing case</h4>
+            </div>
+        </div>
+        
+        <div class="collage-tile">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2a82/live/12edd180-ecb4-11f1-a094-5fdc692f3e33.jpg" alt="Pregnant inmate who took police vehicle recaptured in New Mexico" loading="lazy" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+            <div class="collage-overlay">
+                <span class="collage-badge">BBC World News</span>
+                <h4 class="collage-title">Pregnant inmate who took police vehicle recaptured in New Mexico</h4>
+            </div>
+        </div>
+        
+        <div class="collage-tile">
+            <img src="https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="EXCLUSIVE: Anthropic plans announcement around the security of post-quantum encryption, sources say - Reuters" loading="lazy" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+            <div class="collage-overlay">
+                <span class="collage-badge">Reuters Top News</span>
+                <h4 class="collage-title">EXCLUSIVE: Anthropic plans announcement around the security of post-quantum encryption, sources say - Reuters</h4>
+            </div>
+        </div>
+        
+        <div class="collage-tile">
+            <img src="https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="German cybersecurity agency examines claim RSA-2048 encryption was cracked - Reuters" loading="lazy" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+            <div class="collage-overlay">
+                <span class="collage-badge">Reuters Top News</span>
+                <h4 class="collage-title">German cybersecurity agency examines claim RSA-2048 encryption was cracked - Reuters</h4>
+            </div>
+        </div>
+        
+        </div>
+    </div>
+    
+            
+        </div>
+
+        <main class="stories">
+            
+        <div class="story">
+            <h2>Spain&#x27;s Right Wing Seeks Coalition as PM Resigns as Party Leader Over Election Loss</h2>
+            <div class="story-body"><strong>Source:</strong> BBC World News<br><strong>Summary:</strong> Spain&#x27;s conservative People&#x27;s Party, led by Alberto Núñez Feijóo, is working to form a governing coalition following recent election results. To secure a parliamentary majority, the party will need to partner with the anti-immigration Vox party. The coalition push follows the resignation of the outgoing prime minister as party leader in the wake of the electoral defeat.<br><strong>Key Theme:</strong> Politics / Elections<br>---</div>
+        </div>
+        
+        <div class="story">
+            <h2>Court Rejects Sarkozy Appeal in Libya Campaign Financing Case</h2>
+            <div class="story-body"><strong>Source:</strong> BBC World News<br><strong>Summary:</strong> A French court has rejected an appeal by former President Nicolas Sarkozy regarding his conviction in a campaign financing case. Sarkozy was previously convicted of attempting to secure illegal election campaign funds from Libya. The judicial decision upholds the existing legal rulings against the former French leader.<br><strong>Key Theme:</strong> Legal / Corruption<br>---</div>
+        </div>
+        
+        <div class="story">
+            <h2>Anthropic Plans Announcement Around the Security of Post-Quantum Encryption</h2>
+            <div class="story-body"><strong>Source:</strong> Reuters Top News<br><strong>Summary:</strong> Artificial intelligence firm Anthropic is preparing an announcement regarding the security of post-quantum encryption, according to sources familiar with the matter. The upcoming disclosure centers on safeguarding digital infrastructure against future threats posed by advanced quantum computing. Full details of the initiative remain undisclosed ahead of the formal presentation.<br><strong>Key Theme:</strong> Cybersecurity / Technology<br>---</div>
+        </div>
+        
+        <div class="story">
+            <h2>German Cybersecurity Agency Examines Claim RSA-2048 Encryption Was Cracked</h2>
+            <div class="story-body"><strong>Source:</strong> Reuters Top News<br><strong>Summary:</strong> Germany&#x27;s national cybersecurity agency is evaluating assertions that the standard RSA-2048 encryption algorithm has been broken. If verified, the vulnerability could have widespread ramifications for global internet security and data privacy. Federal authorities are currently reviewing technical data to assess the validity of the claim.<br><strong>Key Theme:</strong> Cybersecurity / Cryptography<br>---</div>
+        </div>
+        
+        <div class="story">
+            <h2>Husband Who Admits Drugging and Raping Wife Over 20 Years &#x27;Thought Other Men Would Admit Their Guilt&#x27;</h2>
+            <div class="story-body"><strong>Source:</strong> Daily Mail UK<br><strong>Summary:</strong> A man who admitted to drugging his wife over two decades to enable dozens of strangers to sexually assault her gave testimony in a French court. The defendant stated during proceedings that he anticipated the co-defendants invited to his home would ultimately acknowledge their guilt. The ongoing trial involves tens of co-defendants facing charges related to the systematic abuse.<br><strong>Key Theme:</strong> Crime / Justice<br>---</div>
+        </div>
+        
+        <div class="story">
+            <h2>Shares in One of Britain&#x27;s Biggest Builders Crash 75% in a Day as Labour&#x27;s Housing Plans Crumble</h2>
+            <div class="story-body"><strong>Source:</strong> Daily Mail UK<br><strong>Summary:</strong> Shares in UK housebuilder Vistry dropped 75% in a single day following severe financial updates from the firm. The company disclosed an urgent need for £500 million in emergency funding while citing worsening conditions in the national housing market. The sharp decline adds to mounting pressure on the government&#x27;s target to boost housebuilding across the country.<br><strong>Key Theme:</strong> Business / Real Estate<br>---</div>
+        </div>
+        
+        <div class="story">
+            <h2>This Pain Relief Essential Is Less Than $12 for Cyber Monday</h2>
+            <div class="story-body"><strong>Source:</strong> New York Post<br><strong>Summary:</strong> Retail coverage highlights Cyber Monday promotions, focusing on a Glamigee electric heating pad priced under $12. The device is marketed to consumers looking for low-cost options to manage chronic pain. The article frames the discount against typical healthcare co-pay costs.<br><strong>Key Theme:</strong> Shopping / Retail<br>---</div>
+        </div>
+        
+        <div class="story">
+            <h2>TV News Hourly Summary · Nov 30, 18:03 UTC</h2>
+            <div class="story-body"><strong>Source:</strong> Internet Archive TV News<br><strong>Summary:</strong> Nvidia CEO Jensen Huang faces bipartisan congressional questioning regarding a Chinese spy scandal as the tech company introduces new security protocols. Meanwhile, other global updates include DRC Ebola cases reaching 6,000, unresolved political talks in Israel, and bank withdrawal limits imposed in Ghana following a cyberattack.<br><strong>Key Theme:</strong> World News / Headlines</div>
+        </div>
+        
+        </main>
+
+        
+        <div class='section-title'>Global &amp; Alternative RSS Feeds</div><div class='segmented-grid'>
+            <div class='mini-card rss'>
+                <div class='source-tag'>BBC World News</div>
+                <h3><a href='https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&amp;at_campaign=rss' target='_blank' rel='noopener'>Spain&#x27;s right wing seeks coalition as PM resigns as party leader over election loss</a></h3>
+                <p>Alberto Núñez Feijóo&#x27;s People&#x27;s Party can command a majority in Spain if it works with the anti-immigration Vox....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>BBC World News</div>
+                <h3><a href='https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o?at_medium=RSS&amp;at_campaign=rss' target='_blank' rel='noopener'>Court rejects Sarkozy appeal in Libya campaign financing case</a></h3>
+                <p>The former French president was convicted of attempting to secure money from Libya for an election campaign....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>BBC World News</div>
+                <h3><a href='https://www.bbc.co.uk/news/articles/c6wy9prq22jgo?at_medium=RSS&amp;at_campaign=rss' target='_blank' rel='noopener'>Pregnant inmate who took police vehicle recaptured in New Mexico</a></h3>
+                <p>Rebecca Taylor made her escape last week while being taken back to prison from a prenatal appointment....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Reuters Top News</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMixgFBVV95cUxOaEhXMEl2bXhsTnFxbTRrQ3JQblZBN0Q2ODI5VDFCa0g5Yll4bzZhNUhUT0VvTmh0ZDJsMUV4RDVmU2pLNlZvdHRWZDJqOVJXNHJnWi1RT1FHRzV5VWx2WS0wTGdkem5sVXp4ZVRlNERaQ0pMM29NZWVWVzJtd0FYel9ydHU2V0FjQ1phbjJJeVczWlU4TnNfSEY4R19TYlRJZklYZEJDeXRkNGJyLVpJUzVFbS1pMENXS1liVVJPM3lGTjM1ZWc?oc=5' target='_blank' rel='noopener'>EXCLUSIVE: Anthropic plans announcement around the security of post-quantum encryption, sources say - Reuters</a></h3>
+                <p>EXCLUSIVE: Anthropic plans announcement around the security of post-quantum encryption, sources say Reuters...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Reuters Top News</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMizgFBVV95cUxQaVpKdXF0UjlFMzMtT1J6TTNqSHZfV3F1Y1BickJuSmlzZm91cWppSEhiN2VsdDkzcTJ1UTVyOV9qTERIVVNteTYwSHZMeFd6eDVRV3lpdkl3UmlPMEc2QU5JSFJNS01hdmx3QkpwQlh3dWU2RklQdVB3UklQcVhEa2NmZFJDbmw4TzNVc0poTm9iTDVwV1U3ZHNWbHNhWFRjS2ZGOExiNmMwVXlMdUN2TFhqSHVmY0oxVFdTWUZXODRncFlLbjN5T29BN2dqZw?oc=5' target='_blank' rel='noopener'>German cybersecurity agency examines claim RSA-2048 encryption was cracked - Reuters</a></h3>
+                <p>German cybersecurity agency examines claim RSA-2048 encryption was cracked Reuters...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Reuters Top News</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMiygFBVV95cUxPV0RPWUc5TFZJUndrRGVPbzZmZnY4bExXbEtpMVduUWxPZU82d3BDek5HQ25hUHpDTTNKZEkzM25PdnFOai1TOGx0MWpxQlpMVWZXMG5BZm5DYm85a3B5ZEZoNHg4dkxWbDNYTWJReFh2Y3kyMWVhQkZhaXRmMFdpaHJKdGtrXzRIOURRYk9ZVld5Z21MOVJNclRSSEFIdXlwaE9LdFI1U3plMnpRWDBHUVZmc244MlRlVFhwVFFGVDY4d3YxLVZFUEZR?oc=5' target='_blank' rel='noopener'>EXCLUSIVE: Ukraine considers grain transit by rail through Belarus to Baltic, sources say - Reuters</a></h3>
+                <p>EXCLUSIVE: Ukraine considers grain transit by rail through Belarus to Baltic, sources say Reuters...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Daily Mail UK</div>
+                <h3><a href='https://www.dailymail.com/news/article-16326335/Husband-admits-drugging-raping-wife-20-years-feared-wake-one-attacks-night-men-visited-one-another.html?ns_mchannel=rss&amp;ns_campaign=1490&amp;ito=1490' target='_blank' rel='noopener'>Husband who admits drugging and raping wife over 20 years &#x27;thought other men would admit their guilt&#x27;</a></h3>
+                <p>A husband who drugged his wife for other men to sexually assault her thought they would admit their guilt, a court heard today....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Daily Mail UK</div>
+                <h3><a href='https://www.dailymail.com/money/markets/article-16332963/Builders-shares-crash-70-Labour-plans-boost-housing-market-crumble.html?ns_mchannel=rss&amp;ns_campaign=1490&amp;ito=1490' target='_blank' rel='noopener'>Shares in one of Britain&#x27;s biggest builders crash 75% in a day as Labour&#x27;s housing plans crumble</a></h3>
+                <p>Vistry admitted it needs £500million of emergency funding and warned of a further deterioration in the moribund housing market...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Daily Mail UK</div>
+                <h3><a href='https://www.dailymail.com/news/article-16333175/Cyber-attack-took-DWP-services-AI-enabled-says-Burnham.html?ns_mchannel=rss&amp;ns_campaign=1490&amp;ito=1490' target='_blank' rel='noopener'>DWP cyber-attack was &#x27;AI-enabled&#x27; says Burnham as he shares warning that technology could develop out of human control</a></h3>
+                <p>The Prime Minister said a review of all government department cyber-defences was underway after the Department of Work and Pensions was targeted....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>New York Post</div>
+                <h3><a href='https://nypost.com/2026/11/30/shopping/glamigees-popular-electric-heating-pad-is-less-than-12-for-cyber-monday/' target='_blank' rel='noopener'>This pain relief essential is less than $12 for Cyber Monday</a></h3>
+                <p>Tackle your pain for less than the cost of your co-pay....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>New York Post</div>
+                <h3><a href='https://pagesix.com/2026/11/30/celebrity-news/vanessa-bryant-reveals-why-lebron-james-didnt-attend-kobes-funeral/' target='_blank' rel='noopener'>Kobe Bryant’s widow Vanessa reveals real reason LeBron James didn’t attend late NBA star’s funeral</a></h3>
+                <p>Vanessa responded to claims that she didn&#x27;t invite LeBron to her husband&#x27;s funeral in 2020....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>100% Fed Up</div>
+                <h3><a href='https://100percentfedup.com/democratic-attorney-general-elect-will-not-defend-ten/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=democratic-attorney-general-elect-will-not-defend-ten' target='_blank' rel='noopener'>Democratic Attorney General-Elect Will Not Defend Ten Commandments Classroom Law As Supreme Court Weighs Reviewing Case</a></h3>
+                <p>Texas Attorney General-elect Nathan Johnson, a Democrat, said he won’t defend a law requiring public schools in the Lone Star […]...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>100% Fed Up</div>
+                <h3><a href='https://100percentfedup.com/2028-republican-presidential-hopefuls-trump-administration-should-probably/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=2028-republican-presidential-hopefuls-trump-administration-should-probably' target='_blank' rel='noopener'>2028 Republican Presidential Hopefuls In Trump Administration Should “Probably Resign” From Roles, Conservative Commentator Suggests</a></h3>
+                <p>Conservative commentator Scott Jennings suggested that Trump administration officials that may launch a 2028 presidential bid, such as Vice President […]...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>100% Fed Up</div>
+                <h3><a href='https://100percentfedup.com/stand-strong-ron-desantis-says-conservatives-should-remain/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=stand-strong-ron-desantis-says-conservatives-should-remain' target='_blank' rel='noopener'>“Stand Strong” – Ron DeSantis Says Conservatives Should Remain In State After Democrat Election Victories</a></h3>
+                <p>Florida Gov. Ron DeSantis urged conservative Texans to remain in the Lone Star State after Democrats won numerous state government […]...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Federalist</div>
+                <h3><a href='https://thefederalist.com/2026/11/30/25-christmas-gifts-that-are-thoughtful-cool-and-not-boring/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=25-christmas-gifts-that-are-thoughtful-cool-and-not-boring' target='_blank' rel='noopener'>25 Christmas Gifts That Are Thoughtful, Cool, And Not Boring</a></h3>
+                <p>The criteria for this list is basically items that say, &#x27;I did my research.&#x27; Except in this case, I did the research for you....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Federalist</div>
+                <h3><a href='https://thefederalist.com/2026/11/30/cartels-and-migrant-caravans-ready-to-invade-texas-under-democrat-control/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=cartels-and-migrant-caravans-ready-to-invade-texas-under-democrat-control' target='_blank' rel='noopener'>Cartels And Caravans Ready To Invade Texas Under Democrat Control</a></h3>
+                <p>Voters who delivered Hinojosa her margin may not have focused on this problem, but they will notice the consequences....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Federalist</div>
+                <h3><a href='https://thefederalist.com/2026/11/30/houellebecqs-eerie-novel-submission-is-becoming-life-imitating-art-in-muslim-occupied-france/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=houellebecqs-eerie-novel-submission-is-becoming-life-imitating-art-in-muslim-occupied-france' target='_blank' rel='noopener'>Houellebecq’s Eerie Novel Submission Is Becoming Life Imitating Art In Muslim-Occupied France</a></h3>
+                <p>A French judge placed novelist Michel Houellebecq under investigation for an interview predicting resistance to Islamist control of France....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Blaze</div>
+                <h3><a href='https://www.theblaze.com/news/fking-demonic-washington-post-accused-of-glamorizing-boy-rape-subculture-in-afghanistan' target='_blank' rel='noopener'>&#x27;F**king demonic&#x27;: Washington Post accused of glamorizing boy-rape &#x27;subculture&#x27; in Afghanistan</a></h3>
+                <p>The Washington Post has for decades hyped and worked to normalize sexual degeneracy — from homosexual leather fetishes , transvestism , and &quot; polyamory &quot; to child transgenderism . The paper ...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Blaze</div>
+                <h3><a href='https://www.theblaze.com/news/knife-wielding-male-apparently-tries-robbery-on-philly-street-but-victim-is-armed-with-a-gun-and-lets-thug-have-it' target='_blank' rel='noopener'>Knife-wielding male apparently tries robbery on Philly street, but victim is armed with a gun — and lets thug have it</a></h3>
+                <p>A male who was armed with a knife apparently tried to rob a group of people on a Philadelphia street over the weekend, but a victim was armed with a gun and opened fire on the assailant, police said. ...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Blaze</div>
+                <h3><a href='https://www.theblaze.com/lifestyle/democracy-s-endless-search-for-someone-to-blame' target='_blank' rel='noopener'>Democracy&#x27;s endless search for someone to blame</a></h3>
+                <p>Vulgarity. We have a concerningly increasing amount of it that has seeped into all corners of our culture. Presidents use profanity on TV regularly now. People wear pajamas to the grocery store. Movie...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Hot Air</div>
+                <h3><a href='https://hotair.com/headlines/2026/11/30/doom-averted-again-americans-pour-131b-into-black-friday-online-shopping-beating-expectations-n3821442' target='_blank' rel='noopener'>Doom Averted Again: Americans Pour $13.1B Into Black Friday Online Shopping, Beating Expectations</a></h3>
+                <p>Doom Averted Again: Americans Pour $13.1B Into Black Friday Online Shopping, Beating Expectations...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Hot Air</div>
+                <h3><a href='https://hotair.com/john-s-2/2026/11/30/washington-post-iran-used-starlink-to-attack-americans-n3821463' target='_blank' rel='noopener'>Washington Post: Iran Used Starlink to Attack Americans</a></h3>
+                <p>Washington Post: Iran Used Starlink to Attack Americans...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Hot Air</div>
+                <h3><a href='https://hotair.com/david-strom/2026/11/30/uk-prepares-to-seize-private-homes-for-migrant-housing-n3821460' target='_blank' rel='noopener'>UK Prepares to Seize Private Homes for Migrant Housing</a></h3>
+                <p>UK Prepares to Seize Private Homes for Migrant Housing...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Judicial Watch</div>
+                <h3><a href='https://www.judicialwatch.org/court-should-reject-leftist-groups-push-to-prevent-clean-up-of-california-voter-rolls/' target='_blank' rel='noopener'>Judicial Watch: Court Should Reject Leftist Groups’ Push to Prevent Clean Up of California Voter Rol...</a></h3>
+                <p>(Washington, DC) – Judicial Watch announced today that it responded to three left-leaning groups seeking to dismiss its…...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Judicial Watch</div>
+                <h3><a href='https://www.judicialwatch.org/ilhan-omar-search-warrant-records-released/' target='_blank' rel='noopener'>Ilhan Omar Search Warrant Records Released</a></h3>
+                <p>Unsealed Records Reveal Broad Criminal Probe of Rep. Ilhan Omar Judicial Watch Victory: Ilhan Omar Search Warrant Records…...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Judicial Watch</div>
+                <h3><a href='https://www.judicialwatch.org/unsealed-records-reveal-broad-federal-criminal-probe-of-rep-ilhan-omar-doj-still-withholding-warrant-records-already-in-omars-possession/' target='_blank' rel='noopener'>Judicial Watch: Unsealed Records Reveal Broad Federal Criminal Probe of Rep. Ilhan Omar; DOJ Still W...</a></h3>
+                <p>(Washington, DC) – Judicial Watch announced additional findings today that unsealed court records in its lawsuit over the…...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>American Thinker</div>
+                <h3><a href='https://www.americanthinker.com/articles/2026/11/the-debt-bazooka-fails/' target='_blank' rel='noopener'>The Debt Bazooka Fails</a></h3>
+                <p>Photo Credit: ChatGPT ChatGPT By Thomas Kolbe Despite billions in new debt and a war economy, the German economy is refusing to deliver an easy victory....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>American Thinker</div>
+                <h3><a href='https://www.americanthinker.com/articles/2026/11/finding-godly-liberty/' target='_blank' rel='noopener'>Finding Godly Liberty</a></h3>
+                <p>Photo Credit: Image: Jean-Jacques Rousseau. Credit: Picryl . Picryl By E. Jeffrey Ludwig The exercise of liberty can be destructive if not linked to a “thoughtful and responsible citizenry.”...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>American Thinker</div>
+                <h3><a href='https://www.americanthinker.com/articles/2026/11/scapegoating-the-jews/' target='_blank' rel='noopener'>Scapegoating The Jews</a></h3>
+                <p>Photo Credit: J.D. Vance Gage Skidmore via Flickr cc2 By Deborah C. Tyler By scapegoating Israel, JD Vance, whose own story is defined by overcoming cultural crises, is worsening the spiritual causes ...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Epoch Times</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMifEFVX3lxTE5sQ3M3ZTFkX19VVEFHSHNEX1BmTmZTZzlkemFnVUZfVjBja010TlFJTmIzaU1IU1BlZVRXRU1vemVIREhQeTNpZktjdEFjeGVCS0R3cXRrYVdkZ3VGRXBteUNHeTZ2UklaaWlpTnk5dEJSbF9wOWJvMFhRVjc?oc=5' target='_blank' rel='noopener'>Spot the Difference Daily- Play Now online &amp; 100% Free - The Epoch Times</a></h3>
+                <p>Spot the Difference Daily- Play Now online &amp; 100% Free The Epoch Times...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Epoch Times</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMizgFBVV95cUxPM3gwZ3Z2cThoZDVCOUlBNUNnb0dSVW9XVGszYmNWdWpfdExsa1BWNEQ3MnhldU5FUF95UUhLX1lQQXVuQmUxRHJ6bVVCRDh4Ujd5cEpNY05wNktZcGxGS3Nma0QzUnBxV0c2NXNUZlctS2dvSFJCWExoV0wzS1ptMXoxdG5wLUZabHh0RHJmTkQyU0Zka1k5LUpJM2YyTEo1VTZ6VHVsUE5NdTNVX1NrYlJIeWZaWnlWTFlMbUMxMFJ0bF9jNm5Qb1pDT0hrdw?oc=5' target='_blank' rel='noopener'>Kushner Warns Ukraine War Could Escalate, Says Putin Has Agreed Not to Use Nuclear Weapons - The Epoch Times</a></h3>
+                <p>Kushner Warns Ukraine War Could Escalate, Says Putin Has Agreed Not to Use Nuclear Weapons The Epoch Times...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Epoch Times</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMiREFVX3lxTFBSU2dZLXZaX21HbzlKWGxkWnM1eEQwNEZ3VE4xUkJFWFJWSkJ3d0pSY2c4MTBKZXctUXdyWWdicWJQaklP?oc=5' target='_blank' rel='noopener'>The Epoch Times | Breaking News, Latest News, World News and Videos - The Epoch Times</a></h3>
+                <p>The Epoch Times | Breaking News, Latest News, World News and Videos The Epoch Times...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Internet Archive TV News (hourly summary)</div>
+                <h3><a href='https://mastodon.archive.org/@tv/117706705453954533' target='_blank' rel='noopener'>TV news hourly summary · Nov 30, 18:03 UTC</a></h3>
+                <p>Nvidia CEO Jensen Huang will face bipartisan questioning Thursday over an alleged Chinese spy scandal; Trump defended him, and Nvidia announced new security measures. Melania Trump urged governors to ...</p>
+            </div>
+            </div>
+
+        <footer>
+            Automated Segmented Pipeline powered by HTML Scrapers, 11 Global RSS Feeds &amp; Google Gemini AI &bull; 2026-11-30
+        </footer>
+    </div>
+</body>
+</html>
