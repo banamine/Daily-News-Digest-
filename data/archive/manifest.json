@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-02",
+    "timestamp": "2026-12-02T01:09:16.424616+00:00",
+    "stories_count": 8,
+    "headlines": [
+      "Mega-Billionaire Warren Buffet Dies at 96",
+      "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+      "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
+      "Warren Buffett, investing titan who appealed to the masses, dies at 96 - Reuters",
+      "'Rule No. 1: Never lose money': 15 Warren Buffett aphorisms on business, investing and life - Reuters"
+    ],
+    "archive_html_path": "data/archive/2026-12-02/index.html",
+    "data_json_path": "data/archive/2026-12-02/data.json"
+  },
+  {
     "date": "2026-11-30",
     "timestamp": "2026-11-30T18:18:40.864269+00:00",
     "stories_count": 8,
