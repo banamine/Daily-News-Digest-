@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-03",
+    "timestamp": "2026-12-03T06:11:22.639257+00:00",
+    "stories_count": 8,
+    "headlines": [
+      "Rubio warns Ukraine war risks spreading into other countries",
+      "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
+      "Oil rises for a third day as Gulf shipping attacks increase supply worries - Reuters",
+      "Gold holds steady, focus shifts to US payrolls report - Reuters",
+      "'Blasphemous' Netflix series renewed after more than 270,000 Christians signed petition to have it canceled for promoting 'sex and Satan'"
+    ],
+    "archive_html_path": "data/archive/2026-12-03/index.html",
+    "data_json_path": "data/archive/2026-12-03/data.json"
+  },
+  {
     "date": "2026-12-02",
     "timestamp": "2026-12-02T01:09:16.424616+00:00",
     "stories_count": 8,

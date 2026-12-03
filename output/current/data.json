@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-03T05:10:46.716525+00:00",
+  "last_updated": "2026-12-03T06:11:22.635693+00:00",
   "source": "https://www.alexjoneslive.com/",
   "date": "2026-12-03",
-  "stories_hash": "f5bd413bf0056b7683c0984514cbb1d6",
+  "stories_hash": "3adf1a188d096941bc6e9ca230d5378a",
   "stories_count": 8,
   "scraped_articles_count": 0,
   "rss_articles_count": 34,
@@ -26,7 +26,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/79a5/live/689335c0-ee6d-11f1-b90e-97940d1d4fba.jpg",
-      "scraped_at": "2026-12-03T05:10:42.737614+00:00"
+      "scraped_at": "2026-12-03T06:11:09.475673+00:00"
     },
     {
       "id": "d08ca2642ae6",
@@ -46,7 +46,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f34/live/e7fb0d90-ee6a-11f1-99b6-a35a62fa4264.jpg",
-      "scraped_at": "2026-12-03T05:10:42.737660+00:00"
+      "scraped_at": "2026-12-03T06:11:09.475729+00:00"
     },
     {
       "id": "e43aa7f7e56e",
@@ -66,7 +66,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ff63/live/46050140-ee55-11f1-b874-cd6f22e3a956.jpg",
-      "scraped_at": "2026-12-03T05:10:42.737701+00:00"
+      "scraped_at": "2026-12-03T06:11:09.475771+00:00"
     },
     {
       "id": "606b30f0bf5b",
@@ -86,18 +86,18 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-03T05:10:42.867730+00:00"
+      "scraped_at": "2026-12-03T06:11:09.586004+00:00"
     },
     {
-      "id": "bcaf0934636e",
-      "headline": "OpenAI reverses plan to cut SpaceX-owned Grok Build access to its models - Reuters",
-      "title": "OpenAI reverses plan to cut SpaceX-owned Grok Build access to its models - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQ2JNMHI1Z0dMaWxIY0xYXzQwdlpEWElGZGpRY3RMWnVMZU1HNGdxTFlsbFV0bWNVQVNFdTV3cmdwQVh0LTRhQ0dtaDJ1a1FhUGxzb09nUVhNWk9BTE1RVFlJLWZ1UmZkTGhEWDZHSEJqdlNVMWQ5VzZhazI5blpjcTJZZzVrU0pfREhPcXJwazRNTXJiN2U1eVpWOEJHTXNHb3A4MUszajFJdTJtREdXMXV3dXE?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQ2JNMHI1Z0dMaWxIY0xYXzQwdlpEWElGZGpRY3RMWnVMZU1HNGdxTFlsbFV0bWNVQVNFdTV3cmdwQVh0LTRhQ0dtaDJ1a1FhUGxzb09nUVhNWk9BTE1RVFlJLWZ1UmZkTGhEWDZHSEJqdlNVMWQ5VzZhazI5blpjcTJZZzVrU0pfREhPcXJwazRNTXJiN2U1eVpWOEJHTXNHb3A4MUszajFJdTJtREdXMXV3dXE?oc=5",
-      "excerpt": "OpenAI reverses plan to cut SpaceX-owned Grok Build access to its models Reuters",
-      "summary": "OpenAI reverses plan to cut SpaceX-owned Grok Build access to its models Reuters",
-      "relative_time": "Thu, 03 Dec 2026 00:04:00 GMT",
-      "published": "Thu, 03 Dec 2026 00:04:00 GMT",
+      "id": "6c40e767c791",
+      "headline": "Gold holds steady, focus shifts to US payrolls report - Reuters",
+      "title": "Gold holds steady, focus shifts to US payrolls report - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMDdGWjRzOHBDb3g4U3JFRVpaSUNsZUxTWVNhTTUyMHBmOEQzNjRnZ2I1WGpQZEVoR3hJdVcyd252bTFiYVlmbVNzRTQ4WGpkWlNKei1MWWxiUFZwcHFacW5hN0lOUTMyRG5yZC1jUWE1eEphNmowT1pGRHlIbktmLW5PNWNGUDZ0QkkyOWxoSkVOYVA2WmJiNTNHbE5YRzZxX2owSg?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMDdGWjRzOHBDb3g4U3JFRVpaSUNsZUxTWVNhTTUyMHBmOEQzNjRnZ2I1WGpQZEVoR3hJdVcyd252bTFiYVlmbVNzRTQ4WGpkWlNKei1MWWxiUFZwcHFacW5hN0lOUTMyRG5yZC1jUWE1eEphNmowT1pGRHlIbktmLW5PNWNGUDZ0QkkyOWxoSkVOYVA2WmJiNTNHbE5YRzZxX2owSg?oc=5",
+      "excerpt": "Gold holds steady, focus shifts to US payrolls report Reuters",
+      "summary": "Gold holds steady, focus shifts to US payrolls report Reuters",
+      "relative_time": "Thu, 03 Dec 2026 02:33:00 GMT",
+      "published": "Thu, 03 Dec 2026 02:33:00 GMT",
       "author": "Reuters Top News",
       "feed": "Reuters Top News",
       "feedName": "Reuters Top News",
@@ -106,18 +106,18 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-03T05:10:42.867774+00:00"
+      "scraped_at": "2026-12-03T06:11:09.586053+00:00"
     },
     {
-      "id": "3a5aefaec27d",
-      "headline": "Four injured as shrapnel from intercepted Houthi missile hits Riyadh office tower - Reuters",
-      "title": "Four injured as shrapnel from intercepted Houthi missile hits Riyadh office tower - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMHNOZ2huOU5LSDN2dkdNTG1MVmRieFhfOFNOLWtUMFlnRHFIYlE4eEpobVZ5dG9ZZkZmUGFsZXRkeUdPakJFTDFUTFZmUXBjcnN0UGdZdGxCcmp5aWt5ZGU0YXpVUldRVUFlVVlPVWp6eEdyLWlXeWZ4dG9HWWNVd0JCT0ZUbndVaWlTMlV4LVVOb0JoYllrZFJ1VEdMSEFi?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMHNOZ2huOU5LSDN2dkdNTG1MVmRieFhfOFNOLWtUMFlnRHFIYlE4eEpobVZ5dG9ZZkZmUGFsZXRkeUdPakJFTDFUTFZmUXBjcnN0UGdZdGxCcmp5aWt5ZGU0YXpVUldRVUFlVVlPVWp6eEdyLWlXeWZ4dG9HWWNVd0JCT0ZUbndVaWlTMlV4LVVOb0JoYllrZFJ1VEdMSEFi?oc=5",
-      "excerpt": "Four injured as shrapnel from intercepted Houthi missile hits Riyadh office tower Reuters",
-      "summary": "Four injured as shrapnel from intercepted Houthi missile hits Riyadh office tower Reuters",
-      "relative_time": "Wed, 02 Dec 2026 23:29:00 GMT",
-      "published": "Wed, 02 Dec 2026 23:29:00 GMT",
+      "id": "14883f7ab2e9",
+      "headline": "Tesla scraps AI4.5 chip over memory bandwidth issues, The Information reports - Reuters",
+      "title": "Tesla scraps AI4.5 chip over memory bandwidth issues, The Information reports - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTmU4aWk3VnMyQVBwYW9wQ1RMd28zaWtSYjZ4U0ZQVHFvV2pxclNRQUVQNEV6clc2cGM1a0lWQXhZZVhMQmR5OEtKMnBwdDlUWHM0elpYdlRHNzk1WDJwWVRVWHRpSlZjTURBRmtUYXBnb2c3THc1ZUdFZVdxNzVvdjFGRDlJTDFnV3BxT2h4WkttcFNsT3hqaHJ2dGJQTEQ4Uk9ya1dCYjI5OHZSSzdZY213MDBzVTVfNWhqMGRCd3lKdVVvbGdlRVRxdXhGTkx2OG9R?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTmU4aWk3VnMyQVBwYW9wQ1RMd28zaWtSYjZ4U0ZQVHFvV2pxclNRQUVQNEV6clc2cGM1a0lWQXhZZVhMQmR5OEtKMnBwdDlUWHM0elpYdlRHNzk1WDJwWVRVWHRpSlZjTURBRmtUYXBnb2c3THc1ZUdFZVdxNzVvdjFGRDlJTDFnV3BxT2h4WkttcFNsT3hqaHJ2dGJQTEQ4Uk9ya1dCYjI5OHZSSzdZY213MDBzVTVfNWhqMGRCd3lKdVVvbGdlRVRxdXhGTkx2OG9R?oc=5",
+      "excerpt": "Tesla scraps AI4.5 chip over memory bandwidth issues, The Information reports Reuters",
+      "summary": "Tesla scraps AI4.5 chip over memory bandwidth issues, The Information reports Reuters",
+      "relative_time": "Thu, 03 Dec 2026 00:40:00 GMT",
+      "published": "Thu, 03 Dec 2026 00:40:00 GMT",
       "author": "Reuters Top News",
       "feed": "Reuters Top News",
       "feedName": "Reuters Top News",
@@ -126,7 +126,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-03T05:10:42.867805+00:00"
+      "scraped_at": "2026-12-03T06:11:09.586097+00:00"
     },
     {
       "id": "5aed65dc2e90",
@@ -146,7 +146,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://i.dailymail.com/1s/2026/12/03/00/112869377-0-image-a-36_1796256174165.jpg",
-      "scraped_at": "2026-12-03T05:10:43.467510+00:00"
+      "scraped_at": "2026-12-03T06:11:10.123576+00:00"
     },
     {
       "id": "b0fbf93af67d",
@@ -166,7 +166,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://i.dailymail.com/1s/2026/12/02/22/112867885-0-image-a-14_1796251941980.jpg",
-      "scraped_at": "2026-12-03T05:10:43.467566+00:00"
+      "scraped_at": "2026-12-03T06:11:10.123643+00:00"
     },
     {
       "id": "d6c21b8d222d",
@@ -186,67 +186,67 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://i.dailymail.com/1s/2026/12/03/00/112869969-0-image-a-60_1796258283890.jpg",
-      "scraped_at": "2026-12-03T05:10:43.467619+00:00"
+      "scraped_at": "2026-12-03T06:11:10.123709+00:00"
     },
     {
-      "id": "063a2053c857",
-      "headline": "Jason Kelce goes on rant over Rams-Packers game: \u2018Thanksgiving Eve is bulls\u2013t\u2019",
-      "title": "Jason Kelce goes on rant over Rams-Packers game: \u2018Thanksgiving Eve is bulls\u2013t\u2019",
-      "url": "https://nypost.com/2026/12/03/sports/jason-kelce-thanksgiving-eve-game-rams-packers/",
-      "link": "https://nypost.com/2026/12/03/sports/jason-kelce-thanksgiving-eve-game-rams-packers/",
-      "excerpt": "While the Rams enjoyed their 26-13 victory over the Packers in the NFL\u2019s first Thanksgiving Eve game, some were annoyed about the holiday football schedule. Former Eagles Super Bowl-winning center Jason Kelce went on a rant on the latest episode of \u201cNew Heights\u201d about the league\u2019s decision to have a Thanksgiving Eve game and other...",
-      "summary": "While the Rams enjoyed their 26-13 victory over the Packers in the NFL\u2019s first Thanksgiving Eve game, some were annoyed about the holiday football schedule. Former Eagles Super Bowl-winning center Jason Kelce went on a rant on the latest episode of \u201cNew Heights\u201d about the league\u2019s decision to have a Thanksgiving Eve game and other...",
-      "relative_time": "Thu, 03 Dec 2026 00:01:03 -0500",
-      "published": "Thu, 03 Dec 2026 00:01:03 -0500",
-      "author": "Thomas L. Murray",
+      "id": "ffcfe485586d",
+      "headline": "Oklahoma pediatrician accused of killing daughter is charged with attacking jail guard over bedsheets",
+      "title": "Oklahoma pediatrician accused of killing daughter is charged with attacking jail guard over bedsheets",
+      "url": "https://nypost.com/2026/12/03/us-news/oklahoma-pediatrician-neha-gupta-accused-of-killing-her-daughter-now-charged-with-battery-on-miami-dade-jail-officer/",
+      "link": "https://nypost.com/2026/12/03/us-news/oklahoma-pediatrician-neha-gupta-accused-of-killing-her-daughter-now-charged-with-battery-on-miami-dade-jail-officer/",
+      "excerpt": "Jailed Oklahoma pediatrician Neha Gupta, accused of murdering her 4-year-old daughter, faces a new battery charge for shoving a Miami-Dade guard.",
+      "summary": "Jailed Oklahoma pediatrician Neha Gupta, accused of murdering her 4-year-old daughter, faces a new battery charge for shoving a Miami-Dade guard.",
+      "relative_time": "Wed, 02 Dec 2026 22:06:25 -0800",
+      "published": "Wed, 02 Dec 2026 22:06:25 -0800",
+      "author": "Richard Pollina",
       "feed": "New York Post",
       "feedName": "New York Post",
       "feedId": "f35f2eec037f",
       "category": "Global",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F2304352019.jpg?w%3D1024",
-      "scraped_at": "2026-12-03T05:10:44.274621+00:00"
+      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F2025-extradited-sooner-state-connection-150798216.jpg?w%3D486",
+      "scraped_at": "2026-12-03T06:11:10.281004+00:00"
     },
     {
-      "id": "cbcbe9f82645",
-      "headline": "NY school district slammed for singling out Gaza in lesson on genocide: \u2018It has torn us apart\u2019",
-      "title": "NY school district slammed for singling out Gaza in lesson on genocide: \u2018It has torn us apart\u2019",
-      "url": "https://nypost.com/2026/12/02/us-news/ny-school-district-slammed-for-singling-out-gaza-in-lesson-on-genocide-it-has-torn-us-apart/",
-      "link": "https://nypost.com/2026/12/02/us-news/ny-school-district-slammed-for-singling-out-gaza-in-lesson-on-genocide-it-has-torn-us-apart/",
-      "excerpt": "A coalition of nonprofit organizations, including Westchester for Palestine, the local chapter of Jewish Voice for Peace, Westchester Police Watch and the county\u2019s chapter of the Democratic Socialists of America condemned the school district for what it claimed was censorship.",
-      "summary": "A coalition of nonprofit organizations, including Westchester for Palestine, the local chapter of Jewish Voice for Peace, Westchester Police Watch and the county\u2019s chapter of the Democratic Socialists of America condemned the school district for what it claimed was censorship.",
-      "relative_time": "Wed, 02 Dec 2026 23:58:26 -0500",
-      "published": "Wed, 02 Dec 2026 23:58:26 -0500",
-      "author": "Daniel Cody",
+      "id": "afc607a73233",
+      "headline": "Knicks\u2019 Mike Brown \u2018flabbergasted\u2019 that Jalen Brunson hasn\u2019t been to foul line in last two games",
+      "title": "Knicks\u2019 Mike Brown \u2018flabbergasted\u2019 that Jalen Brunson hasn\u2019t been to foul line in last two games",
+      "url": "https://nypost.com/2026/12/03/sports/knicks-mike-brown-flabbergasted-jalen-brunson-hasnt-been-to-foul-line-in-2-games/",
+      "link": "https://nypost.com/2026/12/03/sports/knicks-mike-brown-flabbergasted-jalen-brunson-hasnt-been-to-foul-line-in-2-games/",
+      "excerpt": "Knicks coach Mike Brown was searching for adjectives to demonstrate just how shocking the stat is.",
+      "summary": "Knicks coach Mike Brown was searching for adjectives to demonstrate just how shocking the stat is.",
+      "relative_time": "Wed, 02 Dec 2026 21:51:13 -0800",
+      "published": "Wed, 02 Dec 2026 21:51:13 -0800",
+      "author": "Jared Schwartz",
       "feed": "New York Post",
       "feedName": "New York Post",
       "feedId": "f35f2eec037f",
       "category": "Global",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fhastings-on-hudson-union-free-150761903_60cea2.jpg?w%3D1024",
-      "scraped_at": "2026-12-03T05:10:44.274698+00:00"
+      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2FJalen-Brunson-2.jpg?w%3D1024",
+      "scraped_at": "2026-12-03T06:11:10.281066+00:00"
     },
     {
-      "id": "eb6115e0570d",
-      "headline": "Florida women\u2019s basketball coach explains shock decision to kick three players off team",
-      "title": "Florida women\u2019s basketball coach explains shock decision to kick three players off team",
-      "url": "https://nypost.com/2026/12/02/sports/florida-womens-basketball-explains-decision-for-kicking-players-off-team/",
-      "link": "https://nypost.com/2026/12/02/sports/florida-womens-basketball-explains-decision-for-kicking-players-off-team/",
-      "excerpt": "SEC leading scorer Kiyomi McMiller, forward Jade Weathersby and reserve Jordan Jones were removed from the team.",
-      "summary": "SEC leading scorer Kiyomi McMiller, forward Jade Weathersby and reserve Jordan Jones were removed from the team.",
-      "relative_time": "Wed, 02 Dec 2026 23:46:48 -0500",
-      "published": "Wed, 02 Dec 2026 23:46:48 -0500",
-      "author": "Christian Arnold",
+      "id": "b5857e2e31d1",
+      "headline": "Jensen Huang will double down on belief Nvidia chips weren\u2019t diverted to China at congressional hearing",
+      "title": "Jensen Huang will double down on belief Nvidia chips weren\u2019t diverted to China at congressional hearing",
+      "url": "https://nypost.com/2026/12/03/us-news/jensen-huang-will-double-down-on-belief-nvidia-chips-werent-diverted-to-china-at-congressional-hearing/",
+      "link": "https://nypost.com/2026/12/03/us-news/jensen-huang-will-double-down-on-belief-nvidia-chips-werent-diverted-to-china-at-congressional-hearing/",
+      "excerpt": "\u201cLet me be clear: It is my belief that NVIDIA has not sold restricted chips to any customer it believed was diverting or would divert chips to China,\u201d Huang\u2019s planned opening statement reads.",
+      "summary": "\u201cLet me be clear: It is my belief that NVIDIA has not sold restricted chips to any customer it believed was diverting or would divert chips to China,\u201d Huang\u2019s planned opening statement reads.",
+      "relative_time": "Wed, 02 Dec 2026 21:50:59 -0800",
+      "published": "Wed, 02 Dec 2026 21:50:59 -0800",
+      "author": "Victor Nava",
       "feed": "New York Post",
       "feedName": "New York Post",
       "feedId": "f35f2eec037f",
       "category": "Global",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fflorida-head-coach-tammi-reiss-149446525.jpg?w%3D1024",
-      "scraped_at": "2026-12-03T05:10:44.274735+00:00"
+      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F2026-washington-dc-huang-removed-150613211_1ad9b4.jpg?w%3D1024",
+      "scraped_at": "2026-12-03T06:11:10.281130+00:00"
     },
     {
       "id": "76461ce102a6",
@@ -266,7 +266,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://100percentfedup.com/wp-content/uploads/2026/12/maha-school-lunch-rules-rollins-kennedy-1600x900-1.png",
-      "scraped_at": "2026-12-03T05:10:44.804231+00:00"
+      "scraped_at": "2026-12-03T06:11:10.872177+00:00"
     },
     {
       "id": "8a30e62d22cc",
@@ -286,7 +286,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://100percentfedup.com/wp-content/uploads/2026/12/boulder-county-ballot-drop-box-1600x900-1.jpg",
-      "scraped_at": "2026-12-03T05:10:44.804282+00:00"
+      "scraped_at": "2026-12-03T06:11:10.872241+00:00"
     },
     {
       "id": "9e694bee2392",
@@ -306,7 +306,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://100percentfedup.com/wp-content/uploads/2026/12/featured-1600x900-10.jpg",
-      "scraped_at": "2026-12-03T05:10:44.804325+00:00"
+      "scraped_at": "2026-12-03T06:11:10.872313+00:00"
     },
     {
       "id": "3c875561f436",
@@ -326,7 +326,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://thefederalist.com/wp-content/uploads/2026/12/Hakeen-Jeffries-1200x675.jpg",
-      "scraped_at": "2026-12-03T05:10:44.948812+00:00"
+      "scraped_at": "2026-12-03T06:11:10.995402+00:00"
     },
     {
       "id": "2776e79bf1a2",
@@ -346,7 +346,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://thefederalist.com/wp-content/uploads/2026/12/53219915484_6febfdf8fe_k-e1796235134741-1200x675.jpg",
-      "scraped_at": "2026-12-03T05:10:44.948901+00:00"
+      "scraped_at": "2026-12-03T06:11:10.995506+00:00"
     },
     {
       "id": "fcc0de5561bb",
@@ -366,7 +366,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://thefederalist.com/wp-content/uploads/2026/12/Building-with-Flag-1200x675.jpg",
-      "scraped_at": "2026-12-03T05:10:44.948934+00:00"
+      "scraped_at": "2026-12-03T06:11:10.995552+00:00"
     },
     {
       "id": "f22e84de4c1c",
@@ -386,7 +386,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://www.theblaze.com/media-library/image.jpg?id=68819279&width=980",
-      "scraped_at": "2026-12-03T05:10:45.092966+00:00"
+      "scraped_at": "2026-12-03T06:11:11.207813+00:00"
     },
     {
       "id": "a6f02c7fceb9",
@@ -406,7 +406,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://www.theblaze.com/media-library/image.jpg?id=68819236&width=980",
-      "scraped_at": "2026-12-03T05:10:45.093414+00:00"
+      "scraped_at": "2026-12-03T06:11:11.208383+00:00"
     },
     {
       "id": "d716c5fe9472",
@@ -426,7 +426,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://www.theblaze.com/media-library/image.jpg?id=68815477&width=980",
-      "scraped_at": "2026-12-03T05:10:45.093745+00:00"
+      "scraped_at": "2026-12-03T06:11:11.208774+00:00"
     },
     {
       "id": "9be5be608a8d",
@@ -446,7 +446,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://media.townhall.com/cdn/hodl/2026/180/5d57fc8c-0c61-46e8-a79d-6b6e277b8261.jpg",
-      "scraped_at": "2026-12-03T05:10:45.248221+00:00"
+      "scraped_at": "2026-12-03T06:11:11.315022+00:00"
     },
     {
       "id": "523b5d874c51",
@@ -466,7 +466,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://media.townhall.com/cdn/hodl/2017/238/e1986df6-037a-4367-b80a-b1e230635273.jpg",
-      "scraped_at": "2026-12-03T05:10:45.248242+00:00"
+      "scraped_at": "2026-12-03T06:11:11.315051+00:00"
     },
     {
       "id": "929e6ff5851e",
@@ -486,7 +486,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://media.townhall.com/cdn/hodl/2026/329/398ef1f6-d0f4-4ce3-b347-8d1a034f8e6f.jpg",
-      "scraped_at": "2026-12-03T05:10:45.248256+00:00"
+      "scraped_at": "2026-12-03T06:11:11.315072+00:00"
     },
     {
       "id": "1cf3e471a033",
@@ -506,7 +506,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-03T05:10:45.498737+00:00"
+      "scraped_at": "2026-12-03T06:11:11.603477+00:00"
     },
     {
       "id": "880f65c84102",
@@ -526,7 +526,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-03T05:10:45.498801+00:00"
+      "scraped_at": "2026-12-03T06:11:11.603553+00:00"
     },
     {
       "id": "bb8d1515d37c",
@@ -546,7 +546,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-03T05:10:45.498851+00:00"
+      "scraped_at": "2026-12-03T06:11:11.603618+00:00"
     },
     {
       "id": "94eecdc41fa0",
@@ -566,7 +566,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.americanthinker.com/qx/qxwk4ukfyny2jlz43sqo_640.jpg",
-      "scraped_at": "2026-12-03T05:10:45.911731+00:00"
+      "scraped_at": "2026-12-03T06:11:11.959886+00:00"
     },
     {
       "id": "832cc6327fbc",
@@ -586,7 +586,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.americanthinker.com/ts/tsq2jiothw2ggsz1hfyt_640.jpg",
-      "scraped_at": "2026-12-03T05:10:45.912002+00:00"
+      "scraped_at": "2026-12-03T06:11:11.960204+00:00"
     },
     {
       "id": "df663d8ed593",
@@ -606,7 +606,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.americanthinker.com/f6/f6j3u1tcxeusnw9pmaxa_640.jpg",
-      "scraped_at": "2026-12-03T05:10:45.912236+00:00"
+      "scraped_at": "2026-12-03T06:11:11.960500+00:00"
     },
     {
       "id": "354182d53838",
@@ -626,7 +626,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-03T05:10:46.444541+00:00"
+      "scraped_at": "2026-12-03T06:11:12.550234+00:00"
     },
     {
       "id": "373547fec632",
@@ -646,7 +646,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-03T05:10:46.444586+00:00"
+      "scraped_at": "2026-12-03T06:11:12.550290+00:00"
     },
     {
       "id": "1d283cf9b1d5",
@@ -666,18 +666,18 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-03T05:10:46.444637+00:00"
+      "scraped_at": "2026-12-03T06:11:12.550372+00:00"
     },
     {
-      "id": "0da081488dd5",
-      "headline": "TV news hourly summary \u00b7 Dec 3, 05:03 UTC",
-      "title": "TV news hourly summary \u00b7 Dec 3, 05:03 UTC",
-      "url": "https://mastodon.archive.org/@tv/117720624931236124",
-      "link": "https://mastodon.archive.org/@tv/117720624931236124",
-      "excerpt": "Trump opposes renaming John Wayne Airport as local officials consider a change. Lawmakers accuse Nvidia CEO Jensen Huang of misleading testimony about alleged chip diversion to China; DOJ subpoenas the company, while Attorney General Todd Blanche says there is no investigation. The Supreme Court hears arguments on assault-style rifle bans.",
-      "summary": "Trump opposes renaming John Wayne Airport as local officials consider a change. Lawmakers accuse Nvidia CEO Jensen Huang of misleading testimony about alleged chip diversion to China; DOJ subpoenas the company, while Attorney General Todd Blanche says there is no investigation. The Supreme Court hears arguments on assault-style rifle bans.",
-      "relative_time": "Thu, 03 Dec 2026 05:03:04 +0000",
-      "published": "Thu, 03 Dec 2026 05:03:04 +0000",
+      "id": "7158bdd5c80b",
+      "headline": "TV news hourly summary \u00b7 Dec 3, 06:03 UTC",
+      "title": "TV news hourly summary \u00b7 Dec 3, 06:03 UTC",
+      "url": "https://mastodon.archive.org/@tv/117720860850095821",
+      "link": "https://mastodon.archive.org/@tv/117720860850095821",
+      "excerpt": "Bernie Sanders warned that AI could threaten humanity. Nvidia CEO Jensen Huang was set to testify publicly before a Senate panel amid bipartisan scrutiny and claims the company\u2019s lawyer contradicted him; China and a suspected spy were also raised. Other headlines: a proposed NYC bill could raise Amazon delivery costs, a California wildlife crossing opened, and Fort Hood shooter Nidal Hasan\u2019s execution was set for Saturday.",
+      "summary": "Bernie Sanders warned that AI could threaten humanity. Nvidia CEO Jensen Huang was set to testify publicly before a Senate panel amid bipartisan scrutiny and claims the company\u2019s lawyer contradicted him; China and a suspected spy were also raised. Other headlines: a proposed NYC bill could raise Amazon delivery costs, a California wildlife crossing opened, and Fort Hood shooter Nidal Hasan\u2019s execution was set for Saturday.",
+      "relative_time": "Thu, 03 Dec 2026 06:03:04 +0000",
+      "published": "Thu, 03 Dec 2026 06:03:04 +0000",
       "author": "Internet Archive TV News",
       "feed": "Internet Archive TV News (hourly summary)",
       "feedName": "Internet Archive TV News (hourly summary)",
@@ -686,7 +686,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "",
-      "scraped_at": "2026-12-03T05:10:46.715797+00:00"
+      "scraped_at": "2026-12-03T06:11:12.668526+00:00"
     }
   ],
   "stories": [
@@ -708,7 +708,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/79a5/live/689335c0-ee6d-11f1-b90e-97940d1d4fba.jpg",
-      "scraped_at": "2026-12-03T05:10:42.737614+00:00"
+      "scraped_at": "2026-12-03T06:11:09.475673+00:00"
     },
     {
       "id": "d08ca2642ae6",
@@ -728,7 +728,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f34/live/e7fb0d90-ee6a-11f1-99b6-a35a62fa4264.jpg",
-      "scraped_at": "2026-12-03T05:10:42.737660+00:00"
+      "scraped_at": "2026-12-03T06:11:09.475729+00:00"
     },
     {
       "id": "606b30f0bf5b",
@@ -748,18 +748,18 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-03T05:10:42.867730+00:00"
+      "scraped_at": "2026-12-03T06:11:09.586004+00:00"
     },
     {
-      "id": "bcaf0934636e",
-      "headline": "OpenAI reverses plan to cut SpaceX-owned Grok Build access to its models - Reuters",
-      "title": "OpenAI reverses plan to cut SpaceX-owned Grok Build access to its models - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQ2JNMHI1Z0dMaWxIY0xYXzQwdlpEWElGZGpRY3RMWnVMZU1HNGdxTFlsbFV0bWNVQVNFdTV3cmdwQVh0LTRhQ0dtaDJ1a1FhUGxzb09nUVhNWk9BTE1RVFlJLWZ1UmZkTGhEWDZHSEJqdlNVMWQ5VzZhazI5blpjcTJZZzVrU0pfREhPcXJwazRNTXJiN2U1eVpWOEJHTXNHb3A4MUszajFJdTJtREdXMXV3dXE?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQ2JNMHI1Z0dMaWxIY0xYXzQwdlpEWElGZGpRY3RMWnVMZU1HNGdxTFlsbFV0bWNVQVNFdTV3cmdwQVh0LTRhQ0dtaDJ1a1FhUGxzb09nUVhNWk9BTE1RVFlJLWZ1UmZkTGhEWDZHSEJqdlNVMWQ5VzZhazI5blpjcTJZZzVrU0pfREhPcXJwazRNTXJiN2U1eVpWOEJHTXNHb3A4MUszajFJdTJtREdXMXV3dXE?oc=5",
-      "excerpt": "OpenAI reverses plan to cut SpaceX-owned Grok Build access to its models Reuters",
-      "summary": "OpenAI reverses plan to cut SpaceX-owned Grok Build access to its models Reuters",
-      "relative_time": "Thu, 03 Dec 2026 00:04:00 GMT",
-      "published": "Thu, 03 Dec 2026 00:04:00 GMT",
+      "id": "6c40e767c791",
+      "headline": "Gold holds steady, focus shifts to US payrolls report - Reuters",
+      "title": "Gold holds steady, focus shifts to US payrolls report - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMDdGWjRzOHBDb3g4U3JFRVpaSUNsZUxTWVNhTTUyMHBmOEQzNjRnZ2I1WGpQZEVoR3hJdVcyd252bTFiYVlmbVNzRTQ4WGpkWlNKei1MWWxiUFZwcHFacW5hN0lOUTMyRG5yZC1jUWE1eEphNmowT1pGRHlIbktmLW5PNWNGUDZ0QkkyOWxoSkVOYVA2WmJiNTNHbE5YRzZxX2owSg?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMDdGWjRzOHBDb3g4U3JFRVpaSUNsZUxTWVNhTTUyMHBmOEQzNjRnZ2I1WGpQZEVoR3hJdVcyd252bTFiYVlmbVNzRTQ4WGpkWlNKei1MWWxiUFZwcHFacW5hN0lOUTMyRG5yZC1jUWE1eEphNmowT1pGRHlIbktmLW5PNWNGUDZ0QkkyOWxoSkVOYVA2WmJiNTNHbE5YRzZxX2owSg?oc=5",
+      "excerpt": "Gold holds steady, focus shifts to US payrolls report Reuters",
+      "summary": "Gold holds steady, focus shifts to US payrolls report Reuters",
+      "relative_time": "Thu, 03 Dec 2026 02:33:00 GMT",
+      "published": "Thu, 03 Dec 2026 02:33:00 GMT",
       "author": "Reuters Top News",
       "feed": "Reuters Top News",
       "feedName": "Reuters Top News",
@@ -768,7 +768,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-03T05:10:42.867774+00:00"
+      "scraped_at": "2026-12-03T06:11:09.586053+00:00"
     },
     {
       "id": "5aed65dc2e90",
@@ -788,7 +788,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://i.dailymail.com/1s/2026/12/03/00/112869377-0-image-a-36_1796256174165.jpg",
-      "scraped_at": "2026-12-03T05:10:43.467510+00:00"
+      "scraped_at": "2026-12-03T06:11:10.123576+00:00"
     },
     {
       "id": "b0fbf93af67d",
@@ -808,38 +808,38 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://i.dailymail.com/1s/2026/12/02/22/112867885-0-image-a-14_1796251941980.jpg",
-      "scraped_at": "2026-12-03T05:10:43.467566+00:00"
+      "scraped_at": "2026-12-03T06:11:10.123643+00:00"
     },
     {
-      "id": "063a2053c857",
-      "headline": "Jason Kelce goes on rant over Rams-Packers game: \u2018Thanksgiving Eve is bulls\u2013t\u2019",
-      "title": "Jason Kelce goes on rant over Rams-Packers game: \u2018Thanksgiving Eve is bulls\u2013t\u2019",
-      "url": "https://nypost.com/2026/12/03/sports/jason-kelce-thanksgiving-eve-game-rams-packers/",
-      "link": "https://nypost.com/2026/12/03/sports/jason-kelce-thanksgiving-eve-game-rams-packers/",
-      "excerpt": "While the Rams enjoyed their 26-13 victory over the Packers in the NFL\u2019s first Thanksgiving Eve game, some were annoyed about the holiday football schedule. Former Eagles Super Bowl-winning center Jason Kelce went on a rant on the latest episode of \u201cNew Heights\u201d about the league\u2019s decision to have a Thanksgiving Eve game and other...",
-      "summary": "While the Rams enjoyed their 26-13 victory over the Packers in the NFL\u2019s first Thanksgiving Eve game, some were annoyed about the holiday football schedule. Former Eagles Super Bowl-winning center Jason Kelce went on a rant on the latest episode of \u201cNew Heights\u201d about the league\u2019s decision to have a Thanksgiving Eve game and other...",
-      "relative_time": "Thu, 03 Dec 2026 00:01:03 -0500",
-      "published": "Thu, 03 Dec 2026 00:01:03 -0500",
-      "author": "Thomas L. Murray",
+      "id": "ffcfe485586d",
+      "headline": "Oklahoma pediatrician accused of killing daughter is charged with attacking jail guard over bedsheets",
+      "title": "Oklahoma pediatrician accused of killing daughter is charged with attacking jail guard over bedsheets",
+      "url": "https://nypost.com/2026/12/03/us-news/oklahoma-pediatrician-neha-gupta-accused-of-killing-her-daughter-now-charged-with-battery-on-miami-dade-jail-officer/",
+      "link": "https://nypost.com/2026/12/03/us-news/oklahoma-pediatrician-neha-gupta-accused-of-killing-her-daughter-now-charged-with-battery-on-miami-dade-jail-officer/",
+      "excerpt": "Jailed Oklahoma pediatrician Neha Gupta, accused of murdering her 4-year-old daughter, faces a new battery charge for shoving a Miami-Dade guard.",
+      "summary": "Jailed Oklahoma pediatrician Neha Gupta, accused of murdering her 4-year-old daughter, faces a new battery charge for shoving a Miami-Dade guard.",
+      "relative_time": "Wed, 02 Dec 2026 22:06:25 -0800",
+      "published": "Wed, 02 Dec 2026 22:06:25 -0800",
+      "author": "Richard Pollina",
       "feed": "New York Post",
       "feedName": "New York Post",
       "feedId": "f35f2eec037f",
       "category": "Global",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F2304352019.jpg?w%3D1024",
-      "scraped_at": "2026-12-03T05:10:44.274621+00:00"
+      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F2025-extradited-sooner-state-connection-150798216.jpg?w%3D486",
+      "scraped_at": "2026-12-03T06:11:10.281004+00:00"
     },
     {
-      "id": "0da081488dd5",
-      "headline": "TV news hourly summary \u00b7 Dec 3, 05:03 UTC",
-      "title": "TV news hourly summary \u00b7 Dec 3, 05:03 UTC",
-      "url": "https://mastodon.archive.org/@tv/117720624931236124",
-      "link": "https://mastodon.archive.org/@tv/117720624931236124",
-      "excerpt": "Trump opposes renaming John Wayne Airport as local officials consider a change. Lawmakers accuse Nvidia CEO Jensen Huang of misleading testimony about alleged chip diversion to China; DOJ subpoenas the company, while Attorney General Todd Blanche says there is no investigation. The Supreme Court hears arguments on assault-style rifle bans.",
-      "summary": "Trump opposes renaming John Wayne Airport as local officials consider a change. Lawmakers accuse Nvidia CEO Jensen Huang of misleading testimony about alleged chip diversion to China; DOJ subpoenas the company, while Attorney General Todd Blanche says there is no investigation. The Supreme Court hears arguments on assault-style rifle bans.",
-      "relative_time": "Thu, 03 Dec 2026 05:03:04 +0000",
-      "published": "Thu, 03 Dec 2026 05:03:04 +0000",
+      "id": "7158bdd5c80b",
+      "headline": "TV news hourly summary \u00b7 Dec 3, 06:03 UTC",
+      "title": "TV news hourly summary \u00b7 Dec 3, 06:03 UTC",
+      "url": "https://mastodon.archive.org/@tv/117720860850095821",
+      "link": "https://mastodon.archive.org/@tv/117720860850095821",
+      "excerpt": "Bernie Sanders warned that AI could threaten humanity. Nvidia CEO Jensen Huang was set to testify publicly before a Senate panel amid bipartisan scrutiny and claims the company\u2019s lawyer contradicted him; China and a suspected spy were also raised. Other headlines: a proposed NYC bill could raise Amazon delivery costs, a California wildlife crossing opened, and Fort Hood shooter Nidal Hasan\u2019s execution was set for Saturday.",
+      "summary": "Bernie Sanders warned that AI could threaten humanity. Nvidia CEO Jensen Huang was set to testify publicly before a Senate panel amid bipartisan scrutiny and claims the company\u2019s lawyer contradicted him; China and a suspected spy were also raised. Other headlines: a proposed NYC bill could raise Amazon delivery costs, a California wildlife crossing opened, and Fort Hood shooter Nidal Hasan\u2019s execution was set for Saturday.",
+      "relative_time": "Thu, 03 Dec 2026 06:03:04 +0000",
+      "published": "Thu, 03 Dec 2026 06:03:04 +0000",
       "author": "Internet Archive TV News",
       "feed": "Internet Archive TV News (hourly summary)",
       "feedName": "Internet Archive TV News (hourly summary)",
@@ -848,15 +848,14 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "",
-      "scraped_at": "2026-12-03T05:10:46.715797+00:00"
+      "scraped_at": "2026-12-03T06:11:12.668526+00:00"
     }
   ],
-  "raw_summary": "### Warren Buffett Dies at 96\n**Source:** Alex Jones Live (Scraper)  \n**Summary:** An online report claims that billionaire investor Warren Buffett has died at the age of 96. The broadcast post also references a political interview featuring Dylan Ratigan and mentions actor Michael Caine.  \n**Key Theme:** Media, Business  \n\n---\n\n### Nvidia CEO Jensen Huang Denies Passing Sensitive Information to Alleged Chinese Spy\n**Source:** BBC World News  \n**Summary:** Nvidia CEO Jensen Huang testified before two U.S. congressional committees on Capitol Hill regarding national security concerns. Huang stated that he does not believe he provided sensitive information to an alleged spy for China. The testimony comes amid heightened scrutiny over technology transfers and foreign intelligence risks.  \n**Key Theme:** Technology, National Security  \n\n---\n\n### Israeli Extremists Set Fire to West Bank Churches\n**Source:** BBC World News  \n**Summary:** Attackers believed to be Israeli extremists set fire to two churches in the West Bank, resulting in heavy damage to at least one property. Vandalism at the scene included graffiti reading \"holy war,\" prompting strong condemnation. A U.S. envoy publicly denounced the attacks, calling them \"disgusting acts.\"  \n**Key Theme:** International Conflict, Religion  \n\n---\n\n### Warren Buffett, Investing Titan Who Appealed to the Masses, Dies at 96\n**Source:** Reuters Top News  \n**Summary:** Prominent investor Warren Buffett has died at the age of 96. Known as the \"Oracle of Omaha,\" Buffett built Berkshire Hathaway into a massive conglomerate while earning widespread popularity for his accessible, long-term approach to investing. His legacy marks one of the most influential careers in modern financial history.  \n**Key Theme:** Business, Finance  \n\n---\n\n### Reuters Highlights 15 Famous Warren Buffett Aphorisms on Business and Investing\n**Source:** Reuters Top News  \n**Summary:** A retrospective compilation details 15 of Warren Buffett's most celebrated maxims regarding business, investing, and life choices. The list highlights fundamental advice, starting with his famous guideline: \"Rule No. 1: Never lose money.\" The principles reflect his decades-long philosophy of disciplined, value-oriented investing.  \n**Key Theme:** Business, Finance  \n\n---\n\n### Residents Win Victory Against Mega-Warehouses Blighting Neighborhood\n**Source:** Daily Mail UK  \n**Summary:** Homeowners living near the Astley Business Park have prevailed in a dispute over nearby mega-warehouses. Local residents had reported that continuous lorry traffic and high noise levels were having a devastating impact on their quality of life. The outcome marks a significant victory for community members opposing heavy industrial expansion near residential areas.  \n**Key Theme:** Local Government, Environment  \n\n---\n\n### Police Investigate Death of RFK's Granddaughter Kyle Kennedy Following Blunt Force Trauma Ruling\n**Source:** Daily Mail UK  \n**Summary:** Police in Westwood, Massachusetts are actively investigating the death of 42-year-old Kyle Kennedy, the paralyzed granddaughter of Robert F. Kennedy. Kennedy, who suffered a severe spinal cord injury six years ago, died at her home in September. A medical examiner recently determined her cause of death to be blunt force trauma injuries.  \n**Key Theme:** Crime, Investigation  \n\n---\n\n### TV News Hourly Summary: Major Updates on Business, Congress, and Intelligence Records\n**Source:** Internet Archive TV News (hourly summary)  \n**Summary:** A broadcast news summary reports the deaths of investor Warren Buffett at age 96 and actor Michael Caine at age 93. In Washington, Nvidia CEO Jensen Huang testified before Congress denying data leaks, and the House passed bills regarding Epstein files transparency. Additionally, newly released JFK records have sparked renewed scrutiny regarding past CIA intelligence on Lee Harvey Oswald.  \n**Key Theme:** News Roundup, Politics",
-  "image_prompt": "Create a hyper-detailed, cinematic digital illustration in a dramatic, high-stakes news aesthetic that captures the key global events and themes of today.\n\nComposition:\nWide cinematic 16:9 frame. Multi-layered collage-style scene with strong diagonal composition. Foreground: metallic newsroom monitors, glowing holographic data streams, and dark reflective glass surfaces. Midground: split visual screens displaying global maps, satellite tracks, financial tickers, and high-contrast headlines. Background: dramatic city skyline at twilight with searchlights and volumetric atmospheric haze.\n\nLighting:\nHigh-contrast noir-cinematic lighting. Cold cyan and deep electric blue key lights combined with warm amber warning alerts.\n\nColor Palette:\nDeep midnight blue, dark slate gray, crimson red alert accents, neon cyan data overlays, and stark gold warm highlights.\n\nKey News Themes & Summaries of the Day to Visualise Conceptually:\n### Warren Buffett Dies at 96\n**Source:** Alex Jones Live (Scraper)  \n**Summary:** An online report claims that billionaire investor Warren Buffett has died at the age of 96. The broadcast post also references a political interview featuring Dylan Ratigan and mentions actor Michael Caine.  \n**Key Theme:** Media, Business  \n\n---\n\n### Nvidia CEO Jensen Huang Denies Passing Sensitive Information to Alleged Chinese Spy\n**Source:** BBC World News  \n**Summary:** Nvidia CEO Jensen Huang testified before two U.S. congressional committees on Capitol Hill regarding national security concerns. Huang stated that he does not believe he provided sensitive information to an alleged spy for China. The testimony comes amid heightened scrutiny over technology transfers and foreign intelligence risks.  \n**Key Theme:** Technology, National Security  \n\n---\n\n### Israeli Extremists Set Fire to West Bank Churches\n**Source:** BBC World News  \n**Summary:** Attackers believed to be Israeli extremists set fire to two churches in the West Bank, resulting in heavy damage to at least one property. Vandalism at the scene included graffiti reading \"holy war,\" prompting strong condemnation. A U.S. envoy publicly denounced the attacks, calling them \"disgusting acts.\"  \n**Key Theme:** International Conflict, Religion  \n\n---\n\n### Warren Buffett, Investing Titan Who Appealed to the Masses, Dies at 96\n**Source:** Reuters Top News  \n**Summary:** Prominent investor Warren Buffett has died at the age of 96. Known as \n\nVisual Style:\nPhotorealistic cinematic artwork, octane render detail, crisp vector interfaces, volumetric god rays. No readable text overlays.",
+  "raw_summary": "### Rubio warns Ukraine war risks spreading into other countries\n**Source:** BBC World News\n**Summary:** US Secretary of State Marco Rubio cautioned that the ongoing war in Ukraine risks escalating into other nations. Speaking at a NATO summit in Brussels, Rubio highlighted growing concerns among allies regarding potential hostile actions expanding onto NATO territory.\n**Key Theme:** International Security\n\n### German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say\n**Source:** BBC World News\n**Summary:** Russian attacks across Ukraine have left at least 25 people dead and caused damage to the German embassy in Kyiv. Ukrainian President Volodymyr Zelensky condemned the widespread drone strikes, describing them as deliberate tactics of terror.\n**Key Theme:** Armed Conflict\n\n### Oil rises for a third day as Gulf shipping attacks increase supply worries - Reuters\n**Source:** Reuters Top News\n**Summary:** Crude oil prices extended their gains for a third consecutive day due to heightened fears over global energy supplies. The price increases follow recent attacks on shipping vessels in the Gulf region, which have sparked concerns about potential maritime trade disruptions.\n**Key Theme:** Global Energy\n\n### Gold holds steady, focus shifts to US payrolls report - Reuters\n**Source:** Reuters Top News\n**Summary:** Gold prices remained stable as financial markets shifted their focus toward the upcoming release of the US payrolls report. Investors are analyzing key economic indicators for potential signals regarding future interest rate decisions and labor market strength.\n**Key Theme:** Commodities Trading\n\n### 'Blasphemous' Netflix series renewed after more than 270,000 Christians signed petition to have it canceled for promoting 'sex and Satan'\n**Source:** Daily Mail UK\n**Summary:** Netflix has renewed one of its controversial series for a second season, moving forward despite public pushback. The decision comes after an online petition signed by more than 270,000 people called for the show's cancellation over allegations of promoting blasphemous content.\n**Key Theme:** Entertainment\n\n### Fort Hood mass murderer's firing squad execution is back on and will be carried out in just days after he begged appeals court to halt it\n**Source:** Daily Mail UK\n**Summary:** The execution of Fort Hood shooter Nidal Hasan has been rescheduled to proceed within days after federal judges overturned a prior stay of execution. Hasan had petitioned the appeals court to halt the sentence, but the decision clears the way for his death penalty to be carried out by firing squad.\n**Key Theme:** Capital Punishment\n\n### Oklahoma pediatrician accused of killing daughter is charged with attacking jail guard over bedsheets\n**Source:** New York Post\n**Summary:** Neha Gupta, an Oklahoma pediatrician incarcerated while awaiting trial for the murder of her 4-year-old daughter, now faces an additional battery charge. Law enforcement officials reported that she allegedly shoved a Miami-Dade jail guard during an altercation involving bedsheets.\n**Key Theme:** Criminal Justice\n\n### TV news hourly summary \u00b7 Dec 3, 06:03 UTC\n**Source:** Internet Archive TV News (hourly summary)\n**Summary:** Recent broadcast news coverage highlighted artificial intelligence risks raised by Sen. Bernie Sanders, alongside upcoming Senate testimony by Nvidia CEO Jensen Huang. Other domestic developments covered include a proposed New York City bill regarding Amazon delivery fees, the opening of a California wildlife crossing, and legal updates on the scheduled execution of Fort Hood shooter Nidal Hasan.\n**Key Theme:** News Digest",
+  "image_prompt": "Create a hyper-detailed, cinematic digital illustration in a dramatic, high-stakes news aesthetic that captures the key global events and themes of today.\n\nComposition:\nWide cinematic 16:9 frame. Multi-layered collage-style scene with strong diagonal composition. Foreground: metallic newsroom monitors, glowing holographic data streams, and dark reflective glass surfaces. Midground: split visual screens displaying global maps, satellite tracks, financial tickers, and high-contrast headlines. Background: dramatic city skyline at twilight with searchlights and volumetric atmospheric haze.\n\nLighting:\nHigh-contrast noir-cinematic lighting. Cold cyan and deep electric blue key lights combined with warm amber warning alerts.\n\nColor Palette:\nDeep midnight blue, dark slate gray, crimson red alert accents, neon cyan data overlays, and stark gold warm highlights.\n\nKey News Themes & Summaries of the Day to Visualise Conceptually:\n### Rubio warns Ukraine war risks spreading into other countries\n**Source:** BBC World News\n**Summary:** US Secretary of State Marco Rubio cautioned that the ongoing war in Ukraine risks escalating into other nations. Speaking at a NATO summit in Brussels, Rubio highlighted growing concerns among allies regarding potential hostile actions expanding onto NATO territory.\n**Key Theme:** International Security\n\n### German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say\n**Source:** BBC World News\n**Summary:** Russian attacks across Ukraine have left at least 25 people dead and caused damage to the German embassy in Kyiv. Ukrainian President Volodymyr Zelensky condemned the widespread drone strikes, describing them as deliberate tactics of terror.\n**Key Theme:** Armed Conflict\n\n### Oil rises for a third day as Gulf shipping attacks increase supply worries - Reuters\n**Source:** Reuters Top News\n**Summary:** Crude oil prices extended their gains for a third consecutive day due to heightened fears over global energy supplies. The price increases follow recent attacks on shipping vessels in the Gulf region, which have sparked concerns about potential maritime trade disruptions.\n**Key Theme:** Global Energy\n\n### Gold holds steady, focus shifts to US payrolls report - Reuters\n**Source:** Reuters Top News\n**Summary:** Gold prices remained stable as financial markets shifted their focus toward the upcoming release of the US payrolls report. Investors a\n\nVisual Style:\nPhotorealistic cinematic artwork, octane render detail, crisp vector interfaces, volumetric god rays. No readable text overlays.",
   "public_index_path": "index.html",
   "current_html_path": "output/current/index.html",
   "data_current_html_path": "data/current/index.html",
-  "archive_html_path": "output/archive/2026-12-02/index.html",
-  "data_archive_html_path": "data/archive/2026-12-02/index.html",
-  "feed_hash": "6803ff4727a2f49274d5507626b06069"
+  "archive_html_path": "output/archive/2026-12-03/index.html",
+  "data_archive_html_path": "data/archive/2026-12-03/index.html"
 }
