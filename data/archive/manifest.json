@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-04",
+    "timestamp": "2026-12-04T14:18:26.008717+00:00",
+    "stories_count": 8,
+    "headlines": [
+      "Five killed in explosives accident at Russian nuclear centre, officials say",
+      "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+      "US economy unexpectedly shed jobs in November; unemployment rate falls to 4.0% - Reuters",
+      "EXCLUSIVE: Iran-linked hackers steal US inmate data, send bomb threats to jails - Reuters",
+      "Moment masked 'robbers' ransack DPD van in latest brazen theft in the run up to Christmas"
+    ],
+    "archive_html_path": "data/archive/2026-12-04/index.html",
+    "data_json_path": "data/archive/2026-12-04/data.json"
+  },
+  {
     "date": "2026-12-03",
     "timestamp": "2026-12-03T06:11:22.639257+00:00",
     "stories_count": 8,

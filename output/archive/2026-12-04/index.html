@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Intelligence Briefing – 2026-12-04</title>
+    <style>
+        :root {
+            --bg: #0f1115;
+            --card: #1a1d24;
+            --text: #e6e8ec;
+            --muted: #9ba1ad;
+            --accent: #3b82f6;
+            --border: #2a2e38;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; padding: 2rem 1rem; }
+        .container { max-width: 960px; margin: 0 auto; }
+        header { text-align: center; margin-bottom: 2rem; padding-bottom: 1.5rem; border-bottom: 1px solid var(--border); }
+        header h1 { font-size: 2.2rem; font-weight: 800; letter-spacing: -0.5px; margin-bottom: 0.4rem; color: #ffffff; }
+        header .date { color: var(--accent); font-size: 1rem; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; }
+        
+        .hero-image { width: 100%; border-radius: 16px; overflow: hidden; margin-bottom: 2.5rem; box-shadow: 0 16px 40px rgba(0, 0, 0, 0.6); border: 1px solid var(--border); background: #0b0f19; }
+        
+        /* Flexible Photo Collage Component */
+        .collage-wrapper { position: relative; width: 100%; }
+        .collage-header-pill {
+            position: absolute; top: 14px; left: 14px; z-index: 10;
+            background: rgba(15, 23, 42, 0.88); backdrop-filter: blur(8px);
+            border: 1px solid rgba(56, 189, 248, 0.35); color: #38bdf8;
+            padding: 5px 12px; border-radius: 999px; font-size: 11px; font-weight: 800;
+            letter-spacing: 0.5px; display: flex; align-items: center; gap: 6px; box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+        }
+        .collage-container {
+            display: grid; gap: 8px; background: #090d16; padding: 8px; border-radius: 16px; min-height: 280px;
+        }
+        .collage-container.collage-count-1 { grid-template-columns: 1fr; grid-template-rows: 360px; }
+        .collage-container.collage-count-1 .hero-tile { grid-row: auto; }
+
+        .collage-container.collage-count-2 { grid-template-columns: 1fr 1fr; grid-template-rows: 320px; }
+        .collage-container.collage-count-2 .hero-tile { grid-row: auto; }
+
+        .collage-container.collage-count-3 { grid-template-columns: 1.6fr 1fr; grid-template-rows: 170px 170px; }
+        .collage-container.collage-count-3 .hero-tile { grid-row: span 2; }
+
+        .collage-container.collage-count-4 { grid-template-columns: 1.6fr 1fr 1fr; grid-template-rows: 170px 170px; }
+        .collage-container.collage-count-4 .hero-tile { grid-row: span 2; }
+        .collage-container.collage-count-4 .collage-tile:nth-child(4) { grid-column: span 2; }
+
+        .collage-container.collage-count-5 { grid-template-columns: 1.8fr 1fr 1fr; grid-template-rows: 180px 180px; }
+        .collage-container.collage-count-5 .hero-tile { grid-row: span 2; }
+
+        @media (max-width: 768px) {
+            .collage-container,
+            .collage-container.collage-count-2,
+            .collage-container.collage-count-3,
+            .collage-container.collage-count-4,
+            .collage-container.collage-count-5 {
+                grid-template-columns: 1fr; grid-template-rows: auto;
+            }
+            .collage-tile, .hero-tile { min-height: 180px; }
+        }
+        .collage-tile {
+            position: relative; border-radius: 10px; overflow: hidden; background: #131927;
+            border: 1px solid rgba(255, 255, 255, 0.08); transition: transform 0.3s ease;
+        }
+        .collage-tile.hero-tile { grid-row: span 2; }
+        .collage-tile img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.4s ease; }
+        .collage-tile:hover img { transform: scale(1.06); }
+        .collage-overlay {
+            position: absolute; inset: 0;
+            background: linear-gradient(to top, rgba(11, 15, 23, 0.95) 0%, rgba(11, 15, 23, 0.2) 60%, transparent 100%);
+            display: flex; flex-direction: column; justify-content: flex-end; padding: 12px;
+        }
+        .collage-badge {
+            align-self: flex-start; background: rgba(56, 189, 248, 0.2); color: #38bdf8;
+            border: 1px solid rgba(56, 189, 248, 0.4); font-size: 10px; font-weight: 700;
+            text-transform: uppercase; padding: 2px 8px; border-radius: 999px; margin-bottom: 6px;
+        }
+        .collage-badge.hero-badge { background: rgba(16, 185, 129, 0.2); color: #34d399; border-color: rgba(16, 185, 129, 0.4); }
+        .collage-title { color: #ffffff; font-size: 12px; font-weight: 700; line-height: 1.35; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+        .hero-tile .collage-title { font-size: 17px; }
+
+        .stories { display: flex; flex-direction: column; gap: 1.5rem; margin-bottom: 3rem; }
+        .story { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 1.5rem; }
+        .story h2 { font-size: 1.25rem; font-weight: 700; margin-bottom: 0.75rem; color: #f1f3f5; }
+        .story-body { color: var(--muted); font-size: 0.98rem; overflow-wrap: anywhere; word-break: break-word; }
+        .story h2, .mini-card h3, .mini-card p { overflow-wrap: anywhere; }
+        .container { min-width: 0; max-width: 100%; }
+        .section-title { font-size: 1.3rem; font-weight: 800; color: var(--accent); margin: 2rem 0 1rem; border-bottom: 2px solid var(--border); padding-bottom: 0.5rem; }
+        .segmented-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; margin-bottom: 2rem; }
+        .mini-card { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 1rem; }
+        .mini-card.scraped { border-left: 3px solid #8b5cf6; }
+        .mini-card.rss { border-left: 3px solid #3b82f6; }
+        .source-tag { font-size: 0.75rem; font-weight: bold; color: var(--accent); margin-bottom: 0.4rem; }
+        .mini-card h3 { font-size: 0.95rem; font-weight: 700; margin-bottom: 0.4rem; }
+        .mini-card h3 a { color: #f1f3f5; text-decoration: none; }
+        .mini-card h3 a:hover { text-decoration: underline; color: var(--accent); }
+        .mini-card p { font-size: 0.82rem; color: var(--muted); line-height: 1.4; }
+        footer { text-align: center; margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.85rem; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="date">2026-12-04</div>
+            <h1>Daily Intelligence Briefing</h1>
+        </header>
+
+        <div class="hero-image">
+            
+                
+    <div class="collage-wrapper">
+        <div class="collage-header-pill">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7"/><path d="M16 5h5v5"/><path d="m21 5-9 9"/></svg>
+            <span>Parsed Feeds Mixed Photo Collage (5 Photos)</span>
+        </div>
+        <div class="collage-container collage-count-5">
+            <div class="collage-tile hero-tile">
+                <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c33a/live/3f4229a0-efd1-11f1-a094-5fdc692f3e33.jpg" alt="Five killed in explosives accident at Russian nuclear centre, officials say" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+                <div class="collage-overlay">
+                    <span class="collage-badge hero-badge">BBC World News</span>
+                    <h3 class="collage-title hero-title">Five killed in explosives accident at Russian nuclear centre, officials say</h3>
+                </div>
+            </div>
+            
+        <div class="collage-tile">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/51aa/live/76e34c10-efb6-11f1-a094-5fdc692f3e33.jpg" alt="Jensen Huang says AI chips were smuggled into China in bruising Senate hearing" loading="lazy" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+            <div class="collage-overlay">
+                <span class="collage-badge">BBC World News</span>
+                <h4 class="collage-title">Jensen Huang says AI chips were smuggled into China in bruising Senate hearing</h4>
+            </div>
+        </div>
+        
+        <div class="collage-tile">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c48f/live/251f4960-eefd-11f1-a5b4-fff2d6983830.jpg" alt="Hong Kong influencer Abby Choi&#x27;s ex-husband and in-laws convicted of her brutal murder" loading="lazy" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+            <div class="collage-overlay">
+                <span class="collage-badge">BBC World News</span>
+                <h4 class="collage-title">Hong Kong influencer Abby Choi&#x27;s ex-husband and in-laws convicted of her brutal murder</h4>
+            </div>
+        </div>
+        
+        <div class="collage-tile">
+            <img src="https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="US economy unexpectedly shed jobs in November; unemployment rate falls to 4.0% - Reuters" loading="lazy" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+            <div class="collage-overlay">
+                <span class="collage-badge">Reuters Top News</span>
+                <h4 class="collage-title">US economy unexpectedly shed jobs in November; unemployment rate falls to 4.0% - Reuters</h4>
+            </div>
+        </div>
+        
+        <div class="collage-tile">
+            <img src="https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="EXCLUSIVE: Iran-linked hackers steal US inmate data, send bomb threats to jails - Reuters" loading="lazy" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+            <div class="collage-overlay">
+                <span class="collage-badge">Reuters Top News</span>
+                <h4 class="collage-title">EXCLUSIVE: Iran-linked hackers steal US inmate data, send bomb threats to jails - Reuters</h4>
+            </div>
+        </div>
+        
+        </div>
+    </div>
+    
+            
+        </div>
+
+        <main class="stories">
+            
+        <div class="story">
+            <h2>Five killed in explosives accident at Russian nuclear centre, officials say</h2>
+            <div class="story-body"><strong>Source:</strong> BBC World News<br><strong>Summary:</strong> Officials say there is &quot;no threat to people or the environment&quot; after the incident at a key research facility in Sarov....</div>
+        </div>
+        
+        <div class="story">
+            <h2>Jensen Huang says AI chips were smuggled into China in bruising Senate hearing</h2>
+            <div class="story-body"><strong>Source:</strong> BBC World News<br><strong>Summary:</strong> The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns....</div>
+        </div>
+        
+        <div class="story">
+            <h2>US economy unexpectedly shed jobs in November; unemployment rate falls to 4.0% - Reuters</h2>
+            <div class="story-body"><strong>Source:</strong> Reuters Top News<br><strong>Summary:</strong> US economy unexpectedly shed jobs in November; unemployment rate falls to 4.0% Reuters...</div>
+        </div>
+        
+        <div class="story">
+            <h2>EXCLUSIVE: Iran-linked hackers steal US inmate data, send bomb threats to jails - Reuters</h2>
+            <div class="story-body"><strong>Source:</strong> Reuters Top News<br><strong>Summary:</strong> EXCLUSIVE: Iran-linked hackers steal US inmate data, send bomb threats to jails Reuters...</div>
+        </div>
+        
+        <div class="story">
+            <h2>Moment masked &#x27;robbers&#x27; ransack DPD van in latest brazen theft in the run up to Christmas</h2>
+            <div class="story-body"><strong>Source:</strong> Daily Mail UK<br><strong>Summary:</strong> The trio of Christmas crooks emptied parcels out of the EV delivery van in Wheatstone Gardens, west London, at 1.12pm on Wednesday....</div>
+        </div>
+        
+        <div class="story">
+            <h2>Call to bring ISIS brides BACK to UK - after notorious British jihadist who let her four-year-old appear in execution videos is arrested in Syria</h2>
+            <div class="story-body"><strong>Source:</strong> Daily Mail UK<br><strong>Summary:</strong> Sir Andrew Mitchell, who served as international development secretary from 2010 to 2012 said that those detained in Syria should be &#x27;put before the courts in the UK.&#x27;...</div>
+        </div>
+        
+        <div class="story">
+            <h2>Chris Hemsworth attacker unmasked as notorious event crasher Johnson Wen, who was jailed for viral Ariana Grande ambush</h2>
+            <div class="story-body"><strong>Source:</strong> New York Post<br><strong>Summary:</strong> The Marvel star was rushed at by the serial prankster, who has previously ambushed the likes of Grande, Katy Perry and The Weeknd....</div>
+        </div>
+        
+        <div class="story">
+            <h2>TV news hourly summary · Dec 4, 14:03 UTC</h2>
+            <div class="story-body"><strong>Source:</strong> Internet Archive TV News (hourly summary)<br><strong>Summary:</strong> Trump defended Nvidia CEO Jensen Huang after testimony over chip smuggling to China, saying he did not want to lose him. U.S. employers unexpectedly cut 6,000 jobs in November, though unemployment fell. Five people died in an incident at a Russian nu...</div>
+        </div>
+        
+        </main>
+
+        
+        <div class='section-title'>Global &amp; Alternative RSS Feeds</div><div class='segmented-grid'>
+            <div class='mini-card rss'>
+                <div class='source-tag'>BBC World News</div>
+                <h3><a href='https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&amp;at_campaign=rss' target='_blank' rel='noopener'>Five killed in explosives accident at Russian nuclear centre, officials say</a></h3>
+                <p>Officials say there is &quot;no threat to people or the environment&quot; after the incident at a key research facility in Sarov....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>BBC World News</div>
+                <h3><a href='https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&amp;at_campaign=rss' target='_blank' rel='noopener'>Jensen Huang says AI chips were smuggled into China in bruising Senate hearing</a></h3>
+                <p>The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>BBC World News</div>
+                <h3><a href='https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&amp;at_campaign=rss' target='_blank' rel='noopener'>Hong Kong influencer Abby Choi&#x27;s ex-husband and in-laws convicted of her brutal murder</a></h3>
+                <p>The case sent shockwaves through Hong Kong due to Choi&#x27;s prominence and the violent nature of her death....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Reuters Top News</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMitAFBVV95cUxNejN1dEFoWUNaY1BhWFBsMEluWEowUXI5STZYYnFwblU3TlpHR0pXWnBxSEpWT0xhNXNqam1IMEZvZ0RYSmFtRlpCcWI5Z0RVNTdlNEFJMVR4dnQzTnZnb3RYdzZ6dkkwdHBLTkNpTXVlVm1OSGRrbDdaVFdYMW1HVlB2Z2RoRHNCdTIxQkRmbmNoTW5ycmRtb18xOFp6RGlGRVVIX1hZUkROUUJCTFZQRzZacXQ?oc=5' target='_blank' rel='noopener'>US economy unexpectedly shed jobs in November; unemployment rate falls to 4.0% - Reuters</a></h3>
+                <p>US economy unexpectedly shed jobs in November; unemployment rate falls to 4.0% Reuters...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Reuters Top News</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMirgFBVV95cUxOUDktQjZKQmZEdy1PZWdLaFhaeTUxdDJqY0NsTjJrcnFaVE9VNC1hTHI0Z285LTk1LURHNkY5NzM1eFlFb1dGQlpaZzdTNjM5bF9CZ3hVZXBIeHV3N2ZXbHd2X0NiMVpLeXUxaDZpYTRlbDRQbnQ2V2UwNkdDcWRtTmxIUG9DeGdjOEIxSXMwckQ1MzlFUHVZRjNLbWVZVldjeHhnczdET2FsSHdEa0E?oc=5' target='_blank' rel='noopener'>EXCLUSIVE: Iran-linked hackers steal US inmate data, send bomb threats to jails - Reuters</a></h3>
+                <p>EXCLUSIVE: Iran-linked hackers steal US inmate data, send bomb threats to jails Reuters...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Reuters Top News</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYm5lTTVLMzRxbmZQQXNUSkJQZER0bkRYZktnUFhYcVA4LUpoZXZ5UG1uLUdiaWdQb1RuNTF4bXU4amt5QnBHaHNwakMtZi1xS3pjdnV5MEpZOHNjY1Ztb2lwa0g5d3dvTDI5VkNoX1pvVzN3S1RwSEJTalNaY3VCUDNTNGl3M2cyeS1nQlRwYTliaXNqM3JtcXlOX1N0aWF1blMzNnMyUHdHUDNfc3p3aFdzYUdScnpnaVBJ?oc=5' target='_blank' rel='noopener'>Trump to break ground on TSMC Arizona expansion at heart of US chipmaking push - Reuters</a></h3>
+                <p>Trump to break ground on TSMC Arizona expansion at heart of US chipmaking push Reuters...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Daily Mail UK</div>
+                <h3><a href='https://www.dailymail.com/news/article-16344433/Masked-robbers-ransack-DPD-van-Christmas-theft.html?ns_mchannel=rss&amp;ns_campaign=1490&amp;ito=1490' target='_blank' rel='noopener'>Moment masked &#x27;robbers&#x27; ransack DPD van in latest brazen theft in the run up to Christmas</a></h3>
+                <p>The trio of Christmas crooks emptied parcels out of the EV delivery van in Wheatstone Gardens, west London, at 1.12pm on Wednesday....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Daily Mail UK</div>
+                <h3><a href='https://www.dailymail.com/news/article-16344431/Call-bring-ISIS-brides-UK-notorious-British-jihadist-let-four-year-old-appear-execution-videos-arrested-Syria.html?ns_mchannel=rss&amp;ns_campaign=1490&amp;ito=1490' target='_blank' rel='noopener'>Call to bring ISIS brides BACK to UK - after notorious British jihadist who let her four-year-old appear in execution videos is arrested in Syria</a></h3>
+                <p>Sir Andrew Mitchell, who served as international development secretary from 2010 to 2012 said that those detained in Syria should be &#x27;put before the courts in the UK.&#x27;...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Daily Mail UK</div>
+                <h3><a href='https://www.dailymail.com/crime-desk/article-16339439/Inside-real-life-Dexter-kill-room-Moment-murderer-grins-police-compare-chilling-bedroom-lined-plastic-sheets-scene-serial-killer-show.html?ns_mchannel=rss&amp;ns_campaign=1490&amp;ito=1490' target='_blank' rel='noopener'>Inside the real-life Dexter kill room: Moment murderer grins as police compare chilling bedroom he lined with plastic sheets to a scene out of serial killer show</a></h3>
+                <p>Police interview footage showing smirking forensic science student Benjamin Day was released by police as the 20-year-old was today handed a life sentence for killing sex worker Maria Saceanu, 24....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>New York Post</div>
+                <h3><a href='https://pagesix.com/2026/12/04/celebrity-news/chris-hemsworth-attacker-johnson-wen-previously-jailed-for-viral-ariana-grande-ambush/' target='_blank' rel='noopener'>Chris Hemsworth attacker unmasked as notorious event crasher Johnson Wen, who was jailed for viral Ariana Grande ambush</a></h3>
+                <p>The Marvel star was rushed at by the serial prankster, who has previously ambushed the likes of Grande, Katy Perry and The Weeknd....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>New York Post</div>
+                <h3><a href='https://nypost.com/2026/12/04/us-news/trump-heard-nothing-criminal-in-jensen-huangs-senate-testimony-urges-lawmakers-to-let-nvidia-ceo-get-back-to-work/' target='_blank' rel='noopener'>Trump claims he heard ‘nothing criminal’ in Jensen Huang’s Senate testimony, urges lawmakers to let Nvidia CEO ‘get back to work’</a></h3>
+                <p>President Trump claimed Friday he heard “nothing criminal” from Nvidia CEO Jensen Huang during his bipartisan grilling by senators a day earlier....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>100% Fed Up</div>
+                <h3><a href='https://100percentfedup.com/john-bolton-faces-judge-today-prosecutors-want-five/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=john-bolton-faces-judge-today-prosecutors-want-five' target='_blank' rel='noopener'>John Bolton Faces The Judge Today — Prosecutors Want Five Years Behind Bars</a></h3>
+                <p>John Bolton faces sentencing today after pleading guilty to mishandling highly classified national-defense information. Prosecutors want five years in prison....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>100% Fed Up</div>
+                <h3><a href='https://100percentfedup.com/president-trump-heads-arizona-massive-265-billion-chip/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=president-trump-heads-arizona-massive-265-billion-chip' target='_blank' rel='noopener'>President Trump Heads To Arizona For Massive $265 Billion Chip Expansion</a></h3>
+                <p>President Trump heads to Phoenix for the fifth phase of TSMC&#x27;s $265 billion Arizona chip expansion, with more than 21,000 direct and indirect jobs in focus....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>100% Fed Up</div>
+                <h3><a href='https://100percentfedup.com/breaking-trump-doj-hits-tren-de-aragua-aligned/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=breaking-trump-doj-hits-tren-de-aragua-aligned' target='_blank' rel='noopener'>BREAKING: Trump DOJ Hits Tren de Aragua-Aligned Gang With Sweeping RICO Case</a></h3>
+                <p>President Trump&#x27;s Justice Department has charged 13 alleged members and associates of an Indianapolis gang in a sweeping RICO case tied to murders, drugs and firearms....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Federalist</div>
+                <h3><a href='https://thefederalist.com/2026/12/04/islamic-terrorist-nidal-hasan-is-a-warning-against-suicidal-political-correctness/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=islamic-terrorist-nidal-hasan-is-a-warning-against-suicidal-political-correctness' target='_blank' rel='noopener'>Islamic Terrorist Nidal Hasan Is A Warning Against Suicidal Political Correctness</a></h3>
+                <p>Hasan is still trying to wield the shield of political correctness....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Federalist</div>
+                <h3><a href='https://thefederalist.com/2026/12/04/farewell-to-john-cornyn-the-lord-of-the-swamp/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=farewell-to-john-cornyn-the-lord-of-the-swamp' target='_blank' rel='noopener'>Farewell To John Cornyn, The Lord Of The Swamp</a></h3>
+                <p>The outgoing, four-term senator reminds us that old blowhard RINOs never die; they just keep on bloviating....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Federalist</div>
+                <h3><a href='https://thefederalist.com/2026/12/04/j-d-vance-was-right-about-europe-and-adam-smith-connor-proves-it/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=j-d-vance-was-right-about-europe-and-adam-smith-connor-proves-it' target='_blank' rel='noopener'>J.D. Vance Was Right About Europe, And Adam Smith-Connor Proves It</a></h3>
+                <p>In response to legal appeals, a British judge has thrown out the conviction of Smith-Connor for silently praying near an abortion clinic....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Blaze</div>
+                <h3><a href='https://www.theblaze.com/tech/firefox-free-vpn' target='_blank' rel='noopener'>This might be the best free VPN out there. Here&#x27;s what you need to know.</a></h3>
+                <p>As the internet grows more tumultuous with cyberattacks and vulnerabilities , you may wish to add a bit of extra protection to your browsing habits with a VPN. Unfortunately, these can be expensive, b...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Blaze</div>
+                <h3><a href='https://www.theblaze.com/shows/making-the-argument-with-nick-freitas/nick-freitas-how-america-is-being-pushed-towards-a-major-societal-crisis' target='_blank' rel='noopener'>Nick Freitas: How America is being pushed toward a major societal crisis</a></h3>
+                <p>The biggest threat to Western civilization may not be an external enemy, but the gradual breakdown of the behaviors that allow a society to function in the first place. Historian Rudyard Lynch argues ...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Blaze</div>
+                <h3><a href='https://www.theblaze.com/columns/opinion/the-lefts-public-safety-gamble-has-a-working-class-price' target='_blank' rel='noopener'>The left’s public safety gamble has a working-class price</a></h3>
+                <p>For anyone wondering what Woke 2.0 will look like, New York City Mayor Zohran Mamdani is offering a preview. He has promised a city where everyone can have what they need “to live a dignified life.” T...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Hot Air</div>
+                <h3><a href='https://hotair.com/headlines/2026/12/04/gop-staffers-at-holiday-parties-bemoan-slow-start-to-2028-bad-dc-job-market-n3821538' target='_blank' rel='noopener'>GOP Staffers at Holiday Parties Bemoan Slow Start to 2028, Bad D.C. Job Market</a></h3>
+                <p>GOP Staffers at Holiday Parties Bemoan Slow Start to 2028, Bad D.C. Job Market...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Hot Air</div>
+                <h3><a href='https://hotair.com/mark-judge/2026/12/04/tetris-and-the-last-anti-communist-film-festival-n3821577' target='_blank' rel='noopener'>&#x27;Tetris&#x27; and the Last Anti-Communist Film Festival?</a></h3>
+                <p>&#x27;Tetris&#x27; and the Last Anti-Communist Film Festival?...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Hot Air</div>
+                <h3><a href='https://hotair.com/headlines/2026/12/04/340b-oversight-blind-spot-big-pharma-gets-a-pass-n3821537' target='_blank' rel='noopener'>340B Oversight Blind Spot: Big Pharma Gets a Pass</a></h3>
+                <p>340B Oversight Blind Spot: Big Pharma Gets a Pass...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Judicial Watch</div>
+                <h3><a href='https://www.judicialwatch.org/sues-details-reported-us-intelligence-warnings-aimed-blocking-conservative-populist-political-party-entering-austrias-government/' target='_blank' rel='noopener'>Judicial Watch Sues for Details of Reported U.S. Intelligence ‘Warnings’ Aimed at Blocking Conservat...</a></h3>
+                <p>(Washington, DC) – Judicial Watch announced today that it filed a Freedom of Information Act (FOIA) lawsuit for…...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Judicial Watch</div>
+                <h3><a href='https://www.judicialwatch.org/sues-seth-rich-prosecutors-records-after-fbi-told-court-it-found-no-records-on-rich/' target='_blank' rel='noopener'>Judicial Watch Sues for Seth Rich Prosecutor’s Records After FBI Told Court It Found No Records on R...</a></h3>
+                <p>(Washington, DC) – Judicial Watch announced today that it filed a Freedom of Information Act (FOIA) lawsuit against…...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Judicial Watch</div>
+                <h3><a href='https://www.judicialwatch.org/criminal-alien-murders-woman-days-after-sanctuary-city-releases-him-from-jail-for-7th-time/' target='_blank' rel='noopener'>Criminal Alien Murders Woman Days after Sanctuary City Releases Him from Jail for 7th Time</a></h3>
+                <p>The disturbing murder and sexual assault of a 62-year-old woman by an illegal immigrant who was released from…...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>American Thinker</div>
+                <h3><a href='https://www.americanthinker.com/articles/2026/12/end-of-an-era-ford-closes-its-gates-in-cologne/' target='_blank' rel='noopener'>End of an Era: Ford Closes Its Gates in Cologne</a></h3>
+                <p>Photo Credit: Ford Motor Company By Thomas Kolbe What is unfolding in Germany and large parts of the European Union is a civilizational rupture....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>American Thinker</div>
+                <h3><a href='https://www.americanthinker.com/articles/2026/12/aoc-s-eggs-leavitt-s-kids/' target='_blank' rel='noopener'>AOC’s Eggs, Leavitt’s Kids</a></h3>
+                <p>Photo Credit: ChatGPT By Lawrence Solomon For women who want both a career and a family, the safer bet remains to secure the children while fertility is high, then build the career around them....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>American Thinker</div>
+                <h3><a href='https://www.americanthinker.com/articles/2026/12/the-war-of-israelis-against-jews/' target='_blank' rel='noopener'>The War Of Israelis Against Jews</a></h3>
+                <p>Photo Credit: Image via Pxbarn . Pxfuel By Gary Gindler At stake is not only Israel’s Jewish identity, but also its responsibility for the future and survival of the Jewish people....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Epoch Times</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMilwFBVV95cUxQSFpPZHRud3JFUXBOTV93OTlQbFVZcDVyeTJBdXd4YWJ4ZzFUWXlGMWxVdW1mQVVMenBEX000SDc1T3lPbWp6Rl9ocmhGYUZKSUU2ZEtybGFsdHR0ZjlySF9VQWVhVzhPUjhDdEwyN3MwbW9nMDRBN3NOMzZzc0Nzd3VWWGdydjJ4Nks2QWJNSVU0WnZCZVNZ?oc=5' target='_blank' rel='noopener'>Billionaire Investor Warren Buffett Dies at 96 - The Epoch Times</a></h3>
+                <p>Billionaire Investor Warren Buffett Dies at 96 The Epoch Times...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Epoch Times</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMiREFVX3lxTFBSU2dZLXZaX21HbzlKWGxkWnM1eEQwNEZ3VE4xUkJFWFJWSkJ3d0pSY2c4MTBKZXctUXdyWWdicWJQaklP?oc=5' target='_blank' rel='noopener'>The Epoch Times | Breaking News, Latest News, World News and Videos - The Epoch Times</a></h3>
+                <p>The Epoch Times | Breaking News, Latest News, World News and Videos The Epoch Times...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Epoch Times</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMikwFBVV95cUxNOGtTdGpFVWlHYlBHWUZjTzVBaUtaYXR0cE5scURGbHIyZ1R4LTJ5M2NzMmZKRFYwQUJ5YlNJaW1vdTR4ekFza3hmWDVKclBDWkJqXzlVZHFVOVZSTC1vd1hpTXJYQkcwbEVkcVpZQWkwQzBmSE5wQVVJdDFldUwwMC1QQlpfZmlSQ0loZzRMWXdFTjQ?oc=5' target='_blank' rel='noopener'>Vaccine Researcher Sentenced to Prison for Fraud - The Epoch Times</a></h3>
+                <p>Vaccine Researcher Sentenced to Prison for Fraud The Epoch Times...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Internet Archive TV News (hourly summary)</div>
+                <h3><a href='https://mastodon.archive.org/@tv/117728410647099628' target='_blank' rel='noopener'>TV news hourly summary · Dec 4, 14:03 UTC</a></h3>
+                <p>Trump defended Nvidia CEO Jensen Huang after testimony over chip smuggling to China, saying he did not want to lose him. U.S. employers unexpectedly cut 6,000 jobs in November, though unemployment fel...</p>
+            </div>
+            </div>
+
+        <footer>
+            Automated Segmented Pipeline powered by HTML Scrapers, 11 Global RSS Feeds &amp; Google Gemini AI &bull; 2026-12-04
+        </footer>
+    </div>
+</body>
+</html>
