@@ -1,11 +1,11 @@
 {
-  "last_updated": "2026-12-04T14:18:26.005015+00:00",
+  "last_updated": "2026-12-04T14:59:43.640609+00:00",
   "source": "https://www.alexjoneslive.com/",
   "date": "2026-12-04",
-  "stories_hash": "e4832ee903c5798819a95ed5246eaa46",
+  "stories_hash": "973b2a0fda32b409f33945c2214b683e",
   "stories_count": 8,
   "scraped_articles_count": 0,
-  "rss_articles_count": 33,
+  "rss_articles_count": 34,
   "scraped_articles": [],
   "rss_feeds_articles": [
     {
@@ -26,18 +26,18 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c33a/live/3f4229a0-efd1-11f1-a094-5fdc692f3e33.jpg",
-      "scraped_at": "2026-12-04T14:18:19.581227+00:00"
+      "scraped_at": "2026-12-04T14:59:40.859250+00:00"
     },
     {
-      "id": "c70ffcfa64dc",
-      "headline": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-      "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-      "excerpt": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
-      "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
-      "relative_time": "Fri, 04 Dec 2026 12:41:08 GMT",
-      "published": "Fri, 04 Dec 2026 12:41:08 GMT",
+      "id": "bae692ddbcfd",
+      "headline": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+      "excerpt": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+      "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+      "relative_time": "Fri, 04 Dec 2026 14:36:12 GMT",
+      "published": "Fri, 04 Dec 2026 14:36:12 GMT",
       "author": "BBC World News",
       "feed": "BBC World News",
       "feedName": "BBC World News",
@@ -45,8 +45,8 @@
       "category": "Global",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/51aa/live/76e34c10-efb6-11f1-a094-5fdc692f3e33.jpg",
-      "scraped_at": "2026-12-04T14:18:19.581292+00:00"
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82d3/live/a79b13e0-efea-11f1-94e8-f5fc2bd6120d.jpg",
+      "scraped_at": "2026-12-04T14:59:40.859304+00:00"
     },
     {
       "id": "a22f4bafe42f",
@@ -66,7 +66,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c48f/live/251f4960-eefd-11f1-a5b4-fff2d6983830.jpg",
-      "scraped_at": "2026-12-04T14:18:19.581332+00:00"
+      "scraped_at": "2026-12-04T14:59:40.859345+00:00"
     },
     {
       "id": "81c6bf9675f9",
@@ -76,8 +76,8 @@
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNejN1dEFoWUNaY1BhWFBsMEluWEowUXI5STZYYnFwblU3TlpHR0pXWnBxSEpWT0xhNXNqam1IMEZvZ0RYSmFtRlpCcWI5Z0RVNTdlNEFJMVR4dnQzTnZnb3RYdzZ6dkkwdHBLTkNpTXVlVm1OSGRrbDdaVFdYMW1HVlB2Z2RoRHNCdTIxQkRmbmNoTW5ycmRtb18xOFp6RGlGRVVIX1hZUkROUUJCTFZQRzZacXQ?oc=5",
       "excerpt": "US economy unexpectedly shed jobs in November; unemployment rate falls to 4.0% Reuters",
       "summary": "US economy unexpectedly shed jobs in November; unemployment rate falls to 4.0% Reuters",
-      "relative_time": "Fri, 04 Dec 2026 13:55:41 GMT",
-      "published": "Fri, 04 Dec 2026 13:55:41 GMT",
+      "relative_time": "Fri, 04 Dec 2026 14:10:11 GMT",
+      "published": "Fri, 04 Dec 2026 14:10:11 GMT",
       "author": "Reuters Top News",
       "feed": "Reuters Top News",
       "feedName": "Reuters Top News",
@@ -86,7 +86,27 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-04T14:18:19.698466+00:00"
+      "scraped_at": "2026-12-04T14:59:40.974432+00:00"
+    },
+    {
+      "id": "72f3d10e8bc5",
+      "headline": "Trump says told Republicans to do what they want to do on Nvidia's Huang - Reuters",
+      "title": "Trump says told Republicans to do what they want to do on Nvidia's Huang - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQT3VzTkgwMHBnLUxQUWFjc1MtczRKTFZEZlRVVWhFcnQ4VzBmVnFBYkpOSDJadURIekFNbHczRkpmTm9rd2ZGdWdtYVo1c0ZPejYxaFlDc05pdjR1cWFsMUxILWNrTVAtanFId1BRX1ZwQTYxN1dJWTM1dGxveC1KRnd0SlhmX2lZeC1mYWwwOVN0Z3JQcGVyMTJoaDRLMTdaM2tWcU0talRocTFiZXc?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQT3VzTkgwMHBnLUxQUWFjc1MtczRKTFZEZlRVVWhFcnQ4VzBmVnFBYkpOSDJadURIekFNbHczRkpmTm9rd2ZGdWdtYVo1c0ZPejYxaFlDc05pdjR1cWFsMUxILWNrTVAtanFId1BRX1ZwQTYxN1dJWTM1dGxveC1KRnd0SlhmX2lZeC1mYWwwOVN0Z3JQcGVyMTJoaDRLMTdaM2tWcU0talRocTFiZXc?oc=5",
+      "excerpt": "Trump says told Republicans to do what they want to do on Nvidia's Huang Reuters",
+      "summary": "Trump says told Republicans to do what they want to do on Nvidia's Huang Reuters",
+      "relative_time": "Fri, 04 Dec 2026 13:59:24 GMT",
+      "published": "Fri, 04 Dec 2026 13:59:24 GMT",
+      "author": "Reuters Top News",
+      "feed": "Reuters Top News",
+      "feedName": "Reuters Top News",
+      "feedId": "2a73bb6c12bf",
+      "category": "Global",
+      "ingestionType": "rss",
+      "sourceGroup": "rss",
+      "imageUrl": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
+      "scraped_at": "2026-12-04T14:59:40.974491+00:00"
     },
     {
       "id": "ebac2c49cd2c",
@@ -106,38 +126,18 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-04T14:18:19.698523+00:00"
+      "scraped_at": "2026-12-04T14:59:40.974537+00:00"
     },
     {
-      "id": "f270f7724aea",
-      "headline": "Trump to break ground on TSMC Arizona expansion at heart of US chipmaking push - Reuters",
-      "title": "Trump to break ground on TSMC Arizona expansion at heart of US chipmaking push - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYm5lTTVLMzRxbmZQQXNUSkJQZER0bkRYZktnUFhYcVA4LUpoZXZ5UG1uLUdiaWdQb1RuNTF4bXU4amt5QnBHaHNwakMtZi1xS3pjdnV5MEpZOHNjY1Ztb2lwa0g5d3dvTDI5VkNoX1pvVzN3S1RwSEJTalNaY3VCUDNTNGl3M2cyeS1nQlRwYTliaXNqM3JtcXlOX1N0aWF1blMzNnMyUHdHUDNfc3p3aFdzYUdScnpnaVBJ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYm5lTTVLMzRxbmZQQXNUSkJQZER0bkRYZktnUFhYcVA4LUpoZXZ5UG1uLUdiaWdQb1RuNTF4bXU4amt5QnBHaHNwakMtZi1xS3pjdnV5MEpZOHNjY1Ztb2lwa0g5d3dvTDI5VkNoX1pvVzN3S1RwSEJTalNaY3VCUDNTNGl3M2cyeS1nQlRwYTliaXNqM3JtcXlOX1N0aWF1blMzNnMyUHdHUDNfc3p3aFdzYUdScnpnaVBJ?oc=5",
-      "excerpt": "Trump to break ground on TSMC Arizona expansion at heart of US chipmaking push Reuters",
-      "summary": "Trump to break ground on TSMC Arizona expansion at heart of US chipmaking push Reuters",
-      "relative_time": "Fri, 04 Dec 2026 11:05:44 GMT",
-      "published": "Fri, 04 Dec 2026 11:05:44 GMT",
-      "author": "Reuters Top News",
-      "feed": "Reuters Top News",
-      "feedName": "Reuters Top News",
-      "feedId": "2a73bb6c12bf",
-      "category": "Global",
-      "ingestionType": "rss",
-      "sourceGroup": "rss",
-      "imageUrl": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-04T14:18:19.698566+00:00"
-    },
-    {
-      "id": "1a5b43374d11",
-      "headline": "Moment masked 'robbers' ransack DPD van in latest brazen theft in the run up to Christmas",
-      "title": "Moment masked 'robbers' ransack DPD van in latest brazen theft in the run up to Christmas",
-      "url": "https://www.dailymail.com/news/article-16344433/Masked-robbers-ransack-DPD-van-Christmas-theft.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "link": "https://www.dailymail.com/news/article-16344433/Masked-robbers-ransack-DPD-van-Christmas-theft.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "excerpt": "The trio of Christmas crooks emptied parcels out of the EV delivery van in Wheatstone Gardens, west London, at 1.12pm on Wednesday.",
-      "summary": "The trio of Christmas crooks emptied parcels out of the EV delivery van in Wheatstone Gardens, west London, at 1.12pm on Wednesday.",
-      "relative_time": "Fri, 04 Dec 2026 13:57:42 GMT",
-      "published": "Fri, 04 Dec 2026 13:57:42 GMT",
+      "id": "0657b6f5eff9",
+      "headline": "Christmas goes retro as hottest toys this year dominated by vinyl record players, Polaroid cameras, tape cassette players and landline-style phones",
+      "title": "Christmas goes retro as hottest toys this year dominated by vinyl record players, Polaroid cameras, tape cassette players and landline-style phones",
+      "url": "https://www.dailymail.com/news/article-16344577/retro-christmas-toys-vinyl-polaroid-tapes-landlines.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "link": "https://www.dailymail.com/news/article-16344577/retro-christmas-toys-vinyl-polaroid-tapes-landlines.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "excerpt": "Parents are splashing out on retro and 'offline' toys as gifts this year, amid concerns around kids' rising screen time and the dangers of internet-connected devices.",
+      "summary": "Parents are splashing out on retro and 'offline' toys as gifts this year, amid concerns around kids' rising screen time and the dangers of internet-connected devices.",
+      "relative_time": "Fri, 04 Dec 2026 14:56:44 GMT",
+      "published": "Fri, 04 Dec 2026 14:56:44 GMT",
       "author": "Daily Mail UK",
       "feed": "Daily Mail UK",
       "feedName": "Daily Mail UK",
@@ -145,39 +145,19 @@
       "category": "Global",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://i.dailymail.com/1s/2026/12/04/08/112897759-0-image-a-7_1796373976412.jpg",
-      "scraped_at": "2026-12-04T14:18:20.068829+00:00"
+      "imageUrl": "https://i.dailymail.com/1s/2026/12/04/11/112900833-0-image-a-2_1796385241172.jpg",
+      "scraped_at": "2026-12-04T14:59:41.197742+00:00"
     },
     {
-      "id": "891b1b171a9e",
-      "headline": "Call to bring ISIS brides BACK to UK - after notorious British jihadist who let her four-year-old appear in execution videos is arrested in Syria",
-      "title": "Call to bring ISIS brides BACK to UK - after notorious British jihadist who let her four-year-old appear in execution videos is arrested in Syria",
-      "url": "https://www.dailymail.com/news/article-16344431/Call-bring-ISIS-brides-UK-notorious-British-jihadist-let-four-year-old-appear-execution-videos-arrested-Syria.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "link": "https://www.dailymail.com/news/article-16344431/Call-bring-ISIS-brides-UK-notorious-British-jihadist-let-four-year-old-appear-execution-videos-arrested-Syria.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "excerpt": "Sir Andrew Mitchell, who served as international development secretary from 2010 to 2012 said that those detained in Syria should be 'put before the courts in the UK.'",
-      "summary": "Sir Andrew Mitchell, who served as international development secretary from 2010 to 2012 said that those detained in Syria should be 'put before the courts in the UK.'",
-      "relative_time": "Fri, 04 Dec 2026 13:50:22 GMT",
-      "published": "Fri, 04 Dec 2026 13:50:22 GMT",
-      "author": "Daily Mail UK",
-      "feed": "Daily Mail UK",
-      "feedName": "Daily Mail UK",
-      "feedId": "59b9073e561e",
-      "category": "Global",
-      "ingestionType": "rss",
-      "sourceGroup": "rss",
-      "imageUrl": "https://i.dailymail.com/1s/2026/12/04/08/112897987-0-image-a-11_1796374772503.jpg",
-      "scraped_at": "2026-12-04T14:18:20.068900+00:00"
-    },
-    {
-      "id": "9e3f0ccfb4bc",
-      "headline": "Inside the real-life Dexter kill room: Moment murderer grins as police compare chilling bedroom he lined with plastic sheets to a scene out of serial killer show",
-      "title": "Inside the real-life Dexter kill room: Moment murderer grins as police compare chilling bedroom he lined with plastic sheets to a scene out of serial killer show",
+      "id": "4c58792b8845",
+      "headline": "Inside the real-life Dexter kill room: Moment murderer grins as police compare chilling bedroom he lined with plastic sheets to a scene out of serial killer show - as he is jailed for life",
+      "title": "Inside the real-life Dexter kill room: Moment murderer grins as police compare chilling bedroom he lined with plastic sheets to a scene out of serial killer show - as he is jailed for life",
       "url": "https://www.dailymail.com/crime-desk/article-16339439/Inside-real-life-Dexter-kill-room-Moment-murderer-grins-police-compare-chilling-bedroom-lined-plastic-sheets-scene-serial-killer-show.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
       "link": "https://www.dailymail.com/crime-desk/article-16339439/Inside-real-life-Dexter-kill-room-Moment-murderer-grins-police-compare-chilling-bedroom-lined-plastic-sheets-scene-serial-killer-show.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
       "excerpt": "Police interview footage showing smirking forensic science student Benjamin Day was released by police as the 20-year-old was today handed a life sentence for killing sex worker Maria Saceanu, 24.",
       "summary": "Police interview footage showing smirking forensic science student Benjamin Day was released by police as the 20-year-old was today handed a life sentence for killing sex worker Maria Saceanu, 24.",
-      "relative_time": "Fri, 04 Dec 2026 13:47:27 GMT",
-      "published": "Fri, 04 Dec 2026 13:47:27 GMT",
+      "relative_time": "Fri, 04 Dec 2026 14:56:14 GMT",
+      "published": "Fri, 04 Dec 2026 14:56:14 GMT",
       "author": "Daily Mail UK",
       "feed": "Daily Mail UK",
       "feedName": "Daily Mail UK",
@@ -186,47 +166,87 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://i.dailymail.com/1s/2026/12/04/11/112900229-0-image-a-24_1796382855843.jpg",
-      "scraped_at": "2026-12-04T14:18:20.068962+00:00"
+      "scraped_at": "2026-12-04T14:59:41.197830+00:00"
     },
     {
-      "id": "190a6812f87c",
-      "headline": "Chris Hemsworth attacker unmasked as notorious event crasher Johnson Wen, who was jailed for viral Ariana Grande ambush",
-      "title": "Chris Hemsworth attacker unmasked as notorious event crasher Johnson Wen, who was jailed for viral Ariana Grande ambush",
-      "url": "https://pagesix.com/2026/12/04/celebrity-news/chris-hemsworth-attacker-johnson-wen-previously-jailed-for-viral-ariana-grande-ambush/",
-      "link": "https://pagesix.com/2026/12/04/celebrity-news/chris-hemsworth-attacker-johnson-wen-previously-jailed-for-viral-ariana-grande-ambush/",
-      "excerpt": "The Marvel star was rushed at by the serial prankster, who has previously ambushed the likes of Grande, Katy Perry and The Weeknd.",
-      "summary": "The Marvel star was rushed at by the serial prankster, who has previously ambushed the likes of Grande, Katy Perry and The Weeknd.",
-      "relative_time": "Fri, 04 Dec 2026 09:11:41 -0500",
-      "published": "Fri, 04 Dec 2026 09:11:41 -0500",
-      "author": "Nola Ojomu",
+      "id": "08ac94618f3c",
+      "headline": "The BBC will die out without fresh funding, claims chief as Burnham faces growing Netflix tax backlash",
+      "title": "The BBC will die out without fresh funding, claims chief as Burnham faces growing Netflix tax backlash",
+      "url": "https://www.dailymail.com/news/article-16344465/Burnham-BBC-Trump-Netflix-tax-US-tariffs-PM-Labour.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "link": "https://www.dailymail.com/news/article-16344465/Burnham-BBC-Trump-Netflix-tax-US-tariffs-PM-Labour.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "excerpt": "Director general Matt Brittin said sticking with the existing licence fee arrangements would mean a 'spiral of decline' for the broadcaster.",
+      "summary": "Director general Matt Brittin said sticking with the existing licence fee arrangements would mean a 'spiral of decline' for the broadcaster.",
+      "relative_time": "Fri, 04 Dec 2026 14:48:54 GMT",
+      "published": "Fri, 04 Dec 2026 14:48:54 GMT",
+      "author": "Daily Mail UK",
+      "feed": "Daily Mail UK",
+      "feedName": "Daily Mail UK",
+      "feedId": "59b9073e561e",
+      "category": "Global",
+      "ingestionType": "rss",
+      "sourceGroup": "rss",
+      "imageUrl": "https://i.dailymail.com/1s/2026/12/04/08/112897457-0-image-a-7_1796372086923.jpg",
+      "scraped_at": "2026-12-04T14:59:41.197877+00:00"
+    },
+    {
+      "id": "c419e1b29c2b",
+      "headline": "Kids have a nearly 50% higher risk of autism if their moms had a troubling food issue while pregnant",
+      "title": "Kids have a nearly 50% higher risk of autism if their moms had a troubling food issue while pregnant",
+      "url": "https://nypost.com/2026/12/04/health/moms-food-issue-linked-to-50-higher-risk-of-autism-for-child/",
+      "link": "https://nypost.com/2026/12/04/health/moms-food-issue-linked-to-50-higher-risk-of-autism-for-child/",
+      "excerpt": "A mom's diet can leave kids with lifelong conditions like autism or other neurodevelopmental disorders, like ADHD and Tourette's.",
+      "summary": "A mom's diet can leave kids with lifelong conditions like autism or other neurodevelopmental disorders, like ADHD and Tourette's.",
+      "relative_time": "Fri, 04 Dec 2026 09:57:04 -0500",
+      "published": "Fri, 04 Dec 2026 09:57:04 -0500",
+      "author": "Allie Yang",
       "feed": "New York Post",
       "feedName": "New York Post",
       "feedId": "f35f2eec037f",
       "category": "Global",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fjohnson-wen-chris-hemsworth-rushed-150959865_028128.jpg",
-      "scraped_at": "2026-12-04T14:18:20.846267+00:00"
+      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fshot-pregnant-woman-looking-inside-150979052-edited.jpg",
+      "scraped_at": "2026-12-04T14:59:41.333026+00:00"
     },
     {
-      "id": "0f45eb7af89a",
-      "headline": "Trump claims he heard \u2018nothing criminal\u2019 in Jensen Huang\u2019s Senate testimony, urges lawmakers to let Nvidia CEO \u2018get back to work\u2019",
-      "title": "Trump claims he heard \u2018nothing criminal\u2019 in Jensen Huang\u2019s Senate testimony, urges lawmakers to let Nvidia CEO \u2018get back to work\u2019",
-      "url": "https://nypost.com/2026/12/04/us-news/trump-heard-nothing-criminal-in-jensen-huangs-senate-testimony-urges-lawmakers-to-let-nvidia-ceo-get-back-to-work/",
-      "link": "https://nypost.com/2026/12/04/us-news/trump-heard-nothing-criminal-in-jensen-huangs-senate-testimony-urges-lawmakers-to-let-nvidia-ceo-get-back-to-work/",
-      "excerpt": "President Trump claimed Friday he heard \u201cnothing criminal\u201d from Nvidia CEO Jensen Huang during his bipartisan grilling by senators a day earlier.",
-      "summary": "President Trump claimed Friday he heard \u201cnothing criminal\u201d from Nvidia CEO Jensen Huang during his bipartisan grilling by senators a day earlier.",
-      "relative_time": "Fri, 04 Dec 2026 09:05:29 -0500",
-      "published": "Fri, 04 Dec 2026 09:05:29 -0500",
-      "author": "Steven Nelson",
+      "id": "4c67c8a49fdc",
+      "headline": "Cult-favorite Canadian fitness studio comes to Manhattan \u2014 with workouts in near-darkness",
+      "title": "Cult-favorite Canadian fitness studio comes to Manhattan \u2014 with workouts in near-darkness",
+      "url": "https://nypost.com/2026/12/04/health/canadian-fitness-studio-jaybird-comes-to-manhattan/",
+      "link": "https://nypost.com/2026/12/04/health/canadian-fitness-studio-jaybird-comes-to-manhattan/",
+      "excerpt": "Jaybird also has no mirrors and classes are phone-free, so guests focus more on how they feel in their bodies.",
+      "summary": "Jaybird also has no mirrors and classes are phone-free, so guests focus more on how they feel in their bodies.",
+      "relative_time": "Fri, 04 Dec 2026 09:52:28 -0500",
+      "published": "Fri, 04 Dec 2026 09:52:28 -0500",
+      "author": "Patrice Peck",
       "feed": "New York Post",
       "feedName": "New York Post",
       "feedId": "f35f2eec037f",
       "category": "Global",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fwashington-dc-jensen-huang-president-150907739.jpg?w%3D1024",
-      "scraped_at": "2026-12-04T14:18:20.846413+00:00"
+      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fcult-favorite-canadian-fitness-studio-150973866.png?w%3D1024",
+      "scraped_at": "2026-12-04T14:59:41.333088+00:00"
+    },
+    {
+      "id": "2776adab8c66",
+      "headline": "Remains of 6 Indigenous people who died in Paris\u2019 \u2018human zoo\u2019 head home to South America after 134 years",
+      "title": "Remains of 6 Indigenous people who died in Paris\u2019 \u2018human zoo\u2019 head home to South America after 134 years",
+      "url": "https://nypost.com/2026/12/04/world-news/remains-of-6-indigenous-people-who-died-in-paris-human-zoo-head-home-to-south-america-after-134-years/",
+      "link": "https://nypost.com/2026/12/04/world-news/remains-of-6-indigenous-people-who-died-in-paris-human-zoo-head-home-to-south-america-after-134-years/",
+      "excerpt": "Exhibitions of Indigenous peoples uprooted from across the globe were held at the Jardin d\u2019Acclimatation from the 1870s to the 1930s.",
+      "summary": "Exhibitions of Indigenous peoples uprooted from across the globe were held at the Jardin d\u2019Acclimatation from the 1870s to the 1930s.",
+      "relative_time": "Fri, 04 Dec 2026 09:47:07 -0500",
+      "published": "Fri, 04 Dec 2026 09:47:07 -0500",
+      "author": "Associated Press",
+      "feed": "New York Post",
+      "feedName": "New York Post",
+      "feedId": "f35f2eec037f",
+      "category": "Global",
+      "ingestionType": "rss",
+      "sourceGroup": "rss",
+      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fmembers-moliko-alet-po-association-150882057.jpg?w%3D1024",
+      "scraped_at": "2026-12-04T14:59:41.333148+00:00"
     },
     {
       "id": "e2db5630c47d",
@@ -246,7 +266,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://100percentfedup.com/wp-content/uploads/2026/12/bolton_enhanced_1600x900.jpg",
-      "scraped_at": "2026-12-04T14:18:21.178330+00:00"
+      "scraped_at": "2026-12-04T14:59:41.780163+00:00"
     },
     {
       "id": "474bba32ce89",
@@ -266,7 +286,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://100percentfedup.com/wp-content/uploads/2026/12/trump-tsmc-announcement-enhanced-1600x900-1.jpg",
-      "scraped_at": "2026-12-04T14:18:21.178416+00:00"
+      "scraped_at": "2026-12-04T14:59:41.780234+00:00"
     },
     {
       "id": "26a7f84a6be2",
@@ -286,7 +306,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://100percentfedup.com/wp-content/uploads/2026/12/hstf-faithful-enhanced-1600x900-1.jpg",
-      "scraped_at": "2026-12-04T14:18:21.178469+00:00"
+      "scraped_at": "2026-12-04T14:59:41.780286+00:00"
     },
     {
       "id": "5b36b94f51e4",
@@ -306,7 +326,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://thefederalist.com/wp-content/uploads/2026/12/service-pnp-ppmsca-65000-65066v-1200x675.jpg",
-      "scraped_at": "2026-12-04T14:18:21.302956+00:00"
+      "scraped_at": "2026-12-04T14:59:41.870438+00:00"
     },
     {
       "id": "b691c4dab0bd",
@@ -326,7 +346,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://thefederalist.com/wp-content/uploads/2026/12/Screenshot-2026-12-04-at-2.18.04-AM-1200x675.png",
-      "scraped_at": "2026-12-04T14:18:21.303000+00:00"
+      "scraped_at": "2026-12-04T14:59:41.870479+00:00"
     },
     {
       "id": "91f053dc0b03",
@@ -346,7 +366,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://thefederalist.com/wp-content/uploads/2026/12/smith-connor-1200x675.jpg",
-      "scraped_at": "2026-12-04T14:18:21.303041+00:00"
+      "scraped_at": "2026-12-04T14:59:41.870526+00:00"
     },
     {
       "id": "0d74d8a35b63",
@@ -366,7 +386,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://www.theblaze.com/media-library/this-might-be-the-best-free-vpn-out-there-here-s-what-you-need-to-know.png?id=68818811&width=980",
-      "scraped_at": "2026-12-04T14:18:21.499973+00:00"
+      "scraped_at": "2026-12-04T14:59:42.074966+00:00"
     },
     {
       "id": "af4d1a8b06ce",
@@ -386,7 +406,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://www.theblaze.com/media-library/image.jpg?id=68822928&width=980",
-      "scraped_at": "2026-12-04T14:18:21.500467+00:00"
+      "scraped_at": "2026-12-04T14:59:42.075467+00:00"
     },
     {
       "id": "b1248f5f0a67",
@@ -406,7 +426,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://www.theblaze.com/media-library/the-lefts-public-safety-gamble-has-a-working-class-price.jpg?id=68826785&width=980",
-      "scraped_at": "2026-12-04T14:18:21.501360+00:00"
+      "scraped_at": "2026-12-04T14:59:42.076430+00:00"
     },
     {
       "id": "3c1d2c7854d7",
@@ -426,7 +446,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-04T14:18:21.593407+00:00"
+      "scraped_at": "2026-12-04T14:59:42.156251+00:00"
     },
     {
       "id": "5117cdfc0954",
@@ -446,7 +466,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://media.townhall.com/cdn/hodl/2017/166/fb1003f7-9be3-4911-b6b5-a54c1ce02d47.jpg",
-      "scraped_at": "2026-12-04T14:18:21.593437+00:00"
+      "scraped_at": "2026-12-04T14:59:42.156278+00:00"
     },
     {
       "id": "b4105ad92129",
@@ -466,7 +486,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-04T14:18:21.593458+00:00"
+      "scraped_at": "2026-12-04T14:59:42.156298+00:00"
     },
     {
       "id": "4da6b7efd68f",
@@ -486,7 +506,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-04T14:18:21.758651+00:00"
+      "scraped_at": "2026-12-04T14:59:42.461121+00:00"
     },
     {
       "id": "a158f1719a1c",
@@ -506,7 +526,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-04T14:18:21.758729+00:00"
+      "scraped_at": "2026-12-04T14:59:42.461199+00:00"
     },
     {
       "id": "1cf3e471a033",
@@ -526,7 +546,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-04T14:18:21.758790+00:00"
+      "scraped_at": "2026-12-04T14:59:42.461261+00:00"
     },
     {
       "id": "1574903f28ee",
@@ -546,7 +566,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.americanthinker.com/ks/ks1rvglcbieuz6hasrnz_640.jpg",
-      "scraped_at": "2026-12-04T14:18:21.893012+00:00"
+      "scraped_at": "2026-12-04T14:59:42.564385+00:00"
     },
     {
       "id": "4294b4206504",
@@ -566,7 +586,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.americanthinker.com/c9/c9vhrapsv0jywwmbda1o_640.jpg",
-      "scraped_at": "2026-12-04T14:18:21.893301+00:00"
+      "scraped_at": "2026-12-04T14:59:42.564732+00:00"
     },
     {
       "id": "5667f6a14b9c",
@@ -586,7 +606,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.americanthinker.com/imported/2024-03/252925_640.jpeg",
-      "scraped_at": "2026-12-04T14:18:21.893651+00:00"
+      "scraped_at": "2026-12-04T14:59:42.565105+00:00"
     },
     {
       "id": "3e31b9096ad2",
@@ -606,7 +626,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-04T14:18:22.392448+00:00"
+      "scraped_at": "2026-12-04T14:59:43.203978+00:00"
     },
     {
       "id": "373547fec632",
@@ -626,7 +646,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-04T14:18:22.392512+00:00"
+      "scraped_at": "2026-12-04T14:59:43.204040+00:00"
     },
     {
       "id": "7411bbb1a973",
@@ -646,7 +666,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-04T14:18:22.392550+00:00"
+      "scraped_at": "2026-12-04T14:59:43.204080+00:00"
     },
     {
       "id": "840dc21bdd38",
@@ -666,7 +686,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "",
-      "scraped_at": "2026-12-04T14:18:22.844531+00:00"
+      "scraped_at": "2026-12-04T14:59:43.639433+00:00"
     }
   ],
   "stories": [
@@ -688,18 +708,18 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c33a/live/3f4229a0-efd1-11f1-a094-5fdc692f3e33.jpg",
-      "scraped_at": "2026-12-04T14:18:19.581227+00:00"
+      "scraped_at": "2026-12-04T14:59:40.859250+00:00"
     },
     {
-      "id": "c70ffcfa64dc",
-      "headline": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-      "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-      "excerpt": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
-      "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
-      "relative_time": "Fri, 04 Dec 2026 12:41:08 GMT",
-      "published": "Fri, 04 Dec 2026 12:41:08 GMT",
+      "id": "bae692ddbcfd",
+      "headline": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+      "excerpt": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+      "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+      "relative_time": "Fri, 04 Dec 2026 14:36:12 GMT",
+      "published": "Fri, 04 Dec 2026 14:36:12 GMT",
       "author": "BBC World News",
       "feed": "BBC World News",
       "feedName": "BBC World News",
@@ -707,8 +727,8 @@
       "category": "Global",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/51aa/live/76e34c10-efb6-11f1-a094-5fdc692f3e33.jpg",
-      "scraped_at": "2026-12-04T14:18:19.581292+00:00"
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82d3/live/a79b13e0-efea-11f1-94e8-f5fc2bd6120d.jpg",
+      "scraped_at": "2026-12-04T14:59:40.859304+00:00"
     },
     {
       "id": "81c6bf9675f9",
@@ -718,8 +738,8 @@
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNejN1dEFoWUNaY1BhWFBsMEluWEowUXI5STZYYnFwblU3TlpHR0pXWnBxSEpWT0xhNXNqam1IMEZvZ0RYSmFtRlpCcWI5Z0RVNTdlNEFJMVR4dnQzTnZnb3RYdzZ6dkkwdHBLTkNpTXVlVm1OSGRrbDdaVFdYMW1HVlB2Z2RoRHNCdTIxQkRmbmNoTW5ycmRtb18xOFp6RGlGRVVIX1hZUkROUUJCTFZQRzZacXQ?oc=5",
       "excerpt": "US economy unexpectedly shed jobs in November; unemployment rate falls to 4.0% Reuters",
       "summary": "US economy unexpectedly shed jobs in November; unemployment rate falls to 4.0% Reuters",
-      "relative_time": "Fri, 04 Dec 2026 13:55:41 GMT",
-      "published": "Fri, 04 Dec 2026 13:55:41 GMT",
+      "relative_time": "Fri, 04 Dec 2026 14:10:11 GMT",
+      "published": "Fri, 04 Dec 2026 14:10:11 GMT",
       "author": "Reuters Top News",
       "feed": "Reuters Top News",
       "feedName": "Reuters Top News",
@@ -728,18 +748,18 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-04T14:18:19.698466+00:00"
+      "scraped_at": "2026-12-04T14:59:40.974432+00:00"
     },
     {
-      "id": "ebac2c49cd2c",
-      "headline": "EXCLUSIVE: Iran-linked hackers steal US inmate data, send bomb threats to jails - Reuters",
-      "title": "EXCLUSIVE: Iran-linked hackers steal US inmate data, send bomb threats to jails - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUDktQjZKQmZEdy1PZWdLaFhaeTUxdDJqY0NsTjJrcnFaVE9VNC1hTHI0Z285LTk1LURHNkY5NzM1eFlFb1dGQlpaZzdTNjM5bF9CZ3hVZXBIeHV3N2ZXbHd2X0NiMVpLeXUxaDZpYTRlbDRQbnQ2V2UwNkdDcWRtTmxIUG9DeGdjOEIxSXMwckQ1MzlFUHVZRjNLbWVZVldjeHhnczdET2FsSHdEa0E?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUDktQjZKQmZEdy1PZWdLaFhaeTUxdDJqY0NsTjJrcnFaVE9VNC1hTHI0Z285LTk1LURHNkY5NzM1eFlFb1dGQlpaZzdTNjM5bF9CZ3hVZXBIeHV3N2ZXbHd2X0NiMVpLeXUxaDZpYTRlbDRQbnQ2V2UwNkdDcWRtTmxIUG9DeGdjOEIxSXMwckQ1MzlFUHVZRjNLbWVZVldjeHhnczdET2FsSHdEa0E?oc=5",
-      "excerpt": "EXCLUSIVE: Iran-linked hackers steal US inmate data, send bomb threats to jails Reuters",
-      "summary": "EXCLUSIVE: Iran-linked hackers steal US inmate data, send bomb threats to jails Reuters",
-      "relative_time": "Fri, 04 Dec 2026 11:23:58 GMT",
-      "published": "Fri, 04 Dec 2026 11:23:58 GMT",
+      "id": "72f3d10e8bc5",
+      "headline": "Trump says told Republicans to do what they want to do on Nvidia's Huang - Reuters",
+      "title": "Trump says told Republicans to do what they want to do on Nvidia's Huang - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQT3VzTkgwMHBnLUxQUWFjc1MtczRKTFZEZlRVVWhFcnQ4VzBmVnFBYkpOSDJadURIekFNbHczRkpmTm9rd2ZGdWdtYVo1c0ZPejYxaFlDc05pdjR1cWFsMUxILWNrTVAtanFId1BRX1ZwQTYxN1dJWTM1dGxveC1KRnd0SlhmX2lZeC1mYWwwOVN0Z3JQcGVyMTJoaDRLMTdaM2tWcU0talRocTFiZXc?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQT3VzTkgwMHBnLUxQUWFjc1MtczRKTFZEZlRVVWhFcnQ4VzBmVnFBYkpOSDJadURIekFNbHczRkpmTm9rd2ZGdWdtYVo1c0ZPejYxaFlDc05pdjR1cWFsMUxILWNrTVAtanFId1BRX1ZwQTYxN1dJWTM1dGxveC1KRnd0SlhmX2lZeC1mYWwwOVN0Z3JQcGVyMTJoaDRLMTdaM2tWcU0talRocTFiZXc?oc=5",
+      "excerpt": "Trump says told Republicans to do what they want to do on Nvidia's Huang Reuters",
+      "summary": "Trump says told Republicans to do what they want to do on Nvidia's Huang Reuters",
+      "relative_time": "Fri, 04 Dec 2026 13:59:24 GMT",
+      "published": "Fri, 04 Dec 2026 13:59:24 GMT",
       "author": "Reuters Top News",
       "feed": "Reuters Top News",
       "feedName": "Reuters Top News",
@@ -748,18 +768,18 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-04T14:18:19.698523+00:00"
+      "scraped_at": "2026-12-04T14:59:40.974491+00:00"
     },
     {
-      "id": "1a5b43374d11",
-      "headline": "Moment masked 'robbers' ransack DPD van in latest brazen theft in the run up to Christmas",
-      "title": "Moment masked 'robbers' ransack DPD van in latest brazen theft in the run up to Christmas",
-      "url": "https://www.dailymail.com/news/article-16344433/Masked-robbers-ransack-DPD-van-Christmas-theft.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "link": "https://www.dailymail.com/news/article-16344433/Masked-robbers-ransack-DPD-van-Christmas-theft.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "excerpt": "The trio of Christmas crooks emptied parcels out of the EV delivery van in Wheatstone Gardens, west London, at 1.12pm on Wednesday.",
-      "summary": "The trio of Christmas crooks emptied parcels out of the EV delivery van in Wheatstone Gardens, west London, at 1.12pm on Wednesday.",
-      "relative_time": "Fri, 04 Dec 2026 13:57:42 GMT",
-      "published": "Fri, 04 Dec 2026 13:57:42 GMT",
+      "id": "0657b6f5eff9",
+      "headline": "Christmas goes retro as hottest toys this year dominated by vinyl record players, Polaroid cameras, tape cassette players and landline-style phones",
+      "title": "Christmas goes retro as hottest toys this year dominated by vinyl record players, Polaroid cameras, tape cassette players and landline-style phones",
+      "url": "https://www.dailymail.com/news/article-16344577/retro-christmas-toys-vinyl-polaroid-tapes-landlines.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "link": "https://www.dailymail.com/news/article-16344577/retro-christmas-toys-vinyl-polaroid-tapes-landlines.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "excerpt": "Parents are splashing out on retro and 'offline' toys as gifts this year, amid concerns around kids' rising screen time and the dangers of internet-connected devices.",
+      "summary": "Parents are splashing out on retro and 'offline' toys as gifts this year, amid concerns around kids' rising screen time and the dangers of internet-connected devices.",
+      "relative_time": "Fri, 04 Dec 2026 14:56:44 GMT",
+      "published": "Fri, 04 Dec 2026 14:56:44 GMT",
       "author": "Daily Mail UK",
       "feed": "Daily Mail UK",
       "feedName": "Daily Mail UK",
@@ -767,19 +787,19 @@
       "category": "Global",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://i.dailymail.com/1s/2026/12/04/08/112897759-0-image-a-7_1796373976412.jpg",
-      "scraped_at": "2026-12-04T14:18:20.068829+00:00"
+      "imageUrl": "https://i.dailymail.com/1s/2026/12/04/11/112900833-0-image-a-2_1796385241172.jpg",
+      "scraped_at": "2026-12-04T14:59:41.197742+00:00"
     },
     {
-      "id": "891b1b171a9e",
-      "headline": "Call to bring ISIS brides BACK to UK - after notorious British jihadist who let her four-year-old appear in execution videos is arrested in Syria",
-      "title": "Call to bring ISIS brides BACK to UK - after notorious British jihadist who let her four-year-old appear in execution videos is arrested in Syria",
-      "url": "https://www.dailymail.com/news/article-16344431/Call-bring-ISIS-brides-UK-notorious-British-jihadist-let-four-year-old-appear-execution-videos-arrested-Syria.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "link": "https://www.dailymail.com/news/article-16344431/Call-bring-ISIS-brides-UK-notorious-British-jihadist-let-four-year-old-appear-execution-videos-arrested-Syria.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "excerpt": "Sir Andrew Mitchell, who served as international development secretary from 2010 to 2012 said that those detained in Syria should be 'put before the courts in the UK.'",
-      "summary": "Sir Andrew Mitchell, who served as international development secretary from 2010 to 2012 said that those detained in Syria should be 'put before the courts in the UK.'",
-      "relative_time": "Fri, 04 Dec 2026 13:50:22 GMT",
-      "published": "Fri, 04 Dec 2026 13:50:22 GMT",
+      "id": "4c58792b8845",
+      "headline": "Inside the real-life Dexter kill room: Moment murderer grins as police compare chilling bedroom he lined with plastic sheets to a scene out of serial killer show - as he is jailed for life",
+      "title": "Inside the real-life Dexter kill room: Moment murderer grins as police compare chilling bedroom he lined with plastic sheets to a scene out of serial killer show - as he is jailed for life",
+      "url": "https://www.dailymail.com/crime-desk/article-16339439/Inside-real-life-Dexter-kill-room-Moment-murderer-grins-police-compare-chilling-bedroom-lined-plastic-sheets-scene-serial-killer-show.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "link": "https://www.dailymail.com/crime-desk/article-16339439/Inside-real-life-Dexter-kill-room-Moment-murderer-grins-police-compare-chilling-bedroom-lined-plastic-sheets-scene-serial-killer-show.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "excerpt": "Police interview footage showing smirking forensic science student Benjamin Day was released by police as the 20-year-old was today handed a life sentence for killing sex worker Maria Saceanu, 24.",
+      "summary": "Police interview footage showing smirking forensic science student Benjamin Day was released by police as the 20-year-old was today handed a life sentence for killing sex worker Maria Saceanu, 24.",
+      "relative_time": "Fri, 04 Dec 2026 14:56:14 GMT",
+      "published": "Fri, 04 Dec 2026 14:56:14 GMT",
       "author": "Daily Mail UK",
       "feed": "Daily Mail UK",
       "feedName": "Daily Mail UK",
@@ -787,28 +807,28 @@
       "category": "Global",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://i.dailymail.com/1s/2026/12/04/08/112897987-0-image-a-11_1796374772503.jpg",
-      "scraped_at": "2026-12-04T14:18:20.068900+00:00"
+      "imageUrl": "https://i.dailymail.com/1s/2026/12/04/11/112900229-0-image-a-24_1796382855843.jpg",
+      "scraped_at": "2026-12-04T14:59:41.197830+00:00"
     },
     {
-      "id": "190a6812f87c",
-      "headline": "Chris Hemsworth attacker unmasked as notorious event crasher Johnson Wen, who was jailed for viral Ariana Grande ambush",
-      "title": "Chris Hemsworth attacker unmasked as notorious event crasher Johnson Wen, who was jailed for viral Ariana Grande ambush",
-      "url": "https://pagesix.com/2026/12/04/celebrity-news/chris-hemsworth-attacker-johnson-wen-previously-jailed-for-viral-ariana-grande-ambush/",
-      "link": "https://pagesix.com/2026/12/04/celebrity-news/chris-hemsworth-attacker-johnson-wen-previously-jailed-for-viral-ariana-grande-ambush/",
-      "excerpt": "The Marvel star was rushed at by the serial prankster, who has previously ambushed the likes of Grande, Katy Perry and The Weeknd.",
-      "summary": "The Marvel star was rushed at by the serial prankster, who has previously ambushed the likes of Grande, Katy Perry and The Weeknd.",
-      "relative_time": "Fri, 04 Dec 2026 09:11:41 -0500",
-      "published": "Fri, 04 Dec 2026 09:11:41 -0500",
-      "author": "Nola Ojomu",
+      "id": "c419e1b29c2b",
+      "headline": "Kids have a nearly 50% higher risk of autism if their moms had a troubling food issue while pregnant",
+      "title": "Kids have a nearly 50% higher risk of autism if their moms had a troubling food issue while pregnant",
+      "url": "https://nypost.com/2026/12/04/health/moms-food-issue-linked-to-50-higher-risk-of-autism-for-child/",
+      "link": "https://nypost.com/2026/12/04/health/moms-food-issue-linked-to-50-higher-risk-of-autism-for-child/",
+      "excerpt": "A mom's diet can leave kids with lifelong conditions like autism or other neurodevelopmental disorders, like ADHD and Tourette's.",
+      "summary": "A mom's diet can leave kids with lifelong conditions like autism or other neurodevelopmental disorders, like ADHD and Tourette's.",
+      "relative_time": "Fri, 04 Dec 2026 09:57:04 -0500",
+      "published": "Fri, 04 Dec 2026 09:57:04 -0500",
+      "author": "Allie Yang",
       "feed": "New York Post",
       "feedName": "New York Post",
       "feedId": "f35f2eec037f",
       "category": "Global",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fjohnson-wen-chris-hemsworth-rushed-150959865_028128.jpg",
-      "scraped_at": "2026-12-04T14:18:20.846267+00:00"
+      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fshot-pregnant-woman-looking-inside-150979052-edited.jpg",
+      "scraped_at": "2026-12-04T14:59:41.333026+00:00"
     },
     {
       "id": "840dc21bdd38",
@@ -828,7 +848,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "",
-      "scraped_at": "2026-12-04T14:18:22.844531+00:00"
+      "scraped_at": "2026-12-04T14:59:43.639433+00:00"
     }
   ],
   "raw_summary": "### Five killed in explosives accident at Russian nuclear centre, officials say\n**Source:** BBC World News\n**Summary:** Officials say there is \"no threat to people or the environment\" after the incident at a key research facility in Sarov....\n\n### Jensen Huang says AI chips were smuggled into China in bruising Senate hearing\n**Source:** BBC World News\n**Summary:** The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns....\n\n### US economy unexpectedly shed jobs in November; unemployment rate falls to 4.0% - Reuters\n**Source:** Reuters Top News\n**Summary:** US economy unexpectedly shed jobs in November; unemployment rate falls to 4.0% Reuters...\n\n### EXCLUSIVE: Iran-linked hackers steal US inmate data, send bomb threats to jails - Reuters\n**Source:** Reuters Top News\n**Summary:** EXCLUSIVE: Iran-linked hackers steal US inmate data, send bomb threats to jails Reuters...\n\n### Moment masked 'robbers' ransack DPD van in latest brazen theft in the run up to Christmas\n**Source:** Daily Mail UK\n**Summary:** The trio of Christmas crooks emptied parcels out of the EV delivery van in Wheatstone Gardens, west London, at 1.12pm on Wednesday....\n\n### Call to bring ISIS brides BACK to UK - after notorious British jihadist who let her four-year-old appear in execution videos is arrested in Syria\n**Source:** Daily Mail UK\n**Summary:** Sir Andrew Mitchell, who served as international development secretary from 2010 to 2012 said that those detained in Syria should be 'put before the courts in the UK.'...\n\n### Chris Hemsworth attacker unmasked as notorious event crasher Johnson Wen, who was jailed for viral Ariana Grande ambush\n**Source:** New York Post\n**Summary:** The Marvel star was rushed at by the serial prankster, who has previously ambushed the likes of Grande, Katy Perry and The Weeknd....\n\n### TV news hourly summary \u00b7 Dec 4, 14:03 UTC\n**Source:** Internet Archive TV News (hourly summary)\n**Summary:** Trump defended Nvidia CEO Jensen Huang after testimony over chip smuggling to China, saying he did not want to lose him. U.S. employers unexpectedly cut 6,000 jobs in November, though unemployment fell. Five people died in an incident at a Russian nu...\n",
@@ -837,5 +857,6 @@
   "current_html_path": "output/current/index.html",
   "data_current_html_path": "data/current/index.html",
   "archive_html_path": "output/archive/2026-12-04/index.html",
-  "data_archive_html_path": "data/archive/2026-12-04/index.html"
+  "data_archive_html_path": "data/archive/2026-12-04/index.html",
+  "feed_hash": "d32baab4c3eccac7fb72c83562864332"
 }
