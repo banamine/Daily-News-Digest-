@@ -1,11 +1,11 @@
 {
-  "last_updated": "2026-12-05T14:28:04.799655+00:00",
+  "last_updated": "2026-12-05T15:25:46.052967+00:00",
   "source": "https://www.alexjoneslive.com/",
   "date": "2026-12-05",
-  "stories_hash": "be1b176a2426054f0ba2bdf03f50ddeb",
+  "stories_hash": "a7018441295bf0aa30c2da8098d31e65",
   "stories_count": 8,
   "scraped_articles_count": 0,
-  "rss_articles_count": 33,
+  "rss_articles_count": 34,
   "scraped_articles": [],
   "rss_feeds_articles": [
     {
@@ -26,7 +26,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg",
-      "scraped_at": "2026-12-05T14:28:00.861096+00:00"
+      "scraped_at": "2026-12-05T15:12:09.941972+00:00"
     },
     {
       "id": "66a22858e758",
@@ -36,8 +36,8 @@
       "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
       "excerpt": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.",
       "summary": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.",
-      "relative_time": "Sat, 05 Dec 2026 11:46:11 GMT",
-      "published": "Sat, 05 Dec 2026 11:46:11 GMT",
+      "relative_time": "Sat, 05 Dec 2026 14:54:37 GMT",
+      "published": "Sat, 05 Dec 2026 14:54:37 GMT",
       "author": "BBC World News",
       "feed": "BBC World News",
       "feedName": "BBC World News",
@@ -46,7 +46,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png",
-      "scraped_at": "2026-12-05T14:28:00.861145+00:00"
+      "scraped_at": "2026-12-05T15:12:09.942024+00:00"
     },
     {
       "id": "1f68836f42e2",
@@ -66,18 +66,18 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/220a/live/92bcbd50-f087-11f1-ba96-a9afcfe9c466.jpg",
-      "scraped_at": "2026-12-05T14:28:00.861185+00:00"
+      "scraped_at": "2026-12-05T15:12:09.942066+00:00"
     },
     {
-      "id": "a03da4d7950c",
-      "headline": "Mangione asks US judge for no more than 25-year sentence for CEO killing - Reuters",
-      "title": "Mangione asks US judge for no more than 25-year sentence for CEO killing - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQjEtVFhsV2JTYkdDcmhmSllKdmtwMzRXTWh6WWs5MWV0ckV3V0kwRURKOHRoaWFTSlFkZnZweVMyMW91cnJLSHdYa0pGeGdveVU3M004dE5sSGpKY0k3ZW1Bei1WVHFHZXMzLWdjcFhxbnhJTDc1clhGYlNWc2x0cHZzZmN0M3pmSWdCOG4xbzBpZ3l6aUlxNWpFWWdvWlpRQ3NzZWZMeXlXUms2V0JiMTlUNElYMmJSUjhsaDByOA?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQjEtVFhsV2JTYkdDcmhmSllKdmtwMzRXTWh6WWs5MWV0ckV3V0kwRURKOHRoaWFTSlFkZnZweVMyMW91cnJLSHdYa0pGeGdveVU3M004dE5sSGpKY0k3ZW1Bei1WVHFHZXMzLWdjcFhxbnhJTDc1clhGYlNWc2x0cHZzZmN0M3pmSWdCOG4xbzBpZ3l6aUlxNWpFWWdvWlpRQ3NzZWZMeXlXUms2V0JiMTlUNElYMmJSUjhsaDByOA?oc=5",
-      "excerpt": "Mangione asks US judge for no more than 25-year sentence for CEO killing Reuters",
-      "summary": "Mangione asks US judge for no more than 25-year sentence for CEO killing Reuters",
-      "relative_time": "Sat, 05 Dec 2026 12:01:21 GMT",
-      "published": "Sat, 05 Dec 2026 12:01:21 GMT",
+      "id": "b4fb3bd468aa",
+      "headline": "US rejects petition seeking recall of 2.2 million Tesla vehicles over acceleration claims - Reuters",
+      "title": "US rejects petition seeking recall of 2.2 million Tesla vehicles over acceleration claims - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONF9sZVVzTlktMDRmdWc2OTYteFh1Ui1ubG53bUpHRmFsbkJzTUt2bW1BdXNtaTF3OGg1VWhaQ1U0SmlfZ1dmbEtsdHVEVmNSaDFJT0dFZmtlUWZUOWhXVU93bkhUNVpZaHpsX1hUNFVISkZscXFmY0RicDdSSU1UcjNBdkladmEtOHlFUmRzRkJQVFVCbkMtd1FIWnlaazNjT3VYei1lbDU3UWkzcUstblRfV0FzX3p5Um52Q29fQjI5NDJSQjd4N0RPNXNLRWRvUTNJWDZ5Y0xGanJy?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONF9sZVVzTlktMDRmdWc2OTYteFh1Ui1ubG53bUpHRmFsbkJzTUt2bW1BdXNtaTF3OGg1VWhaQ1U0SmlfZ1dmbEtsdHVEVmNSaDFJT0dFZmtlUWZUOWhXVU93bkhUNVpZaHpsX1hUNFVISkZscXFmY0RicDdSSU1UcjNBdkladmEtOHlFUmRzRkJQVFVCbkMtd1FIWnlaazNjT3VYei1lbDU3UWkzcUstblRfV0FzX3p5Um52Q29fQjI5NDJSQjd4N0RPNXNLRWRvUTNJWDZ5Y0xGanJy?oc=5",
+      "excerpt": "US rejects petition seeking recall of 2.2 million Tesla vehicles over acceleration claims Reuters",
+      "summary": "US rejects petition seeking recall of 2.2 million Tesla vehicles over acceleration claims Reuters",
+      "relative_time": "Sat, 05 Dec 2026 12:34:09 GMT",
+      "published": "Sat, 05 Dec 2026 12:34:09 GMT",
       "author": "Reuters Top News",
       "feed": "Reuters Top News",
       "feedName": "Reuters Top News",
@@ -86,7 +86,27 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-05T14:28:00.971781+00:00"
+      "scraped_at": "2026-12-05T15:12:10.065649+00:00"
+    },
+    {
+      "id": "29c043f94678",
+      "headline": "At least 30 killed in attacks in Nigeria's Plateau state, youth group says - Reuters",
+      "title": "At least 30 killed in attacks in Nigeria's Plateau state, youth group says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRXQ3a1RnWE1Qck9MaWQ1b2NLYmlZMko5bHJLeWRrS2Q2RTduM2tkb1VudGJBUUxtV2Vnd0U1OFFsYWZaLThEZFV0Z2czcVB4RGgyOU1La1dpSEhZbk5KdGFwSnZESzAtREM3ek1hSTkzeFpCUGFwcDJjMXNpVmVWVUpKNjdpam1Pc25BSzBGeXJDSHlhVFBKNWtQR3F0ZEhMX3FvMl9WUU12MmdsSWxlalZR?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRXQ3a1RnWE1Qck9MaWQ1b2NLYmlZMko5bHJLeWRrS2Q2RTduM2tkb1VudGJBUUxtV2Vnd0U1OFFsYWZaLThEZFV0Z2czcVB4RGgyOU1La1dpSEhZbk5KdGFwSnZESzAtREM3ek1hSTkzeFpCUGFwcDJjMXNpVmVWVUpKNjdpam1Pc25BSzBGeXJDSHlhVFBKNWtQR3F0ZEhMX3FvMl9WUU12MmdsSWxlalZR?oc=5",
+      "excerpt": "At least 30 killed in attacks in Nigeria's Plateau state, youth group says Reuters",
+      "summary": "At least 30 killed in attacks in Nigeria's Plateau state, youth group says Reuters",
+      "relative_time": "Sat, 05 Dec 2026 11:58:22 GMT",
+      "published": "Sat, 05 Dec 2026 11:58:22 GMT",
+      "author": "Reuters Top News",
+      "feed": "Reuters Top News",
+      "feedName": "Reuters Top News",
+      "feedId": "2a73bb6c12bf",
+      "category": "Global",
+      "ingestionType": "rss",
+      "sourceGroup": "rss",
+      "imageUrl": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
+      "scraped_at": "2026-12-05T15:12:10.065703+00:00"
     },
     {
       "id": "52fcb3cd9390",
@@ -106,27 +126,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-05T14:28:00.971839+00:00"
-    },
-    {
-      "id": "9b399d206ba1",
-      "headline": "Iran's military blames friendly fire for US F-16 crash, Mehr retracts claim Iran downed jet - Reuters",
-      "title": "Iran's military blames friendly fire for US F-16 crash, Mehr retracts claim Iran downed jet - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOaHhYU2NwVE90SDg5M2owU3EtRmRjZkhEaTVIc1JRQXlzNjhVa3AySVJuU1Y2WFNBRW9NODU0cFZKZEQ2cHY2MHJvWVhlRldXSE1wY0NOR253YzZXeG03ejlxSVpqZ1JkQ04tbEMtZkM2QXIwRFgzUjNZV1ZVa1VIM0J0dWpXa3MwbWxaM0tWbHdUeVF3MU9FYVhEZ3U1VnlTSmY2cWZnbllUTnAtdUJBeEZUU2JUTVVZRE03LTlDaE83OFNKWEoxYlQ5d1RLVldWTDUw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOaHhYU2NwVE90SDg5M2owU3EtRmRjZkhEaTVIc1JRQXlzNjhVa3AySVJuU1Y2WFNBRW9NODU0cFZKZEQ2cHY2MHJvWVhlRldXSE1wY0NOR253YzZXeG03ejlxSVpqZ1JkQ04tbEMtZkM2QXIwRFgzUjNZV1ZVa1VIM0J0dWpXa3MwbWxaM0tWbHdUeVF3MU9FYVhEZ3U1VnlTSmY2cWZnbllUTnAtdUJBeEZUU2JUTVVZRE03LTlDaE83OFNKWEoxYlQ5d1RLVldWTDUw?oc=5",
-      "excerpt": "Iran's military blames friendly fire for US F-16 crash, Mehr retracts claim Iran downed jet Reuters",
-      "summary": "Iran's military blames friendly fire for US F-16 crash, Mehr retracts claim Iran downed jet Reuters",
-      "relative_time": "Sat, 05 Dec 2026 09:10:26 GMT",
-      "published": "Sat, 05 Dec 2026 09:10:26 GMT",
-      "author": "Reuters Top News",
-      "feed": "Reuters Top News",
-      "feedName": "Reuters Top News",
-      "feedId": "2a73bb6c12bf",
-      "category": "Global",
-      "ingestionType": "rss",
-      "sourceGroup": "rss",
-      "imageUrl": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-05T14:28:00.971889+00:00"
+      "scraped_at": "2026-12-05T15:12:10.065747+00:00"
     },
     {
       "id": "57b8f8ffd101",
@@ -146,7 +146,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://i.dailymail.com/1s/2026/12/04/14/112904043-0-image-a-8_1796394481538.jpg",
-      "scraped_at": "2026-12-05T14:28:01.633350+00:00"
+      "scraped_at": "2026-12-05T15:12:11.456416+00:00"
     },
     {
       "id": "30be1e864fa1",
@@ -166,7 +166,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://i.dailymail.com/1s/2026/12/03/23/112892387-0-image-a-29_1796341504951.jpg",
-      "scraped_at": "2026-12-05T14:28:01.633440+00:00"
+      "scraped_at": "2026-12-05T15:12:11.456512+00:00"
     },
     {
       "id": "4c58792b8845",
@@ -186,47 +186,67 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://i.dailymail.com/1s/2026/12/04/11/112900229-0-image-a-24_1796382855843.jpg",
-      "scraped_at": "2026-12-05T14:28:01.633506+00:00"
+      "scraped_at": "2026-12-05T15:12:11.456583+00:00"
     },
     {
-      "id": "b4bd36ca2a7e",
-      "headline": "Oprah Winfrey tears up as she reveals heartbreaking reason she never wanted children",
-      "title": "Oprah Winfrey tears up as she reveals heartbreaking reason she never wanted children",
-      "url": "https://pagesix.com/2026/12/05/parents/oprah-winfrey-tears-up-as-she-reveals-heartbreaking-reason-she-never-wanted-children/",
-      "link": "https://pagesix.com/2026/12/05/parents/oprah-winfrey-tears-up-as-she-reveals-heartbreaking-reason-she-never-wanted-children/",
-      "excerpt": "\u201cWhen a baby came into the house, it was a burden. Nobody was celebrating babies. So, I didn't grow up with the indoctrination that it's such a wonderful thing,\" the talk show icon said while speaking at The Wellness Oasis event in Miami Beach on Friday.",
-      "summary": "\u201cWhen a baby came into the house, it was a burden. Nobody was celebrating babies. So, I didn't grow up with the indoctrination that it's such a wonderful thing,\" the talk show icon said while speaking at The Wellness Oasis event in Miami Beach on Friday.",
-      "relative_time": "Sat, 05 Dec 2026 09:20:47 -0500",
-      "published": "Sat, 05 Dec 2026 09:20:47 -0500",
-      "author": "Chris Rogers",
+      "id": "2878827c3bc7",
+      "headline": "Polymarket promo code NYPMAX1: Deposit $10, get $25 for Miami vs. Wake Forest",
+      "title": "Polymarket promo code NYPMAX1: Deposit $10, get $25 for Miami vs. Wake Forest",
+      "url": "https://nypost.com/2026/12/05/betting/polymarket-promo-code-nypmax1-deposit-10-get-25-for-miami-vs-wake-forest/",
+      "link": "https://nypost.com/2026/12/05/betting/polymarket-promo-code-nypmax1-deposit-10-get-25-for-miami-vs-wake-forest/",
+      "excerpt": "Deposit $10 to get a $25 bonus, with the Polymarket promo code NYPMAX1.",
+      "summary": "Deposit $10 to get a $25 bonus, with the Polymarket promo code NYPMAX1.",
+      "relative_time": "Sat, 05 Dec 2026 10:10:00 -0500",
+      "published": "Sat, 05 Dec 2026 10:10:00 -0500",
+      "author": "Michael Leboff",
       "feed": "New York Post",
       "feedName": "New York Post",
       "feedId": "f35f2eec037f",
       "category": "Global",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Foprah-winfrey-speaks-onstage-wellness-151028825_76f89b.jpg?w%3D1024",
-      "scraped_at": "2026-12-05T14:28:02.755529+00:00"
+      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fmiami-hurricanes-quarterback-darian-mensah-150305045.jpg?quality%3D90%26strip%3Dall",
+      "scraped_at": "2026-12-05T15:12:11.566465+00:00"
     },
     {
-      "id": "024a28e6787a",
-      "headline": "Better safe than sorry: Items to add to your emergency kit before disaster strikes",
-      "title": "Better safe than sorry: Items to add to your emergency kit before disaster strikes",
-      "url": "https://nypost.com/article/best-emergency-preparedness-kits-per-experts/",
-      "link": "https://nypost.com/article/best-emergency-preparedness-kits-per-experts/",
-      "excerpt": "Are you ready for an emergency?",
-      "summary": "Are you ready for an emergency?",
-      "relative_time": "Sat, 05 Dec 2026 09:20:00 -0500",
-      "published": "Sat, 05 Dec 2026 09:20:00 -0500",
-      "author": "Miska Salemann",
+      "id": "a636e56150d6",
+      "headline": "Beijing\u2019s robot dog crackdown should be a wake-up call for America",
+      "title": "Beijing\u2019s robot dog crackdown should be a wake-up call for America",
+      "url": "https://nypost.com/2026/12/05/opinion/beijings-robot-dog-crackdown-should-be-a-wake-up-call-for-america/",
+      "link": "https://nypost.com/2026/12/05/opinion/beijings-robot-dog-crackdown-should-be-a-wake-up-call-for-america/",
+      "excerpt": "Chip-for-tat policy",
+      "summary": "Chip-for-tat policy",
+      "relative_time": "Sat, 05 Dec 2026 10:06:04 -0500",
+      "published": "Sat, 05 Dec 2026 10:06:04 -0500",
+      "author": "Leah Siskind, Johanna Yang",
       "feed": "New York Post",
       "feedName": "New York Post",
       "feedId": "f35f2eec037f",
       "category": "Global",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F01%2Femergency-preparedness-kit.jpg?quality%3D90%26strip%3Dall",
-      "scraped_at": "2026-12-05T14:28:02.755631+00:00"
+      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F06PS.OPED3_.C.TA_-1.jpg?w%3D1024",
+      "scraped_at": "2026-12-05T15:12:11.566509+00:00"
+    },
+    {
+      "id": "e0457111cbf4",
+      "headline": "Iran changes its tune on downed US F-16, now claims American friendly fire",
+      "title": "Iran changes its tune on downed US F-16, now claims American friendly fire",
+      "url": "https://nypost.com/2026/12/05/world-news/iran-claims-us-f-16-downed-near-strait-of-hormuz-was-hit-by-friendly-fire/",
+      "link": "https://nypost.com/2026/12/05/world-news/iran-claims-us-f-16-downed-near-strait-of-hormuz-was-hit-by-friendly-fire/",
+      "excerpt": "Iranian officials and state media offered conflicting accounts of what brought down a US F-16 near the Strait of Hormuz -- initially claiming Iranian air defenses struck the fighter jet before blaming American friendly fire.",
+      "summary": "Iranian officials and state media offered conflicting accounts of what brought down a US F-16 near the Strait of Hormuz -- initially claiming Iranian air defenses struck the fighter jet before blaming American friendly fire.",
+      "relative_time": "Sat, 05 Dec 2026 10:00:16 -0500",
+      "published": "Sat, 05 Dec 2026 10:00:16 -0500",
+      "author": "Geoff Earle",
+      "feed": "New York Post",
+      "feedName": "New York Post",
+      "feedId": "f35f2eec037f",
+      "category": "Global",
+      "ingestionType": "rss",
+      "sourceGroup": "rss",
+      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F2026-u-s-air-force-149854888_02339d.jpg?w%3D1024",
+      "scraped_at": "2026-12-05T15:12:11.566561+00:00"
     },
     {
       "id": "d53196264459",
@@ -246,7 +266,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://100percentfedup.com/wp-content/uploads/2026/12/trump-affordability-enhanced-1600x900-1.jpg",
-      "scraped_at": "2026-12-05T14:28:03.361428+00:00"
+      "scraped_at": "2026-12-05T15:12:11.801787+00:00"
     },
     {
       "id": "099da4d05852",
@@ -266,7 +286,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://100percentfedup.com/wp-content/uploads/2026/12/trump_reagan_forum_enhanced_1600x900.jpg",
-      "scraped_at": "2026-12-05T14:28:03.361483+00:00"
+      "scraped_at": "2026-12-05T15:12:11.801847+00:00"
     },
     {
       "id": "418dadc86357",
@@ -286,7 +306,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://100percentfedup.com/wp-content/uploads/2026/12/featured_nonvoters_final.jpg",
-      "scraped_at": "2026-12-05T14:28:03.361535+00:00"
+      "scraped_at": "2026-12-05T15:12:11.801902+00:00"
     },
     {
       "id": "6bffb3a70293",
@@ -306,7 +326,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://thefederalist.com/wp-content/uploads/2026/12/Pregnant-woman-1200x675.jpg",
-      "scraped_at": "2026-12-05T14:28:03.507514+00:00"
+      "scraped_at": "2026-12-05T15:12:11.883052+00:00"
     },
     {
       "id": "646f3aaf3db3",
@@ -326,7 +346,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://thefederalist.com/wp-content/uploads/2026/12/John-Bolton-1200x675.jpg",
-      "scraped_at": "2026-12-05T14:28:03.507598+00:00"
+      "scraped_at": "2026-12-05T15:12:11.883138+00:00"
     },
     {
       "id": "0a7d19da2754",
@@ -346,7 +366,47 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://thefederalist.com/wp-content/uploads/2026/12/28751989117_a21d6b168b_k-e1796404183188-1200x675.jpg",
-      "scraped_at": "2026-12-05T14:28:03.507643+00:00"
+      "scraped_at": "2026-12-05T15:12:11.883201+00:00"
+    },
+    {
+      "id": "c8e037fd0ec9",
+      "headline": "Woke 1.0 never left. It\u2019s just waking up.",
+      "title": "Woke 1.0 never left. It\u2019s just waking up.",
+      "url": "https://www.theblaze.com/columns/opinion/woke-1-0-never-left-its-just-waking-up",
+      "link": "https://www.theblaze.com/columns/opinion/woke-1-0-never-left-its-just-waking-up",
+      "excerpt": "In journalism bordering on parody, the New York Times has just discovered Americans hate wokeness. The messenger of this seemingly obvious fact is Meagan Day, a senior editor at the socialist outlet Jacobin, who warned her comrades that the neuroses defining the progressive movement could threaten their newfound hold on power. Conservatives must stop treating the woke left\u2019s retreat as surrender. \u201cI\u2019ve seen a lot of wokeness in my time,\u201d Day wrote, \u201cand I\u2019ve never seen it produce a sustainable, appealing and effective political formation.\u201d She added that \u201cwoke rhetoric has embedded itself into the party\u201d and that Democrats should instead...",
+      "summary": "In journalism bordering on parody, the New York Times has just discovered Americans hate wokeness. The messenger of this seemingly obvious fact is Meagan Day, a senior editor at the socialist outlet Jacobin, who warned her comrades that the neuroses defining the progressive movement could threaten their newfound hold on power. Conservatives must stop treating the woke left\u2019s retreat as surrender. \u201cI\u2019ve seen a lot of wokeness in my time,\u201d Day wrote, \u201cand I\u2019ve never seen it produce a sustainable, appealing and effective political formation.\u201d She added that \u201cwoke rhetoric has embedded itself into the party\u201d and that Democrats should instead...",
+      "relative_time": "Sat, 05 Dec 2026 14:30:00 +0000",
+      "published": "Sat, 05 Dec 2026 14:30:00 +0000",
+      "author": "Doug Blair",
+      "feed": "The Blaze",
+      "feedName": "The Blaze",
+      "feedId": "ebb74cbdeb82",
+      "category": "Alternative",
+      "ingestionType": "rss",
+      "sourceGroup": "rss",
+      "imageUrl": "https://www.theblaze.com/media-library/woke-1-0-never-left-its-just-waking-up.jpg?id=68840448&width=980",
+      "scraped_at": "2026-12-05T15:12:12.053437+00:00"
+    },
+    {
+      "id": "85938b65c72d",
+      "headline": "Brian Cole has languished in prison for a full year",
+      "title": "Brian Cole has languished in prison for a full year",
+      "url": "https://www.theblaze.com/news/autistic-j6-pipe-bomb-suspect-marks-1-year-in-jail-after-allegedly-coerced-confession",
+      "link": "https://www.theblaze.com/news/autistic-j6-pipe-bomb-suspect-marks-1-year-in-jail-after-allegedly-coerced-confession",
+      "excerpt": "Brian Cole, Jr. has now been imprisoned for a full calendar year following his allegedly coerced J6 pipe bomb confession. Authorities have accused Cole of planting pipe bombs at the headquarters of the Republican National Committee and the Democratic National Committee on Jan. 5, 2021. 'Things could have been a lot worse.' Cole \u2014 a 31-year-old Virginia man who requires \"support\" on account of a level-1 autism spectrum disorder diagnosis, according to his attorneys \u2014 was arrested and interrogated by federal agents on Dec. 4, 2025. He was initially charged with interstate transportation of explosives and with malicious attempt to use...",
+      "summary": "Brian Cole, Jr. has now been imprisoned for a full calendar year following his allegedly coerced J6 pipe bomb confession. Authorities have accused Cole of planting pipe bombs at the headquarters of the Republican National Committee and the Democratic National Committee on Jan. 5, 2021. 'Things could have been a lot worse.' Cole \u2014 a 31-year-old Virginia man who requires \"support\" on account of a level-1 autism spectrum disorder diagnosis, according to his attorneys \u2014 was arrested and interrogated by federal agents on Dec. 4, 2025. He was initially charged with interstate transportation of explosives and with malicious attempt to use...",
+      "relative_time": "Sat, 05 Dec 2026 14:00:00 +0000",
+      "published": "Sat, 05 Dec 2026 14:00:00 +0000",
+      "author": "Joseph MacKinnon",
+      "feed": "The Blaze",
+      "feedName": "The Blaze",
+      "feedId": "ebb74cbdeb82",
+      "category": "Alternative",
+      "ingestionType": "rss",
+      "sourceGroup": "rss",
+      "imageUrl": "https://www.theblaze.com/media-library/image.jpg?id=68831399&width=980",
+      "scraped_at": "2026-12-05T15:12:12.053986+00:00"
     },
     {
       "id": "09c99e5eff2c",
@@ -366,47 +426,27 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://www.theblaze.com/media-library/what-orange-county-loses-without-john-wayne.jpg?id=68818980&width=980",
-      "scraped_at": "2026-12-05T14:28:03.651415+00:00"
+      "scraped_at": "2026-12-05T15:12:12.055014+00:00"
     },
     {
-      "id": "02de9b7c47db",
-      "headline": "Glenn Beck: The moment Christmas actually arrives isn\u2019t what you think",
-      "title": "Glenn Beck: The moment Christmas actually arrives isn\u2019t what you think",
-      "url": "https://www.theblaze.com/shows/the-glenn-beck-program/glenn-beck-the-moment-christmas-actually-arrives-isnt-what-you-thi",
-      "link": "https://www.theblaze.com/shows/the-glenn-beck-program/glenn-beck-the-moment-christmas-actually-arrives-isnt-what-you-thi",
-      "excerpt": "Blaze Media co-founder Glenn Beck isn\u2019t ashamed to admit that his Christmas tree goes up around Halloween. But even though he enjoys this tradition, it\u2019s not what really kicks off the Christmas season for him. \u201cThere is a moment when Christmas arrives, actually arrives, and it's not the day the stores put up the decorations. It's not the first snow. It's the first time you hear a certain voice coming out of a speaker and something in your chest remembers and lets go,\u201d he says. \u201cTo me, that voice was Andy Williams.\u201d When Glenn\u2019s mother would pull out Williams\u2019 Christmas album alongside Bing Crosby's and Frank Sinatra\u2019s, young Glenn knew the...",
-      "summary": "Blaze Media co-founder Glenn Beck isn\u2019t ashamed to admit that his Christmas tree goes up around Halloween. But even though he enjoys this tradition, it\u2019s not what really kicks off the Christmas season for him. \u201cThere is a moment when Christmas arrives, actually arrives, and it's not the day the stores put up the decorations. It's not the first snow. It's the first time you hear a certain voice coming out of a speaker and something in your chest remembers and lets go,\u201d he says. \u201cTo me, that voice was Andy Williams.\u201d When Glenn\u2019s mother would pull out Williams\u2019 Christmas album alongside Bing Crosby's and Frank Sinatra\u2019s, young Glenn knew the...",
-      "relative_time": "Sat, 05 Dec 2026 10:00:00 +0000",
-      "published": "Sat, 05 Dec 2026 10:00:00 +0000",
-      "author": "BlazeTV Staff",
-      "feed": "The Blaze",
-      "feedName": "The Blaze",
-      "feedId": "ebb74cbdeb82",
+      "id": "390192017f9f",
+      "headline": "Tom Cotton Turns on Trump",
+      "title": "Tom Cotton Turns on Trump",
+      "url": "https://hotair.com/headlines/2026/12/05/tom-cotton-turns-on-trump-n3821562",
+      "link": "https://hotair.com/headlines/2026/12/05/tom-cotton-turns-on-trump-n3821562",
+      "excerpt": "Tom Cotton Turns on Trump",
+      "summary": "Tom Cotton Turns on Trump",
+      "relative_time": "Sat, 05 Dec 2026 09:40:00 -0500",
+      "published": "Sat, 05 Dec 2026 09:40:00 -0500",
+      "author": "Hot Air",
+      "feed": "Hot Air",
+      "feedName": "Hot Air",
+      "feedId": "9c153127586e",
       "category": "Alternative",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://www.theblaze.com/media-library/image.jpg?id=68805481&width=980",
-      "scraped_at": "2026-12-05T14:28:03.651844+00:00"
-    },
-    {
-      "id": "816459fc8a74",
-      "headline": "All truck, no bloat: Toyota brings Japan's mini pickup to America",
-      "title": "All truck, no bloat: Toyota brings Japan's mini pickup to America",
-      "url": "https://www.theblaze.com/lifestyle/all-truck-no-bloat-toyota-brings-japan-s-mini-pickup-to-america",
-      "link": "https://www.theblaze.com/lifestyle/all-truck-no-bloat-toyota-brings-japan-s-mini-pickup-to-america",
-      "excerpt": "You don't need to fire up a Ford F-150 every time you want to move a couple of bales of hay. But in America, where pickup trucks have gotten increasingly large, powerful, and expensive, there aren't many alternatives. On a recent episode of \"The Drive,\" co-host Karl Brauer and I were joined by Brian Moody of Capital One Auto Navigator to discuss some of the latest developments in the auto industry. One of the more interesting ones involves an unlikely comeback: Toyota is bringing back Scion. Think about the number of businesses currently using golf carts or side-by-sides for jobs that could benefit from an enclosed cab, particularly in cold...",
-      "summary": "You don't need to fire up a Ford F-150 every time you want to move a couple of bales of hay. But in America, where pickup trucks have gotten increasingly large, powerful, and expensive, there aren't many alternatives. On a recent episode of \"The Drive,\" co-host Karl Brauer and I were joined by Brian Moody of Capital One Auto Navigator to discuss some of the latest developments in the auto industry. One of the more interesting ones involves an unlikely comeback: Toyota is bringing back Scion. Think about the number of businesses currently using golf carts or side-by-sides for jobs that could benefit from an enclosed cab, particularly in cold...",
-      "relative_time": "Sat, 05 Dec 2026 09:30:00 +0000",
-      "published": "Sat, 05 Dec 2026 09:30:00 +0000",
-      "author": "Lauren Fix",
-      "feed": "The Blaze",
-      "feedName": "The Blaze",
-      "feedId": "ebb74cbdeb82",
-      "category": "Alternative",
-      "ingestionType": "rss",
-      "sourceGroup": "rss",
-      "imageUrl": "https://www.theblaze.com/media-library/all-truck-no-bloat-toyota-brings-japan-s-mini-pickup-to-america.jpg?id=68830191&width=980",
-      "scraped_at": "2026-12-05T14:28:03.652559+00:00"
+      "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
+      "scraped_at": "2026-12-05T15:12:12.124729+00:00"
     },
     {
       "id": "b305f1cc8487",
@@ -426,7 +466,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-05T14:28:03.735254+00:00"
+      "scraped_at": "2026-12-05T15:12:12.124760+00:00"
     },
     {
       "id": "5df137dd056c",
@@ -446,27 +486,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://media.townhall.com/cdn/hodl/video/brid/2927996_sd_6b1413de42717_1796477918.jpg",
-      "scraped_at": "2026-12-05T14:28:03.735443+00:00"
-    },
-    {
-      "id": "4925ae6028df",
-      "headline": "Will Red States Become the New Silicon Valleys?",
-      "title": "Will Red States Become the New Silicon Valleys?",
-      "url": "https://hotair.com/stephen-moore/2026/12/05/will-red-states-become-the-new-silicon-valleys-n3821603",
-      "link": "https://hotair.com/stephen-moore/2026/12/05/will-red-states-become-the-new-silicon-valleys-n3821603",
-      "excerpt": "Will Red States Become the New Silicon Valleys?",
-      "summary": "Will Red States Become the New Silicon Valleys?",
-      "relative_time": "Sat, 05 Dec 2026 08:30:00 -0500",
-      "published": "Sat, 05 Dec 2026 08:30:00 -0500",
-      "author": "Hot Air",
-      "feed": "Hot Air",
-      "feedName": "Hot Air",
-      "feedId": "9c153127586e",
-      "category": "Alternative",
-      "ingestionType": "rss",
-      "sourceGroup": "rss",
-      "imageUrl": "https://media.townhall.com/cdn/hodl/2026/235/1d5a1367-6a33-4d92-894e-f26616faeb40.jpeg",
-      "scraped_at": "2026-12-05T14:28:03.735464+00:00"
+      "scraped_at": "2026-12-05T15:12:12.124949+00:00"
     },
     {
       "id": "f3d2680bed14",
@@ -486,7 +506,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-05T14:28:03.892381+00:00"
+      "scraped_at": "2026-12-05T15:12:12.264274+00:00"
     },
     {
       "id": "4da6b7efd68f",
@@ -506,7 +526,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-05T14:28:03.892455+00:00"
+      "scraped_at": "2026-12-05T15:12:12.264351+00:00"
     },
     {
       "id": "a158f1719a1c",
@@ -526,7 +546,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-05T14:28:03.892520+00:00"
+      "scraped_at": "2026-12-05T15:12:12.264417+00:00"
     },
     {
       "id": "be084d7fe496",
@@ -546,27 +566,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.americanthinker.com/gf/gf4ig29okk9t8pm4ofq9_640.jpg",
-      "scraped_at": "2026-12-05T14:28:04.210590+00:00"
-    },
-    {
-      "id": "ffb70a3ec230",
-      "headline": "St. Nidal and the Professional Mourners",
-      "title": "St. Nidal and the Professional Mourners",
-      "url": "https://www.americanthinker.com/articles/2026/12/st-nidal-and-the-professional-mourners/",
-      "link": "https://www.americanthinker.com/articles/2026/12/st-nidal-and-the-professional-mourners/",
-      "excerpt": "Photo Credit: Bell County Sherrif's Dept. By Jeannie DeAngelis We live in a society where, in certain circles, individuals who commit illegal acts are treated more compassionately than those who try to hold them accountable for their crimes.",
-      "summary": "Photo Credit: Bell County Sherrif's Dept. By Jeannie DeAngelis We live in a society where, in certain circles, individuals who commit illegal acts are treated more compassionately than those who try to hold them accountable for their crimes.",
-      "relative_time": "Sat, 05 Dec 2026 00:00:00 -0500",
-      "published": "Sat, 05 Dec 2026 00:00:00 -0500",
-      "author": "American Thinker",
-      "feed": "American Thinker",
-      "feedName": "American Thinker",
-      "feedId": "1181565f1d86",
-      "category": "Alternative",
-      "ingestionType": "rss",
-      "sourceGroup": "rss",
-      "imageUrl": "https://images.americanthinker.com/a4/a4xxv1bktpneqjw0ga4q_640.jpg",
-      "scraped_at": "2026-12-05T14:28:04.210874+00:00"
+      "scraped_at": "2026-12-05T15:12:12.434079+00:00"
     },
     {
       "id": "e83bcea247ed",
@@ -586,7 +586,27 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.americanthinker.com/pu/pu02lhfnfbtawplo48lk_640.jpg",
-      "scraped_at": "2026-12-05T14:28:04.211207+00:00"
+      "scraped_at": "2026-12-05T15:12:12.434424+00:00"
+    },
+    {
+      "id": "7b209e1495d6",
+      "headline": "Do Democrats Really Want A Replay Of Our Abandoning Vietnam?",
+      "title": "Do Democrats Really Want A Replay Of Our Abandoning Vietnam?",
+      "url": "https://www.americanthinker.com/articles/2026/12/do-democrats-really-want-a-replay-of-our-abandoning-vietnam/",
+      "link": "https://www.americanthinker.com/articles/2026/12/do-democrats-really-want-a-replay-of-our-abandoning-vietnam/",
+      "excerpt": "Photo Credit: AI for American Thinker By Robert F. Turner Congressional efforts to curtail the war in Iran risk repeating the legal and geopolitical mistakes of the 1970s.",
+      "summary": "Photo Credit: AI for American Thinker By Robert F. Turner Congressional efforts to curtail the war in Iran risk repeating the legal and geopolitical mistakes of the 1970s.",
+      "relative_time": "Sat, 05 Dec 2026 00:00:00 -0500",
+      "published": "Sat, 05 Dec 2026 00:00:00 -0500",
+      "author": "American Thinker",
+      "feed": "American Thinker",
+      "feedName": "American Thinker",
+      "feedId": "1181565f1d86",
+      "category": "Alternative",
+      "ingestionType": "rss",
+      "sourceGroup": "rss",
+      "imageUrl": "https://images.americanthinker.com/8y/8ysguhigur135u9yeuqq_640.jpg",
+      "scraped_at": "2026-12-05T15:12:12.434706+00:00"
     },
     {
       "id": "af38ec861199",
@@ -606,7 +626,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-05T14:28:04.663245+00:00"
+      "scraped_at": "2026-12-05T15:12:12.904807+00:00"
     },
     {
       "id": "aa02ea075a71",
@@ -626,7 +646,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-05T14:28:04.663297+00:00"
+      "scraped_at": "2026-12-05T15:12:12.904862+00:00"
     },
     {
       "id": "06a2c705171e",
@@ -646,18 +666,18 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-05T14:28:04.663338+00:00"
+      "scraped_at": "2026-12-05T15:12:12.904904+00:00"
     },
     {
-      "id": "66844b782509",
-      "headline": "TV news hourly summary \u00b7 Dec 5, 14:03 UTC",
-      "title": "TV news hourly summary \u00b7 Dec 5, 14:03 UTC",
-      "url": "https://mastodon.archive.org/@tv/117734072907486976",
-      "link": "https://mastodon.archive.org/@tv/117734072907486976",
-      "excerpt": "Nidal Hasan is set to be executed by firing squad; an ICE officer shot a man at a San Antonio shopping center, and an F-16 pilot was rescued after a crash near the Strait of Hormuz. Reports also focused on the NVIDIA scandal and Lutnick\u2019s upcoming Senate testimony, mosque fires and anti-Muslim hate, scrutiny of Ilhan Omar\u2019s disclosures, and criticism of a Trump judicial nominee over alleged racial intimidation.",
-      "summary": "Nidal Hasan is set to be executed by firing squad; an ICE officer shot a man at a San Antonio shopping center, and an F-16 pilot was rescued after a crash near the Strait of Hormuz. Reports also focused on the NVIDIA scandal and Lutnick\u2019s upcoming Senate testimony, mosque fires and anti-Muslim hate, scrutiny of Ilhan Omar\u2019s disclosures, and criticism of a Trump judicial nominee over alleged racial intimidation.",
-      "relative_time": "Sat, 05 Dec 2026 14:03:03 +0000",
-      "published": "Sat, 05 Dec 2026 14:03:03 +0000",
+      "id": "7bd01e2ae642",
+      "headline": "TV news hourly summary \u00b7 Dec 5, 15:03 UTC",
+      "title": "TV news hourly summary \u00b7 Dec 5, 15:03 UTC",
+      "url": "https://mastodon.archive.org/@tv/117734308817926296",
+      "link": "https://mastodon.archive.org/@tv/117734308817926296",
+      "excerpt": "A U.S. unmanned boat rescued a pilot after an F-16 went down near the Strait of Hormuz. Trump called for a $1.5 trillion defense budget. Senators scrutinized Nvidia CEO Jensen Huang, whose testimony transcript was released; Warren signaled a possible DOJ referral. MI6 warned of Russian cyberattacks and AI risks while urging AI cooperation with China. Five people were killed in an attack on a Pakistan mine. Nidal Hasan was scheduled for execution by firing squad.",
+      "summary": "A U.S. unmanned boat rescued a pilot after an F-16 went down near the Strait of Hormuz. Trump called for a $1.5 trillion defense budget. Senators scrutinized Nvidia CEO Jensen Huang, whose testimony transcript was released; Warren signaled a possible DOJ referral. MI6 warned of Russian cyberattacks and AI risks while urging AI cooperation with China. Five people were killed in an attack on a Pakistan mine. Nidal Hasan was scheduled for execution by firing squad.",
+      "relative_time": "Sat, 05 Dec 2026 15:03:03 +0000",
+      "published": "Sat, 05 Dec 2026 15:03:03 +0000",
       "author": "Internet Archive TV News",
       "feed": "Internet Archive TV News (hourly summary)",
       "feedName": "Internet Archive TV News (hourly summary)",
@@ -666,7 +686,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "",
-      "scraped_at": "2026-12-05T14:28:04.798816+00:00"
+      "scraped_at": "2026-12-05T15:12:13.356026+00:00"
     }
   ],
   "stories": [
@@ -688,7 +708,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg",
-      "scraped_at": "2026-12-05T14:28:00.861096+00:00"
+      "scraped_at": "2026-12-05T15:12:09.941972+00:00"
     },
     {
       "id": "66a22858e758",
@@ -698,8 +718,8 @@
       "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
       "excerpt": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.",
       "summary": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.",
-      "relative_time": "Sat, 05 Dec 2026 11:46:11 GMT",
-      "published": "Sat, 05 Dec 2026 11:46:11 GMT",
+      "relative_time": "Sat, 05 Dec 2026 14:54:37 GMT",
+      "published": "Sat, 05 Dec 2026 14:54:37 GMT",
       "author": "BBC World News",
       "feed": "BBC World News",
       "feedName": "BBC World News",
@@ -708,18 +728,18 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png",
-      "scraped_at": "2026-12-05T14:28:00.861145+00:00"
+      "scraped_at": "2026-12-05T15:12:09.942024+00:00"
     },
     {
-      "id": "a03da4d7950c",
-      "headline": "Mangione asks US judge for no more than 25-year sentence for CEO killing - Reuters",
-      "title": "Mangione asks US judge for no more than 25-year sentence for CEO killing - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQjEtVFhsV2JTYkdDcmhmSllKdmtwMzRXTWh6WWs5MWV0ckV3V0kwRURKOHRoaWFTSlFkZnZweVMyMW91cnJLSHdYa0pGeGdveVU3M004dE5sSGpKY0k3ZW1Bei1WVHFHZXMzLWdjcFhxbnhJTDc1clhGYlNWc2x0cHZzZmN0M3pmSWdCOG4xbzBpZ3l6aUlxNWpFWWdvWlpRQ3NzZWZMeXlXUms2V0JiMTlUNElYMmJSUjhsaDByOA?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQjEtVFhsV2JTYkdDcmhmSllKdmtwMzRXTWh6WWs5MWV0ckV3V0kwRURKOHRoaWFTSlFkZnZweVMyMW91cnJLSHdYa0pGeGdveVU3M004dE5sSGpKY0k3ZW1Bei1WVHFHZXMzLWdjcFhxbnhJTDc1clhGYlNWc2x0cHZzZmN0M3pmSWdCOG4xbzBpZ3l6aUlxNWpFWWdvWlpRQ3NzZWZMeXlXUms2V0JiMTlUNElYMmJSUjhsaDByOA?oc=5",
-      "excerpt": "Mangione asks US judge for no more than 25-year sentence for CEO killing Reuters",
-      "summary": "Mangione asks US judge for no more than 25-year sentence for CEO killing Reuters",
-      "relative_time": "Sat, 05 Dec 2026 12:01:21 GMT",
-      "published": "Sat, 05 Dec 2026 12:01:21 GMT",
+      "id": "b4fb3bd468aa",
+      "headline": "US rejects petition seeking recall of 2.2 million Tesla vehicles over acceleration claims - Reuters",
+      "title": "US rejects petition seeking recall of 2.2 million Tesla vehicles over acceleration claims - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONF9sZVVzTlktMDRmdWc2OTYteFh1Ui1ubG53bUpHRmFsbkJzTUt2bW1BdXNtaTF3OGg1VWhaQ1U0SmlfZ1dmbEtsdHVEVmNSaDFJT0dFZmtlUWZUOWhXVU93bkhUNVpZaHpsX1hUNFVISkZscXFmY0RicDdSSU1UcjNBdkladmEtOHlFUmRzRkJQVFVCbkMtd1FIWnlaazNjT3VYei1lbDU3UWkzcUstblRfV0FzX3p5Um52Q29fQjI5NDJSQjd4N0RPNXNLRWRvUTNJWDZ5Y0xGanJy?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONF9sZVVzTlktMDRmdWc2OTYteFh1Ui1ubG53bUpHRmFsbkJzTUt2bW1BdXNtaTF3OGg1VWhaQ1U0SmlfZ1dmbEtsdHVEVmNSaDFJT0dFZmtlUWZUOWhXVU93bkhUNVpZaHpsX1hUNFVISkZscXFmY0RicDdSSU1UcjNBdkladmEtOHlFUmRzRkJQVFVCbkMtd1FIWnlaazNjT3VYei1lbDU3UWkzcUstblRfV0FzX3p5Um52Q29fQjI5NDJSQjd4N0RPNXNLRWRvUTNJWDZ5Y0xGanJy?oc=5",
+      "excerpt": "US rejects petition seeking recall of 2.2 million Tesla vehicles over acceleration claims Reuters",
+      "summary": "US rejects petition seeking recall of 2.2 million Tesla vehicles over acceleration claims Reuters",
+      "relative_time": "Sat, 05 Dec 2026 12:34:09 GMT",
+      "published": "Sat, 05 Dec 2026 12:34:09 GMT",
       "author": "Reuters Top News",
       "feed": "Reuters Top News",
       "feedName": "Reuters Top News",
@@ -728,18 +748,18 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-05T14:28:00.971781+00:00"
+      "scraped_at": "2026-12-05T15:12:10.065649+00:00"
     },
     {
-      "id": "52fcb3cd9390",
-      "headline": "World Bank aims to match record $100 billion funding round for poorest nations - Reuters",
-      "title": "World Bank aims to match record $100 billion funding round for poorest nations - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc3JBckZRbEZZbmxQNHZPaU9uQ1dRUTBicXNJTVdIZzNKRXgwZjgzTXpCemRubWFZaXR3N1NHcWlXMy1PWDNHMEhnSGJGek9zNTFmc1l4SjlHak5XXzh5bE50SlNJdVhadWlaTkY0YTF0X001VnJlV1ExSXFqRjBhNm0zbXo0QzBzVU0tenBkeFJNRW4yUzZrcllsdnpidjhDRVFZOS1LVHgxTnJ1YnEtamdkc2xwanRXVE0tRllpRXc?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc3JBckZRbEZZbmxQNHZPaU9uQ1dRUTBicXNJTVdIZzNKRXgwZjgzTXpCemRubWFZaXR3N1NHcWlXMy1PWDNHMEhnSGJGek9zNTFmc1l4SjlHak5XXzh5bE50SlNJdVhadWlaTkY0YTF0X001VnJlV1ExSXFqRjBhNm0zbXo0QzBzVU0tenBkeFJNRW4yUzZrcllsdnpidjhDRVFZOS1LVHgxTnJ1YnEtamdkc2xwanRXVE0tRllpRXc?oc=5",
-      "excerpt": "World Bank aims to match record $100 billion funding round for poorest nations Reuters",
-      "summary": "World Bank aims to match record $100 billion funding round for poorest nations Reuters",
-      "relative_time": "Sat, 05 Dec 2026 12:03:36 GMT",
-      "published": "Sat, 05 Dec 2026 12:03:36 GMT",
+      "id": "29c043f94678",
+      "headline": "At least 30 killed in attacks in Nigeria's Plateau state, youth group says - Reuters",
+      "title": "At least 30 killed in attacks in Nigeria's Plateau state, youth group says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRXQ3a1RnWE1Qck9MaWQ1b2NLYmlZMko5bHJLeWRrS2Q2RTduM2tkb1VudGJBUUxtV2Vnd0U1OFFsYWZaLThEZFV0Z2czcVB4RGgyOU1La1dpSEhZbk5KdGFwSnZESzAtREM3ek1hSTkzeFpCUGFwcDJjMXNpVmVWVUpKNjdpam1Pc25BSzBGeXJDSHlhVFBKNWtQR3F0ZEhMX3FvMl9WUU12MmdsSWxlalZR?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRXQ3a1RnWE1Qck9MaWQ1b2NLYmlZMko5bHJLeWRrS2Q2RTduM2tkb1VudGJBUUxtV2Vnd0U1OFFsYWZaLThEZFV0Z2czcVB4RGgyOU1La1dpSEhZbk5KdGFwSnZESzAtREM3ek1hSTkzeFpCUGFwcDJjMXNpVmVWVUpKNjdpam1Pc25BSzBGeXJDSHlhVFBKNWtQR3F0ZEhMX3FvMl9WUU12MmdsSWxlalZR?oc=5",
+      "excerpt": "At least 30 killed in attacks in Nigeria's Plateau state, youth group says Reuters",
+      "summary": "At least 30 killed in attacks in Nigeria's Plateau state, youth group says Reuters",
+      "relative_time": "Sat, 05 Dec 2026 11:58:22 GMT",
+      "published": "Sat, 05 Dec 2026 11:58:22 GMT",
       "author": "Reuters Top News",
       "feed": "Reuters Top News",
       "feedName": "Reuters Top News",
@@ -748,7 +768,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-05T14:28:00.971839+00:00"
+      "scraped_at": "2026-12-05T15:12:10.065703+00:00"
     },
     {
       "id": "57b8f8ffd101",
@@ -768,7 +788,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://i.dailymail.com/1s/2026/12/04/14/112904043-0-image-a-8_1796394481538.jpg",
-      "scraped_at": "2026-12-05T14:28:01.633350+00:00"
+      "scraped_at": "2026-12-05T15:12:11.456416+00:00"
     },
     {
       "id": "30be1e864fa1",
@@ -788,38 +808,38 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://i.dailymail.com/1s/2026/12/03/23/112892387-0-image-a-29_1796341504951.jpg",
-      "scraped_at": "2026-12-05T14:28:01.633440+00:00"
+      "scraped_at": "2026-12-05T15:12:11.456512+00:00"
     },
     {
-      "id": "b4bd36ca2a7e",
-      "headline": "Oprah Winfrey tears up as she reveals heartbreaking reason she never wanted children",
-      "title": "Oprah Winfrey tears up as she reveals heartbreaking reason she never wanted children",
-      "url": "https://pagesix.com/2026/12/05/parents/oprah-winfrey-tears-up-as-she-reveals-heartbreaking-reason-she-never-wanted-children/",
-      "link": "https://pagesix.com/2026/12/05/parents/oprah-winfrey-tears-up-as-she-reveals-heartbreaking-reason-she-never-wanted-children/",
-      "excerpt": "\u201cWhen a baby came into the house, it was a burden. Nobody was celebrating babies. So, I didn't grow up with the indoctrination that it's such a wonderful thing,\" the talk show icon said while speaking at The Wellness Oasis event in Miami Beach on Friday.",
-      "summary": "\u201cWhen a baby came into the house, it was a burden. Nobody was celebrating babies. So, I didn't grow up with the indoctrination that it's such a wonderful thing,\" the talk show icon said while speaking at The Wellness Oasis event in Miami Beach on Friday.",
-      "relative_time": "Sat, 05 Dec 2026 09:20:47 -0500",
-      "published": "Sat, 05 Dec 2026 09:20:47 -0500",
-      "author": "Chris Rogers",
+      "id": "2878827c3bc7",
+      "headline": "Polymarket promo code NYPMAX1: Deposit $10, get $25 for Miami vs. Wake Forest",
+      "title": "Polymarket promo code NYPMAX1: Deposit $10, get $25 for Miami vs. Wake Forest",
+      "url": "https://nypost.com/2026/12/05/betting/polymarket-promo-code-nypmax1-deposit-10-get-25-for-miami-vs-wake-forest/",
+      "link": "https://nypost.com/2026/12/05/betting/polymarket-promo-code-nypmax1-deposit-10-get-25-for-miami-vs-wake-forest/",
+      "excerpt": "Deposit $10 to get a $25 bonus, with the Polymarket promo code NYPMAX1.",
+      "summary": "Deposit $10 to get a $25 bonus, with the Polymarket promo code NYPMAX1.",
+      "relative_time": "Sat, 05 Dec 2026 10:10:00 -0500",
+      "published": "Sat, 05 Dec 2026 10:10:00 -0500",
+      "author": "Michael Leboff",
       "feed": "New York Post",
       "feedName": "New York Post",
       "feedId": "f35f2eec037f",
       "category": "Global",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Foprah-winfrey-speaks-onstage-wellness-151028825_76f89b.jpg?w%3D1024",
-      "scraped_at": "2026-12-05T14:28:02.755529+00:00"
+      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fmiami-hurricanes-quarterback-darian-mensah-150305045.jpg?quality%3D90%26strip%3Dall",
+      "scraped_at": "2026-12-05T15:12:11.566465+00:00"
     },
     {
-      "id": "66844b782509",
-      "headline": "TV news hourly summary \u00b7 Dec 5, 14:03 UTC",
-      "title": "TV news hourly summary \u00b7 Dec 5, 14:03 UTC",
-      "url": "https://mastodon.archive.org/@tv/117734072907486976",
-      "link": "https://mastodon.archive.org/@tv/117734072907486976",
-      "excerpt": "Nidal Hasan is set to be executed by firing squad; an ICE officer shot a man at a San Antonio shopping center, and an F-16 pilot was rescued after a crash near the Strait of Hormuz. Reports also focused on the NVIDIA scandal and Lutnick\u2019s upcoming Senate testimony, mosque fires and anti-Muslim hate, scrutiny of Ilhan Omar\u2019s disclosures, and criticism of a Trump judicial nominee over alleged racial intimidation.",
-      "summary": "Nidal Hasan is set to be executed by firing squad; an ICE officer shot a man at a San Antonio shopping center, and an F-16 pilot was rescued after a crash near the Strait of Hormuz. Reports also focused on the NVIDIA scandal and Lutnick\u2019s upcoming Senate testimony, mosque fires and anti-Muslim hate, scrutiny of Ilhan Omar\u2019s disclosures, and criticism of a Trump judicial nominee over alleged racial intimidation.",
-      "relative_time": "Sat, 05 Dec 2026 14:03:03 +0000",
-      "published": "Sat, 05 Dec 2026 14:03:03 +0000",
+      "id": "7bd01e2ae642",
+      "headline": "TV news hourly summary \u00b7 Dec 5, 15:03 UTC",
+      "title": "TV news hourly summary \u00b7 Dec 5, 15:03 UTC",
+      "url": "https://mastodon.archive.org/@tv/117734308817926296",
+      "link": "https://mastodon.archive.org/@tv/117734308817926296",
+      "excerpt": "A U.S. unmanned boat rescued a pilot after an F-16 went down near the Strait of Hormuz. Trump called for a $1.5 trillion defense budget. Senators scrutinized Nvidia CEO Jensen Huang, whose testimony transcript was released; Warren signaled a possible DOJ referral. MI6 warned of Russian cyberattacks and AI risks while urging AI cooperation with China. Five people were killed in an attack on a Pakistan mine. Nidal Hasan was scheduled for execution by firing squad.",
+      "summary": "A U.S. unmanned boat rescued a pilot after an F-16 went down near the Strait of Hormuz. Trump called for a $1.5 trillion defense budget. Senators scrutinized Nvidia CEO Jensen Huang, whose testimony transcript was released; Warren signaled a possible DOJ referral. MI6 warned of Russian cyberattacks and AI risks while urging AI cooperation with China. Five people were killed in an attack on a Pakistan mine. Nidal Hasan was scheduled for execution by firing squad.",
+      "relative_time": "Sat, 05 Dec 2026 15:03:03 +0000",
+      "published": "Sat, 05 Dec 2026 15:03:03 +0000",
       "author": "Internet Archive TV News",
       "feed": "Internet Archive TV News (hourly summary)",
       "feedName": "Internet Archive TV News (hourly summary)",
@@ -828,15 +848,14 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "",
-      "scraped_at": "2026-12-05T14:28:04.798816+00:00"
+      "scraped_at": "2026-12-05T15:12:13.356026+00:00"
     }
   ],
-  "raw_summary": "### Five killed in explosives accident at Russian nuclear centre, officials say\n**Source:** BBC World News\n**Summary:** Officials say there is \"no threat to people or the environment\" after the incident at a key research facility in Sarov....\n\n### Jensen Huang says AI chips were smuggled into China in bruising Senate hearing\n**Source:** BBC World News\n**Summary:** The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns....\n\n### US economy unexpectedly shed jobs in November; unemployment rate falls to 4.0% - Reuters\n**Source:** Reuters Top News\n**Summary:** US economy unexpectedly shed jobs in November; unemployment rate falls to 4.0% Reuters...\n\n### EXCLUSIVE: Iran-linked hackers steal US inmate data, send bomb threats to jails - Reuters\n**Source:** Reuters Top News\n**Summary:** EXCLUSIVE: Iran-linked hackers steal US inmate data, send bomb threats to jails Reuters...\n\n### Moment masked 'robbers' ransack DPD van in latest brazen theft in the run up to Christmas\n**Source:** Daily Mail UK\n**Summary:** The trio of Christmas crooks emptied parcels out of the EV delivery van in Wheatstone Gardens, west London, at 1.12pm on Wednesday....\n\n### Call to bring ISIS brides BACK to UK - after notorious British jihadist who let her four-year-old appear in execution videos is arrested in Syria\n**Source:** Daily Mail UK\n**Summary:** Sir Andrew Mitchell, who served as international development secretary from 2010 to 2012 said that those detained in Syria should be 'put before the courts in the UK.'...\n\n### Chris Hemsworth attacker unmasked as notorious event crasher Johnson Wen, who was jailed for viral Ariana Grande ambush\n**Source:** New York Post\n**Summary:** The Marvel star was rushed at by the serial prankster, who has previously ambushed the likes of Grande, Katy Perry and The Weeknd....\n\n### TV news hourly summary \u00b7 Dec 4, 14:03 UTC\n**Source:** Internet Archive TV News (hourly summary)\n**Summary:** Trump defended Nvidia CEO Jensen Huang after testimony over chip smuggling to China, saying he did not want to lose him. U.S. employers unexpectedly cut 6,000 jobs in November, though unemployment fell. Five people died in an incident at a Russian nu...\n",
-  "image_prompt": "Create a hyper-detailed, cinematic digital illustration in a dramatic, high-stakes news aesthetic that captures the key global events and themes of today.\n\nComposition:\nWide cinematic 16:9 frame. Multi-layered collage-style scene with strong diagonal composition. Foreground: metallic newsroom monitors, glowing holographic data streams, and dark reflective glass surfaces. Midground: split visual screens displaying global maps, satellite tracks, financial tickers, and high-contrast headlines. Background: dramatic city skyline at twilight with searchlights and volumetric atmospheric haze.\n\nLighting:\nHigh-contrast noir-cinematic lighting. Cold cyan and deep electric blue key lights combined with warm amber warning alerts.\n\nColor Palette:\nDeep midnight blue, dark slate gray, crimson red alert accents, neon cyan data overlays, and stark gold warm highlights.\n\nKey News Themes & Summaries of the Day to Visualise Conceptually:\n### Five killed in explosives accident at Russian nuclear centre, officials say\n**Source:** BBC World News\n**Summary:** Officials say there is \"no threat to people or the environment\" after the incident at a key research facility in Sarov....\n\n### Jensen Huang says AI chips were smuggled into China in bruising Senate hearing\n**Source:** BBC World News\n**Summary:** The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns....\n\n### US economy unexpectedly shed jobs in November; unemployment rate falls to 4.0% - Reuters\n**Source:** Reuters Top News\n**Summary:** US economy unexpectedly shed jobs in November; unemployment rate falls to 4.0% Reuters...\n\n### EXCLUSIVE: Iran-linked hackers steal US inmate data, send bomb threats to jails - Reuters\n**Source:** Reuters Top News\n**Summary:** EXCLUSIVE: Iran-linked hackers steal US inmate data, send bomb threats to jails Reuters...\n\n### Moment masked 'robbers' ransack DPD van in latest brazen theft in the run up to Christmas\n**Source:** Daily Mail UK\n**Summary:** The trio of Christmas crooks emptied parcels out of the EV delivery van in Wheatstone Gardens, west London, at 1.12pm on Wednesday....\n\n### Call to bring ISIS brides BACK to UK - after notorious British jihadist who let her four-year-old appear in execution videos is arrested in Syria\n**Source:** Daily Mail UK\n**Summary:** Sir Andrew Mitchell, who served as international development s\n\nVisual Style:\nPhotorealistic cinematic artwork, octane render detail, crisp vector interfaces, volumetric god rays. No readable text overlays.",
+  "raw_summary": "### Pilot rescued after US fighter jet downed in Strait of Hormuz\n**Source:** BBC World News\n**Summary:** A U.S. fighter jet went down in the Strait of Hormuz, but the pilot was successfully rescued. U.S. President Donald Trump confirmed the pilot's safe recovery, stating he is in \"great shape.\" Authorities note that the exact cause of the crash remains unknown and under investigation.\n**Key Theme:** Defense\n\n### Five killed and foreign hostages seized in militant attack on Pakistan mine\n**Source:** BBC World News\n**Summary:** Militants launched an attack on the Reko Diq mining project in Pakistan's Balochistan province, killing five people. Foreign workers, reportedly including citizens from Australia and South Africa, were taken hostage during the raid. Security forces have been alerted as the situation unfolds in the region.\n**Key Theme:** Security\n\n### US rejects petition seeking recall of 2.2 million Tesla vehicles over acceleration claims\n**Source:** Reuters Top News\n**Summary:** Federal regulators in the United States have rejected a petition calling for the recall of roughly 2.2 million Tesla vehicles. The petition alleged safety risks related to sudden unintended acceleration claims. The decision officially concludes the agency's evaluation of the petition's demands.\n**Key Theme:** Regulation\n\n### At least 30 killed in attacks in Nigeria's Plateau state, youth group says\n**Source:** Reuters Top News\n**Summary:** Recent violent attacks in Nigeria's Plateau state have resulted in the deaths of at least 30 people, according to a local youth organization. The region has frequently suffered from outbreak incidents of intercommunal conflict and armed raids. Local authorities and security agencies are evaluating the impacted areas.\n**Key Theme:** Conflict\n\n### French riot police 'forcibly remove journalists from beach while allowing dozens of migrants to board small boats bound for Britain'\n**Source:** Daily Mail UK\n**Summary:** French riot police reportedly escorted at least four press photographers away from Hardelot-Plage on the northern coast of France. The removal occurred as dozens of migrants boarded small inflatable boats attempting to cross the English Channel to Britain. The actions of the authorities have sparked debates regarding press access and coastal patrol enforcement.\n**Key Theme:** Migration\n\n### Why Harry didn't get his guards back: As sources close to the prince hint at conspiracy to force the Sussexes out, royal security expert says he'll only get what he wants if he stops fighting and becomes a full-time working royal once more\n**Source:** Daily Mail UK\n**Summary:** Neil Basu, a former head of UK royalty protection, stated that Prince Harry's most direct route to regaining official security detail is to end legal actions and return as a full-time working royal. The advice follows continued court challenges by the Duke of Sussex regarding his security entitlement. Sources aligned with the prince have previously alleged systemic pressure regarding their departure from official duties.\n**Key Theme:** Security\n\n### Polymarket promo code NYPMAX1: Deposit $10, get $25 for Miami vs. Wake Forest\n**Source:** New York Post\n**Summary:** The article details a promotional gambling campaign offered by Polymarket for the Miami vs. Wake Forest college football matchup. New customers depositing $10 using the promo code NYPMAX1 receive a $25 deposit match bonus. The coverage acts as a promotional piece for sports betting operations.\n**Key Theme:** Betting\n\n### TV news hourly summary \u00b7 Dec 5, 15:03 UTC\n**Source:** Internet Archive TV News (hourly summary)\n**Summary:** This news broadcast digest covers multiple international stories, including an uncrewed U.S. boat rescuing a downed F-16 pilot and Donald Trump advocating for a $1.5 trillion defense budget. It details Senate scrutiny of Nvidia CEO Jensen Huang over potential Department of Justice referrals, as well as MI6 warnings regarding Russian cyber threats. Additional reporting covers the militant attack on a Pakistani mine and updates on the scheduled execution of Nidal Hasan.\n**Key Theme:** Digest",
+  "image_prompt": "Create a hyper-detailed, cinematic digital illustration in a dramatic, high-stakes news aesthetic that captures the key global events and themes of today.\n\nComposition:\nWide cinematic 16:9 frame. Multi-layered collage-style scene with strong diagonal composition. Foreground: metallic newsroom monitors, glowing holographic data streams, and dark reflective glass surfaces. Midground: split visual screens displaying global maps, satellite tracks, financial tickers, and high-contrast headlines. Background: dramatic city skyline at twilight with searchlights and volumetric atmospheric haze.\n\nLighting:\nHigh-contrast noir-cinematic lighting. Cold cyan and deep electric blue key lights combined with warm amber warning alerts.\n\nColor Palette:\nDeep midnight blue, dark slate gray, crimson red alert accents, neon cyan data overlays, and stark gold warm highlights.\n\nKey News Themes & Summaries of the Day to Visualise Conceptually:\n### Pilot rescued after US fighter jet downed in Strait of Hormuz\n**Source:** BBC World News\n**Summary:** A U.S. fighter jet went down in the Strait of Hormuz, but the pilot was successfully rescued. U.S. President Donald Trump confirmed the pilot's safe recovery, stating he is in \"great shape.\" Authorities note that the exact cause of the crash remains unknown and under investigation.\n**Key Theme:** Defense\n\n### Five killed and foreign hostages seized in militant attack on Pakistan mine\n**Source:** BBC World News\n**Summary:** Militants launched an attack on the Reko Diq mining project in Pakistan's Balochistan province, killing five people. Foreign workers, reportedly including citizens from Australia and South Africa, were taken hostage during the raid. Security forces have been alerted as the situation unfolds in the region.\n**Key Theme:** Security\n\n### US rejects petition seeking recall of 2.2 million Tesla vehicles over acceleration claims\n**Source:** Reuters Top News\n**Summary:** Federal regulators in the United States have rejected a petition calling for the recall of roughly 2.2 million Tesla vehicles. The petition alleged safety risks related to sudden unintended acceleration claims. The decision officially concludes the agency's evaluation of the petition's demands.\n**Key Theme:** Regulation\n\n### At least 30 killed in attacks in Nigeria's Plateau state, youth group says\n**Source:** Reuters Top News\n**Summary:** Recent violent attacks in Nigeria's Plateau state have \n\nVisual Style:\nPhotorealistic cinematic artwork, octane render detail, crisp vector interfaces, volumetric god rays. No readable text overlays.",
   "public_index_path": "index.html",
   "current_html_path": "output/current/index.html",
   "data_current_html_path": "data/current/index.html",
-  "archive_html_path": "output/archive/2026-12-04/index.html",
-  "data_archive_html_path": "data/archive/2026-12-04/index.html",
-  "feed_hash": "ec81bd8607f32a4411c1d641fddf6e7d"
+  "archive_html_path": "output/archive/2026-12-05/index.html",
+  "data_archive_html_path": "data/archive/2026-12-05/index.html"
 }

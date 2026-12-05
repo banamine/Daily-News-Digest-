@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Intelligence Briefing – 2026-12-05</title>
+    <style>
+        :root {
+            --bg: #0f1115;
+            --card: #1a1d24;
+            --text: #e6e8ec;
+            --muted: #9ba1ad;
+            --accent: #3b82f6;
+            --border: #2a2e38;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; padding: 2rem 1rem; }
+        .container { max-width: 960px; margin: 0 auto; }
+        header { text-align: center; margin-bottom: 2rem; padding-bottom: 1.5rem; border-bottom: 1px solid var(--border); }
+        header h1 { font-size: 2.2rem; font-weight: 800; letter-spacing: -0.5px; margin-bottom: 0.4rem; color: #ffffff; }
+        header .date { color: var(--accent); font-size: 1rem; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; }
+        
+        .hero-image { width: 100%; border-radius: 16px; overflow: hidden; margin-bottom: 2.5rem; box-shadow: 0 16px 40px rgba(0, 0, 0, 0.6); border: 1px solid var(--border); background: #0b0f19; }
+        
+        /* Flexible Photo Collage Component */
+        .collage-wrapper { position: relative; width: 100%; }
+        .collage-header-pill {
+            position: absolute; top: 14px; left: 14px; z-index: 10;
+            background: rgba(15, 23, 42, 0.88); backdrop-filter: blur(8px);
+            border: 1px solid rgba(56, 189, 248, 0.35); color: #38bdf8;
+            padding: 5px 12px; border-radius: 999px; font-size: 11px; font-weight: 800;
+            letter-spacing: 0.5px; display: flex; align-items: center; gap: 6px; box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+        }
+        .collage-container {
+            display: grid; gap: 8px; background: #090d16; padding: 8px; border-radius: 16px; min-height: 280px;
+        }
+        .collage-container.collage-count-1 { grid-template-columns: 1fr; grid-template-rows: 360px; }
+        .collage-container.collage-count-1 .hero-tile { grid-row: auto; }
+
+        .collage-container.collage-count-2 { grid-template-columns: 1fr 1fr; grid-template-rows: 320px; }
+        .collage-container.collage-count-2 .hero-tile { grid-row: auto; }
+
+        .collage-container.collage-count-3 { grid-template-columns: 1.6fr 1fr; grid-template-rows: 170px 170px; }
+        .collage-container.collage-count-3 .hero-tile { grid-row: span 2; }
+
+        .collage-container.collage-count-4 { grid-template-columns: 1.6fr 1fr 1fr; grid-template-rows: 170px 170px; }
+        .collage-container.collage-count-4 .hero-tile { grid-row: span 2; }
+        .collage-container.collage-count-4 .collage-tile:nth-child(4) { grid-column: span 2; }
+
+        .collage-container.collage-count-5 { grid-template-columns: 1.8fr 1fr 1fr; grid-template-rows: 180px 180px; }
+        .collage-container.collage-count-5 .hero-tile { grid-row: span 2; }
+
+        @media (max-width: 768px) {
+            .collage-container,
+            .collage-container.collage-count-2,
+            .collage-container.collage-count-3,
+            .collage-container.collage-count-4,
+            .collage-container.collage-count-5 {
+                grid-template-columns: 1fr; grid-template-rows: auto;
+            }
+            .collage-tile, .hero-tile { min-height: 180px; }
+        }
+        .collage-tile {
+            position: relative; border-radius: 10px; overflow: hidden; background: #131927;
+            border: 1px solid rgba(255, 255, 255, 0.08); transition: transform 0.3s ease;
+        }
+        .collage-tile.hero-tile { grid-row: span 2; }
+        .collage-tile img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.4s ease; }
+        .collage-tile:hover img { transform: scale(1.06); }
+        .collage-overlay {
+            position: absolute; inset: 0;
+            background: linear-gradient(to top, rgba(11, 15, 23, 0.95) 0%, rgba(11, 15, 23, 0.2) 60%, transparent 100%);
+            display: flex; flex-direction: column; justify-content: flex-end; padding: 12px;
+        }
+        .collage-badge {
+            align-self: flex-start; background: rgba(56, 189, 248, 0.2); color: #38bdf8;
+            border: 1px solid rgba(56, 189, 248, 0.4); font-size: 10px; font-weight: 700;
+            text-transform: uppercase; padding: 2px 8px; border-radius: 999px; margin-bottom: 6px;
+        }
+        .collage-badge.hero-badge { background: rgba(16, 185, 129, 0.2); color: #34d399; border-color: rgba(16, 185, 129, 0.4); }
+        .collage-title { color: #ffffff; font-size: 12px; font-weight: 700; line-height: 1.35; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+        .hero-tile .collage-title { font-size: 17px; }
+
+        .stories { display: flex; flex-direction: column; gap: 1.5rem; margin-bottom: 3rem; }
+        .story { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 1.5rem; }
+        .story h2 { font-size: 1.25rem; font-weight: 700; margin-bottom: 0.75rem; color: #f1f3f5; }
+        .story-body { color: var(--muted); font-size: 0.98rem; overflow-wrap: anywhere; word-break: break-word; }
+        .story h2, .mini-card h3, .mini-card p { overflow-wrap: anywhere; }
+        .container { min-width: 0; max-width: 100%; }
+        .section-title { font-size: 1.3rem; font-weight: 800; color: var(--accent); margin: 2rem 0 1rem; border-bottom: 2px solid var(--border); padding-bottom: 0.5rem; }
+        .segmented-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; margin-bottom: 2rem; }
+        .mini-card { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 1rem; }
+        .mini-card.scraped { border-left: 3px solid #8b5cf6; }
+        .mini-card.rss { border-left: 3px solid #3b82f6; }
+        .source-tag { font-size: 0.75rem; font-weight: bold; color: var(--accent); margin-bottom: 0.4rem; }
+        .mini-card h3 { font-size: 0.95rem; font-weight: 700; margin-bottom: 0.4rem; }
+        .mini-card h3 a { color: #f1f3f5; text-decoration: none; }
+        .mini-card h3 a:hover { text-decoration: underline; color: var(--accent); }
+        .mini-card p { font-size: 0.82rem; color: var(--muted); line-height: 1.4; }
+        footer { text-align: center; margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.85rem; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="date">2026-12-05</div>
+            <h1>Daily Intelligence Briefing</h1>
+        </header>
+
+        <div class="hero-image">
+            
+                
+    <div class="collage-wrapper">
+        <div class="collage-header-pill">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7"/><path d="M16 5h5v5"/><path d="m21 5-9 9"/></svg>
+            <span>Parsed Feeds Mixed Photo Collage (5 Photos)</span>
+        </div>
+        <div class="collage-container collage-count-5">
+            <div class="collage-tile hero-tile">
+                <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg" alt="Pilot rescued after US fighter jet downed in Strait of Hormuz" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+                <div class="collage-overlay">
+                    <span class="collage-badge hero-badge">BBC World News</span>
+                    <h3 class="collage-title hero-title">Pilot rescued after US fighter jet downed in Strait of Hormuz</h3>
+                </div>
+            </div>
+            
+        <div class="collage-tile">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png" alt="Five killed and foreign hostages seized in militant attack on Pakistan mine" loading="lazy" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+            <div class="collage-overlay">
+                <span class="collage-badge">BBC World News</span>
+                <h4 class="collage-title">Five killed and foreign hostages seized in militant attack on Pakistan mine</h4>
+            </div>
+        </div>
+        
+        <div class="collage-tile">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/220a/live/92bcbd50-f087-11f1-ba96-a9afcfe9c466.jpg" alt="From &#x27;Signalgate&#x27; to White House press secretary: Who is Trump&#x27;s new spokesman Mike Waltz?" loading="lazy" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+            <div class="collage-overlay">
+                <span class="collage-badge">BBC World News</span>
+                <h4 class="collage-title">From &#x27;Signalgate&#x27; to White House press secretary: Who is Trump&#x27;s new spokesman Mike Waltz?</h4>
+            </div>
+        </div>
+        
+        <div class="collage-tile">
+            <img src="https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="US rejects petition seeking recall of 2.2 million Tesla vehicles over acceleration claims - Reuters" loading="lazy" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+            <div class="collage-overlay">
+                <span class="collage-badge">Reuters Top News</span>
+                <h4 class="collage-title">US rejects petition seeking recall of 2.2 million Tesla vehicles over acceleration claims - Reuters</h4>
+            </div>
+        </div>
+        
+        <div class="collage-tile">
+            <img src="https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="At least 30 killed in attacks in Nigeria&#x27;s Plateau state, youth group says - Reuters" loading="lazy" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+            <div class="collage-overlay">
+                <span class="collage-badge">Reuters Top News</span>
+                <h4 class="collage-title">At least 30 killed in attacks in Nigeria&#x27;s Plateau state, youth group says - Reuters</h4>
+            </div>
+        </div>
+        
+        </div>
+    </div>
+    
+            
+        </div>
+
+        <main class="stories">
+            
+        <div class="story">
+            <h2>Pilot rescued after US fighter jet downed in Strait of Hormuz</h2>
+            <div class="story-body"><strong>Source:</strong> BBC World News<br><strong>Summary:</strong> A U.S. fighter jet went down in the Strait of Hormuz, but the pilot was successfully rescued. U.S. President Donald Trump confirmed the pilot&#x27;s safe recovery, stating he is in &quot;great shape.&quot; Authorities note that the exact cause of the crash remains unknown and under investigation.<br><strong>Key Theme:</strong> Defense</div>
+        </div>
+        
+        <div class="story">
+            <h2>Five killed and foreign hostages seized in militant attack on Pakistan mine</h2>
+            <div class="story-body"><strong>Source:</strong> BBC World News<br><strong>Summary:</strong> Militants launched an attack on the Reko Diq mining project in Pakistan&#x27;s Balochistan province, killing five people. Foreign workers, reportedly including citizens from Australia and South Africa, were taken hostage during the raid. Security forces have been alerted as the situation unfolds in the region.<br><strong>Key Theme:</strong> Security</div>
+        </div>
+        
+        <div class="story">
+            <h2>US rejects petition seeking recall of 2.2 million Tesla vehicles over acceleration claims</h2>
+            <div class="story-body"><strong>Source:</strong> Reuters Top News<br><strong>Summary:</strong> Federal regulators in the United States have rejected a petition calling for the recall of roughly 2.2 million Tesla vehicles. The petition alleged safety risks related to sudden unintended acceleration claims. The decision officially concludes the agency&#x27;s evaluation of the petition&#x27;s demands.<br><strong>Key Theme:</strong> Regulation</div>
+        </div>
+        
+        <div class="story">
+            <h2>At least 30 killed in attacks in Nigeria&#x27;s Plateau state, youth group says</h2>
+            <div class="story-body"><strong>Source:</strong> Reuters Top News<br><strong>Summary:</strong> Recent violent attacks in Nigeria&#x27;s Plateau state have resulted in the deaths of at least 30 people, according to a local youth organization. The region has frequently suffered from outbreak incidents of intercommunal conflict and armed raids. Local authorities and security agencies are evaluating the impacted areas.<br><strong>Key Theme:</strong> Conflict</div>
+        </div>
+        
+        <div class="story">
+            <h2>French riot police &#x27;forcibly remove journalists from beach while allowing dozens of migrants to board small boats bound for Britain&#x27;</h2>
+            <div class="story-body"><strong>Source:</strong> Daily Mail UK<br><strong>Summary:</strong> French riot police reportedly escorted at least four press photographers away from Hardelot-Plage on the northern coast of France. The removal occurred as dozens of migrants boarded small inflatable boats attempting to cross the English Channel to Britain. The actions of the authorities have sparked debates regarding press access and coastal patrol enforcement.<br><strong>Key Theme:</strong> Migration</div>
+        </div>
+        
+        <div class="story">
+            <h2>Why Harry didn&#x27;t get his guards back: As sources close to the prince hint at conspiracy to force the Sussexes out, royal security expert says he&#x27;ll only get what he wants if he stops fighting and becomes a full-time working royal once more</h2>
+            <div class="story-body"><strong>Source:</strong> Daily Mail UK<br><strong>Summary:</strong> Neil Basu, a former head of UK royalty protection, stated that Prince Harry&#x27;s most direct route to regaining official security detail is to end legal actions and return as a full-time working royal. The advice follows continued court challenges by the Duke of Sussex regarding his security entitlement. Sources aligned with the prince have previously alleged systemic pressure regarding their departure from official duties.<br><strong>Key Theme:</strong> Security</div>
+        </div>
+        
+        <div class="story">
+            <h2>Polymarket promo code NYPMAX1: Deposit $10, get $25 for Miami vs. Wake Forest</h2>
+            <div class="story-body"><strong>Source:</strong> New York Post<br><strong>Summary:</strong> The article details a promotional gambling campaign offered by Polymarket for the Miami vs. Wake Forest college football matchup. New customers depositing $10 using the promo code NYPMAX1 receive a $25 deposit match bonus. The coverage acts as a promotional piece for sports betting operations.<br><strong>Key Theme:</strong> Betting</div>
+        </div>
+        
+        <div class="story">
+            <h2>TV news hourly summary · Dec 5, 15:03 UTC</h2>
+            <div class="story-body"><strong>Source:</strong> Internet Archive TV News (hourly summary)<br><strong>Summary:</strong> This news broadcast digest covers multiple international stories, including an uncrewed U.S. boat rescuing a downed F-16 pilot and Donald Trump advocating for a $1.5 trillion defense budget. It details Senate scrutiny of Nvidia CEO Jensen Huang over potential Department of Justice referrals, as well as MI6 warnings regarding Russian cyber threats. Additional reporting covers the militant attack on a Pakistani mine and updates on the scheduled execution of Nidal Hasan.<br><strong>Key Theme:</strong> Digest</div>
+        </div>
+        
+        </main>
+
+        
+        <div class='section-title'>Global &amp; Alternative RSS Feeds</div><div class='segmented-grid'>
+            <div class='mini-card rss'>
+                <div class='source-tag'>BBC World News</div>
+                <h3><a href='https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&amp;at_campaign=rss' target='_blank' rel='noopener'>Pilot rescued after US fighter jet downed in Strait of Hormuz</a></h3>
+                <p>Donald Trump says the pilot &quot;is in great shape&quot; and &quot;nobody knows exactly what happened to the plane&quot;....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>BBC World News</div>
+                <h3><a href='https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&amp;at_campaign=rss' target='_blank' rel='noopener'>Five killed and foreign hostages seized in militant attack on Pakistan mine</a></h3>
+                <p>Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>BBC World News</div>
+                <h3><a href='https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&amp;at_campaign=rss' target='_blank' rel='noopener'>From &#x27;Signalgate&#x27; to White House press secretary: Who is Trump&#x27;s new spokesman Mike Waltz?</a></h3>
+                <p>Waltz is set to take over in January, after the role was left vacant following Katie Zacharia&#x27;s five-day tenure in October....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Reuters Top News</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMi3AFBVV95cUxONF9sZVVzTlktMDRmdWc2OTYteFh1Ui1ubG53bUpHRmFsbkJzTUt2bW1BdXNtaTF3OGg1VWhaQ1U0SmlfZ1dmbEtsdHVEVmNSaDFJT0dFZmtlUWZUOWhXVU93bkhUNVpZaHpsX1hUNFVISkZscXFmY0RicDdSSU1UcjNBdkladmEtOHlFUmRzRkJQVFVCbkMtd1FIWnlaazNjT3VYei1lbDU3UWkzcUstblRfV0FzX3p5Um52Q29fQjI5NDJSQjd4N0RPNXNLRWRvUTNJWDZ5Y0xGanJy?oc=5' target='_blank' rel='noopener'>US rejects petition seeking recall of 2.2 million Tesla vehicles over acceleration claims - Reuters</a></h3>
+                <p>US rejects petition seeking recall of 2.2 million Tesla vehicles over acceleration claims Reuters...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Reuters Top News</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMisgFBVV95cUxQRXQ3a1RnWE1Qck9MaWQ1b2NLYmlZMko5bHJLeWRrS2Q2RTduM2tkb1VudGJBUUxtV2Vnd0U1OFFsYWZaLThEZFV0Z2czcVB4RGgyOU1La1dpSEhZbk5KdGFwSnZESzAtREM3ek1hSTkzeFpCUGFwcDJjMXNpVmVWVUpKNjdpam1Pc25BSzBGeXJDSHlhVFBKNWtQR3F0ZEhMX3FvMl9WUU12MmdsSWxlalZR?oc=5' target='_blank' rel='noopener'>At least 30 killed in attacks in Nigeria&#x27;s Plateau state, youth group says - Reuters</a></h3>
+                <p>At least 30 killed in attacks in Nigeria&#x27;s Plateau state, youth group says Reuters...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Reuters Top News</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc3JBckZRbEZZbmxQNHZPaU9uQ1dRUTBicXNJTVdIZzNKRXgwZjgzTXpCemRubWFZaXR3N1NHcWlXMy1PWDNHMEhnSGJGek9zNTFmc1l4SjlHak5XXzh5bE50SlNJdVhadWlaTkY0YTF0X001VnJlV1ExSXFqRjBhNm0zbXo0QzBzVU0tenBkeFJNRW4yUzZrcllsdnpidjhDRVFZOS1LVHgxTnJ1YnEtamdkc2xwanRXVE0tRllpRXc?oc=5' target='_blank' rel='noopener'>World Bank aims to match record $100 billion funding round for poorest nations - Reuters</a></h3>
+                <p>World Bank aims to match record $100 billion funding round for poorest nations Reuters...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Daily Mail UK</div>
+                <h3><a href='https://www.dailymail.com/news/article-16345319/French-riot-police-forcibly-remove-journalists-beach.html?ns_mchannel=rss&amp;ns_campaign=1490&amp;ito=1490' target='_blank' rel='noopener'>French riot police &#x27;forcibly remove journalists from beach while allowing dozens of migrants to board small boats bound for Britain&#x27;</a></h3>
+                <p>At least four press photographers were escorted off Hardelot-Plage on the north coast of France while migrants scrambled aboard dinghies in the water....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Daily Mail UK</div>
+                <h3><a href='https://www.dailymail.com/news/royals/article-16343875/Harry-Sussexes-royal-security-working-royal.html?ns_mchannel=rss&amp;ns_campaign=1490&amp;ito=1490' target='_blank' rel='noopener'>Why Harry didn&#x27;t get his guards back: As sources close to the prince hint at conspiracy to force the Sussexes out, royal security expert says he&#x27;ll only get what he wants if he stops fighting and becomes a full-time working royal once more</a></h3>
+                <p>Neil Basu, who led royalty protection for years, has advised the Duke of Sussex the &#x27;clearest answer&#x27; is to quit fighting in the courts and go back &#x27;full time&#x27; as a working royal....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Daily Mail UK</div>
+                <h3><a href='https://www.dailymail.com/crime-desk/article-16339439/Inside-real-life-Dexter-kill-room-Moment-murderer-grins-police-compare-chilling-bedroom-lined-plastic-sheets-scene-serial-killer-show.html?ns_mchannel=rss&amp;ns_campaign=1490&amp;ito=1490' target='_blank' rel='noopener'>Inside the real-life Dexter kill room: Moment murderer grins as police compare chilling bedroom he lined with plastic sheets to a scene out of serial killer show - as he is jailed for life</a></h3>
+                <p>Police interview footage showing smirking forensic science student Benjamin Day was released by police as the 20-year-old was today handed a life sentence for killing sex worker Maria Saceanu, 24....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>New York Post</div>
+                <h3><a href='https://nypost.com/2026/12/05/betting/polymarket-promo-code-nypmax1-deposit-10-get-25-for-miami-vs-wake-forest/' target='_blank' rel='noopener'>Polymarket promo code NYPMAX1: Deposit $10, get $25 for Miami vs. Wake Forest</a></h3>
+                <p>Deposit $10 to get a $25 bonus, with the Polymarket promo code NYPMAX1....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>New York Post</div>
+                <h3><a href='https://nypost.com/2026/12/05/opinion/beijings-robot-dog-crackdown-should-be-a-wake-up-call-for-america/' target='_blank' rel='noopener'>Beijing’s robot dog crackdown should be a wake-up call for America</a></h3>
+                <p>Chip-for-tat policy...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>New York Post</div>
+                <h3><a href='https://nypost.com/2026/12/05/world-news/iran-claims-us-f-16-downed-near-strait-of-hormuz-was-hit-by-friendly-fire/' target='_blank' rel='noopener'>Iran changes its tune on downed US F-16, now claims American friendly fire</a></h3>
+                <p>Iranian officials and state media offered conflicting accounts of what brought down a US F-16 near the Strait of Hormuz -- initially claiming Iranian air defenses struck the fighter jet before blaming...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>100% Fed Up</div>
+                <h3><a href='https://100percentfedup.com/president-trump-signs-massive-bipartisan-win-that-could/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=president-trump-signs-massive-bipartisan-win-that-could' target='_blank' rel='noopener'>President Trump Signs Massive Bipartisan Win That Could Put Hundreds Back In Americans’ Pockets</a></h3>
+                <p>President Trump&#x27;s new bipartisan permitting reform could raise wages, lower household costs, and unlock as much as $1.5 trillion in American investment....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>100% Fed Up</div>
+                <h3><a href='https://100percentfedup.com/breaking-trumplls-historic-1-5-trillion-defense/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=breaking-trumplls-historic-1-5-trillion-defense' target='_blank' rel='noopener'>BREAKING: Trump Calls For Historic $1.5 Trillion Defense Investment</a></h3>
+                <p>President Trump called on Congress to approve a historic $1.5 trillion defense investment during his Reagan National Defense Forum keynote....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>100% Fed Up</div>
+                <h3><a href='https://100percentfedup.com/breaking-doj-charges-four-foreign-nationals-illegally-voting/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=breaking-doj-charges-four-foreign-nationals-illegally-voting' target='_blank' rel='noopener'>BREAKING: DOJ Charges Four Foreign Nationals With Illegally Voting In 2024 Presidential Election</a></h3>
+                <p>Federal prosecutors have charged four foreign nationals in New York and Minnesota over allegations that they illegally voted in the 2024 presidential election....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Federalist</div>
+                <h3><a href='https://thefederalist.com/2026/12/04/virginia-judge-allows-abortion-on-demand-vote-to-be-certified-but-it-can-still-be-stopped/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=virginia-judge-allows-abortion-on-demand-vote-to-be-certified-but-it-can-still-be-stopped' target='_blank' rel='noopener'>Virginia Judge Allows Abortion-On-Demand Vote To Be Certified, But It Can Still Be Stopped</a></h3>
+                <p>A Virginia judge decided Friday afternoon that the vote to enshrine abortion-on-demand with zero regulation can move forward to be certified, but there is still an opportunity to stop the amendment fr...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Federalist</div>
+                <h3><a href='https://thefederalist.com/2026/12/04/john-bolton-hit-with-6-month-prison-sentence-for-mishandling-classified-info/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=john-bolton-hit-with-6-month-prison-sentence-for-mishandling-classified-info' target='_blank' rel='noopener'>John Bolton Hit With 6-Month Prison Sentence For Mishandling Classified Info</a></h3>
+                <p>Former national security advisor and outspoken Trump critic John Bolton was sentenced to six months in federal prison on Friday for his past mishandling of classified documents. “[John] Bolton was gui...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Federalist</div>
+                <h3><a href='https://thefederalist.com/2026/12/04/new-watchdog-exposes-how-government-unions-use-millions-in-dues-to-bankroll-left-wing-causes/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=new-watchdog-exposes-how-government-unions-use-millions-in-dues-to-bankroll-left-wing-causes' target='_blank' rel='noopener'>New Watchdog Exposes How Government Unions Use Millions In Dues To Bankroll Left-Wing Causes</a></h3>
+                <p>Whether it&#x27;s unions for the IRS or public schools, unions overwhelmingly help elect and fund Democrats and left-wing causes....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Blaze</div>
+                <h3><a href='https://www.theblaze.com/columns/opinion/woke-1-0-never-left-its-just-waking-up' target='_blank' rel='noopener'>Woke 1.0 never left. It’s just waking up.</a></h3>
+                <p>In journalism bordering on parody, the New York Times has just discovered Americans hate wokeness. The messenger of this seemingly obvious fact is Meagan Day, a senior editor at the socialist outlet J...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Blaze</div>
+                <h3><a href='https://www.theblaze.com/news/autistic-j6-pipe-bomb-suspect-marks-1-year-in-jail-after-allegedly-coerced-confession' target='_blank' rel='noopener'>Brian Cole has languished in prison for a full year</a></h3>
+                <p>Brian Cole, Jr. has now been imprisoned for a full calendar year following his allegedly coerced J6 pipe bomb confession. Authorities have accused Cole of planting pipe bombs at the headquarters of th...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Blaze</div>
+                <h3><a href='https://www.theblaze.com/columns/opinion/what-orange-county-loses-without-john-wayne' target='_blank' rel='noopener'>What Orange County loses without John Wayne</a></h3>
+                <p>My first flight alone was in elementary school, when I visited a friend in Nevada. On solo flights, I would sit in the back of the plane and make friends with the stewardesses. I fly for work now, and...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Hot Air</div>
+                <h3><a href='https://hotair.com/headlines/2026/12/05/tom-cotton-turns-on-trump-n3821562' target='_blank' rel='noopener'>Tom Cotton Turns on Trump</a></h3>
+                <p>Tom Cotton Turns on Trump...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Hot Air</div>
+                <h3><a href='https://hotair.com/headlines/2026/12/05/justices-signal-where-they-stand-as-scotus-weighs-ar-15-bans-n3821561' target='_blank' rel='noopener'>Justices Signal Where They Stand As SCOTUS Weighs AR-15 Bans</a></h3>
+                <p>Justices Signal Where They Stand As SCOTUS Weighs AR-15 Bans...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Hot Air</div>
+                <h3><a href='https://hotair.com/videos/2026/12/05/scalise-lays-out-aggressive-gop-agenda-before-democrats-seize-control-n3821624' target='_blank' rel='noopener'>Scalise Lays Out Aggressive GOP Agenda Before Democrats Seize Control</a></h3>
+                <p>U.S. Ambassador to Israel MIKE HUCKABEE joins us from Jerusalem with breaking news about investigations into attacks on 3 Christian sites in the Biblical heartland; he calls the fires and graffiti “ho...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Judicial Watch</div>
+                <h3><a href='https://www.judicialwatch.org/leftist-groups-seek-to-block-california-voter-roll-cleanup/' target='_blank' rel='noopener'>Leftist Groups Seek to Block California Voter Roll Cleanup</a></h3>
+                <p>Leftist Groups Push to Prevent Clean Up of California Voter Rolls The Court Should Unseal Redacted Ilhan Omar…...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Judicial Watch</div>
+                <h3><a href='https://www.judicialwatch.org/sues-details-reported-us-intelligence-warnings-aimed-blocking-conservative-populist-political-party-entering-austrias-government/' target='_blank' rel='noopener'>Judicial Watch Sues for Details of Reported U.S. Intelligence ‘Warnings’ Aimed at Blocking Conservat...</a></h3>
+                <p>(Washington, DC) – Judicial Watch announced today that it filed a Freedom of Information Act (FOIA) lawsuit for…...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Judicial Watch</div>
+                <h3><a href='https://www.judicialwatch.org/sues-seth-rich-prosecutors-records-after-fbi-told-court-it-found-no-records-on-rich/' target='_blank' rel='noopener'>Judicial Watch Sues for Seth Rich Prosecutor’s Records After FBI Told Court It Found No Records on R...</a></h3>
+                <p>(Washington, DC) – Judicial Watch announced today that it filed a Freedom of Information Act (FOIA) lawsuit against…...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>American Thinker</div>
+                <h3><a href='https://www.americanthinker.com/articles/2026/12/celebrating-the-iconic-sir-michael-caine/' target='_blank' rel='noopener'>Celebrating The Iconic Sir Michael Caine</a></h3>
+                <p>Photo Credit: Manfred Werner/Tsui By Rajan Laad It seems like the end of an era with the passing of Sir Michael Caine....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>American Thinker</div>
+                <h3><a href='https://www.americanthinker.com/articles/2026/12/to-win-in-politics-candidates-must-tell-a-story/' target='_blank' rel='noopener'>To Win In Politics, Candidates Must Tell A Story</a></h3>
+                <p>Photo Credit: AI for American Thinker By Ted Noel From LBJ’s “Daisy” ad to today’s AI-generated videos, the best political ads let viewers draw their own conclusions rather than telling them what to t...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>American Thinker</div>
+                <h3><a href='https://www.americanthinker.com/articles/2026/12/do-democrats-really-want-a-replay-of-our-abandoning-vietnam/' target='_blank' rel='noopener'>Do Democrats Really Want A Replay Of Our Abandoning Vietnam?</a></h3>
+                <p>Photo Credit: AI for American Thinker By Robert F. Turner Congressional efforts to curtail the war in Iran risk repeating the legal and geopolitical mistakes of the 1970s....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Epoch Times</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMivgFBVV95cUxPcVNXaGlzZVljamdyMVV0RUFqU09xemVrOF9aVGEtNDJMVjJ5U0tfeFZ1SDJsNXFTYTJTTXR5aWpzbnYwa1Q1YjRKOE8yRGt2RFlrR1BNN0RXNEN6T2FXalZVWk5xMTZrWmJwSlZkaVdvQXhnUWVUbWYwVjlJNjRXcDVOMzlYRWJTSXkxcV9hNmk2YnpPd25FRy1hUTZBRXZUMDhPcHdiel91XzlPTktQd2NhV0NwNWxuMWoySmNR?oc=5' target='_blank' rel='noopener'>John Bolton Sentenced to 6 Months in Prison for Retaining Classified Information - The Epoch Times</a></h3>
+                <p>John Bolton Sentenced to 6 Months in Prison for Retaining Classified Information The Epoch Times...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Epoch Times</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMipgFBVV95cUxOM3RTZkREX19TR1FDcko0VHRRdFhqMS1vS0RmTW5QR2liTGpGRGg5MnlZRVA1VjM3WXgyT3l5V0N2QVY5emt4SGNMeWYxZzdsNFhDTmM2dEZQZ21OU2lVQzcwZXBSWHBvN2xWQ3VzVW4xcnMwRGpQX3lpWFBqLUFDZUkxdGpna1J6NFNNLWZ3Y0t4cmwtRWMwX2dZMEhzTVBIb05WYzNB?oc=5' target='_blank' rel='noopener'>Supreme Court Allows Execution of Fort Hood Shooter to Proceed - The Epoch Times</a></h3>
+                <p>Supreme Court Allows Execution of Fort Hood Shooter to Proceed The Epoch Times...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Epoch Times</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMipAFBVV95cUxQTEwzMlJDZzB0OVN3cGFRMHpmTEI1a3hnX3h0bUs4N1RHd2dzR3Z5MF9zcVNpQnJBaUoxcGNNNjQxZnRuaFhJN0t3WFMxcGRMM2xnY2tCSzZIT2JVT0VYc3J0aFJ5dGtiOVFDclpzZ1RIOWtnLUhNRENvU2U3SkJLMms4cFpJOERDMWhhbzl6M29iWmpMQU50M0NPNGJFemNpdmpFVA?oc=5' target='_blank' rel='noopener'>Trump Grants Posthumous Pardon to Boxing Legend Joe Louis - The Epoch Times</a></h3>
+                <p>Trump Grants Posthumous Pardon to Boxing Legend Joe Louis The Epoch Times...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Internet Archive TV News (hourly summary)</div>
+                <h3><a href='https://mastodon.archive.org/@tv/117734308817926296' target='_blank' rel='noopener'>TV news hourly summary · Dec 5, 15:03 UTC</a></h3>
+                <p>A U.S. unmanned boat rescued a pilot after an F-16 went down near the Strait of Hormuz. Trump called for a $1.5 trillion defense budget. Senators scrutinized Nvidia CEO Jensen Huang, whose testimony t...</p>
+            </div>
+            </div>
+
+        <footer>
+            Automated Segmented Pipeline powered by HTML Scrapers, 11 Global RSS Feeds &amp; Google Gemini AI &bull; 2026-12-05
+        </footer>
+    </div>
+</body>
+</html>
