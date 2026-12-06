@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-06",
+    "timestamp": "2026-12-06T15:17:29.100896+00:00",
+    "stories_count": 8,
+    "headlines": [
+      "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+      "Hamas military chief killed in overnight Gaza strike",
+      "Death toll from attacks in central Nigeria rises to 80, local official says - Reuters",
+      "US Senate Democratic leader Chuck Schumer to retire in 2028 - Reuters",
+      "AI could lead to 'human extinction' within years unless safeguards put in place, Anthropic investor warns"
+    ],
+    "archive_html_path": "data/archive/2026-12-06/index.html",
+    "data_json_path": "data/archive/2026-12-06/data.json"
+  },
+  {
     "date": "2026-12-05",
     "timestamp": "2026-12-05T15:25:46.059512+00:00",
     "stories_count": 8,

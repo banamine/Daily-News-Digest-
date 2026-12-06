@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-06T13:38:59.601801+00:00",
+  "last_updated": "2026-12-06T15:17:29.098632+00:00",
   "source": "https://www.alexjoneslive.com/",
   "date": "2026-12-06",
-  "stories_hash": "30fa06f6c01b386401c003bd44c776fa",
+  "stories_hash": "4fc6308d24765d96ef738b3159fe9072",
   "stories_count": 8,
   "scraped_articles_count": 0,
   "rss_articles_count": 34,
@@ -26,7 +26,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c88/live/2eb74670-f165-11f1-8477-69f8b8f099c0.jpg",
-      "scraped_at": "2026-12-06T13:38:56.329585+00:00"
+      "scraped_at": "2026-12-06T15:11:50.186612+00:00"
     },
     {
       "id": "b9476ca0c9cf",
@@ -46,7 +46,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e72f/live/8546bc80-f171-11f1-99a1-253766e7ad8b.jpg",
-      "scraped_at": "2026-12-06T13:38:56.329634+00:00"
+      "scraped_at": "2026-12-06T15:11:50.186640+00:00"
     },
     {
       "id": "7b3bf544ab4b",
@@ -66,27 +66,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/02a6/live/12b78e20-f008-11f1-8975-399a36592ce4.jpg",
-      "scraped_at": "2026-12-06T13:38:56.329668+00:00"
-    },
-    {
-      "id": "9828727346ef",
-      "headline": "US Senate Democratic leader Chuck Schumer to retire in 2028, he tells NYT - Reuters",
-      "title": "US Senate Democratic leader Chuck Schumer to retire in 2028, he tells NYT - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWVZUMmlqNlFOcVJFcUVZS3RKQmdCSFJuaVNib3pkc0hOMVZFVkxHT3F0VWZmZ2JlVGdJdEc0cHNGbXlIdklDcWJDVjJrdVRmaHdDTVdiNV9IdzJlZHA3VVp5UEVlV3kxLTRJcWhtYUgzNW9NNkd5TmZhR3lBUkJnTUJMd1l1T0Nha3JDZ3FtOC1Falk5?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWVZUMmlqNlFOcVJFcUVZS3RKQmdCSFJuaVNib3pkc0hOMVZFVkxHT3F0VWZmZ2JlVGdJdEc0cHNGbXlIdklDcWJDVjJrdVRmaHdDTVdiNV9IdzJlZHA3VVp5UEVlV3kxLTRJcWhtYUgzNW9NNkd5TmZhR3lBUkJnTUJMd1l1T0Nha3JDZ3FtOC1Falk5?oc=5",
-      "excerpt": "US Senate Democratic leader Chuck Schumer to retire in 2028, he tells NYT Reuters",
-      "summary": "US Senate Democratic leader Chuck Schumer to retire in 2028, he tells NYT Reuters",
-      "relative_time": "Sun, 06 Dec 2026 13:10:52 GMT",
-      "published": "Sun, 06 Dec 2026 13:10:52 GMT",
-      "author": "Reuters Top News",
-      "feed": "Reuters Top News",
-      "feedName": "Reuters Top News",
-      "feedId": "2a73bb6c12bf",
-      "category": "Global",
-      "ingestionType": "rss",
-      "sourceGroup": "rss",
-      "imageUrl": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-06T13:38:56.444104+00:00"
+      "scraped_at": "2026-12-06T15:11:50.186660+00:00"
     },
     {
       "id": "59b83bee3213",
@@ -106,18 +86,18 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-06T13:38:56.444158+00:00"
+      "scraped_at": "2026-12-06T15:11:50.586128+00:00"
     },
     {
-      "id": "a64ffb2bba5d",
-      "headline": "Meloni and Le Pen seek to mend ties as Europe's right eyes electoral gains - Reuters",
-      "title": "Meloni and Le Pen seek to mend ties as Europe's right eyes electoral gains - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYW1XMVAzbVB3UHNLeE53cTF0WlRCWXExb1VHMWdWb3hQYlZqRFdkTE1ZSnZTN0VJcVVlSzlHV1dDS3BNNVNxWXRtNndmVGJjOFg1SlZDQWhIbnNpTzhYYmRRSnNpTTFNYm51cVRpUTdDU2ZiYl94WEN3cW5NLUNKU1BvU0NxWHZ5OThWVDJQVkpYbkJiTXBMSnlDZ3huM0JtSXRibXJJQnE?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYW1XMVAzbVB3UHNLeE53cTF0WlRCWXExb1VHMWdWb3hQYlZqRFdkTE1ZSnZTN0VJcVVlSzlHV1dDS3BNNVNxWXRtNndmVGJjOFg1SlZDQWhIbnNpTzhYYmRRSnNpTTFNYm51cVRpUTdDU2ZiYl94WEN3cW5NLUNKU1BvU0NxWHZ5OThWVDJQVkpYbkJiTXBMSnlDZ3huM0JtSXRibXJJQnE?oc=5",
-      "excerpt": "Meloni and Le Pen seek to mend ties as Europe's right eyes electoral gains Reuters",
-      "summary": "Meloni and Le Pen seek to mend ties as Europe's right eyes electoral gains Reuters",
-      "relative_time": "Sun, 06 Dec 2026 08:10:09 GMT",
-      "published": "Sun, 06 Dec 2026 08:10:09 GMT",
+      "id": "86a559878bb5",
+      "headline": "US Senate Democratic leader Chuck Schumer to retire in 2028 - Reuters",
+      "title": "US Senate Democratic leader Chuck Schumer to retire in 2028 - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWVZUMmlqNlFOcVJFcUVZS3RKQmdCSFJuaVNib3pkc0hOMVZFVkxHT3F0VWZmZ2JlVGdJdEc0cHNGbXlIdklDcWJDVjJrdVRmaHdDTVdiNV9IdzJlZHA3VVp5UEVlV3kxLTRJcWhtYUgzNW9NNkd5TmZhR3lBUkJnTUJMd1l1T0Nha3JDZ3FtOC1Falk5?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWVZUMmlqNlFOcVJFcUVZS3RKQmdCSFJuaVNib3pkc0hOMVZFVkxHT3F0VWZmZ2JlVGdJdEc0cHNGbXlIdklDcWJDVjJrdVRmaHdDTVdiNV9IdzJlZHA3VVp5UEVlV3kxLTRJcWhtYUgzNW9NNkd5TmZhR3lBUkJnTUJMd1l1T0Nha3JDZ3FtOC1Falk5?oc=5",
+      "excerpt": "US Senate Democratic leader Chuck Schumer to retire in 2028 Reuters",
+      "summary": "US Senate Democratic leader Chuck Schumer to retire in 2028 Reuters",
+      "relative_time": "Sun, 06 Dec 2026 14:20:45 GMT",
+      "published": "Sun, 06 Dec 2026 14:20:45 GMT",
       "author": "Reuters Top News",
       "feed": "Reuters Top News",
       "feedName": "Reuters Top News",
@@ -126,18 +106,38 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-06T13:38:56.444198+00:00"
+      "scraped_at": "2026-12-06T15:11:50.586153+00:00"
     },
     {
-      "id": "c777965732a6",
-      "headline": "A firing squad of 13... one for each comrade: Soldiers - including one woman - who volunteered to avenge Islamist's massacre of their army colleagues, TOM LEONARD reports",
-      "title": "A firing squad of 13... one for each comrade: Soldiers - including one woman - who volunteered to avenge Islamist's massacre of their army colleagues, TOM LEONARD reports",
-      "url": "https://www.dailymail.com/news/article-16348033/firing-squad-TOM-LEONARD-soldiers-Islamist.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "link": "https://www.dailymail.com/news/article-16348033/firing-squad-TOM-LEONARD-soldiers-Islamist.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "excerpt": "Strapped into a special execution chair and with a black hood placed over his head, ex-military psychiatrist Nidal Hasan never saw the 12 men and one woman who killed him on Saturday.",
-      "summary": "Strapped into a special execution chair and with a black hood placed over his head, ex-military psychiatrist Nidal Hasan never saw the 12 men and one woman who killed him on Saturday.",
-      "relative_time": "Sun, 06 Dec 2026 13:34:44 GMT",
-      "published": "Sun, 06 Dec 2026 13:34:44 GMT",
+      "id": "72541db5b790",
+      "headline": "Huge car bomb was used in Pakistan gold mine attack, regional minister says - Reuters",
+      "title": "Huge car bomb was used in Pakistan gold mine attack, regional minister says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdFlrRlRZZ0lXNWVldzNSR3JuOFZESWpCcnp4OHBReGpnQjlXYW1HcmU5VTlfRDg5aDdXYzFjSG0ybktZN1gwaUdXRjRmOEdUUmVqUUxoTmliT3gybS1YVlc5ckpqLUxRRmtEQlV0LWdUc25uc25EY0xnV21JM25CV2ZHVERTVm1oczNOdWJrSGUyNGVFMmEwRHdLU0tqeEF4cl9yNlZidWZxWXRFRmNjSWVIUFBGeF9ISlFHenRibk1GUHpM?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdFlrRlRZZ0lXNWVldzNSR3JuOFZESWpCcnp4OHBReGpnQjlXYW1HcmU5VTlfRDg5aDdXYzFjSG0ybktZN1gwaUdXRjRmOEdUUmVqUUxoTmliT3gybS1YVlc5ckpqLUxRRmtEQlV0LWdUc25uc25EY0xnV21JM25CV2ZHVERTVm1oczNOdWJrSGUyNGVFMmEwRHdLU0tqeEF4cl9yNlZidWZxWXRFRmNjSWVIUFBGeF9ISlFHenRibk1GUHpM?oc=5",
+      "excerpt": "Huge car bomb was used in Pakistan gold mine attack, regional minister says Reuters",
+      "summary": "Huge car bomb was used in Pakistan gold mine attack, regional minister says Reuters",
+      "relative_time": "Sun, 06 Dec 2026 12:58:32 GMT",
+      "published": "Sun, 06 Dec 2026 12:58:32 GMT",
+      "author": "Reuters Top News",
+      "feed": "Reuters Top News",
+      "feedName": "Reuters Top News",
+      "feedId": "2a73bb6c12bf",
+      "category": "Global",
+      "ingestionType": "rss",
+      "sourceGroup": "rss",
+      "imageUrl": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
+      "scraped_at": "2026-12-06T15:11:50.586176+00:00"
+    },
+    {
+      "id": "fbde1674dc2d",
+      "headline": "AI could lead to 'human extinction' within years unless safeguards put in place, Anthropic investor warns",
+      "title": "AI could lead to 'human extinction' within years unless safeguards put in place, Anthropic investor warns",
+      "url": "https://www.dailymail.com/news/article-16347023/AI-lead-human-extinction-years-unless-safeguards-place-Anthropic-investor-warns.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "link": "https://www.dailymail.com/news/article-16347023/AI-lead-human-extinction-years-unless-safeguards-place-Anthropic-investor-warns.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "excerpt": "Billionaire Skype co-founder Jaan Tallinn also said governments did not understand the scale of the danger we were all facing.",
+      "summary": "Billionaire Skype co-founder Jaan Tallinn also said governments did not understand the scale of the danger we were all facing.",
+      "relative_time": "Sun, 06 Dec 2026 14:28:35 GMT",
+      "published": "Sun, 06 Dec 2026 14:28:35 GMT",
       "author": "Daily Mail UK",
       "feed": "Daily Mail UK",
       "feedName": "Daily Mail UK",
@@ -145,19 +145,19 @@
       "category": "Global",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://i.dailymail.com/1s/2026/12/06/00/112925917-0-image-a-5_1796516509679.jpg",
-      "scraped_at": "2026-12-06T13:38:56.763921+00:00"
+      "imageUrl": "https://i.dailymail.com/1s/2026/12/05/11/112918751-0-image-a-16_1796471854061.jpg",
+      "scraped_at": "2026-12-06T15:11:51.052944+00:00"
     },
     {
-      "id": "58ca9609b585",
-      "headline": "PETER HITCHENS: Britain may never have another Michael Caine because we shut poor kids out of good schools",
-      "title": "PETER HITCHENS: Britain may never have another Michael Caine because we shut poor kids out of good schools",
-      "url": "https://www.dailymail.com/opinion/uk/article-16347441/PETER-HITCHENS-Michael-Caine-poor-kids-good-schools.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "link": "https://www.dailymail.com/opinion/uk/article-16347441/PETER-HITCHENS-Michael-Caine-poor-kids-good-schools.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "excerpt": "Michael Caine grew up in real hard poverty. But this didn't stop him getting a good basic education, as it would now. In those days, the best state schools were open to anyone who could pass an exam.",
-      "summary": "Michael Caine grew up in real hard poverty. But this didn't stop him getting a good basic education, as it would now. In those days, the best state schools were open to anyone who could pass an exam.",
-      "relative_time": "Sun, 06 Dec 2026 12:10:08 GMT",
-      "published": "Sun, 06 Dec 2026 12:10:08 GMT",
+      "id": "4fe3ef30c774",
+      "headline": "MI6 chief warns year of peril ahead with 'catastrophic risk' AI will develop chemical and biological weapons and attack critical infrastructure",
+      "title": "MI6 chief warns year of peril ahead with 'catastrophic risk' AI will develop chemical and biological weapons and attack critical infrastructure",
+      "url": "https://www.dailymail.com/news/article-16347913/MI6-chief-warning-Britain-faces-blizzard-threats.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "link": "https://www.dailymail.com/news/article-16347913/MI6-chief-warning-Britain-faces-blizzard-threats.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "excerpt": "In a candid speech, Blaise Metreweli said the UK needed to 'buckle up for extraordinary changes ahead'.",
+      "summary": "In a candid speech, Blaise Metreweli said the UK needed to 'buckle up for extraordinary changes ahead'.",
+      "relative_time": "Sun, 06 Dec 2026 14:28:25 GMT",
+      "published": "Sun, 06 Dec 2026 14:28:25 GMT",
       "author": "Daily Mail UK",
       "feed": "Daily Mail UK",
       "feedName": "Daily Mail UK",
@@ -165,19 +165,19 @@
       "category": "Global",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://i.dailymail.com/1s/2026/12/05/16/112920519-0-image-a-37_1796486431528.jpg",
-      "scraped_at": "2026-12-06T13:38:56.763987+00:00"
+      "imageUrl": "https://i.dailymail.com/1s/2026/12/05/21/112925225-0-image-a-8_1796504785343.jpg",
+      "scraped_at": "2026-12-06T15:11:51.052981+00:00"
     },
     {
-      "id": "b22bf81513b1",
-      "headline": "David Jason backed by actress who worked with him and was wed to fellow Only Fools And Horses star amid 'smear campaign' claims",
-      "title": "David Jason backed by actress who worked with him and was wed to fellow Only Fools And Horses star amid 'smear campaign' claims",
-      "url": "https://www.dailymail.com/news/article-16347653/David-Jason-Fools-Horses-star-smear-campaign-Debbie-Arnold.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "link": "https://www.dailymail.com/news/article-16347653/David-Jason-Fools-Horses-star-smear-campaign-Debbie-Arnold.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "excerpt": "Soap actress Debbie Arnold, 71, who was married to John Challis, Sir David's Only Fools And Horses co-star, has taken to social media to defend his reputation.",
-      "summary": "Soap actress Debbie Arnold, 71, who was married to John Challis, Sir David's Only Fools And Horses co-star, has taken to social media to defend his reputation.",
-      "relative_time": "Sun, 06 Dec 2026 11:59:01 GMT",
-      "published": "Sun, 06 Dec 2026 11:59:01 GMT",
+      "id": "ee7166691784",
+      "headline": "Cold war-style hotline with China 'can prevent AI disaster', says MI6 boss",
+      "title": "Cold war-style hotline with China 'can prevent AI disaster', says MI6 boss",
+      "url": "https://www.dailymail.com/news/article-16347923/Hotline-China-AI-catastrophe-MI6-boss.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "link": "https://www.dailymail.com/news/article-16347923/Hotline-China-AI-catastrophe-MI6-boss.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "excerpt": "China shocked the world last year when it revealed that DeepSeek, a tech firm based in Hangzhou city, had released a powerful AI model that was far cheaper than its American rivals.",
+      "summary": "China shocked the world last year when it revealed that DeepSeek, a tech firm based in Hangzhou city, had released a powerful AI model that was far cheaper than its American rivals.",
+      "relative_time": "Sun, 06 Dec 2026 14:28:08 GMT",
+      "published": "Sun, 06 Dec 2026 14:28:08 GMT",
       "author": "Daily Mail UK",
       "feed": "Daily Mail UK",
       "feedName": "Daily Mail UK",
@@ -185,68 +185,68 @@
       "category": "Global",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://i.dailymail.com/1s/2026/12/05/20/112924613-0-image-a-26_1796501627899.jpg",
-      "scraped_at": "2026-12-06T13:38:56.764057+00:00"
+      "imageUrl": "https://i.dailymail.com/1s/2026/12/05/23/112925519-0-image-a-14_1796514250460.jpg",
+      "scraped_at": "2026-12-06T15:11:51.053005+00:00"
     },
     {
-      "id": "4bbede7b7cd9",
-      "headline": "Packers vs. Saints prediction: Micah Parsons answers the bell in must-win",
-      "title": "Packers vs. Saints prediction: Micah Parsons answers the bell in must-win",
-      "url": "https://nypost.com/2026/12/06/betting/packers-vs-saints-prediction-nfl-week-13-odds-picks-best-bets/",
-      "link": "https://nypost.com/2026/12/06/betting/packers-vs-saints-prediction-nfl-week-13-odds-picks-best-bets/",
-      "excerpt": "With Micah Parsons returning, back the Green Bay Packers as 5.5-point favorites against Spencer Rattler and the Saints.",
-      "summary": "With Micah Parsons returning, back the Green Bay Packers as 5.5-point favorites against Spencer Rattler and the Saints.",
-      "relative_time": "Sun, 06 Dec 2026 08:30:00 -0500",
-      "published": "Sun, 06 Dec 2026 08:30:00 -0500",
-      "author": "Erich Richter",
+      "id": "b5013023cc74",
+      "headline": "Kalshi promo code NYPMAX55: Trade $25, get up to $55 bonus for Eagles vs. Cardinals",
+      "title": "Kalshi promo code NYPMAX55: Trade $25, get up to $55 bonus for Eagles vs. Cardinals",
+      "url": "https://nypost.com/2026/12/06/betting/kalshi-promo-code-nypmax55-trade-25-get-up-to-55-bonus-for-eagles-vs-cardinals/",
+      "link": "https://nypost.com/2026/12/06/betting/kalshi-promo-code-nypmax55-trade-25-get-up-to-55-bonus-for-eagles-vs-cardinals/",
+      "excerpt": "Use Kalshi promo code NYPMAX55 to trade $25 and get up to a $55 bonus for Eagles vs. Cardinals.",
+      "summary": "Use Kalshi promo code NYPMAX55 to trade $25 and get up to a $55 bonus for Eagles vs. Cardinals.",
+      "relative_time": "Sun, 06 Dec 2026 10:00:00 -0500",
+      "published": "Sun, 06 Dec 2026 10:00:00 -0500",
+      "author": "Sean Treppedi",
       "feed": "New York Post",
       "feedName": "New York Post",
       "feedId": "f35f2eec037f",
       "category": "Global",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fpackers-saints-prediction.jpg?quality%3D90%26strip%3Dall",
-      "scraped_at": "2026-12-06T13:38:56.863164+00:00"
+      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2FAP_Eagles_Cowboys_Football__1711-100cd-0-1.jpg?quality%3D90%26strip%3Dall",
+      "scraped_at": "2026-12-06T15:11:51.142989+00:00"
     },
     {
-      "id": "564ecf152e0e",
-      "headline": "Commanders vs. Titans prediction: Tennessee\u2019s porous defense is no match for Jayden Daniels",
-      "title": "Commanders vs. Titans prediction: Tennessee\u2019s porous defense is no match for Jayden Daniels",
-      "url": "https://nypost.com/2026/12/06/betting/commanders-vs-titans-prediction-nfl-week-13-odds-picks-best-bets/",
-      "link": "https://nypost.com/2026/12/06/betting/commanders-vs-titans-prediction-nfl-week-13-odds-picks-best-bets/",
-      "excerpt": "Rather than laying points directly on the Commanders, the smarter play is to focus on one specific team wager.",
-      "summary": "Rather than laying points directly on the Commanders, the smarter play is to focus on one specific team wager.",
-      "relative_time": "Sun, 06 Dec 2026 08:30:00 -0500",
-      "published": "Sun, 06 Dec 2026 08:30:00 -0500",
-      "author": "Mike Turay",
+      "id": "8f72263ca502",
+      "headline": "Sneaky city pol accused of swiping $9M meant for kids\u2019 swimming pool to continue collecting $270K salary",
+      "title": "Sneaky city pol accused of swiping $9M meant for kids\u2019 swimming pool to continue collecting $270K salary",
+      "url": "https://nypost.com/2026/12/06/us-news/huntington-park-city-manager-keeps-270k-salary-after-arrest-in-9m-pool-scandal/",
+      "link": "https://nypost.com/2026/12/06/us-news/huntington-park-city-manager-keeps-270k-salary-after-arrest-in-9m-pool-scandal/",
+      "excerpt": "The promised facility, which was supposed to include an Olympic-size pool, was never built.",
+      "summary": "The promised facility, which was supposed to include an Olympic-size pool, was never built.",
+      "relative_time": "Sun, 06 Dec 2026 10:00:00 -0500",
+      "published": "Sun, 06 Dec 2026 10:00:00 -0500",
+      "author": "Daniel Farr",
       "feed": "New York Post",
       "feedName": "New York Post",
       "feedId": "f35f2eec037f",
       "category": "Global",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fnewspress-collage-54sm0d8xt-1796172811019.jpg?quality%3D90%26strip%3Dall%261796154857%261796154857",
-      "scraped_at": "2026-12-06T13:38:56.863229+00:00"
+      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fricardo-reyes-city-manager-huntington-150895245.jpg",
+      "scraped_at": "2026-12-06T15:11:51.143024+00:00"
     },
     {
-      "id": "765ae2556669",
-      "headline": "\u2018The Secret\u2019 20 years on \u2014 $300M sales, feuding gurus and lawsuits: \u2018Blame isn\u2019t a part of my life\u2019",
-      "title": "\u2018The Secret\u2019 20 years on \u2014 $300M sales, feuding gurus and lawsuits: \u2018Blame isn\u2019t a part of my life\u2019",
-      "url": "https://nypost.com/2026/12/06/lifestyle/the-secret-20-years-on-300m-sales-feuding-gurus-and-lawsuits/",
-      "link": "https://nypost.com/2026/12/06/lifestyle/the-secret-20-years-on-300m-sales-feuding-gurus-and-lawsuits/",
-      "excerpt": "\u201cThe Universe did our marketing,\u201d the Australian self-help guru told The Post, recalling what she would say when people asked about the film\u2019s extraordinary success.",
-      "summary": "\u201cThe Universe did our marketing,\u201d the Australian self-help guru told The Post, recalling what she would say when people asked about the film\u2019s extraordinary success.",
-      "relative_time": "Sun, 06 Dec 2026 08:00:00 -0500",
-      "published": "Sun, 06 Dec 2026 08:00:00 -0500",
-      "author": "Eric Spitznagel",
+      "id": "8c7a62e55052",
+      "headline": "\u2018RHOP\u2019s Robyn Dixon says Gizelle Bryant \u2018wasn\u2019t trying to hurt\u2019 Karen Huger: \u2018She made a mistake\u2019",
+      "title": "\u2018RHOP\u2019s Robyn Dixon says Gizelle Bryant \u2018wasn\u2019t trying to hurt\u2019 Karen Huger: \u2018She made a mistake\u2019",
+      "url": "https://decider.com/2026/12/06/rhop-robyn-dixon-interview-gizelle-bryant-karen-huger-fight/",
+      "link": "https://decider.com/2026/12/06/rhop-robyn-dixon-interview-gizelle-bryant-karen-huger-fight/",
+      "excerpt": "After a two-season hiatus, Robyn Dixon is back on RHOP.",
+      "summary": "After a two-season hiatus, Robyn Dixon is back on RHOP.",
+      "relative_time": "Sun, 06 Dec 2026 10:00:00 -0500",
+      "published": "Sun, 06 Dec 2026 10:00:00 -0500",
+      "author": "mliss1578",
       "feed": "New York Post",
       "feedName": "New York Post",
       "feedId": "f35f2eec037f",
       "category": "Global",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Frhonda-byrne-signs-copies-book-150864578.jpg?w%3D629",
-      "scraped_at": "2026-12-06T13:38:56.863302+00:00"
+      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Frobyndixon_rhop.jpg?quality%3D90%26strip%3Dall",
+      "scraped_at": "2026-12-06T15:11:51.143047+00:00"
     },
     {
       "id": "df35e6f5842e",
@@ -266,7 +266,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://100percentfedup.com/wp-content/uploads/2026/12/mike-waltz-enhanced-1600x900-1.png",
-      "scraped_at": "2026-12-06T13:38:57.085749+00:00"
+      "scraped_at": "2026-12-06T15:11:51.279101+00:00"
     },
     {
       "id": "3dec7bf2038e",
@@ -286,7 +286,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://100percentfedup.com/wp-content/uploads/2026/12/jd-vance-enhanced-1600x900-1.jpg",
-      "scraped_at": "2026-12-06T13:38:57.085829+00:00"
+      "scraped_at": "2026-12-06T15:11:51.279141+00:00"
     },
     {
       "id": "b929baf97f92",
@@ -306,7 +306,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://100percentfedup.com/wp-content/uploads/2026/12/f16-operation-epic-fury-1600x900-v2.jpg",
-      "scraped_at": "2026-12-06T13:38:57.085885+00:00"
+      "scraped_at": "2026-12-06T15:11:51.279171+00:00"
     },
     {
       "id": "6bffb3a70293",
@@ -326,7 +326,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://thefederalist.com/wp-content/uploads/2026/12/Pregnant-woman-1200x675.jpg",
-      "scraped_at": "2026-12-06T13:38:57.193757+00:00"
+      "scraped_at": "2026-12-06T15:11:51.370293+00:00"
     },
     {
       "id": "646f3aaf3db3",
@@ -346,7 +346,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://thefederalist.com/wp-content/uploads/2026/12/John-Bolton-1200x675.jpg",
-      "scraped_at": "2026-12-06T13:38:57.193847+00:00"
+      "scraped_at": "2026-12-06T15:11:51.370339+00:00"
     },
     {
       "id": "0a7d19da2754",
@@ -366,7 +366,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://thefederalist.com/wp-content/uploads/2026/12/28751989117_a21d6b168b_k-e1796404183188-1200x675.jpg",
-      "scraped_at": "2026-12-06T13:38:57.193890+00:00"
+      "scraped_at": "2026-12-06T15:11:51.370362+00:00"
     },
     {
       "id": "4ee27cd6e8f7",
@@ -386,7 +386,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://www.theblaze.com/media-library/jd-vance-family-caregivers-would-like-to-ask-you-a-few-questions.jpg?id=68840154&width=980",
-      "scraped_at": "2026-12-06T13:38:57.377887+00:00"
+      "scraped_at": "2026-12-06T15:11:51.475610+00:00"
     },
     {
       "id": "016559eb1154",
@@ -406,7 +406,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://www.theblaze.com/media-library/image.jpg?id=68803794&width=980",
-      "scraped_at": "2026-12-06T13:38:57.378686+00:00"
+      "scraped_at": "2026-12-06T15:11:51.476015+00:00"
     },
     {
       "id": "e508fd9be1ce",
@@ -426,18 +426,18 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://www.theblaze.com/media-library/the-christmas-is-actually-pagan-myth-is-running-out-of-time.jpg?id=68830805&width=980",
-      "scraped_at": "2026-12-06T13:38:57.379557+00:00"
+      "scraped_at": "2026-12-06T15:11:51.476446+00:00"
     },
     {
-      "id": "218a78501e42",
-      "headline": "Ft Hood Soldier Shot Seven Times by Hasan Speaks",
-      "title": "Ft Hood Soldier Shot Seven Times by Hasan Speaks",
-      "url": "https://hotair.com/headlines/2026/12/05/ft-hood-soldier-shot-seven-times-by-hasan-speaks-n3821627",
-      "link": "https://hotair.com/headlines/2026/12/05/ft-hood-soldier-shot-seven-times-by-hasan-speaks-n3821627",
-      "excerpt": "Ft Hood Soldier Shot Seven Times by Hasan Speaks",
-      "summary": "Ft Hood Soldier Shot Seven Times by Hasan Speaks",
-      "relative_time": "Sat, 05 Dec 2026 20:20:00 -0500",
-      "published": "Sat, 05 Dec 2026 20:20:00 -0500",
+      "id": "3f34bfbe4151",
+      "headline": "Chinese Chef, 42, Dies After Being Beaten to a Pulp",
+      "title": "Chinese Chef, 42, Dies After Being Beaten to a Pulp",
+      "url": "https://hotair.com/headlines/2026/12/06/chinese-chef-42-dies-after-being-beaten-to-a-pulp-n3821617",
+      "link": "https://hotair.com/headlines/2026/12/06/chinese-chef-42-dies-after-being-beaten-to-a-pulp-n3821617",
+      "excerpt": "Chinese Chef, 42, Dies After Being Beaten to a Pulp",
+      "summary": "Chinese Chef, 42, Dies After Being Beaten to a Pulp",
+      "relative_time": "Sun, 06 Dec 2026 09:40:00 -0500",
+      "published": "Sun, 06 Dec 2026 09:40:00 -0500",
       "author": "Hot Air",
       "feed": "Hot Air",
       "feedName": "Hot Air",
@@ -446,18 +446,18 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-06T13:38:57.454772+00:00"
+      "scraped_at": "2026-12-06T15:11:51.544273+00:00"
     },
     {
-      "id": "f7e0a45abd71",
-      "headline": "School Phone Bans Are Working - Now Comes the Hard Part",
-      "title": "School Phone Bans Are Working - Now Comes the Hard Part",
-      "url": "https://hotair.com/headlines/2026/12/05/school-phone-bans-are-working-now-comes-the-hard-part-n3821594",
-      "link": "https://hotair.com/headlines/2026/12/05/school-phone-bans-are-working-now-comes-the-hard-part-n3821594",
-      "excerpt": "School Phone Bans Are Working - Now Comes the Hard Part",
-      "summary": "School Phone Bans Are Working - Now Comes the Hard Part",
-      "relative_time": "Sat, 05 Dec 2026 19:40:00 -0500",
-      "published": "Sat, 05 Dec 2026 19:40:00 -0500",
+      "id": "a394eb5a5436",
+      "headline": "Virginia AG Cancels Gun Reciprocity Agreements With 14 States",
+      "title": "Virginia AG Cancels Gun Reciprocity Agreements With 14 States",
+      "url": "https://hotair.com/headlines/2026/12/06/virginia-ag-cancels-gun-reciprocity-agreements-with-14-states-n3821616",
+      "link": "https://hotair.com/headlines/2026/12/06/virginia-ag-cancels-gun-reciprocity-agreements-with-14-states-n3821616",
+      "excerpt": "Virginia AG Cancels Gun Reciprocity Agreements With 14 States",
+      "summary": "Virginia AG Cancels Gun Reciprocity Agreements With 14 States",
+      "relative_time": "Sun, 06 Dec 2026 09:00:00 -0500",
+      "published": "Sun, 06 Dec 2026 09:00:00 -0500",
       "author": "Hot Air",
       "feed": "Hot Air",
       "feedName": "Hot Air",
@@ -466,18 +466,18 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-06T13:38:57.454801+00:00"
+      "scraped_at": "2026-12-06T15:11:51.544288+00:00"
     },
     {
-      "id": "41e71c418234",
-      "headline": "Do Adults Need a Measles Booster Vaccine? It\u2019s Complicated.",
-      "title": "Do Adults Need a Measles Booster Vaccine? It\u2019s Complicated.",
-      "url": "https://hotair.com/headlines/2026/12/05/do-adults-need-a-measles-booster-vaccine-its-complicated-n3821593",
-      "link": "https://hotair.com/headlines/2026/12/05/do-adults-need-a-measles-booster-vaccine-its-complicated-n3821593",
-      "excerpt": "Do Adults Need a Measles Booster Vaccine? It\u2019s Complicated.",
-      "summary": "Do Adults Need a Measles Booster Vaccine? It\u2019s Complicated.",
-      "relative_time": "Sat, 05 Dec 2026 19:00:00 -0500",
-      "published": "Sat, 05 Dec 2026 19:00:00 -0500",
+      "id": "36c09df36e7a",
+      "headline": "Teachers Wanted",
+      "title": "Teachers Wanted",
+      "url": "https://hotair.com/john-stossel/2026/12/06/teachers-wanted-n3821606",
+      "link": "https://hotair.com/john-stossel/2026/12/06/teachers-wanted-n3821606",
+      "excerpt": "Teachers Wanted",
+      "summary": "Teachers Wanted",
+      "relative_time": "Sun, 06 Dec 2026 09:00:00 -0500",
+      "published": "Sun, 06 Dec 2026 09:00:00 -0500",
       "author": "Hot Air",
       "feed": "Hot Air",
       "feedName": "Hot Air",
@@ -485,8 +485,8 @@
       "category": "Alternative",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-06T13:38:57.454830+00:00"
+      "imageUrl": "https://media.townhall.com/cdn/hodl/2023/306/0f746f7e-b05e-4031-9dc5-3e0d29a4d18d.jpg",
+      "scraped_at": "2026-12-06T15:11:51.544295+00:00"
     },
     {
       "id": "f3d2680bed14",
@@ -506,7 +506,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-06T13:38:57.602354+00:00"
+      "scraped_at": "2026-12-06T15:11:51.654998+00:00"
     },
     {
       "id": "4da6b7efd68f",
@@ -526,7 +526,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-06T13:38:57.602435+00:00"
+      "scraped_at": "2026-12-06T15:11:51.655038+00:00"
     },
     {
       "id": "a158f1719a1c",
@@ -546,7 +546,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-06T13:38:57.602501+00:00"
+      "scraped_at": "2026-12-06T15:11:51.655071+00:00"
     },
     {
       "id": "1e0608d3ee97",
@@ -566,7 +566,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.americanthinker.com/65/65iw6uyrf4bso7q2hlmk_640.jpg",
-      "scraped_at": "2026-12-06T13:38:57.765116+00:00"
+      "scraped_at": "2026-12-06T15:11:51.746292+00:00"
     },
     {
       "id": "e480ece08cc2",
@@ -586,7 +586,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.americanthinker.com/xc/xcinspljddrbbe72ecj3_640.jpg",
-      "scraped_at": "2026-12-06T13:38:57.765423+00:00"
+      "scraped_at": "2026-12-06T15:11:51.746432+00:00"
     },
     {
       "id": "5135afd26c73",
@@ -606,7 +606,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.americanthinker.com/0c/0c7abtclrxhsxqbs0vvg_640.jpg",
-      "scraped_at": "2026-12-06T13:38:57.765710+00:00"
+      "scraped_at": "2026-12-06T15:11:51.746563+00:00"
     },
     {
       "id": "6bd11e2f2af6",
@@ -626,7 +626,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-06T13:38:58.209056+00:00"
+      "scraped_at": "2026-12-06T15:11:53.580090+00:00"
     },
     {
       "id": "aa02ea075a71",
@@ -646,7 +646,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-06T13:38:58.209114+00:00"
+      "scraped_at": "2026-12-06T15:11:53.580118+00:00"
     },
     {
       "id": "af38ec861199",
@@ -666,18 +666,18 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-06T13:38:58.209161+00:00"
+      "scraped_at": "2026-12-06T15:11:53.580142+00:00"
     },
     {
-      "id": "fbfd5a574f0d",
-      "headline": "TV news hourly summary \u00b7 Dec 6, 13:03 UTC",
-      "title": "TV news hourly summary \u00b7 Dec 6, 13:03 UTC",
-      "url": "https://mastodon.archive.org/@tv/117739499276642476",
-      "link": "https://mastodon.archive.org/@tv/117739499276642476",
-      "excerpt": "Chuck Schumer says he will retire in 2028, citing the need to pass the torch. Army shooter Nidal Hasan was executed for the 2009 Fort Hood attack. Israel says it killed Hamas\u2019s military chief as a deadline to form a government approaches. Tornadoes and large hail hit Oklahoma and Texas, with more severe storms possible. Other stories included Trump naming Mike Waltz as press secretary and a rift with Republicans over Nvidia.",
-      "summary": "Chuck Schumer says he will retire in 2028, citing the need to pass the torch. Army shooter Nidal Hasan was executed for the 2009 Fort Hood attack. Israel says it killed Hamas\u2019s military chief as a deadline to form a government approaches. Tornadoes and large hail hit Oklahoma and Texas, with more severe storms possible. Other stories included Trump naming Mike Waltz as press secretary and a rift with Republicans over Nvidia.",
-      "relative_time": "Sun, 06 Dec 2026 13:03:03 +0000",
-      "published": "Sun, 06 Dec 2026 13:03:03 +0000",
+      "id": "abe6a3ef502b",
+      "headline": "TV news hourly summary \u00b7 Dec 6, 15:03 UTC",
+      "title": "TV news hourly summary \u00b7 Dec 6, 15:03 UTC",
+      "url": "https://mastodon.archive.org/@tv/117739971163447907",
+      "link": "https://mastodon.archive.org/@tv/117739971163447907",
+      "excerpt": "Senate Majority Leader Chuck Schumer says he won\u2019t seek reelection in 2028, setting up a succession fight. Senators questioned Nvidia CEO Jensen Huang, with lawmakers raising national-security concerns. Other stories included Israel\u2019s claim it killed Hamas\u2019s military chief, a Pentagon probe into an F-16 crash, severe storms in the South, and Congress facing a shutdown deadline.",
+      "summary": "Senate Majority Leader Chuck Schumer says he won\u2019t seek reelection in 2028, setting up a succession fight. Senators questioned Nvidia CEO Jensen Huang, with lawmakers raising national-security concerns. Other stories included Israel\u2019s claim it killed Hamas\u2019s military chief, a Pentagon probe into an F-16 crash, severe storms in the South, and Congress facing a shutdown deadline.",
+      "relative_time": "Sun, 06 Dec 2026 15:03:04 +0000",
+      "published": "Sun, 06 Dec 2026 15:03:04 +0000",
       "author": "Internet Archive TV News",
       "feed": "Internet Archive TV News (hourly summary)",
       "feedName": "Internet Archive TV News (hourly summary)",
@@ -686,7 +686,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "",
-      "scraped_at": "2026-12-06T13:38:59.600859+00:00"
+      "scraped_at": "2026-12-06T15:11:58.898154+00:00"
     }
   ],
   "stories": [
@@ -708,7 +708,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c88/live/2eb74670-f165-11f1-8477-69f8b8f099c0.jpg",
-      "scraped_at": "2026-12-06T13:38:56.329585+00:00"
+      "scraped_at": "2026-12-06T15:11:50.186612+00:00"
     },
     {
       "id": "b9476ca0c9cf",
@@ -728,27 +728,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e72f/live/8546bc80-f171-11f1-99a1-253766e7ad8b.jpg",
-      "scraped_at": "2026-12-06T13:38:56.329634+00:00"
-    },
-    {
-      "id": "9828727346ef",
-      "headline": "US Senate Democratic leader Chuck Schumer to retire in 2028, he tells NYT - Reuters",
-      "title": "US Senate Democratic leader Chuck Schumer to retire in 2028, he tells NYT - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWVZUMmlqNlFOcVJFcUVZS3RKQmdCSFJuaVNib3pkc0hOMVZFVkxHT3F0VWZmZ2JlVGdJdEc0cHNGbXlIdklDcWJDVjJrdVRmaHdDTVdiNV9IdzJlZHA3VVp5UEVlV3kxLTRJcWhtYUgzNW9NNkd5TmZhR3lBUkJnTUJMd1l1T0Nha3JDZ3FtOC1Falk5?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWVZUMmlqNlFOcVJFcUVZS3RKQmdCSFJuaVNib3pkc0hOMVZFVkxHT3F0VWZmZ2JlVGdJdEc0cHNGbXlIdklDcWJDVjJrdVRmaHdDTVdiNV9IdzJlZHA3VVp5UEVlV3kxLTRJcWhtYUgzNW9NNkd5TmZhR3lBUkJnTUJMd1l1T0Nha3JDZ3FtOC1Falk5?oc=5",
-      "excerpt": "US Senate Democratic leader Chuck Schumer to retire in 2028, he tells NYT Reuters",
-      "summary": "US Senate Democratic leader Chuck Schumer to retire in 2028, he tells NYT Reuters",
-      "relative_time": "Sun, 06 Dec 2026 13:10:52 GMT",
-      "published": "Sun, 06 Dec 2026 13:10:52 GMT",
-      "author": "Reuters Top News",
-      "feed": "Reuters Top News",
-      "feedName": "Reuters Top News",
-      "feedId": "2a73bb6c12bf",
-      "category": "Global",
-      "ingestionType": "rss",
-      "sourceGroup": "rss",
-      "imageUrl": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-06T13:38:56.444104+00:00"
+      "scraped_at": "2026-12-06T15:11:50.186640+00:00"
     },
     {
       "id": "59b83bee3213",
@@ -768,18 +748,38 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-06T13:38:56.444158+00:00"
+      "scraped_at": "2026-12-06T15:11:50.586128+00:00"
     },
     {
-      "id": "c777965732a6",
-      "headline": "A firing squad of 13... one for each comrade: Soldiers - including one woman - who volunteered to avenge Islamist's massacre of their army colleagues, TOM LEONARD reports",
-      "title": "A firing squad of 13... one for each comrade: Soldiers - including one woman - who volunteered to avenge Islamist's massacre of their army colleagues, TOM LEONARD reports",
-      "url": "https://www.dailymail.com/news/article-16348033/firing-squad-TOM-LEONARD-soldiers-Islamist.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "link": "https://www.dailymail.com/news/article-16348033/firing-squad-TOM-LEONARD-soldiers-Islamist.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "excerpt": "Strapped into a special execution chair and with a black hood placed over his head, ex-military psychiatrist Nidal Hasan never saw the 12 men and one woman who killed him on Saturday.",
-      "summary": "Strapped into a special execution chair and with a black hood placed over his head, ex-military psychiatrist Nidal Hasan never saw the 12 men and one woman who killed him on Saturday.",
-      "relative_time": "Sun, 06 Dec 2026 13:34:44 GMT",
-      "published": "Sun, 06 Dec 2026 13:34:44 GMT",
+      "id": "86a559878bb5",
+      "headline": "US Senate Democratic leader Chuck Schumer to retire in 2028 - Reuters",
+      "title": "US Senate Democratic leader Chuck Schumer to retire in 2028 - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWVZUMmlqNlFOcVJFcUVZS3RKQmdCSFJuaVNib3pkc0hOMVZFVkxHT3F0VWZmZ2JlVGdJdEc0cHNGbXlIdklDcWJDVjJrdVRmaHdDTVdiNV9IdzJlZHA3VVp5UEVlV3kxLTRJcWhtYUgzNW9NNkd5TmZhR3lBUkJnTUJMd1l1T0Nha3JDZ3FtOC1Falk5?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWVZUMmlqNlFOcVJFcUVZS3RKQmdCSFJuaVNib3pkc0hOMVZFVkxHT3F0VWZmZ2JlVGdJdEc0cHNGbXlIdklDcWJDVjJrdVRmaHdDTVdiNV9IdzJlZHA3VVp5UEVlV3kxLTRJcWhtYUgzNW9NNkd5TmZhR3lBUkJnTUJMd1l1T0Nha3JDZ3FtOC1Falk5?oc=5",
+      "excerpt": "US Senate Democratic leader Chuck Schumer to retire in 2028 Reuters",
+      "summary": "US Senate Democratic leader Chuck Schumer to retire in 2028 Reuters",
+      "relative_time": "Sun, 06 Dec 2026 14:20:45 GMT",
+      "published": "Sun, 06 Dec 2026 14:20:45 GMT",
+      "author": "Reuters Top News",
+      "feed": "Reuters Top News",
+      "feedName": "Reuters Top News",
+      "feedId": "2a73bb6c12bf",
+      "category": "Global",
+      "ingestionType": "rss",
+      "sourceGroup": "rss",
+      "imageUrl": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
+      "scraped_at": "2026-12-06T15:11:50.586153+00:00"
+    },
+    {
+      "id": "fbde1674dc2d",
+      "headline": "AI could lead to 'human extinction' within years unless safeguards put in place, Anthropic investor warns",
+      "title": "AI could lead to 'human extinction' within years unless safeguards put in place, Anthropic investor warns",
+      "url": "https://www.dailymail.com/news/article-16347023/AI-lead-human-extinction-years-unless-safeguards-place-Anthropic-investor-warns.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "link": "https://www.dailymail.com/news/article-16347023/AI-lead-human-extinction-years-unless-safeguards-place-Anthropic-investor-warns.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "excerpt": "Billionaire Skype co-founder Jaan Tallinn also said governments did not understand the scale of the danger we were all facing.",
+      "summary": "Billionaire Skype co-founder Jaan Tallinn also said governments did not understand the scale of the danger we were all facing.",
+      "relative_time": "Sun, 06 Dec 2026 14:28:35 GMT",
+      "published": "Sun, 06 Dec 2026 14:28:35 GMT",
       "author": "Daily Mail UK",
       "feed": "Daily Mail UK",
       "feedName": "Daily Mail UK",
@@ -787,19 +787,19 @@
       "category": "Global",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://i.dailymail.com/1s/2026/12/06/00/112925917-0-image-a-5_1796516509679.jpg",
-      "scraped_at": "2026-12-06T13:38:56.763921+00:00"
+      "imageUrl": "https://i.dailymail.com/1s/2026/12/05/11/112918751-0-image-a-16_1796471854061.jpg",
+      "scraped_at": "2026-12-06T15:11:51.052944+00:00"
     },
     {
-      "id": "58ca9609b585",
-      "headline": "PETER HITCHENS: Britain may never have another Michael Caine because we shut poor kids out of good schools",
-      "title": "PETER HITCHENS: Britain may never have another Michael Caine because we shut poor kids out of good schools",
-      "url": "https://www.dailymail.com/opinion/uk/article-16347441/PETER-HITCHENS-Michael-Caine-poor-kids-good-schools.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "link": "https://www.dailymail.com/opinion/uk/article-16347441/PETER-HITCHENS-Michael-Caine-poor-kids-good-schools.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "excerpt": "Michael Caine grew up in real hard poverty. But this didn't stop him getting a good basic education, as it would now. In those days, the best state schools were open to anyone who could pass an exam.",
-      "summary": "Michael Caine grew up in real hard poverty. But this didn't stop him getting a good basic education, as it would now. In those days, the best state schools were open to anyone who could pass an exam.",
-      "relative_time": "Sun, 06 Dec 2026 12:10:08 GMT",
-      "published": "Sun, 06 Dec 2026 12:10:08 GMT",
+      "id": "4fe3ef30c774",
+      "headline": "MI6 chief warns year of peril ahead with 'catastrophic risk' AI will develop chemical and biological weapons and attack critical infrastructure",
+      "title": "MI6 chief warns year of peril ahead with 'catastrophic risk' AI will develop chemical and biological weapons and attack critical infrastructure",
+      "url": "https://www.dailymail.com/news/article-16347913/MI6-chief-warning-Britain-faces-blizzard-threats.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "link": "https://www.dailymail.com/news/article-16347913/MI6-chief-warning-Britain-faces-blizzard-threats.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "excerpt": "In a candid speech, Blaise Metreweli said the UK needed to 'buckle up for extraordinary changes ahead'.",
+      "summary": "In a candid speech, Blaise Metreweli said the UK needed to 'buckle up for extraordinary changes ahead'.",
+      "relative_time": "Sun, 06 Dec 2026 14:28:25 GMT",
+      "published": "Sun, 06 Dec 2026 14:28:25 GMT",
       "author": "Daily Mail UK",
       "feed": "Daily Mail UK",
       "feedName": "Daily Mail UK",
@@ -807,39 +807,39 @@
       "category": "Global",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://i.dailymail.com/1s/2026/12/05/16/112920519-0-image-a-37_1796486431528.jpg",
-      "scraped_at": "2026-12-06T13:38:56.763987+00:00"
+      "imageUrl": "https://i.dailymail.com/1s/2026/12/05/21/112925225-0-image-a-8_1796504785343.jpg",
+      "scraped_at": "2026-12-06T15:11:51.052981+00:00"
     },
     {
-      "id": "4bbede7b7cd9",
-      "headline": "Packers vs. Saints prediction: Micah Parsons answers the bell in must-win",
-      "title": "Packers vs. Saints prediction: Micah Parsons answers the bell in must-win",
-      "url": "https://nypost.com/2026/12/06/betting/packers-vs-saints-prediction-nfl-week-13-odds-picks-best-bets/",
-      "link": "https://nypost.com/2026/12/06/betting/packers-vs-saints-prediction-nfl-week-13-odds-picks-best-bets/",
-      "excerpt": "With Micah Parsons returning, back the Green Bay Packers as 5.5-point favorites against Spencer Rattler and the Saints.",
-      "summary": "With Micah Parsons returning, back the Green Bay Packers as 5.5-point favorites against Spencer Rattler and the Saints.",
-      "relative_time": "Sun, 06 Dec 2026 08:30:00 -0500",
-      "published": "Sun, 06 Dec 2026 08:30:00 -0500",
-      "author": "Erich Richter",
+      "id": "b5013023cc74",
+      "headline": "Kalshi promo code NYPMAX55: Trade $25, get up to $55 bonus for Eagles vs. Cardinals",
+      "title": "Kalshi promo code NYPMAX55: Trade $25, get up to $55 bonus for Eagles vs. Cardinals",
+      "url": "https://nypost.com/2026/12/06/betting/kalshi-promo-code-nypmax55-trade-25-get-up-to-55-bonus-for-eagles-vs-cardinals/",
+      "link": "https://nypost.com/2026/12/06/betting/kalshi-promo-code-nypmax55-trade-25-get-up-to-55-bonus-for-eagles-vs-cardinals/",
+      "excerpt": "Use Kalshi promo code NYPMAX55 to trade $25 and get up to a $55 bonus for Eagles vs. Cardinals.",
+      "summary": "Use Kalshi promo code NYPMAX55 to trade $25 and get up to a $55 bonus for Eagles vs. Cardinals.",
+      "relative_time": "Sun, 06 Dec 2026 10:00:00 -0500",
+      "published": "Sun, 06 Dec 2026 10:00:00 -0500",
+      "author": "Sean Treppedi",
       "feed": "New York Post",
       "feedName": "New York Post",
       "feedId": "f35f2eec037f",
       "category": "Global",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fpackers-saints-prediction.jpg?quality%3D90%26strip%3Dall",
-      "scraped_at": "2026-12-06T13:38:56.863164+00:00"
+      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2FAP_Eagles_Cowboys_Football__1711-100cd-0-1.jpg?quality%3D90%26strip%3Dall",
+      "scraped_at": "2026-12-06T15:11:51.142989+00:00"
     },
     {
-      "id": "fbfd5a574f0d",
-      "headline": "TV news hourly summary \u00b7 Dec 6, 13:03 UTC",
-      "title": "TV news hourly summary \u00b7 Dec 6, 13:03 UTC",
-      "url": "https://mastodon.archive.org/@tv/117739499276642476",
-      "link": "https://mastodon.archive.org/@tv/117739499276642476",
-      "excerpt": "Chuck Schumer says he will retire in 2028, citing the need to pass the torch. Army shooter Nidal Hasan was executed for the 2009 Fort Hood attack. Israel says it killed Hamas\u2019s military chief as a deadline to form a government approaches. Tornadoes and large hail hit Oklahoma and Texas, with more severe storms possible. Other stories included Trump naming Mike Waltz as press secretary and a rift with Republicans over Nvidia.",
-      "summary": "Chuck Schumer says he will retire in 2028, citing the need to pass the torch. Army shooter Nidal Hasan was executed for the 2009 Fort Hood attack. Israel says it killed Hamas\u2019s military chief as a deadline to form a government approaches. Tornadoes and large hail hit Oklahoma and Texas, with more severe storms possible. Other stories included Trump naming Mike Waltz as press secretary and a rift with Republicans over Nvidia.",
-      "relative_time": "Sun, 06 Dec 2026 13:03:03 +0000",
-      "published": "Sun, 06 Dec 2026 13:03:03 +0000",
+      "id": "abe6a3ef502b",
+      "headline": "TV news hourly summary \u00b7 Dec 6, 15:03 UTC",
+      "title": "TV news hourly summary \u00b7 Dec 6, 15:03 UTC",
+      "url": "https://mastodon.archive.org/@tv/117739971163447907",
+      "link": "https://mastodon.archive.org/@tv/117739971163447907",
+      "excerpt": "Senate Majority Leader Chuck Schumer says he won\u2019t seek reelection in 2028, setting up a succession fight. Senators questioned Nvidia CEO Jensen Huang, with lawmakers raising national-security concerns. Other stories included Israel\u2019s claim it killed Hamas\u2019s military chief, a Pentagon probe into an F-16 crash, severe storms in the South, and Congress facing a shutdown deadline.",
+      "summary": "Senate Majority Leader Chuck Schumer says he won\u2019t seek reelection in 2028, setting up a succession fight. Senators questioned Nvidia CEO Jensen Huang, with lawmakers raising national-security concerns. Other stories included Israel\u2019s claim it killed Hamas\u2019s military chief, a Pentagon probe into an F-16 crash, severe storms in the South, and Congress facing a shutdown deadline.",
+      "relative_time": "Sun, 06 Dec 2026 15:03:04 +0000",
+      "published": "Sun, 06 Dec 2026 15:03:04 +0000",
       "author": "Internet Archive TV News",
       "feed": "Internet Archive TV News (hourly summary)",
       "feedName": "Internet Archive TV News (hourly summary)",
@@ -848,15 +848,14 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "",
-      "scraped_at": "2026-12-06T13:38:59.600859+00:00"
+      "scraped_at": "2026-12-06T15:11:58.898154+00:00"
     }
   ],
-  "raw_summary": "### Pilot rescued after US fighter jet downed in Strait of Hormuz\n**Source:** BBC World News\n**Summary:** A U.S. fighter jet went down in the Strait of Hormuz, but the pilot was successfully rescued. U.S. President Donald Trump confirmed the pilot's safe recovery, stating he is in \"great shape.\" Authorities note that the exact cause of the crash remains unknown and under investigation.\n**Key Theme:** Defense\n\n### Five killed and foreign hostages seized in militant attack on Pakistan mine\n**Source:** BBC World News\n**Summary:** Militants launched an attack on the Reko Diq mining project in Pakistan's Balochistan province, killing five people. Foreign workers, reportedly including citizens from Australia and South Africa, were taken hostage during the raid. Security forces have been alerted as the situation unfolds in the region.\n**Key Theme:** Security\n\n### US rejects petition seeking recall of 2.2 million Tesla vehicles over acceleration claims\n**Source:** Reuters Top News\n**Summary:** Federal regulators in the United States have rejected a petition calling for the recall of roughly 2.2 million Tesla vehicles. The petition alleged safety risks related to sudden unintended acceleration claims. The decision officially concludes the agency's evaluation of the petition's demands.\n**Key Theme:** Regulation\n\n### At least 30 killed in attacks in Nigeria's Plateau state, youth group says\n**Source:** Reuters Top News\n**Summary:** Recent violent attacks in Nigeria's Plateau state have resulted in the deaths of at least 30 people, according to a local youth organization. The region has frequently suffered from outbreak incidents of intercommunal conflict and armed raids. Local authorities and security agencies are evaluating the impacted areas.\n**Key Theme:** Conflict\n\n### French riot police 'forcibly remove journalists from beach while allowing dozens of migrants to board small boats bound for Britain'\n**Source:** Daily Mail UK\n**Summary:** French riot police reportedly escorted at least four press photographers away from Hardelot-Plage on the northern coast of France. The removal occurred as dozens of migrants boarded small inflatable boats attempting to cross the English Channel to Britain. The actions of the authorities have sparked debates regarding press access and coastal patrol enforcement.\n**Key Theme:** Migration\n\n### Why Harry didn't get his guards back: As sources close to the prince hint at conspiracy to force the Sussexes out, royal security expert says he'll only get what he wants if he stops fighting and becomes a full-time working royal once more\n**Source:** Daily Mail UK\n**Summary:** Neil Basu, a former head of UK royalty protection, stated that Prince Harry's most direct route to regaining official security detail is to end legal actions and return as a full-time working royal. The advice follows continued court challenges by the Duke of Sussex regarding his security entitlement. Sources aligned with the prince have previously alleged systemic pressure regarding their departure from official duties.\n**Key Theme:** Security\n\n### Polymarket promo code NYPMAX1: Deposit $10, get $25 for Miami vs. Wake Forest\n**Source:** New York Post\n**Summary:** The article details a promotional gambling campaign offered by Polymarket for the Miami vs. Wake Forest college football matchup. New customers depositing $10 using the promo code NYPMAX1 receive a $25 deposit match bonus. The coverage acts as a promotional piece for sports betting operations.\n**Key Theme:** Betting\n\n### TV news hourly summary \u00b7 Dec 5, 15:03 UTC\n**Source:** Internet Archive TV News (hourly summary)\n**Summary:** This news broadcast digest covers multiple international stories, including an uncrewed U.S. boat rescuing a downed F-16 pilot and Donald Trump advocating for a $1.5 trillion defense budget. It details Senate scrutiny of Nvidia CEO Jensen Huang over potential Department of Justice referrals, as well as MI6 warnings regarding Russian cyber threats. Additional reporting covers the militant attack on a Pakistani mine and updates on the scheduled execution of Nidal Hasan.\n**Key Theme:** Digest",
-  "image_prompt": "Create a hyper-detailed, cinematic digital illustration in a dramatic, high-stakes news aesthetic that captures the key global events and themes of today.\n\nComposition:\nWide cinematic 16:9 frame. Multi-layered collage-style scene with strong diagonal composition. Foreground: metallic newsroom monitors, glowing holographic data streams, and dark reflective glass surfaces. Midground: split visual screens displaying global maps, satellite tracks, financial tickers, and high-contrast headlines. Background: dramatic city skyline at twilight with searchlights and volumetric atmospheric haze.\n\nLighting:\nHigh-contrast noir-cinematic lighting. Cold cyan and deep electric blue key lights combined with warm amber warning alerts.\n\nColor Palette:\nDeep midnight blue, dark slate gray, crimson red alert accents, neon cyan data overlays, and stark gold warm highlights.\n\nKey News Themes & Summaries of the Day to Visualise Conceptually:\n### Pilot rescued after US fighter jet downed in Strait of Hormuz\n**Source:** BBC World News\n**Summary:** A U.S. fighter jet went down in the Strait of Hormuz, but the pilot was successfully rescued. U.S. President Donald Trump confirmed the pilot's safe recovery, stating he is in \"great shape.\" Authorities note that the exact cause of the crash remains unknown and under investigation.\n**Key Theme:** Defense\n\n### Five killed and foreign hostages seized in militant attack on Pakistan mine\n**Source:** BBC World News\n**Summary:** Militants launched an attack on the Reko Diq mining project in Pakistan's Balochistan province, killing five people. Foreign workers, reportedly including citizens from Australia and South Africa, were taken hostage during the raid. Security forces have been alerted as the situation unfolds in the region.\n**Key Theme:** Security\n\n### US rejects petition seeking recall of 2.2 million Tesla vehicles over acceleration claims\n**Source:** Reuters Top News\n**Summary:** Federal regulators in the United States have rejected a petition calling for the recall of roughly 2.2 million Tesla vehicles. The petition alleged safety risks related to sudden unintended acceleration claims. The decision officially concludes the agency's evaluation of the petition's demands.\n**Key Theme:** Regulation\n\n### At least 30 killed in attacks in Nigeria's Plateau state, youth group says\n**Source:** Reuters Top News\n**Summary:** Recent violent attacks in Nigeria's Plateau state have \n\nVisual Style:\nPhotorealistic cinematic artwork, octane render detail, crisp vector interfaces, volumetric god rays. No readable text overlays.",
+  "raw_summary": "### Crowds Gather on Bondi Beach to Mark Anniversary of Mass Shooting\n**Source:** BBC World News\n**Summary:** Thousands of people gathered at Sydney's Bondi Beach to commemorate the one-year anniversary of a deadly mass shooting at a Hanukkah celebration. Mourners and community members assembled to honor the victims and offer support to affected families.\n**Key Theme:** Commemoration\n\n### Hamas Military Chief Killed in Overnight Gaza Strike\n**Source:** BBC World News\n**Summary:** The Israel Defense Forces announced that Nafez Sabih, the head of Hamas's military wing, was killed in an overnight airstrike in Gaza. Israel stated the targeted strike was carried out to eliminate the direct threat posed by the commander.\n**Key Theme:** Military Conflict\n\n### Death Toll From Attacks in Central Nigeria Rises to 80\n**Source:** Reuters Top News\n**Summary:** The death toll following recent violent attacks in central Nigeria has risen to at least 80 people, according to a local official. Emergency personnel and regional authorities continue to manage the aftermath as security efforts are heightened in the area.\n**Key Theme:** Violent Conflict\n\n### US Senate Democratic Leader Chuck Schumer to Retire in 2028\n**Source:** Reuters Top News\n**Summary:** U.S. Senate Democratic Leader Chuck Schumer announced that he will not seek re-election and plans to retire in 2028. His decision sets up a future leadership succession contest within the Democratic Senate caucus.\n**Key Theme:** US Politics\n\n### AI Could Lead to 'Human Extinction' Within Years Unless Safeguards Put in Place, Anthropic Investor Warns\n**Source:** Daily Mail UK\n**Summary:** Skype co-founder and Anthropic investor Jaan Tallinn warned that unchecked artificial intelligence development could pose an existential threat to humanity within a few years. He stated that governments currently fail to grasp the magnitude of the safety risks associated with advancing AI technologies.\n**Key Theme:** Artificial Intelligence\n\n### MI6 Chief Warns Year of Peril Ahead With 'Catastrophic Risk' AI Will Develop Chemical and Biological Weapons\n**Source:** Daily Mail UK\n**Summary:** MI6 chief Blaise Metreweli warned of severe security challenges ahead, pointing to catastrophic risks linked to rapidly evolving artificial intelligence. She expressed concern that AI could be exploited to develop chemical and biological weapons or to launch cyberattacks against critical national infrastructure.\n**Key Theme:** National Security\n\n### Kalshi Promo Code NYPMAX55: Trade $25, Get Up to $55 Bonus for Eagles vs. Cardinals\n**Source:** New York Post\n**Summary:** A promotional feature highlighted a financial trading offer available through the platform Kalshi ahead of a game between the Eagles and the Cardinals. Users who input a specific code and complete a qualifying trade can receive a bonus on the platform.\n**Key Theme:** Commercial Promotion\n\n### TV News Hourly Summary \u00b7 Dec 6, 15:03 UTC\n**Source:** Internet Archive TV News\n**Summary:** A television news digest summarized top stories including Senator Chuck Schumer's 2028 retirement announcement and congressional questioning of Nvidia CEO Jensen Huang regarding national security. Additional coverage focused on Israel's strike against a top Hamas leader, an ongoing military probe into an F-16 crash, severe southern weather, and impending federal shutdown deadlines.\n**Key Theme:** Media Summary",
+  "image_prompt": "Create a hyper-detailed, cinematic digital illustration in a dramatic, high-stakes news aesthetic that captures the key global events and themes of today.\n\nComposition:\nWide cinematic 16:9 frame. Multi-layered collage-style scene with strong diagonal composition. Foreground: metallic newsroom monitors, glowing holographic data streams, and dark reflective glass surfaces. Midground: split visual screens displaying global maps, satellite tracks, financial tickers, and high-contrast headlines. Background: dramatic city skyline at twilight with searchlights and volumetric atmospheric haze.\n\nLighting:\nHigh-contrast noir-cinematic lighting. Cold cyan and deep electric blue key lights combined with warm amber warning alerts.\n\nColor Palette:\nDeep midnight blue, dark slate gray, crimson red alert accents, neon cyan data overlays, and stark gold warm highlights.\n\nKey News Themes & Summaries of the Day to Visualise Conceptually:\n### Crowds Gather on Bondi Beach to Mark Anniversary of Mass Shooting\n**Source:** BBC World News\n**Summary:** Thousands of people gathered at Sydney's Bondi Beach to commemorate the one-year anniversary of a deadly mass shooting at a Hanukkah celebration. Mourners and community members assembled to honor the victims and offer support to affected families.\n**Key Theme:** Commemoration\n\n### Hamas Military Chief Killed in Overnight Gaza Strike\n**Source:** BBC World News\n**Summary:** The Israel Defense Forces announced that Nafez Sabih, the head of Hamas's military wing, was killed in an overnight airstrike in Gaza. Israel stated the targeted strike was carried out to eliminate the direct threat posed by the commander.\n**Key Theme:** Military Conflict\n\n### Death Toll From Attacks in Central Nigeria Rises to 80\n**Source:** Reuters Top News\n**Summary:** The death toll following recent violent attacks in central Nigeria has risen to at least 80 people, according to a local official. Emergency personnel and regional authorities continue to manage the aftermath as security efforts are heightened in the area.\n**Key Theme:** Violent Conflict\n\n### US Senate Democratic Leader Chuck Schumer to Retire in 2028\n**Source:** Reuters Top News\n**Summary:** U.S. Senate Democratic Leader Chuck Schumer announced that he will not seek re-election and plans to retire in 2028. His decision sets up a future leadership succession contest within the Democratic Senate caucus.\n**Key Theme:** US Politics\n\n##\n\nVisual Style:\nPhotorealistic cinematic artwork, octane render detail, crisp vector interfaces, volumetric god rays. No readable text overlays.",
   "public_index_path": "index.html",
   "current_html_path": "output/current/index.html",
   "data_current_html_path": "data/current/index.html",
-  "archive_html_path": "output/archive/2026-12-05/index.html",
-  "data_archive_html_path": "data/archive/2026-12-05/index.html",
-  "feed_hash": "5db4496cc3658665d6403f4dde68cd6f"
+  "archive_html_path": "output/archive/2026-12-06/index.html",
+  "data_archive_html_path": "data/archive/2026-12-06/index.html"
 }
