@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Intelligence Briefing – 2026-12-07</title>
+    <style>
+        :root {
+            --bg: #0f1115;
+            --card: #1a1d24;
+            --text: #e6e8ec;
+            --muted: #9ba1ad;
+            --accent: #3b82f6;
+            --border: #2a2e38;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; padding: 2rem 1rem; }
+        .container { max-width: 960px; margin: 0 auto; }
+        header { text-align: center; margin-bottom: 2rem; padding-bottom: 1.5rem; border-bottom: 1px solid var(--border); }
+        header h1 { font-size: 2.2rem; font-weight: 800; letter-spacing: -0.5px; margin-bottom: 0.4rem; color: #ffffff; }
+        header .date { color: var(--accent); font-size: 1rem; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; }
+        
+        .hero-image { width: 100%; border-radius: 16px; overflow: hidden; margin-bottom: 2.5rem; box-shadow: 0 16px 40px rgba(0, 0, 0, 0.6); border: 1px solid var(--border); background: #0b0f19; }
+        
+        /* Flexible Photo Collage Component */
+        .collage-wrapper { position: relative; width: 100%; }
+        .collage-header-pill {
+            position: absolute; top: 14px; left: 14px; z-index: 10;
+            background: rgba(15, 23, 42, 0.88); backdrop-filter: blur(8px);
+            border: 1px solid rgba(56, 189, 248, 0.35); color: #38bdf8;
+            padding: 5px 12px; border-radius: 999px; font-size: 11px; font-weight: 800;
+            letter-spacing: 0.5px; display: flex; align-items: center; gap: 6px; box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+        }
+        .collage-container {
+            display: grid; gap: 8px; background: #090d16; padding: 8px; border-radius: 16px; min-height: 280px;
+        }
+        .collage-container.collage-count-1 { grid-template-columns: 1fr; grid-template-rows: 360px; }
+        .collage-container.collage-count-1 .hero-tile { grid-row: auto; }
+
+        .collage-container.collage-count-2 { grid-template-columns: 1fr 1fr; grid-template-rows: 320px; }
+        .collage-container.collage-count-2 .hero-tile { grid-row: auto; }
+
+        .collage-container.collage-count-3 { grid-template-columns: 1.6fr 1fr; grid-template-rows: 170px 170px; }
+        .collage-container.collage-count-3 .hero-tile { grid-row: span 2; }
+
+        .collage-container.collage-count-4 { grid-template-columns: 1.6fr 1fr 1fr; grid-template-rows: 170px 170px; }
+        .collage-container.collage-count-4 .hero-tile { grid-row: span 2; }
+        .collage-container.collage-count-4 .collage-tile:nth-child(4) { grid-column: span 2; }
+
+        .collage-container.collage-count-5 { grid-template-columns: 1.8fr 1fr 1fr; grid-template-rows: 180px 180px; }
+        .collage-container.collage-count-5 .hero-tile { grid-row: span 2; }
+
+        @media (max-width: 768px) {
+            .collage-container,
+            .collage-container.collage-count-2,
+            .collage-container.collage-count-3,
+            .collage-container.collage-count-4,
+            .collage-container.collage-count-5 {
+                grid-template-columns: 1fr; grid-template-rows: auto;
+            }
+            .collage-tile, .hero-tile { min-height: 180px; }
+        }
+        .collage-tile {
+            position: relative; border-radius: 10px; overflow: hidden; background: #131927;
+            border: 1px solid rgba(255, 255, 255, 0.08); transition: transform 0.3s ease;
+        }
+        .collage-tile.hero-tile { grid-row: span 2; }
+        .collage-tile img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.4s ease; }
+        .collage-tile:hover img { transform: scale(1.06); }
+        .collage-overlay {
+            position: absolute; inset: 0;
+            background: linear-gradient(to top, rgba(11, 15, 23, 0.95) 0%, rgba(11, 15, 23, 0.2) 60%, transparent 100%);
+            display: flex; flex-direction: column; justify-content: flex-end; padding: 12px;
+        }
+        .collage-badge {
+            align-self: flex-start; background: rgba(56, 189, 248, 0.2); color: #38bdf8;
+            border: 1px solid rgba(56, 189, 248, 0.4); font-size: 10px; font-weight: 700;
+            text-transform: uppercase; padding: 2px 8px; border-radius: 999px; margin-bottom: 6px;
+        }
+        .collage-badge.hero-badge { background: rgba(16, 185, 129, 0.2); color: #34d399; border-color: rgba(16, 185, 129, 0.4); }
+        .collage-title { color: #ffffff; font-size: 12px; font-weight: 700; line-height: 1.35; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+        .hero-tile .collage-title { font-size: 17px; }
+
+        .stories { display: flex; flex-direction: column; gap: 1.5rem; margin-bottom: 3rem; }
+        .story { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 1.5rem; }
+        .story h2 { font-size: 1.25rem; font-weight: 700; margin-bottom: 0.75rem; color: #f1f3f5; }
+        .story-body { color: var(--muted); font-size: 0.98rem; overflow-wrap: anywhere; word-break: break-word; }
+        .story h2, .mini-card h3, .mini-card p { overflow-wrap: anywhere; }
+        .container { min-width: 0; max-width: 100%; }
+        .section-title { font-size: 1.3rem; font-weight: 800; color: var(--accent); margin: 2rem 0 1rem; border-bottom: 2px solid var(--border); padding-bottom: 0.5rem; }
+        .segmented-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; margin-bottom: 2rem; }
+        .mini-card { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 1rem; }
+        .mini-card.scraped { border-left: 3px solid #8b5cf6; }
+        .mini-card.rss { border-left: 3px solid #3b82f6; }
+        .source-tag { font-size: 0.75rem; font-weight: bold; color: var(--accent); margin-bottom: 0.4rem; }
+        .mini-card h3 { font-size: 0.95rem; font-weight: 700; margin-bottom: 0.4rem; }
+        .mini-card h3 a { color: #f1f3f5; text-decoration: none; }
+        .mini-card h3 a:hover { text-decoration: underline; color: var(--accent); }
+        .mini-card p { font-size: 0.82rem; color: var(--muted); line-height: 1.4; }
+        footer { text-align: center; margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.85rem; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="date">2026-12-07</div>
+            <h1>Daily Intelligence Briefing</h1>
+        </header>
+
+        <div class="hero-image">
+            
+                
+    <div class="collage-wrapper">
+        <div class="collage-header-pill">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7"/><path d="M16 5h5v5"/><path d="m21 5-9 9"/></svg>
+            <span>Parsed Feeds Mixed Photo Collage (5 Photos)</span>
+        </div>
+        <div class="collage-container collage-count-5">
+            <div class="collage-tile hero-tile">
+                <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Ron Paul: Will Congress Defund President Trump’s Iran War?" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+                <div class="collage-overlay">
+                    <span class="collage-badge hero-badge">Alex Jones Live (Scraper)</span>
+                    <h3 class="collage-title hero-title">Ron Paul: Will Congress Defund President Trump’s Iran War?</h3>
+                </div>
+            </div>
+            
+        <div class="collage-tile">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b147/live/ee7d19f0-f244-11f1-99b6-a35a62fa4264.jpg" alt="Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM" loading="lazy" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+            <div class="collage-overlay">
+                <span class="collage-badge">BBC World News</span>
+                <h4 class="collage-title">Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM</h4>
+            </div>
+        </div>
+        
+        <div class="collage-tile">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0262/live/bc554ac0-f239-11f1-a094-5fdc692f3e33.jpg" alt="Eisenkot&#x27;s plan could make him Israel&#x27;s next PM - but it&#x27;s a gamble" loading="lazy" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+            <div class="collage-overlay">
+                <span class="collage-badge">BBC World News</span>
+                <h4 class="collage-title">Eisenkot&#x27;s plan could make him Israel&#x27;s next PM - but it&#x27;s a gamble</h4>
+            </div>
+        </div>
+        
+        <div class="collage-tile">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc9e/live/fcdb04b0-f255-11f1-a7b6-7f8dac36caa4.jpg" alt="Nvidia shares fall further as Huang&#x27;s affair delays financial filing" loading="lazy" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+            <div class="collage-overlay">
+                <span class="collage-badge">BBC World News</span>
+                <h4 class="collage-title">Nvidia shares fall further as Huang&#x27;s affair delays financial filing</h4>
+            </div>
+        </div>
+        
+        <div class="collage-tile">
+            <img src="https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="UK watchdogs to set out rules for tokenised markets by 2028 - Reuters" loading="lazy" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+            <div class="collage-overlay">
+                <span class="collage-badge">Reuters Top News</span>
+                <h4 class="collage-title">UK watchdogs to set out rules for tokenised markets by 2028 - Reuters</h4>
+            </div>
+        </div>
+        
+        </div>
+    </div>
+    
+            
+        </div>
+
+        <main class="stories">
+            
+        <div class="story">
+            <h2>Ron Paul: Will Congress Defund President Trump’s Iran War?</h2>
+            <div class="story-body"><strong>Source:</strong> Alex Jones Live (Scraper)<br><strong>Summary:</strong> NO, because it is a bi partisan effort in the Junited States of Amerika, as both parties are owned and controlled by Israel. The greater Israel Project is a huge capstone of Agenda 2030, which will result in the Jew World Order, and the complete ensl...</div>
+        </div>
+        
+        <div class="story">
+            <h2>Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM</h2>
+            <div class="story-body"><strong>Source:</strong> BBC World News<br><strong>Summary:</strong> Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks....</div>
+        </div>
+        
+        <div class="story">
+            <h2>Eisenkot&#x27;s plan could make him Israel&#x27;s next PM - but it&#x27;s a gamble</h2>
+            <div class="story-body"><strong>Source:</strong> BBC World News<br><strong>Summary:</strong> The divided parliament must approve Gadi Eisenkot&#x27;s new government in a precarious confidence vote in the next seven days....</div>
+        </div>
+        
+        <div class="story">
+            <h2>UK watchdogs to set out rules for tokenised markets by 2028 - Reuters</h2>
+            <div class="story-body"><strong>Source:</strong> Reuters Top News<br><strong>Summary:</strong> UK watchdogs to set out rules for tokenised markets by 2028 Reuters...</div>
+        </div>
+        
+        <div class="story">
+            <h2>Banksy unveils understated tribute to actor Michael Caine - Reuters</h2>
+            <div class="story-body"><strong>Source:</strong> Reuters Top News<br><strong>Summary:</strong> Banksy unveils understated tribute to actor Michael Caine Reuters...</div>
+        </div>
+        
+        <div class="story">
+            <h2>Enzo Maresca denies knowledge of guilty Man City verdict before £420m summer splurge... as club&#x27;s top execs risk being kicked OUT of football amid investigation into commission&#x27;s bombshell 958-page report</h2>
+            <div class="story-body"><strong>Source:</strong> Daily Mail UK<br><strong>Summary:</strong> Enzo Maresca revealed that he had not been made aware of the independent commission&#x27;s guilty verdicts for breaching financial rules when Manchester City were informed in July....</div>
+        </div>
+        
+        <div class="story">
+            <h2>Barron Trump&#x27;s secret generous action to help Melania&#x27;s personal pet project revealed</h2>
+            <div class="story-body"><strong>Source:</strong> Daily Mail UK<br><strong>Summary:</strong> Barron Trump is a behind-the-scenes player in his mother First Lady Melania Trump&#x27;s agenda to help kids leaving the foster care system....</div>
+        </div>
+        
+        <div class="story">
+            <h2>TV news hourly summary · Dec 7, 18:03 UTC</h2>
+            <div class="story-body"><strong>Source:</strong> Internet Archive TV News (hourly summary)<br><strong>Summary:</strong> Teen suspects charged in a subway beating are due in court. Chuck Schumer’s planned retirement has fueled speculation about Alexandria Ocasio-Cortez’s political plans; New York proposes universal child care, with a reported $3 billion cost. Zelensky ...</div>
+        </div>
+        
+        </main>
+
+        <div class='section-title'>Custom HTML Scraped Feeds</div><div class='segmented-grid'>
+            <div class='mini-card scraped'>
+                <div class='source-tag'>Alex Jones Live (Scraper)</div>
+                <h3><a href='https://www.alexjoneslive.com/2026/12/07/ron-paul-will-congress-defund-president-trumps-iran-war/' target='_blank' rel='noopener'>Ron Paul: Will Congress Defund President Trump’s Iran War?</a></h3>
+                <p>NO, because it is a bi partisan effort in the Junited States of Amerika, as both parties are owned and controlled by Israel. The greater Israel Project is a huge capstone of Agenda 2030, which will re...</p>
+            </div>
+            </div>
+        <div class='section-title'>Global &amp; Alternative RSS Feeds</div><div class='segmented-grid'>
+            <div class='mini-card rss'>
+                <div class='source-tag'>BBC World News</div>
+                <h3><a href='https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&amp;at_campaign=rss' target='_blank' rel='noopener'>Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM</a></h3>
+                <p>Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>BBC World News</div>
+                <h3><a href='https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&amp;at_campaign=rss' target='_blank' rel='noopener'>Eisenkot&#x27;s plan could make him Israel&#x27;s next PM - but it&#x27;s a gamble</a></h3>
+                <p>The divided parliament must approve Gadi Eisenkot&#x27;s new government in a precarious confidence vote in the next seven days....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>BBC World News</div>
+                <h3><a href='https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&amp;at_campaign=rss' target='_blank' rel='noopener'>Nvidia shares fall further as Huang&#x27;s affair delays financial filing</a></h3>
+                <p>The chipmaker said those weaknesses related to Huang&#x27;s affair and other policy violations....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Reuters Top News</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMilwFBVV95cUxNejVwMlpwQmMxZnlnZmJ1MTMwc01NTUNJRDRSVmxHQnFhUWhYa2JqNk5PVGFkN1lGQkRjb0VGTURJamtodThHUFgyWjA2NmZPZ3l6SF9EZEZacHBDTHNoaWRVVmxfSXAxR0Nva2pTTm91TlVyaHo2aXYtQ1JmRUpYNUVyYnk4U0tDODBUOFVQd0prMmNLU1hF?oc=5' target='_blank' rel='noopener'>UK watchdogs to set out rules for tokenised markets by 2028 - Reuters</a></h3>
+                <p>UK watchdogs to set out rules for tokenised markets by 2028 Reuters...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Reuters Top News</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMisAFBVV95cUxPYXRVNE1nV0Z5bkxYVUJGUUREaDM2dWg1M0QybkJzcThDSm1tVWJZc0V3blBlUzhQbFhaNTljZVRjVVRIWVN4YnFEOVR0N2lNWGx2SFFUOUQtcTVxd2FEMHFndkJFd1Y4MjZ6dmhZTWdTUHF1NFQwLU5oWFlZSmpzY2FUZjY4ZjBaR2x0V3pReFlBYXliVG9xVFQ5bFJsUU9Qa2JaakZRUzhNOFc3dVpJNQ?oc=5' target='_blank' rel='noopener'>Banksy unveils understated tribute to actor Michael Caine - Reuters</a></h3>
+                <p>Banksy unveils understated tribute to actor Michael Caine Reuters...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Reuters Top News</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMi1wFBVV95cUxPb2EwSE1UdEwzOWFCb0lJZWk3dmY1RzgyWERLa1RmQ2s3RVZZMV9IaVVRVXVQVXBDdTkxN1huYkJzT2R3R3pCU3RiRFhaenBHN2tEeVMtU0l3bEJzb3NPczRqeHBHR1d0ZlU4aXg0S0tXaTFycEZWQkNNdXl2eTRLTUxpajhGTVRNemNIcjZmSmNfamtGSmJ5MWZfS2VXM2V4Yk0zSUR0YmpmZmxRM2FvY0ZSTUhHM09tRGVoNWtKcDhRYzBmeS1PVy1KRTBJdVo2ZmFnR1BuRQ?oc=5' target='_blank' rel='noopener'>US Supreme Court rejects Intel, Google challenge to US agency&#x27;s patent-review policy - Reuters</a></h3>
+                <p>US Supreme Court rejects Intel, Google challenge to US agency&#x27;s patent-review policy Reuters...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Daily Mail UK</div>
+                <h3><a href='https://www.dailymail.com/sport/football/article-16351041/Man-Citys-execs-kicked-football-Independent-Football-Regulator-open-investigation-following-bombshell-958-page-publication.html?ns_mchannel=rss&amp;ns_campaign=1490&amp;ito=1490' target='_blank' rel='noopener'>Enzo Maresca denies knowledge of guilty Man City verdict before £420m summer splurge... as club&#x27;s top execs risk being kicked OUT of football amid investigation into commission&#x27;s bombshell 958-page report</a></h3>
+                <p>Enzo Maresca revealed that he had not been made aware of the independent commission&#x27;s guilty verdicts for breaching financial rules when Manchester City were informed in July....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Daily Mail UK</div>
+                <h3><a href='https://www.dailymail.com/news/article-16345587/barron-trump-secret-generous-action.html?ns_mchannel=rss&amp;ns_campaign=1490&amp;ito=1490' target='_blank' rel='noopener'>Barron Trump&#x27;s secret generous action to help Melania&#x27;s personal pet project revealed</a></h3>
+                <p>Barron Trump is a behind-the-scenes player in his mother First Lady Melania Trump&#x27;s agenda to help kids leaving the foster care system....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Daily Mail UK</div>
+                <h3><a href='https://www.dailymail.com/news/article-16350495/BBC-producer-avoids-jail-attacking-nine-year-old-hockey-stick-slamming-head-car-handbrake-jabbing-keys-four-year-campaign-abuse.html?ns_mchannel=rss&amp;ns_campaign=1490&amp;ito=1490' target='_blank' rel='noopener'>BBC producer avoids jail after attacking nine-year-old with a hockey stick, slamming his head into car handbrake and jabbing him with keys during four-year campaign of abuse</a></h3>
+                <p>Tara Stewart, who has not yet been sacked by the BBC despite pleading guilty to child cruelty earlier in 2026, called the child a &#x27;f***ing bastard&#x27;, &#x27;a piece of s***&#x27; and a &#x27;u...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>New York Post</div>
+                <h3><a href='https://nypost.com/2026/12/07/us-news/zelensky-says-us-can-stop-ukraine-war-if-it-puts-pressure-on-putin/' target='_blank' rel='noopener'>Zelensky says US ‘can stop’ Ukraine war if it puts ‘pressure’ on Putin</a></h3>
+                <p>&quot;America can stop this war — if it puts pressure on the aggressor,&quot; Zelensky told the annual Crimea Platform meeting in London on Monday....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>New York Post</div>
+                <h3><a href='https://nypost.com/2026/12/07/us-news/murdered-nevada-womans-family-begged-for-help-before-she-was-kidnapped-killed-by-abusive-ex/' target='_blank' rel='noopener'>Murdered Nevada woman’s family begged for help before she was kidnapped, killed by abusive ex</a></h3>
+                <p>“We are not just asking for prayers, we are asking for a law with her name on it,&quot; Allison Saul&#x27;s uncle said. &quot;So the next young woman who is scared in her own home gets help while ther...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>New York Post</div>
+                <h3><a href='https://nypost.com/2026/12/07/us-news/daniel-penny-blasts-mamdani-calls-for-modern-day-boston-tea-party-after-calling-out-aoc-double-standard/' target='_blank' rel='noopener'>Daniel Penny blasts Mamdani, calls for ‘modern day’ Boston Tea Party after calling out AOC double standard</a></h3>
+                <p>Daniel Penny directed his ire toward Mayor Zohran Mamdani and called for a “modern day Boston Tea Party” on Monday a day after ripping into the politician’s lefty ally, House Rep. Alexandria Ocasio Co...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>100% Fed Up</div>
+                <h3><a href='https://100percentfedup.com/alleged-bomb-threat-temporarily-closes-major-airport/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=alleged-bomb-threat-temporarily-closes-major-airport' target='_blank' rel='noopener'>Alleged Bomb Threat Temporarily Closes Major Airport</a></h3>
+                <p>An alleged bomb threat against a Turkish Airlines flight from Istanbul temporarily closed the airport in Croatia’s capital, Zagreb, on […]...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>100% Fed Up</div>
+                <h3><a href='https://100percentfedup.com/authorities-search-pilot-following-crash-after-dropping-anti/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=authorities-search-pilot-following-crash-after-dropping-anti' target='_blank' rel='noopener'>Authorities Search For Pilot Following Crash After Dropping “Anti-Cuban” Leaflets Over Havana</a></h3>
+                <p>Authorities are searching for a Canadian pilot who dropped leaflets advocating for free speech and free elections in Cuba while […]...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>100% Fed Up</div>
+                <h3><a href='https://100percentfedup.com/elon-musks-father-hospitalized-rome/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=elon-musks-father-hospitalized-rome' target='_blank' rel='noopener'>Elon Musk’s Father Hospitalized In Rome</a></h3>
+                <p>Errol Musk, Elon Musk’s father, has been hospitalized in Rome after suffering a suspected transient ischemic attack, sometimes known as […]...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Federalist</div>
+                <h3><a href='https://thefederalist.com/2026/12/07/exclusive-report-shows-googles-search-bias-shot-as-high-as-20-to-1-in-favor-of-left-leaning-outlets/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=exclusive-report-shows-googles-search-bias-shot-as-high-as-20-to-1-in-favor-of-left-leaning-outlets' target='_blank' rel='noopener'>Exclusive: Report Shows Google’s Search Bias Shot As High As 20 To 1 In Favor Of Left-Leaning Outlets</a></h3>
+                <p>&#x27;A search engine that favors one side of the aisle for every lawmaker it touches is shaping what voters see, and Google owes the public a straight answer about why,&#x27; MRC&#x27;s David Bozell ...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Federalist</div>
+                <h3><a href='https://thefederalist.com/2026/12/07/giant-national-boondoggle-gains-traction-as-california-lunatics-head-for-d-c/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=giant-national-boondoggle-gains-traction-as-california-lunatics-head-for-d-c' target='_blank' rel='noopener'>Giant National Boondoggle Gains Traction As California Lunatics Head For D.C.</a></h3>
+                <p>A big new class of California Democrats, having funded hypothetical future bullet trains in their own state, are excited for national high-speed rail....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Federalist</div>
+                <h3><a href='https://thefederalist.com/2026/12/07/docs-usaid-staff-hid-democrat-efforts-to-police-speech-online/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=docs-usaid-staff-hid-democrat-efforts-to-police-speech-online' target='_blank' rel='noopener'>Docs: USAID Staff Hid Democrat Efforts To Police Speech Online</a></h3>
+                <p>Many of the communications detail deliberate deception of voters and elected officials by highly positioned public employees....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Blaze</div>
+                <h3><a href='https://www.theblaze.com/lifestyle/smile-more-female-golfer-advice' target='_blank' rel='noopener'>&#x27;Put a smile on your face&#x27;: Golf pro dares to gives teen girls a dose of old-fashioned wisdom</a></h3>
+                <p>A veteran LPGA professional is giving young girls some decidedly old-fashioned advice. The strangest part is how completely normal it sounds. &#x27;Put your shoulders back and your chin up right now.&...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Blaze</div>
+                <h3><a href='https://www.theblaze.com/news/racist-fraud-biden-poet-laureate-blames-white-supremacy-for-black-teens-alleged-lethal-beating-of-chinese-chef' target='_blank' rel='noopener'>&#x27;Racist fraud&#x27;: Biden poet blames &#x27;white supremacy&#x27; after &#x27;black teens&#x27; allegedly beat Chinese man to death</a></h3>
+                <p>The young poet at President Joe Biden&#x27;s inauguration has figured out what to blame for the brutal slaying of a Chinese chef in New York City: &quot;white supremacy.&quot; Jie Cai &quot;Jacky&quot...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Blaze</div>
+                <h3><a href='https://www.theblaze.com/news/school-principal-reportedly-uses-his-body-to-protect-girl-getting-beaten-up-by-mob-outside-school-and-he-also-gets-pummeled' target='_blank' rel='noopener'>School principal reportedly uses his body to protect girl getting beaten up by mob outside school — and he also gets pummeled</a></h3>
+                <p>A St. Louis charter school principal reportedly used his body to protect a girl who was getting beaten up by a mob outside the school last week — and the principal also got pummeled in the process. KM...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Hot Air</div>
+                <h3><a href='https://hotair.com/john-s-2/2026/12/07/trump-revives-construction-project-near-lincoln-memorial-n3821672' target='_blank' rel='noopener'>Trump Unveils Renderings of Construction Project Near Lincoln Memorial</a></h3>
+                <p>Trump Unveils Renderings of Construction Project Near Lincoln Memorial...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Hot Air</div>
+                <h3><a href='https://hotair.com/headlines/2026/12/07/ice-arrests-dozens-of-illegal-aliens-in-indiana-including-9-with-final-deportation-orders-n3821646' target='_blank' rel='noopener'>ICE Arrests Dozens Of Illegal Aliens In Indiana, Including 9 With Final Deportation Orders</a></h3>
+                <p>ICE Arrests Dozens Of Illegal Aliens In Indiana, Including 9 With Final Deportation Orders...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Hot Air</div>
+                <h3><a href='https://hotair.com/ed-morrissey/2026/12/07/cbs-doj-investigating-espionage-at-nvidia-n3821667' target='_blank' rel='noopener'>CBS: DOJ Investigating Nvidia CEO&#x27;s Paramour for Exactly What You Think</a></h3>
+                <p>CBS: DOJ Investigating Nvidia CEO&#x27;s Paramour for Exactly What You Think...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Judicial Watch</div>
+                <h3><a href='https://www.judicialwatch.org/leftist-groups-seek-to-block-california-voter-roll-cleanup/' target='_blank' rel='noopener'>Leftist Groups Seek to Block California Voter Roll Cleanup</a></h3>
+                <p>Leftist Groups Push to Prevent Clean Up of California Voter Rolls The Court Should Unseal Redacted Ilhan Omar…...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Judicial Watch</div>
+                <h3><a href='https://www.judicialwatch.org/sues-details-reported-us-intelligence-warnings-aimed-blocking-conservative-populist-political-party-entering-austrias-government/' target='_blank' rel='noopener'>Judicial Watch Sues for Details of Reported U.S. Intelligence ‘Warnings’ Aimed at Blocking Conservat...</a></h3>
+                <p>(Washington, DC) – Judicial Watch announced today that it filed a Freedom of Information Act (FOIA) lawsuit for…...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Judicial Watch</div>
+                <h3><a href='https://www.judicialwatch.org/sues-seth-rich-prosecutors-records-after-fbi-told-court-it-found-no-records-on-rich/' target='_blank' rel='noopener'>Judicial Watch Sues for Seth Rich Prosecutor’s Records After FBI Told Court It Found No Records on R...</a></h3>
+                <p>(Washington, DC) – Judicial Watch announced today that it filed a Freedom of Information Act (FOIA) lawsuit against…...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>American Thinker</div>
+                <h3><a href='https://www.americanthinker.com/articles/2026/12/jd-vance-fake-populist-real-elitist/' target='_blank' rel='noopener'>JD Vance: Fake ‘Populist,’ Real Elitist</a></h3>
+                <p>Photo Credit: AI for American Thinker By Joseph Ford Cotto Vance’s ever-changing, often contradictory positions over the years have little to do with core values and more to do with what he thinks wil...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>American Thinker</div>
+                <h3><a href='https://www.americanthinker.com/articles/2026/12/for-jd-vance-to-have-a-chance/' target='_blank' rel='noopener'>For JD Vance To Have A Chance...</a></h3>
+                <p>Photo Credit: AI for American Thinker By Arthur Schaper If the Vice President wants a shot at the White House in 2028, he must stop trying to be all things to all people, and he must shed Tucker Carls...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>American Thinker</div>
+                <h3><a href='https://www.americanthinker.com/articles/2026/12/some-choice-words-for-king-charles/' target='_blank' rel='noopener'>Some Choice Words For King Charles</a></h3>
+                <p>Photo Credit: Pxhere By J.B. Shurk Britain has no business policing artificial intelligence when its leaders lack the natural kind....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Epoch Times</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMimwFBVV95cUxOQklqR1N1Tnd1TTN0R083eVJsaExYZFRYTXZlcDFwSGxFcTZPdDktX1pDd3pqUVVaVHg2dWFpYllzMnhrZ3RnM2pIc0tWdVpGTm9pTnAwLUdiQ0FVSW5lMlF2WmVHVWVLckc0aEtrZmdOZEw5WERaT05CVkYzQllnMVA5cG03SlZyeFVEZk4wS3V5Y3FNemNzekhnMA?oc=5' target='_blank' rel='noopener'>Fort Hood Shooter Executed by Firing Squad - The Epoch Times</a></h3>
+                <p>Fort Hood Shooter Executed by Firing Squad The Epoch Times...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Epoch Times</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMifEFVX3lxTE5sQ3M3ZTFkX19VVEFHSHNEX1BmTmZTZzlkemFnVUZfVjBja010TlFJTmIzaU1IU1BlZVRXRU1vemVIREhQeTNpZktjdEFjeGVCS0R3cXRrYVdkZ3VGRXBteUNHeTZ2UklaaWlpTnk5dEJSbF9wOWJvMFhRVjc?oc=5' target='_blank' rel='noopener'>Spot the Difference Daily- Play Now online &amp; 100% Free - The Epoch Times</a></h3>
+                <p>Spot the Difference Daily- Play Now online &amp; 100% Free The Epoch Times...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Epoch Times</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMiREFVX3lxTFBSU2dZLXZaX21HbzlKWGxkWnM1eEQwNEZ3VE4xUkJFWFJWSkJ3d0pSY2c4MTBKZXctUXdyWWdicWJQaklP?oc=5' target='_blank' rel='noopener'>The Epoch Times | Breaking News, Latest News, World News and Videos - The Epoch Times</a></h3>
+                <p>The Epoch Times | Breaking News, Latest News, World News and Videos The Epoch Times...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Internet Archive TV News (hourly summary)</div>
+                <h3><a href='https://mastodon.archive.org/@tv/117746341316262495' target='_blank' rel='noopener'>TV news hourly summary · Dec 7, 18:03 UTC</a></h3>
+                <p>Teen suspects charged in a subway beating are due in court. Chuck Schumer’s planned retirement has fueled speculation about Alexandria Ocasio-Cortez’s political plans; New York proposes universal chil...</p>
+            </div>
+            </div>
+
+        <footer>
+            Automated Segmented Pipeline powered by HTML Scrapers, 11 Global RSS Feeds &amp; Google Gemini AI &bull; 2026-12-07
+        </footer>
+    </div>
+</body>
+</html>

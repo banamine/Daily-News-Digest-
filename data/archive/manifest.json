@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-07",
+    "timestamp": "2026-12-07T18:23:51.818606+00:00",
+    "stories_count": 8,
+    "headlines": [
+      "Ron Paul: Will Congress Defund President Trump\u2019s Iran War?",
+      "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
+      "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
+      "UK watchdogs to set out rules for tokenised markets by 2028 - Reuters",
+      "Banksy unveils understated tribute to actor Michael Caine - Reuters"
+    ],
+    "archive_html_path": "data/archive/2026-12-07/index.html",
+    "data_json_path": "data/archive/2026-12-07/data.json"
+  },
+  {
     "date": "2026-12-06",
     "timestamp": "2026-12-06T15:17:29.100896+00:00",
     "stories_count": 8,
