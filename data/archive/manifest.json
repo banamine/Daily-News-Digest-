@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-08",
+    "timestamp": "2026-12-08T17:45:45.810589+00:00",
+    "stories_count": 8,
+    "headlines": [
+      "World on borrowed time with AI safety, Microsoft warns",
+      "Far right takes power in German state for first time since World War Two",
+      "US charges person working on behalf of Megaspeed with diverting Nvidia technology to China - Reuters",
+      "US NSA says it is collaborating with AI firms to defend against foreign spies - Reuters",
+      "Labour dumbs down inspections with Ofsted told to consider 'context' of schools when ranking them"
+    ],
+    "archive_html_path": "data/archive/2026-12-08/index.html",
+    "data_json_path": "data/archive/2026-12-08/data.json"
+  },
+  {
     "date": "2026-12-07",
     "timestamp": "2026-12-07T18:23:51.818606+00:00",
     "stories_count": 8,

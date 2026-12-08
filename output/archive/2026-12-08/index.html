@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Intelligence Briefing – 2026-12-08</title>
+    <style>
+        :root {
+            --bg: #0f1115;
+            --card: #1a1d24;
+            --text: #e6e8ec;
+            --muted: #9ba1ad;
+            --accent: #3b82f6;
+            --border: #2a2e38;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; padding: 2rem 1rem; }
+        .container { max-width: 960px; margin: 0 auto; }
+        header { text-align: center; margin-bottom: 2rem; padding-bottom: 1.5rem; border-bottom: 1px solid var(--border); }
+        header h1 { font-size: 2.2rem; font-weight: 800; letter-spacing: -0.5px; margin-bottom: 0.4rem; color: #ffffff; }
+        header .date { color: var(--accent); font-size: 1rem; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; }
+        
+        .hero-image { width: 100%; border-radius: 16px; overflow: hidden; margin-bottom: 2.5rem; box-shadow: 0 16px 40px rgba(0, 0, 0, 0.6); border: 1px solid var(--border); background: #0b0f19; }
+        
+        /* Flexible Photo Collage Component */
+        .collage-wrapper { position: relative; width: 100%; }
+        .collage-header-pill {
+            position: absolute; top: 14px; left: 14px; z-index: 10;
+            background: rgba(15, 23, 42, 0.88); backdrop-filter: blur(8px);
+            border: 1px solid rgba(56, 189, 248, 0.35); color: #38bdf8;
+            padding: 5px 12px; border-radius: 999px; font-size: 11px; font-weight: 800;
+            letter-spacing: 0.5px; display: flex; align-items: center; gap: 6px; box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+        }
+        .collage-container {
+            display: grid; gap: 8px; background: #090d16; padding: 8px; border-radius: 16px; min-height: 280px;
+        }
+        .collage-container.collage-count-1 { grid-template-columns: 1fr; grid-template-rows: 360px; }
+        .collage-container.collage-count-1 .hero-tile { grid-row: auto; }
+
+        .collage-container.collage-count-2 { grid-template-columns: 1fr 1fr; grid-template-rows: 320px; }
+        .collage-container.collage-count-2 .hero-tile { grid-row: auto; }
+
+        .collage-container.collage-count-3 { grid-template-columns: 1.6fr 1fr; grid-template-rows: 170px 170px; }
+        .collage-container.collage-count-3 .hero-tile { grid-row: span 2; }
+
+        .collage-container.collage-count-4 { grid-template-columns: 1.6fr 1fr 1fr; grid-template-rows: 170px 170px; }
+        .collage-container.collage-count-4 .hero-tile { grid-row: span 2; }
+        .collage-container.collage-count-4 .collage-tile:nth-child(4) { grid-column: span 2; }
+
+        .collage-container.collage-count-5 { grid-template-columns: 1.8fr 1fr 1fr; grid-template-rows: 180px 180px; }
+        .collage-container.collage-count-5 .hero-tile { grid-row: span 2; }
+
+        @media (max-width: 768px) {
+            .collage-container,
+            .collage-container.collage-count-2,
+            .collage-container.collage-count-3,
+            .collage-container.collage-count-4,
+            .collage-container.collage-count-5 {
+                grid-template-columns: 1fr; grid-template-rows: auto;
+            }
+            .collage-tile, .hero-tile { min-height: 180px; }
+        }
+        .collage-tile {
+            position: relative; border-radius: 10px; overflow: hidden; background: #131927;
+            border: 1px solid rgba(255, 255, 255, 0.08); transition: transform 0.3s ease;
+        }
+        .collage-tile.hero-tile { grid-row: span 2; }
+        .collage-tile img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.4s ease; }
+        .collage-tile:hover img { transform: scale(1.06); }
+        .collage-overlay {
+            position: absolute; inset: 0;
+            background: linear-gradient(to top, rgba(11, 15, 23, 0.95) 0%, rgba(11, 15, 23, 0.2) 60%, transparent 100%);
+            display: flex; flex-direction: column; justify-content: flex-end; padding: 12px;
+        }
+        .collage-badge {
+            align-self: flex-start; background: rgba(56, 189, 248, 0.2); color: #38bdf8;
+            border: 1px solid rgba(56, 189, 248, 0.4); font-size: 10px; font-weight: 700;
+            text-transform: uppercase; padding: 2px 8px; border-radius: 999px; margin-bottom: 6px;
+        }
+        .collage-badge.hero-badge { background: rgba(16, 185, 129, 0.2); color: #34d399; border-color: rgba(16, 185, 129, 0.4); }
+        .collage-title { color: #ffffff; font-size: 12px; font-weight: 700; line-height: 1.35; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+        .hero-tile .collage-title { font-size: 17px; }
+
+        .stories { display: flex; flex-direction: column; gap: 1.5rem; margin-bottom: 3rem; }
+        .story { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 1.5rem; }
+        .story h2 { font-size: 1.25rem; font-weight: 700; margin-bottom: 0.75rem; color: #f1f3f5; }
+        .story-body { color: var(--muted); font-size: 0.98rem; overflow-wrap: anywhere; word-break: break-word; }
+        .story h2, .mini-card h3, .mini-card p { overflow-wrap: anywhere; }
+        .container { min-width: 0; max-width: 100%; }
+        .section-title { font-size: 1.3rem; font-weight: 800; color: var(--accent); margin: 2rem 0 1rem; border-bottom: 2px solid var(--border); padding-bottom: 0.5rem; }
+        .segmented-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; margin-bottom: 2rem; }
+        .mini-card { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 1rem; }
+        .mini-card.scraped { border-left: 3px solid #8b5cf6; }
+        .mini-card.rss { border-left: 3px solid #3b82f6; }
+        .source-tag { font-size: 0.75rem; font-weight: bold; color: var(--accent); margin-bottom: 0.4rem; }
+        .mini-card h3 { font-size: 0.95rem; font-weight: 700; margin-bottom: 0.4rem; }
+        .mini-card h3 a { color: #f1f3f5; text-decoration: none; }
+        .mini-card h3 a:hover { text-decoration: underline; color: var(--accent); }
+        .mini-card p { font-size: 0.82rem; color: var(--muted); line-height: 1.4; }
+        footer { text-align: center; margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.85rem; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="date">2026-12-08</div>
+            <h1>Daily Intelligence Briefing</h1>
+        </header>
+
+        <div class="hero-image">
+            
+                
+    <div class="collage-wrapper">
+        <div class="collage-header-pill">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7"/><path d="M16 5h5v5"/><path d="m21 5-9 9"/></svg>
+            <span>Parsed Feeds Mixed Photo Collage (5 Photos)</span>
+        </div>
+        <div class="collage-container collage-count-5">
+            <div class="collage-tile hero-tile">
+                <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/989c/live/af69aea0-f32e-11f1-99b6-a35a62fa4264.jpg" alt="World on borrowed time with AI safety, Microsoft warns" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+                <div class="collage-overlay">
+                    <span class="collage-badge hero-badge">BBC World News</span>
+                    <h3 class="collage-title hero-title">World on borrowed time with AI safety, Microsoft warns</h3>
+                </div>
+            </div>
+            
+        <div class="collage-tile">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/23b4/live/267ecbb0-f316-11f1-88b9-059a8c8889e3.jpg" alt="Far right takes power in German state for first time since World War Two" loading="lazy" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+            <div class="collage-overlay">
+                <span class="collage-badge">BBC World News</span>
+                <h4 class="collage-title">Far right takes power in German state for first time since World War Two</h4>
+            </div>
+        </div>
+        
+        <div class="collage-tile">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b394/live/785bc720-f32b-11f1-be71-e7f20e05de79.png" alt="Executive linked to Megaspeed charged with conspiring to divert Nvidia chips to China" loading="lazy" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+            <div class="collage-overlay">
+                <span class="collage-badge">BBC World News</span>
+                <h4 class="collage-title">Executive linked to Megaspeed charged with conspiring to divert Nvidia chips to China</h4>
+            </div>
+        </div>
+        
+        <div class="collage-tile">
+            <img src="https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="US charges person working on behalf of Megaspeed with diverting Nvidia technology to China - Reuters" loading="lazy" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+            <div class="collage-overlay">
+                <span class="collage-badge">Reuters Top News</span>
+                <h4 class="collage-title">US charges person working on behalf of Megaspeed with diverting Nvidia technology to China - Reuters</h4>
+            </div>
+        </div>
+        
+        <div class="collage-tile">
+            <img src="https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="US NSA says it is collaborating with AI firms to defend against foreign spies - Reuters" loading="lazy" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+            <div class="collage-overlay">
+                <span class="collage-badge">Reuters Top News</span>
+                <h4 class="collage-title">US NSA says it is collaborating with AI firms to defend against foreign spies - Reuters</h4>
+            </div>
+        </div>
+        
+        </div>
+    </div>
+    
+            
+        </div>
+
+        <main class="stories">
+            
+        <div class="story">
+            <h2>World on borrowed time with AI safety, Microsoft warns</h2>
+            <div class="story-body"><strong>Source:</strong> BBC World News<br><strong>Summary:</strong> Microsoft president Brad Smith says the world should not wait for &quot;something truly catastrophic&quot; before acting....</div>
+        </div>
+        
+        <div class="story">
+            <h2>Far right takes power in German state for first time since World War Two</h2>
+            <div class="story-body"><strong>Source:</strong> BBC World News<br><strong>Summary:</strong> Germany&#x27;s chancellor warns of a &quot;profound turning-point&quot; after the AfD&#x27;s Ulrich Siegmund becomes leader of Saxony-Anhalt....</div>
+        </div>
+        
+        <div class="story">
+            <h2>US charges person working on behalf of Megaspeed with diverting Nvidia technology to China - Reuters</h2>
+            <div class="story-body"><strong>Source:</strong> Reuters Top News<br><strong>Summary:</strong> US charges person working on behalf of Megaspeed with diverting Nvidia technology to China Reuters...</div>
+        </div>
+        
+        <div class="story">
+            <h2>US NSA says it is collaborating with AI firms to defend against foreign spies - Reuters</h2>
+            <div class="story-body"><strong>Source:</strong> Reuters Top News<br><strong>Summary:</strong> US NSA says it is collaborating with AI firms to defend against foreign spies Reuters...</div>
+        </div>
+        
+        <div class="story">
+            <h2>Labour dumbs down inspections with Ofsted told to consider &#x27;context&#x27; of schools when ranking them</h2>
+            <div class="story-body"><strong>Source:</strong> Daily Mail UK<br><strong>Summary:</strong> The Education Secretary was told she is guilty of &#x27;the soft bigotry of low expectations&#x27; when she unveiled sweeping changes to the regulator....</div>
+        </div>
+        
+        <div class="story">
+            <h2>Teenager, 14, who stabbed schoolgirl Lilly Jones 55 times with camping knife after following her into woods over love triangle row is found guilty of murder</h2>
+            <div class="story-body"><strong>Source:</strong> Daily Mail UK<br><strong>Summary:</strong> The body of &#x27;kind and caring&#x27; Lilly Jones, 14, was found facedown in undergrowth after a two-day search. She had been stabbed 55 times....</div>
+        </div>
+        
+        <div class="story">
+            <h2>Take it from Meghan Markle: This skirt is perfect for a holiday party</h2>
+            <div class="story-body"><strong>Source:</strong> New York Post<br><strong>Summary:</strong> It&#x27;s somehow still in stock — and under $250....</div>
+        </div>
+        
+        <div class="story">
+            <h2>TV news hourly summary · Dec 8, 17:03 UTC</h2>
+            <div class="story-body"><strong>Source:</strong> Internet Archive TV News (hourly summary)<br><strong>Summary:</strong> Two teenagers face murder charges in a New York subway attack, renewing debate over parental responsibility and suspect histories. Germany’s AfD elected Ulrich Siegmund state premier, prompting a warning from the president to respect the constitution...</div>
+        </div>
+        
+        </main>
+
+        
+        <div class='section-title'>Global &amp; Alternative RSS Feeds</div><div class='segmented-grid'>
+            <div class='mini-card rss'>
+                <div class='source-tag'>BBC World News</div>
+                <h3><a href='https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&amp;at_campaign=rss' target='_blank' rel='noopener'>World on borrowed time with AI safety, Microsoft warns</a></h3>
+                <p>Microsoft president Brad Smith says the world should not wait for &quot;something truly catastrophic&quot; before acting....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>BBC World News</div>
+                <h3><a href='https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&amp;at_campaign=rss' target='_blank' rel='noopener'>Far right takes power in German state for first time since World War Two</a></h3>
+                <p>Germany&#x27;s chancellor warns of a &quot;profound turning-point&quot; after the AfD&#x27;s Ulrich Siegmund becomes leader of Saxony-Anhalt....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>BBC World News</div>
+                <h3><a href='https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&amp;at_campaign=rss' target='_blank' rel='noopener'>Executive linked to Megaspeed charged with conspiring to divert Nvidia chips to China</a></h3>
+                <p>Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Reuters Top News</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMivwFBVV95cUxQTzhqakNycFR5ZUptM08yMXhSS001andsNzZfeDJ4ZmhFcllVQ0ljUlJFTzNqdU5kVk9HelZ1enVPdHVfLXc3UU9MdW9GY1ZqX3diTngzd2kxZmRMR2RicTU1ajltMmlBLUx2VVByWXZDV0JWUUxwS2pVdUs4WkFRYUdTVURjQWIyZHZETW12SFNSbHRNaUVrVEswak9JMTVUV0lvalNXMV9xZXpvRFlwcmlZSlpnQmFVSThjX3hFdw?oc=5' target='_blank' rel='noopener'>US charges person working on behalf of Megaspeed with diverting Nvidia technology to China - Reuters</a></h3>
+                <p>US charges person working on behalf of Megaspeed with diverting Nvidia technology to China Reuters...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Reuters Top News</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUVRid2VBRzhHSnVMcWh0NmhmVGdVa2UxNFJGbHpHYUdQVlJDRllsdmVtNmhBMEFQVG1IMnRma0dSX1NiUGQxR2V0OVIyR3hyWE5VMXJqLU15MHJkQUg0OWNBMmx1NTRvU2RCdlJSMjFuZ0E2RG82V19SdmxvM2pIMjlMV1hHQmg2ZHZFUE5GWWNCVDZ2WWIzVlU4M3B4ei01WS1UZmxuczd3eElUZV8yREVqaEJlQlpXUTBMdHNlOVlBQQ?oc=5' target='_blank' rel='noopener'>US NSA says it is collaborating with AI firms to defend against foreign spies - Reuters</a></h3>
+                <p>US NSA says it is collaborating with AI firms to defend against foreign spies Reuters...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Reuters Top News</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMijAFBVV95cUxQUzU1QkpLWmhfNFNMSUl3QXhOdktjNHVWX2ZqZ3BlQmFxM3VzX3FQellUTWpaalJTZFoxcE4tR1Y5M3pGVTNDYmZXbkxOLXE0RUY3cTJLZWNoVHJBYko1dnJvMlBvOVVPWWNWTDlDc2ZlS0lPRXBiQ1o0T2RuQ3JhY1lqSlMwaXBwa2tJUg?oc=5' target='_blank' rel='noopener'>Bessent says Iran&#x27;s economy is collapsing as more sanctions target oil transport - Reuters</a></h3>
+                <p>Bessent says Iran&#x27;s economy is collapsing as more sanctions target oil transport Reuters...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Daily Mail UK</div>
+                <h3><a href='https://www.dailymail.com/news/article-16353679/Labour-dumbs-inspections-Ofsted-context-schools.html?ns_mchannel=rss&amp;ns_campaign=1490&amp;ito=1490' target='_blank' rel='noopener'>Labour dumbs down inspections with Ofsted told to consider &#x27;context&#x27; of schools when ranking them</a></h3>
+                <p>The Education Secretary was told she is guilty of &#x27;the soft bigotry of low expectations&#x27; when she unveiled sweeping changes to the regulator....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Daily Mail UK</div>
+                <h3><a href='https://www.dailymail.com/news/article-16354031/boy-guilty-murder-lilly-jones.html?ns_mchannel=rss&amp;ns_campaign=1490&amp;ito=1490' target='_blank' rel='noopener'>Teenager, 14, who stabbed schoolgirl Lilly Jones 55 times with camping knife after following her into woods over love triangle row is found guilty of murder</a></h3>
+                <p>The body of &#x27;kind and caring&#x27; Lilly Jones, 14, was found facedown in undergrowth after a two-day search. She had been stabbed 55 times....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Daily Mail UK</div>
+                <h3><a href='https://www.dailymail.com/news/article-16353791/After-news-Kates-secret-engagement-dropped-hour-Meghans-Magic-FM-ended-insiders-reveal-led-awkward-clash-theres-come.html?ns_mchannel=rss&amp;ns_campaign=1490&amp;ito=1490' target='_blank' rel='noopener'>After news of Kate&#x27;s secret engagement dropped an hour after Meghan&#x27;s Magic FM show ended, insiders reveal what led to the awkward clash - and why there&#x27;s more to come</a></h3>
+                <p>The Duchess of Sussex&#x27;s pre-recorded show on Magic Radio was broadcast between 7pm and 8pm on Monday. Kate&#x27;s visit to a memorial garden for cancer patients was made public at 9pm....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>New York Post</div>
+                <h3><a href='https://pagesix.com/2026/12/08/style/meghan-markle-reformation-skirt-is-perfect-for-holiday-parties/' target='_blank' rel='noopener'>Take it from Meghan Markle: This skirt is perfect for a holiday party</a></h3>
+                <p>It&#x27;s somehow still in stock — and under $250....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>New York Post</div>
+                <h3><a href='https://nypost.com/2026/12/08/us-news/california-politician-fought-cops-during-her-dui-arrest-report/' target='_blank' rel='noopener'>Top California city official fought cops during DUI arrest, had blood drawn by force: report</a></h3>
+                <p>A top politician in a Sacramento suburb allegedly fought police during a messy DUI arrest and prevented them from drawing her blood, according to the Sacramento Bee....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>100% Fed Up</div>
+                <h3><a href='https://100percentfedup.com/insanerds-charging-0-interest-2028-welcome-bonuses/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=insanerds-charging-0-interest-2028-welcome-bonuses' target='_blank' rel='noopener'>Insane Cards Charging 0% Interest Into 2028 (With Welcome Bonuses Up To $200)</a></h3>
+                <p>Credit card experts highlight balance transfer cards advertising 0% interest into 2028, up to 5% cash back, and welcome bonuses of up to $200....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>100% Fed Up</div>
+                <h3><a href='https://100percentfedup.com/prosecutors-allege-wigs-makeup-opened-door-obamacare-scheme/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=prosecutors-allege-wigs-makeup-opened-door-obamacare-scheme' target='_blank' rel='noopener'>Prosecutors Allege Wigs and Makeup Opened Door to Obamacare Scheme</a></h3>
+                <p>Prosecutors allege defendants used disguises, false identities and remote exams to obtain hundreds of broker licenses that powered a massive Obamacare enrollment operation....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>100% Fed Up</div>
+                <h3><a href='https://100percentfedup.com/trump-knicks-top-tier-championship-ring-before-coaches/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=trump-knicks-top-tier-championship-ring-before-coaches' target='_blank' rel='noopener'>President Trump Gets Knicks’ Top-Tier Championship Ring Before Some Team Coaches</a></h3>
+                <p>President Trump received the Knicks&#x27; premium Tier 1 championship ring and a custom 45/47 jersey from owner James Dolan while the players stayed away....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Federalist</div>
+                <h3><a href='https://thefederalist.com/2026/12/08/new-jerseys-noncitizen-voter-scandal-casts-a-bigger-shadow/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=new-jerseys-noncitizen-voter-scandal-casts-a-bigger-shadow' target='_blank' rel='noopener'>New Jersey’s Noncitizen Voter Scandal Casts A Bigger Shadow</a></h3>
+                <p>Gov. Mikie Sherrill&#x27;s latest document dump shows 560 self-reported noncitizens cast more than 1,000 votes between 2023 and 2026....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Federalist</div>
+                <h3><a href='https://thefederalist.com/2026/12/08/usaid-dump-proves-democrats-want-the-truth-to-be-whatever-they-say-it-is/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=usaid-dump-proves-democrats-want-the-truth-to-be-whatever-they-say-it-is' target='_blank' rel='noopener'>USAID Dump Proves Democrats Want ‘The Truth’ To Be Whatever They Say It Is</a></h3>
+                <p>When Democrats and the media refer to &#x27;the truth,&#x27; they don&#x27;t mean an agreed upon fact. They mean no counterargument to their opinion....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Federalist</div>
+                <h3><a href='https://thefederalist.com/2026/12/08/the-usaid-files-lawsuit-visits-some-shocking-old-ground-without-noticing-the-history/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=the-usaid-files-lawsuit-visits-some-shocking-old-ground-without-noticing-the-history' target='_blank' rel='noopener'>The USAID Files Lawsuit Visits Some Shocking Old Ground Without Noticing The History</a></h3>
+                <p>&#x27;Secrecy in government is fundamentally anti-democratic, perpetuating bureaucratic errors. Open debate and discussion of public issues are vital to our national health.&#x27;...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Blaze</div>
+                <h3><a href='https://www.theblaze.com/news/sunny-hostin-nyc-chef-death' target='_blank' rel='noopener'>Sunny Hostin of &#x27;The View&#x27; blames parents of teens suspected of brutal beating death of NYC chef</a></h3>
+                <p>&quot;The View&quot; co-host Sunny Hostin has called for a hate crime investigation into the brutal beating death of a New York City chef and blames the parents of the underage suspects. Asian-America...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Blaze</div>
+                <h3><a href='https://www.theblaze.com/tech/anthropic-ai-regulation-framework' target='_blank' rel='noopener'>Anthropic CEO Dario Amodei is pressuring the government to regulate AI — the way he wants</a></h3>
+                <p>Anthropic CEO Dario Amodei is ramping up pressure on the government for frontier AI legislation. This time, he put together a blog post with five recommendations he implores lawmakers to follow. The o...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Blaze</div>
+                <h3><a href='https://www.theblaze.com/news/aoc-says-shes-going-to-run-for-the-senate' target='_blank' rel='noopener'>AOC says she&#x27;s running for Senate</a></h3>
+                <p>After spending nearly eight years in Congress, Rep. Alexandria Ocasio-Cortez (D-N.Y.) has her eyes on higher office. AOC — a 37-year-old democratic socialist who advocated for &quot; generational chan...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Hot Air</div>
+                <h3><a href='https://hotair.com/ed-morrissey/2026/12/08/are-you-ready-for-president-n3821709' target='_blank' rel='noopener'>Dem Strategists Wonder: Are You Ready For President ...</a></h3>
+                <p>Dem Strategists Wonder: Are You Ready For President ......</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Hot Air</div>
+                <h3><a href='https://hotair.com/david-strom/2026/12/08/injunction-blocking-release-of-usaid-files-is-the-most-insane-ruling-yet-n3821713' target='_blank' rel='noopener'>Injunction Blocking Release of USAID Files Is the Most Insane Ruling Yet</a></h3>
+                <p>Injunction Blocking Release of USAID Files Is the Most Insane Ruling Yet...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Hot Air</div>
+                <h3><a href='https://hotair.com/headlines/2026/12/08/a-top-biden-official-sounded-the-alarm-about-censoring-conservatives-n3821675' target='_blank' rel='noopener'>A Top Biden Official Sounded The Alarm About Censoring Conservatives</a></h3>
+                <p>A Top Biden Official Sounded The Alarm About Censoring Conservatives...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Judicial Watch</div>
+                <h3><a href='https://www.judicialwatch.org/victory-records-show-biden-fbi-targeted-trump-ally-michael-caputo-over-documentary-critical-of-biden/' target='_blank' rel='noopener'>Judicial Watch Victory: Records Show Biden FBI Targeted Trump Ally Michael Caputo Over Documentary C...</a></h3>
+                <p>(Washington, DC) –– Judicial Watch announced today that it forced the release of key search warrant records exposing…...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Judicial Watch</div>
+                <h3><a href='https://www.judicialwatch.org/leftist-groups-seek-to-block-california-voter-roll-cleanup/' target='_blank' rel='noopener'>Leftist Groups Seek to Block California Voter Roll Cleanup</a></h3>
+                <p>Leftist Groups Push to Prevent Clean Up of California Voter Rolls The Court Should Unseal Redacted Ilhan Omar…...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Judicial Watch</div>
+                <h3><a href='https://www.judicialwatch.org/sues-details-reported-us-intelligence-warnings-aimed-blocking-conservative-populist-political-party-entering-austrias-government/' target='_blank' rel='noopener'>Judicial Watch Sues for Details of Reported U.S. Intelligence ‘Warnings’ Aimed at Blocking Conservat...</a></h3>
+                <p>(Washington, DC) – Judicial Watch announced today that it filed a Freedom of Information Act (FOIA) lawsuit for…...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>American Thinker</div>
+                <h3><a href='https://www.americanthinker.com/articles/2026/12/nidal-hasan-and-obama-s-politics-of-religious-deference/' target='_blank' rel='noopener'>Nidal Hasan And Obama’s Politics Of Religious Deference</a></h3>
+                <p>Photo Credit: Image via Raw Pixel . Raw Pixel By Jeannie DeAngelis One cannot help but wonder how culpable Barack Obama’s persistent indirect reproach of America was in setting the political stage for...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>American Thinker</div>
+                <h3><a href='https://www.americanthinker.com/articles/2026/12/an-honest-look-at-american-history/' target='_blank' rel='noopener'>An Honest Look At American History</a></h3>
+                <p>Photo Credit: Howard Chandler Christy By Mark Skelton A candid view of our history must acquaint students with the nation’s failures while enabling them to understand the argument for healing its woun...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>American Thinker</div>
+                <h3><a href='https://www.americanthinker.com/articles/2026/12/the-fragile-inheritance/' target='_blank' rel='noopener'>The Fragile Inheritance</a></h3>
+                <p>Photo Credit: Emanuel Leutze, Public domain, via Wikimedia Commons Public Domain By Lars Møller Tocqueville, Adams, and the American defense of civilized institutions against the leveling passion—then...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Epoch Times</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMimwFBVV95cUxOQklqR1N1Tnd1TTN0R083eVJsaExYZFRYTXZlcDFwSGxFcTZPdDktX1pDd3pqUVVaVHg2dWFpYllzMnhrZ3RnM2pIc0tWdVpGTm9pTnAwLUdiQ0FVSW5lMlF2WmVHVWVLckc0aEtrZmdOZEw5WERaT05CVkYzQllnMVA5cG03SlZyeFVEZk4wS3V5Y3FNemNzekhnMA?oc=5' target='_blank' rel='noopener'>Fort Hood Shooter Executed by Firing Squad - The Epoch Times</a></h3>
+                <p>Fort Hood Shooter Executed by Firing Squad The Epoch Times...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Epoch Times</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ZWFMxWlpDRlozcDR3T0RMNV94THJQbmRtYjAwY3JfSTZzZnAyZE5YU2lsQVczRHVvcUFOeng2ZktFa1RjeTlUVEJkOGoyUVFoY3YySFpmZXdBOXo4MU40NE9kUW8?oc=5' target='_blank' rel='noopener'>Subscribe to The Epoch Times - The Epoch Times</a></h3>
+                <p>Subscribe to The Epoch Times The Epoch Times...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Epoch Times</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMiREFVX3lxTFBSU2dZLXZaX21HbzlKWGxkWnM1eEQwNEZ3VE4xUkJFWFJWSkJ3d0pSY2c4MTBKZXctUXdyWWdicWJQaklP?oc=5' target='_blank' rel='noopener'>The Epoch Times | Breaking News, Latest News, World News and Videos - The Epoch Times</a></h3>
+                <p>The Epoch Times | Breaking News, Latest News, World News and Videos The Epoch Times...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Internet Archive TV News (hourly summary)</div>
+                <h3><a href='https://mastodon.archive.org/@tv/117751767725165059' target='_blank' rel='noopener'>TV news hourly summary · Dec 8, 17:03 UTC</a></h3>
+                <p>Two teenagers face murder charges in a New York subway attack, renewing debate over parental responsibility and suspect histories. Germany’s AfD elected Ulrich Siegmund state premier, prompting a warn...</p>
+            </div>
+            </div>
+
+        <footer>
+            Automated Segmented Pipeline powered by HTML Scrapers, 11 Global RSS Feeds &amp; Google Gemini AI &bull; 2026-12-08
+        </footer>
+    </div>
+</body>
+</html>
