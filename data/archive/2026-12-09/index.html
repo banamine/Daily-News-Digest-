@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Intelligence Briefing – 2026-12-09</title>
+    <style>
+        :root {
+            --bg: #0f1115;
+            --card: #1a1d24;
+            --text: #e6e8ec;
+            --muted: #9ba1ad;
+            --accent: #3b82f6;
+            --border: #2a2e38;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; padding: 2rem 1rem; }
+        .container { max-width: 960px; margin: 0 auto; }
+        header { text-align: center; margin-bottom: 2rem; padding-bottom: 1.5rem; border-bottom: 1px solid var(--border); }
+        header h1 { font-size: 2.2rem; font-weight: 800; letter-spacing: -0.5px; margin-bottom: 0.4rem; color: #ffffff; }
+        header .date { color: var(--accent); font-size: 1rem; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; }
+        
+        .hero-image { width: 100%; border-radius: 16px; overflow: hidden; margin-bottom: 2.5rem; box-shadow: 0 16px 40px rgba(0, 0, 0, 0.6); border: 1px solid var(--border); background: #0b0f19; }
+        
+        /* Flexible Photo Collage Component */
+        .collage-wrapper { position: relative; width: 100%; }
+        .collage-header-pill {
+            position: absolute; top: 14px; left: 14px; z-index: 10;
+            background: rgba(15, 23, 42, 0.88); backdrop-filter: blur(8px);
+            border: 1px solid rgba(56, 189, 248, 0.35); color: #38bdf8;
+            padding: 5px 12px; border-radius: 999px; font-size: 11px; font-weight: 800;
+            letter-spacing: 0.5px; display: flex; align-items: center; gap: 6px; box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+        }
+        .collage-container {
+            display: grid; gap: 8px; background: #090d16; padding: 8px; border-radius: 16px; min-height: 280px;
+        }
+        .collage-container.collage-count-1 { grid-template-columns: 1fr; grid-template-rows: 360px; }
+        .collage-container.collage-count-1 .hero-tile { grid-row: auto; }
+
+        .collage-container.collage-count-2 { grid-template-columns: 1fr 1fr; grid-template-rows: 320px; }
+        .collage-container.collage-count-2 .hero-tile { grid-row: auto; }
+
+        .collage-container.collage-count-3 { grid-template-columns: 1.6fr 1fr; grid-template-rows: 170px 170px; }
+        .collage-container.collage-count-3 .hero-tile { grid-row: span 2; }
+
+        .collage-container.collage-count-4 { grid-template-columns: 1.6fr 1fr 1fr; grid-template-rows: 170px 170px; }
+        .collage-container.collage-count-4 .hero-tile { grid-row: span 2; }
+        .collage-container.collage-count-4 .collage-tile:nth-child(4) { grid-column: span 2; }
+
+        .collage-container.collage-count-5 { grid-template-columns: 1.8fr 1fr 1fr; grid-template-rows: 180px 180px; }
+        .collage-container.collage-count-5 .hero-tile { grid-row: span 2; }
+
+        @media (max-width: 768px) {
+            .collage-container,
+            .collage-container.collage-count-2,
+            .collage-container.collage-count-3,
+            .collage-container.collage-count-4,
+            .collage-container.collage-count-5 {
+                grid-template-columns: 1fr; grid-template-rows: auto;
+            }
+            .collage-tile, .hero-tile { min-height: 180px; }
+        }
+        .collage-tile {
+            position: relative; border-radius: 10px; overflow: hidden; background: #131927;
+            border: 1px solid rgba(255, 255, 255, 0.08); transition: transform 0.3s ease;
+        }
+        .collage-tile.hero-tile { grid-row: span 2; }
+        .collage-tile img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.4s ease; }
+        .collage-tile:hover img { transform: scale(1.06); }
+        .collage-overlay {
+            position: absolute; inset: 0;
+            background: linear-gradient(to top, rgba(11, 15, 23, 0.95) 0%, rgba(11, 15, 23, 0.2) 60%, transparent 100%);
+            display: flex; flex-direction: column; justify-content: flex-end; padding: 12px;
+        }
+        .collage-badge {
+            align-self: flex-start; background: rgba(56, 189, 248, 0.2); color: #38bdf8;
+            border: 1px solid rgba(56, 189, 248, 0.4); font-size: 10px; font-weight: 700;
+            text-transform: uppercase; padding: 2px 8px; border-radius: 999px; margin-bottom: 6px;
+        }
+        .collage-badge.hero-badge { background: rgba(16, 185, 129, 0.2); color: #34d399; border-color: rgba(16, 185, 129, 0.4); }
+        .collage-title { color: #ffffff; font-size: 12px; font-weight: 700; line-height: 1.35; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+        .hero-tile .collage-title { font-size: 17px; }
+
+        .stories { display: flex; flex-direction: column; gap: 1.5rem; margin-bottom: 3rem; }
+        .story { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 1.5rem; }
+        .story h2 { font-size: 1.25rem; font-weight: 700; margin-bottom: 0.75rem; color: #f1f3f5; }
+        .story-body { color: var(--muted); font-size: 0.98rem; overflow-wrap: anywhere; word-break: break-word; }
+        .story h2, .mini-card h3, .mini-card p { overflow-wrap: anywhere; }
+        .container { min-width: 0; max-width: 100%; }
+        .section-title { font-size: 1.3rem; font-weight: 800; color: var(--accent); margin: 2rem 0 1rem; border-bottom: 2px solid var(--border); padding-bottom: 0.5rem; }
+        .segmented-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; margin-bottom: 2rem; }
+        .mini-card { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 1rem; }
+        .mini-card.scraped { border-left: 3px solid #8b5cf6; }
+        .mini-card.rss { border-left: 3px solid #3b82f6; }
+        .source-tag { font-size: 0.75rem; font-weight: bold; color: var(--accent); margin-bottom: 0.4rem; }
+        .mini-card h3 { font-size: 0.95rem; font-weight: 700; margin-bottom: 0.4rem; }
+        .mini-card h3 a { color: #f1f3f5; text-decoration: none; }
+        .mini-card h3 a:hover { text-decoration: underline; color: var(--accent); }
+        .mini-card p { font-size: 0.82rem; color: var(--muted); line-height: 1.4; }
+        footer { text-align: center; margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.85rem; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="date">2026-12-09</div>
+            <h1>Daily Intelligence Briefing</h1>
+        </header>
+
+        <div class="hero-image">
+            
+                
+    <div class="collage-wrapper">
+        <div class="collage-header-pill">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7"/><path d="M16 5h5v5"/><path d="m21 5-9 9"/></svg>
+            <span>Parsed Feeds Mixed Photo Collage (5 Photos)</span>
+        </div>
+        <div class="collage-container collage-count-5">
+            <div class="collage-tile hero-tile">
+                <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e598/live/d39fd210-f3db-11f1-a11e-7d1d67700488.jpg" alt="Israel&#x27;s Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+                <div class="collage-overlay">
+                    <span class="collage-badge hero-badge">BBC World News</span>
+                    <h3 class="collage-title hero-title">Israel&#x27;s Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party</h3>
+                </div>
+            </div>
+            
+        <div class="collage-tile">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8529/live/ed973030-f3d8-11f1-a11e-7d1d67700488.jpg" alt="Iran in public shutdown over flu outbreak and gas shortages" loading="lazy" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+            <div class="collage-overlay">
+                <span class="collage-badge">BBC World News</span>
+                <h4 class="collage-title">Iran in public shutdown over flu outbreak and gas shortages</h4>
+            </div>
+        </div>
+        
+        <div class="collage-tile">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e06c/live/b8bc9810-f404-11f1-a443-271e54337b63.jpg" alt="Diana&#x27;s iconic &#x27;revenge dress&#x27; sells for $5.8m at New York auction" loading="lazy" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+            <div class="collage-overlay">
+                <span class="collage-badge">BBC World News</span>
+                <h4 class="collage-title">Diana&#x27;s iconic &#x27;revenge dress&#x27; sells for $5.8m at New York auction</h4>
+            </div>
+        </div>
+        
+        <div class="collage-tile">
+            <img src="https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Top US diplomat Rubio raps Ukraine&#x27;s Zelenskiy for &quot;ungrateful&quot; comment, urges gratitude - Reuters" loading="lazy" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+            <div class="collage-overlay">
+                <span class="collage-badge">Reuters Top News</span>
+                <h4 class="collage-title">Top US diplomat Rubio raps Ukraine&#x27;s Zelenskiy for &quot;ungrateful&quot; comment, urges gratitude - Reuters</h4>
+            </div>
+        </div>
+        
+        <div class="collage-tile">
+            <img src="https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Princess Diana&#x27;s &#x27;revenge&#x27; dress sells for record $7.2 million at auction - Reuters" loading="lazy" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+            <div class="collage-overlay">
+                <span class="collage-badge">Reuters Top News</span>
+                <h4 class="collage-title">Princess Diana&#x27;s &#x27;revenge&#x27; dress sells for record $7.2 million at auction - Reuters</h4>
+            </div>
+        </div>
+        
+        </div>
+    </div>
+    
+            
+        </div>
+
+        <main class="stories">
+            
+        <div class="story">
+            <h2>Israel&#x27;s Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party</h2>
+            <div class="story-body"><strong>Source:</strong> BBC World News<br><strong>Summary:</strong> The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu....</div>
+        </div>
+        
+        <div class="story">
+            <h2>Iran in public shutdown over flu outbreak and gas shortages</h2>
+            <div class="story-body"><strong>Source:</strong> BBC World News<br><strong>Summary:</strong> Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure....</div>
+        </div>
+        
+        <div class="story">
+            <h2>Top US diplomat Rubio raps Ukraine&#x27;s Zelenskiy for &quot;ungrateful&quot; comment, urges gratitude - Reuters</h2>
+            <div class="story-body"><strong>Source:</strong> Reuters Top News<br><strong>Summary:</strong> Top US diplomat Rubio raps Ukraine&#x27;s Zelenskiy for &quot;ungrateful&quot; comment, urges gratitude Reuters...</div>
+        </div>
+        
+        <div class="story">
+            <h2>Princess Diana&#x27;s &#x27;revenge&#x27; dress sells for record $7.2 million at auction - Reuters</h2>
+            <div class="story-body"><strong>Source:</strong> Reuters Top News<br><strong>Summary:</strong> Princess Diana&#x27;s &#x27;revenge&#x27; dress sells for record $7.2 million at auction Reuters...</div>
+        </div>
+        
+        <div class="story">
+            <h2>Princess Diana&#x27;s iconic &#x27;revenge dress&#x27; sells for $7.2m at NYC auction - far above $300,000 estimate - as world waits to learn whether Kim Kardashian has bought it</h2>
+            <div class="story-body"><strong>Source:</strong> Daily Mail UK<br><strong>Summary:</strong> Princess Diana famously wore the &#x27;revenge dress&#x27; to London&#x27;s Serpentine Gallery back on June 29, 1994, hours after then-Prince Charles admitted to having an affair on her in a TV interview....</div>
+        </div>
+        
+        <div class="story">
+            <h2>Revealed: Maniac high on cocaine who sexually assaulted and strangled a retired postmistress, 81, then threw her downstairs to cover up her murder is a former First Dates star</h2>
+            <div class="story-body"><strong>Source:</strong> Daily Mail UK<br><strong>Summary:</strong> Ten years ago painter and Edward Holden appeared on the Channel 4 show looking for love with a boat builder and carpenter called Abbey - now he faces 35 years in jail...</div>
+        </div>
+        
+        <div class="story">
+            <h2>Special Forces soldier used ‘illegal edge’ to net $400K on Polymarket over Maduro raid: feds</h2>
+            <div class="story-body"><strong>Source:</strong> New York Post<br><strong>Summary:</strong> A Green Beret who knew in advance of the raid on Venezuelan despot Nicolás Maduro used his “illegal edge” to net $400,000 on Polymarket and tried to cover it up, the feds say — as his lawyer claimed the soldier was too savvy to be that dumb. Special ...</div>
+        </div>
+        
+        <div class="story">
+            <h2>TV news hourly summary · Dec 9, 19:03 UTC</h2>
+            <div class="story-body"><strong>Source:</strong> Internet Archive TV News (hourly summary)<br><strong>Summary:</strong> Trump pressed the Fed to cut rates, while the Fed was expected to raise them to fight inflation. The Supreme Court heard arguments on deportations to third countries. The House passed a government funding bill to avert a shutdown. Zelensky and Rubio ...</div>
+        </div>
+        
+        </main>
+
+        
+        <div class='section-title'>Global &amp; Alternative RSS Feeds</div><div class='segmented-grid'>
+            <div class='mini-card rss'>
+                <div class='source-tag'>BBC World News</div>
+                <h3><a href='https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&amp;at_campaign=rss' target='_blank' rel='noopener'>Israel&#x27;s Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party</a></h3>
+                <p>The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>BBC World News</div>
+                <h3><a href='https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&amp;at_campaign=rss' target='_blank' rel='noopener'>Iran in public shutdown over flu outbreak and gas shortages</a></h3>
+                <p>Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>BBC World News</div>
+                <h3><a href='https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&amp;at_campaign=rss' target='_blank' rel='noopener'>Diana&#x27;s iconic &#x27;revenge dress&#x27; sells for $5.8m at New York auction</a></h3>
+                <p>The late princess wore the evening dress to a dinner after then-Prince Charles publicly admitted to an affair during their marriage. Its auction just broke a record....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Reuters Top News</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMivwFBVV95cUxOLVlwbGdyaXBPMWdyT0JpdFV3a0pBN2hnVGk5QmFpYVg5UUdTRUxhY2NFR3BJMk1nVmxRbVlTd1NfYklMelhPSUJ2VGYwSW1iU0EtVmZ3ZFFWa0dXbGtXSWRyUTJtcGRHLVhXVUo2QndKNmp5S3gta2YtNjBKMlJObTI0eWpMT000ek9yNC1KUEo0NmxZQi04ek9mQ1VPSzRKdWY5RE1mU2hFT0luM1llT3UtVE14N3Y3MXB6SXdVQQ?oc=5' target='_blank' rel='noopener'>Top US diplomat Rubio raps Ukraine&#x27;s Zelenskiy for &quot;ungrateful&quot; comment, urges gratitude - Reuters</a></h3>
+                <p>Top US diplomat Rubio raps Ukraine&#x27;s Zelenskiy for &quot;ungrateful&quot; comment, urges gratitude Reuters...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Reuters Top News</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMiogFBVV95cUxOSVRyd3h3YkpacFNseGZBMW9aN21TeklCWldjaDVfR085dTVsQm05SDlzX2l3WldkVldqOGNjS3ZfQXNNam44VVVDZjJ1bktCZ3BDU1BCMTQtMTZnSllnZ3dFUnptRVNBRHNKb2lnV0hXUE5vNmRJTkdET1BhaGpud09FWUIwT0hOdXh6TkFiSWZGd0hnX3g1cVFqUmMtMGIyZHc?oc=5' target='_blank' rel='noopener'>Princess Diana&#x27;s &#x27;revenge&#x27; dress sells for record $7.2 million at auction - Reuters</a></h3>
+                <p>Princess Diana&#x27;s &#x27;revenge&#x27; dress sells for record $7.2 million at auction Reuters...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Reuters Top News</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMipgFBVV95cUxQMHpsYjdMMm1KSGplUmtKUUZ6a2JkeUkzSWM4b3Y1UXBlU3hKcDQwOWRKazFxNTh5WWpCb05IU2cxaDQ5VGcxOU9YSkRNN09NWjVQU1h2MkFmQ1NydkZYejcxb3dFS0xBM0hOM19qTGFHb0hVLVFQM0hHQ0E2S1FWZTd6WDJLTmFyXzlOeHgwSXd0NkZwS29wZ19YZlRnSlRvdzNrcXdn?oc=5' target='_blank' rel='noopener'>UK warns of active exploitation of critical Microsoft software flaw - Reuters</a></h3>
+                <p>UK warns of active exploitation of critical Microsoft software flaw Reuters...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Daily Mail UK</div>
+                <h3><a href='https://www.dailymail.com/news/article-16357345/Princess-Diana-revenge-dress-auction.html?ns_mchannel=rss&amp;ns_campaign=1490&amp;ito=1490' target='_blank' rel='noopener'>Princess Diana&#x27;s iconic &#x27;revenge dress&#x27; sells for $7.2m at NYC auction - far above $300,000 estimate - as world waits to learn whether Kim Kardashian has bought it</a></h3>
+                <p>Princess Diana famously wore the &#x27;revenge dress&#x27; to London&#x27;s Serpentine Gallery back on June 29, 1994, hours after then-Prince Charles admitted to having an affair on her in a TV interv...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Daily Mail UK</div>
+                <h3><a href='https://www.dailymail.com/news/article-16356641/Maniac-high-cocaine-sexually-assaulted-strangled-retired-postmistress-81-threw-downstairs-cover-murder-former-Dates-star.html?ns_mchannel=rss&amp;ns_campaign=1490&amp;ito=1490' target='_blank' rel='noopener'>Revealed: Maniac high on cocaine who sexually assaulted and strangled a retired postmistress, 81, then threw her downstairs to cover up her murder is a former First Dates star</a></h3>
+                <p>Ten years ago painter and Edward Holden appeared on the Channel 4 show looking for love with a boat builder and carpenter called Abbey - now he faces 35 years in jail...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Daily Mail UK</div>
+                <h3><a href='https://www.dailymail.com/money/investing/article-16356661/Hargreaves-Lansdown-hit-suspected-cyber-attack-Millions-customers-details-including-NI-numbers-said-breached.html?ns_mchannel=rss&amp;ns_campaign=1490&amp;ito=1490' target='_blank' rel='noopener'>Investment giant Hargreaves Lansdown hit by cyber-attack: Millions of customers&#x27; details, including NI numbers stolen - days after Zelensky warned of Russian threat</a></h3>
+                <p>Hackers are said to have targeted its chatbot and AI system yesterday, which has reportedly allowed them to access key client details....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>New York Post</div>
+                <h3><a href='https://nypost.com/2026/12/09/us-news/special-forces-soldier-used-illegal-edge-to-net-400k-on-polymarket-over-maduro-raid-feds/' target='_blank' rel='noopener'>Special Forces soldier used ‘illegal edge’ to net $400K on Polymarket over Maduro raid: feds</a></h3>
+                <p>A Green Beret who knew in advance of the raid on Venezuelan despot Nicolás Maduro used his “illegal edge” to net $400,000 on Polymarket and tried to cover it up, the feds say — as his lawyer claimed t...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>New York Post</div>
+                <h3><a href='https://nypost.com/2026/12/09/betting/polymarket-promo-code-nypmax1-deposit-10-get-25-for-red-wings-vs-devils/' target='_blank' rel='noopener'>Polymarket promo code NYPMAX1: Deposit $10, get $25 for Red Wings vs. Devils</a></h3>
+                <p>Deposit $10, get $25 for Red Wings vs. Devils with Polymarket promo code NYPMAX1....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>New York Post</div>
+                <h3><a href='https://pagesix.com/2026/12/09/parents/jennifer-lopez-makes-rare-comment-on-her-twins-feelings-about-ben-affleck-divorce/' target='_blank' rel='noopener'>Jennifer Lopez makes rare comment on her twins’ feelings about Ben Affleck divorce</a></h3>
+                <p>The &quot;Let&#x27;s Get Loud&quot; hitmaker, who split from Affleck in 2024, appeared on Michelle Obama and Craig Robinson&#x27;s &quot;IMO&quot; podcast Wednesday....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>100% Fed Up</div>
+                <h3><a href='https://100percentfedup.com/aocs-bronx-girl-narrative-takes-brutal-hit-as/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=aocs-bronx-girl-narrative-takes-brutal-hit-as' target='_blank' rel='noopener'>AOC’s ‘Bronx Girl’ Narrative Takes a Brutal Hit as Her 2028 Campaign Gets Underway</a></h3>
+                <p>AOC’s Senate launch has revived a bruising fight over the personal story behind one of Washington’s most carefully cultivated political brands....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>100% Fed Up</div>
+                <h3><a href='https://100percentfedup.com/fmr-cia-advisor-this-forgotten-1872-law-is/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=fmr-cia-advisor-this-forgotten-1872-law-is' target='_blank' rel='noopener'>Fmr. CIA Advisor: This Forgotten 1872 Law Is Worth $150 Trillion… and Trump Is About to Use It</a></h3>
+                <p>by Aaron Gentzler Who doesn’t like a good quick history lesson? Well, I’ve got one for you, and it’s something […]...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>100% Fed Up</div>
+                <h3><a href='https://100percentfedup.com/breaking-fed-hikes-rates-quarter-point-signals-more/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=breaking-fed-hikes-rates-quarter-point-signals-more' target='_blank' rel='noopener'>BREAKING: Fed Hikes Rates a Quarter Point, Signals More Increases Ahead</a></h3>
+                <p>The Federal Reserve voted 12-0 to raise its benchmark target range to 4.00%-4.25%, while new projections point to additional increases in 2027....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Federalist</div>
+                <h3><a href='https://thefederalist.com/2026/12/09/if-you-think-mothers-are-brood-cows-youre-a-feminist-in-conservative-drag/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=if-you-think-mothers-are-brood-cows-youre-a-feminist-in-conservative-drag' target='_blank' rel='noopener'>If You Think Mothers Are ‘Brood Cows,’ You’re A Feminist In Conservative Drag</a></h3>
+                <p>An unserious culture relies on feminist slogans to jettison the burden of the motherhood debate from politics, just as Hulse did....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Federalist</div>
+                <h3><a href='https://thefederalist.com/2026/12/09/ny-times-discovers-cooperating-with-ice-law-enforcement-means-less-chaos-and-violence/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=ny-times-discovers-cooperating-with-ice-law-enforcement-means-less-chaos-and-violence' target='_blank' rel='noopener'>NY Times Discovers Cooperating With ICE Law Enforcement Means Less Chaos And Violence</a></h3>
+                <p>Every now and then, either by accident or genuine epiphany, The New York Times admits the truth. An article this week on immigration was one of those times. Headlined “What an ICE Shooting Shows About...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Federalist</div>
+                <h3><a href='https://thefederalist.com/2026/12/09/in-electing-pro-crime-democrats-like-mamdani-new-yorkers-voted-for-jacky-liangs-death/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=in-electing-pro-crime-democrats-like-mamdani-new-yorkers-voted-for-jacky-liangs-death' target='_blank' rel='noopener'>In Electing Pro-Crime Democrats Like Mamdani, New Yorkers Voted For Jacky Liang’s Death</a></h3>
+                <p>Democrat policies sound compassionate in the abstract. They are less so when you are the one trying to ride the subway home....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Blaze</div>
+                <h3><a href='https://www.theblaze.com/columns/opinion/preach-economic-equity-collect-a-5-million-book-deal' target='_blank' rel='noopener'>Preach economic equity. Collect a $5 million book deal.</a></h3>
+                <p>It’s happening again! Nine days after announcing the deployment of 30,000 additional American troops to Afghanistan, Barack Obama flew to Oslo to collect a Nobel Peace Prize awarded before he’d done m...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Blaze</div>
+                <h3><a href='https://www.theblaze.com/lifestyle/meet-the-european-leftist-who-still-believes-in-borders-and-christianity' target='_blank' rel='noopener'>Meet the European leftist who still believes in borders and Christianity</a></h3>
+                <p>A civilized society cannot function without a common culture and identity shared by most of its citizens. This undeniable yet somehow controversial truth hasn’t escaped Mette Frederiksen. The 49-year-...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Blaze</div>
+                <h3><a href='https://www.theblaze.com/news/mom-37-accused-of-fatally-shooting-2-girls-ages-12-and-14-mom-claims-girls-were-savagely-beating-her-daughter' target='_blank' rel='noopener'>Mom, 37, accused of fatally shooting 2 girls — ages 12 and 14. Mom claims girls were &#x27;savagely beating&#x27; her daughter.</a></h3>
+                <p>A 37-year-old female is accused of fatally shooting two girls — ages 12 and 14 — near an elementary school Tuesday in Columbus, Ohio. The suspect also claimed the fatally shot girls were &quot;savagel...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Hot Air</div>
+                <h3><a href='https://hotair.com/david-strom/2026/12/09/stupidity-squared-n3821758' target='_blank' rel='noopener'>Stupidity Squared</a></h3>
+                <p>Stupidity Squared...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Hot Air</div>
+                <h3><a href='https://hotair.com/headlines/2026/12/09/vance-cheers-free-speech-win-but-censorship-of-british-christians-is-far-from-over-n3821699' target='_blank' rel='noopener'>Vance Cheers Free-Speech Win, But Censorship of British Christians Is Far From Over</a></h3>
+                <p>Vance Cheers Free-Speech Win, But Censorship of British Christians Is Far From Over...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Hot Air</div>
+                <h3><a href='https://hotair.com/john-s-2/2026/12/09/mamdanis-tax-the-rich-rally-wassomething-n3821755' target='_blank' rel='noopener'>Mamdani&#x27;s Tax the Rich Rally Was Really Something</a></h3>
+                <p>Mamdani&#x27;s Tax the Rich Rally Was Really Something...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Judicial Watch</div>
+                <h3><a href='https://www.judicialwatch.org/u-s-eliminates-vulnerabilities-in-program-thats-given-criminal-aliens-terrorists-path-to-residency/' target='_blank' rel='noopener'>U.S. Eliminates “Vulnerabilities” in Program That’s Given Criminal Aliens, Terrorists Path to Reside...</a></h3>
+                <p>More than a year and a half after the government conceded that violent gang members, murderers, sex offenders…...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Judicial Watch</div>
+                <h3><a href='https://www.judicialwatch.org/victory-records-show-biden-fbi-targeted-trump-ally-michael-caputo-over-documentary-critical-of-biden/' target='_blank' rel='noopener'>Judicial Watch Victory: Records Show Biden FBI Targeted Trump Ally Michael Caputo Over Documentary C...</a></h3>
+                <p>(Washington, DC) –– Judicial Watch announced today that it forced the release of key search warrant records exposing…...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Judicial Watch</div>
+                <h3><a href='https://www.judicialwatch.org/leftist-groups-seek-to-block-california-voter-roll-cleanup/' target='_blank' rel='noopener'>Leftist Groups Seek to Block California Voter Roll Cleanup</a></h3>
+                <p>Leftist Groups Push to Prevent Clean Up of California Voter Rolls The Court Should Unseal Redacted Ilhan Omar…...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>American Thinker</div>
+                <h3><a href='https://www.americanthinker.com/articles/2026/12/freedom-is-not-on-the-ballot/' target='_blank' rel='noopener'>Freedom Is Not On The Ballot</a></h3>
+                <p>Photo Credit: ChatGPT By Jim Cardoza The genius of the American experiment was not that citizens could periodically select their masters. It was that citizens were not to have masters....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>American Thinker</div>
+                <h3><a href='https://www.americanthinker.com/articles/2026/12/the-wolves-in-the-120th-congress-are-already-circling/' target='_blank' rel='noopener'>The Socialists In The 120th Congress Are Already Circling</a></h3>
+                <p>Photo Credit: AI for American Thinker By Anony Mee Destruction is at our door, but if the current Congress and Donald Trump act now, they can triumph....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>American Thinker</div>
+                <h3><a href='https://www.americanthinker.com/articles/2026/12/the-israel-trap-stockholm-syndrome-and-suicidal-empathy/' target='_blank' rel='noopener'>The Israel Trap: Stockholm Syndrome And Suicidal Empathy</a></h3>
+                <p>Photo Credit: AI for American Thinker By Adrienne Skolnik The same psychological instincts that enabled Jews to survive centuries of persecution may now be undermining the security of the Jewish state...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Epoch Times</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ZWFMxWlpDRlozcDR3T0RMNV94THJQbmRtYjAwY3JfSTZzZnAyZE5YU2lsQVczRHVvcUFOeng2ZktFa1RjeTlUVEJkOGoyUVFoY3YySFpmZXdBOXo4MU40NE9kUW8?oc=5' target='_blank' rel='noopener'>Subscribe to The Epoch Times - The Epoch Times</a></h3>
+                <p>Subscribe to The Epoch Times The Epoch Times...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Epoch Times</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMiREFVX3lxTFBSU2dZLXZaX21HbzlKWGxkWnM1eEQwNEZ3VE4xUkJFWFJWSkJ3d0pSY2c4MTBKZXctUXdyWWdicWJQaklP?oc=5' target='_blank' rel='noopener'>The Epoch Times | Breaking News, Latest News, World News and Videos - The Epoch Times</a></h3>
+                <p>The Epoch Times | Breaking News, Latest News, World News and Videos The Epoch Times...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Epoch Times</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMitwFBVV95cUxNSTVmdXNZM3NvWVFBUkR1d2R2c19KMUk3X1h0a3VEQnNHcmNwWnBmR0tGVzdDRVZTZUF5WWtfUklLUWRYUGphdDlUY2ZYYXdvMFVtVWVFYzZBT203WWR0NmNXenFpdVp4djg2ZldSeEgwOGRsNDN4TU9uU2Zlb19ZdmFkbWZkbWE5bE0tOXF5bW5sU3ZINl81c3dVZUkyUTI4WGFWeWFJVW9xQU1WV2NQbGxGQXJqLVU?oc=5' target='_blank' rel='noopener'>Appeals Court Upholds Ban on Open Carry of Guns in Many California Counties - The Epoch Times</a></h3>
+                <p>Appeals Court Upholds Ban on Open Carry of Guns in Many California Counties The Epoch Times...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Internet Archive TV News (hourly summary)</div>
+                <h3><a href='https://mastodon.archive.org/@tv/117757901841926310' target='_blank' rel='noopener'>TV news hourly summary · Dec 9, 19:03 UTC</a></h3>
+                <p>Trump pressed the Fed to cut rates, while the Fed was expected to raise them to fight inflation. The Supreme Court heard arguments on deportations to third countries. The House passed a government fun...</p>
+            </div>
+            </div>
+
+        <footer>
+            Automated Segmented Pipeline powered by HTML Scrapers, 11 Global RSS Feeds &amp; Google Gemini AI &bull; 2026-12-09
+        </footer>
+    </div>
+</body>
+</html>

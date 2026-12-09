@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-09",
+    "timestamp": "2026-12-09T19:56:52.597882+00:00",
+    "stories_count": 8,
+    "headlines": [
+      "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+      "Iran in public shutdown over flu outbreak and gas shortages",
+      "Top US diplomat Rubio raps Ukraine's Zelenskiy for \"ungrateful\" comment, urges gratitude - Reuters",
+      "Princess Diana's 'revenge' dress sells for record $7.2 million at auction - Reuters",
+      "Princess Diana's iconic 'revenge dress' sells for $7.2m at NYC auction - far above $300,000 estimate - as world waits to learn whether Kim Kardashian has bought it"
+    ],
+    "archive_html_path": "data/archive/2026-12-09/index.html",
+    "data_json_path": "data/archive/2026-12-09/data.json"
+  },
+  {
     "date": "2026-12-08",
     "timestamp": "2026-12-08T17:45:45.810589+00:00",
     "stories_count": 8,
