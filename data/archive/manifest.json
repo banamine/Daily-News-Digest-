@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-10",
+    "timestamp": "2026-12-10T21:56:51.729766+00:00",
+    "stories_count": 8,
+    "headlines": [
+      "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
+      "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
+      "EXCLUSIVE: US Air Force restricts software delivery platform after Chinese code discovery, sources say - Reuters",
+      "Foreign adversary hacked two US Cyber Command networks, NBC reports - Reuters",
+      "Eamonn Holmes dead at 67: Broadcaster passes away following years of health battles"
+    ],
+    "archive_html_path": "data/archive/2026-12-10/index.html",
+    "data_json_path": "data/archive/2026-12-10/data.json"
+  },
+  {
     "date": "2026-12-09",
     "timestamp": "2026-12-09T19:56:52.597882+00:00",
     "stories_count": 8,

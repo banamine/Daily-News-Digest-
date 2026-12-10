@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Intelligence Briefing – 2026-12-10</title>
+    <style>
+        :root {
+            --bg: #0f1115;
+            --card: #1a1d24;
+            --text: #e6e8ec;
+            --muted: #9ba1ad;
+            --accent: #3b82f6;
+            --border: #2a2e38;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; padding: 2rem 1rem; }
+        .container { max-width: 960px; margin: 0 auto; }
+        header { text-align: center; margin-bottom: 2rem; padding-bottom: 1.5rem; border-bottom: 1px solid var(--border); }
+        header h1 { font-size: 2.2rem; font-weight: 800; letter-spacing: -0.5px; margin-bottom: 0.4rem; color: #ffffff; }
+        header .date { color: var(--accent); font-size: 1rem; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; }
+        
+        .hero-image { width: 100%; border-radius: 16px; overflow: hidden; margin-bottom: 2.5rem; box-shadow: 0 16px 40px rgba(0, 0, 0, 0.6); border: 1px solid var(--border); background: #0b0f19; }
+        
+        /* Flexible Photo Collage Component */
+        .collage-wrapper { position: relative; width: 100%; }
+        .collage-header-pill {
+            position: absolute; top: 14px; left: 14px; z-index: 10;
+            background: rgba(15, 23, 42, 0.88); backdrop-filter: blur(8px);
+            border: 1px solid rgba(56, 189, 248, 0.35); color: #38bdf8;
+            padding: 5px 12px; border-radius: 999px; font-size: 11px; font-weight: 800;
+            letter-spacing: 0.5px; display: flex; align-items: center; gap: 6px; box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+        }
+        .collage-container {
+            display: grid; gap: 8px; background: #090d16; padding: 8px; border-radius: 16px; min-height: 280px;
+        }
+        .collage-container.collage-count-1 { grid-template-columns: 1fr; grid-template-rows: 360px; }
+        .collage-container.collage-count-1 .hero-tile { grid-row: auto; }
+
+        .collage-container.collage-count-2 { grid-template-columns: 1fr 1fr; grid-template-rows: 320px; }
+        .collage-container.collage-count-2 .hero-tile { grid-row: auto; }
+
+        .collage-container.collage-count-3 { grid-template-columns: 1.6fr 1fr; grid-template-rows: 170px 170px; }
+        .collage-container.collage-count-3 .hero-tile { grid-row: span 2; }
+
+        .collage-container.collage-count-4 { grid-template-columns: 1.6fr 1fr 1fr; grid-template-rows: 170px 170px; }
+        .collage-container.collage-count-4 .hero-tile { grid-row: span 2; }
+        .collage-container.collage-count-4 .collage-tile:nth-child(4) { grid-column: span 2; }
+
+        .collage-container.collage-count-5 { grid-template-columns: 1.8fr 1fr 1fr; grid-template-rows: 180px 180px; }
+        .collage-container.collage-count-5 .hero-tile { grid-row: span 2; }
+
+        @media (max-width: 768px) {
+            .collage-container,
+            .collage-container.collage-count-2,
+            .collage-container.collage-count-3,
+            .collage-container.collage-count-4,
+            .collage-container.collage-count-5 {
+                grid-template-columns: 1fr; grid-template-rows: auto;
+            }
+            .collage-tile, .hero-tile { min-height: 180px; }
+        }
+        .collage-tile {
+            position: relative; border-radius: 10px; overflow: hidden; background: #131927;
+            border: 1px solid rgba(255, 255, 255, 0.08); transition: transform 0.3s ease;
+        }
+        .collage-tile.hero-tile { grid-row: span 2; }
+        .collage-tile img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.4s ease; }
+        .collage-tile:hover img { transform: scale(1.06); }
+        .collage-overlay {
+            position: absolute; inset: 0;
+            background: linear-gradient(to top, rgba(11, 15, 23, 0.95) 0%, rgba(11, 15, 23, 0.2) 60%, transparent 100%);
+            display: flex; flex-direction: column; justify-content: flex-end; padding: 12px;
+        }
+        .collage-badge {
+            align-self: flex-start; background: rgba(56, 189, 248, 0.2); color: #38bdf8;
+            border: 1px solid rgba(56, 189, 248, 0.4); font-size: 10px; font-weight: 700;
+            text-transform: uppercase; padding: 2px 8px; border-radius: 999px; margin-bottom: 6px;
+        }
+        .collage-badge.hero-badge { background: rgba(16, 185, 129, 0.2); color: #34d399; border-color: rgba(16, 185, 129, 0.4); }
+        .collage-title { color: #ffffff; font-size: 12px; font-weight: 700; line-height: 1.35; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+        .hero-tile .collage-title { font-size: 17px; }
+
+        .stories { display: flex; flex-direction: column; gap: 1.5rem; margin-bottom: 3rem; }
+        .story { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 1.5rem; }
+        .story h2 { font-size: 1.25rem; font-weight: 700; margin-bottom: 0.75rem; color: #f1f3f5; }
+        .story-body { color: var(--muted); font-size: 0.98rem; overflow-wrap: anywhere; word-break: break-word; }
+        .story h2, .mini-card h3, .mini-card p { overflow-wrap: anywhere; }
+        .container { min-width: 0; max-width: 100%; }
+        .section-title { font-size: 1.3rem; font-weight: 800; color: var(--accent); margin: 2rem 0 1rem; border-bottom: 2px solid var(--border); padding-bottom: 0.5rem; }
+        .segmented-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; margin-bottom: 2rem; }
+        .mini-card { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 1rem; }
+        .mini-card.scraped { border-left: 3px solid #8b5cf6; }
+        .mini-card.rss { border-left: 3px solid #3b82f6; }
+        .source-tag { font-size: 0.75rem; font-weight: bold; color: var(--accent); margin-bottom: 0.4rem; }
+        .mini-card h3 { font-size: 0.95rem; font-weight: 700; margin-bottom: 0.4rem; }
+        .mini-card h3 a { color: #f1f3f5; text-decoration: none; }
+        .mini-card h3 a:hover { text-decoration: underline; color: var(--accent); }
+        .mini-card p { font-size: 0.82rem; color: var(--muted); line-height: 1.4; }
+        footer { text-align: center; margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.85rem; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="date">2026-12-10</div>
+            <h1>Daily Intelligence Briefing</h1>
+        </header>
+
+        <div class="hero-image">
+            
+                
+    <div class="collage-wrapper">
+        <div class="collage-header-pill">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7"/><path d="M16 5h5v5"/><path d="m21 5-9 9"/></svg>
+            <span>Parsed Feeds Mixed Photo Collage (5 Photos)</span>
+        </div>
+        <div class="collage-container collage-count-5">
+            <div class="collage-tile hero-tile">
+                <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/86c9/live/9b7fed60-f4e0-11f1-8195-9b194497d3ab.jpg" alt="Buyer of Princess Diana&#x27;s $5.8m &#x27;revenge dress&#x27; revealed" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+                <div class="collage-overlay">
+                    <span class="collage-badge hero-badge">BBC World News</span>
+                    <h3 class="collage-title hero-title">Buyer of Princess Diana&#x27;s $5.8m &#x27;revenge dress&#x27; revealed</h3>
+                </div>
+            </div>
+            
+        <div class="collage-tile">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e3b3/live/efecbb40-f4d0-11f1-9160-45f9eb3457b6.jpg" alt="Ukrainian strike on Russian city of Taganrog kills 14, authorities say" loading="lazy" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+            <div class="collage-overlay">
+                <span class="collage-badge">BBC World News</span>
+                <h4 class="collage-title">Ukrainian strike on Russian city of Taganrog kills 14, authorities say</h4>
+            </div>
+        </div>
+        
+        <div class="collage-tile">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a0ef/live/5d6d3eb0-f3a5-11f1-b64c-832f19e17473.jpg" alt="AI firms want Australia to change copyright laws - artists are crying foul" loading="lazy" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+            <div class="collage-overlay">
+                <span class="collage-badge">BBC World News</span>
+                <h4 class="collage-title">AI firms want Australia to change copyright laws - artists are crying foul</h4>
+            </div>
+        </div>
+        
+        <div class="collage-tile">
+            <img src="https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="EXCLUSIVE: US Air Force restricts software delivery platform after Chinese code discovery, sources say - Reuters" loading="lazy" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+            <div class="collage-overlay">
+                <span class="collage-badge">Reuters Top News</span>
+                <h4 class="collage-title">EXCLUSIVE: US Air Force restricts software delivery platform after Chinese code discovery, sources say - Reuters</h4>
+            </div>
+        </div>
+        
+        <div class="collage-tile">
+            <img src="https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Foreign adversary hacked two US Cyber Command networks, NBC reports - Reuters" loading="lazy" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+            <div class="collage-overlay">
+                <span class="collage-badge">Reuters Top News</span>
+                <h4 class="collage-title">Foreign adversary hacked two US Cyber Command networks, NBC reports - Reuters</h4>
+            </div>
+        </div>
+        
+        </div>
+    </div>
+    
+            
+        </div>
+
+        <main class="stories">
+            
+        <div class="story">
+            <h2>Buyer of Princess Diana&#x27;s $5.8m &#x27;revenge dress&#x27; revealed</h2>
+            <div class="story-body"><strong>Source:</strong> BBC World News<br><strong>Summary:</strong> The identity of the buyer who purchased Princess Diana&#x27;s iconic &quot;revenge dress&quot; for $5.8 million has been disclosed. The dress, originally worn by the late princess in 1994, is scheduled to be publicly displayed as part of an exhibition in Paris next summer.<br><strong>Key Theme:</strong> Culture / Fashion<br>---</div>
+        </div>
+        
+        <div class="story">
+            <h2>Ukrainian strike on Russian city of Taganrog kills 14, authorities say</h2>
+            <div class="story-body"><strong>Source:</strong> BBC World News<br><strong>Summary:</strong> A Ukrainian military strike targeting the Russian city of Taganrog has resulted in at least 14 deaths, according to local Russian officials. Additionally, nine individuals remain unaccounted for following the attack on Wednesday.<br><strong>Key Theme:</strong> Conflict / War<br>---</div>
+        </div>
+        
+        <div class="story">
+            <h2>US Air Force restricts software delivery platform after Chinese code discovery, sources say</h2>
+            <div class="story-body"><strong>Source:</strong> Reuters Top News<br><strong>Summary:</strong> The U.S. Air Force has placed restrictions on a software delivery platform following the discovery of code linked to China. According to sources familiar with the matter, the measures were implemented to mitigate cyber vulnerabilities within defense systems.<br><strong>Key Theme:</strong> Cybersecurity / Defense<br>---</div>
+        </div>
+        
+        <div class="story">
+            <h2>Foreign adversary hacked two US Cyber Command networks, NBC reports</h2>
+            <div class="story-body"><strong>Source:</strong> Reuters Top News<br><strong>Summary:</strong> A foreign adversary successfully breached two networks belonging to U.S. Cyber Command, according to a report by NBC News. The breach highlights ongoing foreign threats targeting high-level military cybersecurity infrastructure.<br><strong>Key Theme:</strong> Cybersecurity / Defense<br>---</div>
+        </div>
+        
+        <div class="story">
+            <h2>Eamonn Holmes dead at 67: Broadcaster passes away following years of health battles</h2>
+            <div class="story-body"><strong>Source:</strong> Daily Mail UK<br><strong>Summary:</strong> Veteran television broadcaster Eamonn Holmes has died at the age of 67 following extended health struggles. Holmes passed away eight months after suffering a stroke, with reports indicating his heart stopped following a transfer to a Belfast hospital.<br><strong>Key Theme:</strong> Media / Obituaries<br>---</div>
+        </div>
+        
+        <div class="story">
+            <h2>Thomas Markle&#x27;s daughter Samantha reveals how he cut his court-ordered ankle monitor off in a &#x27;life-or-death panic&#x27;</h2>
+            <div class="story-body"><strong>Source:</strong> Daily Mail UK<br><strong>Summary:</strong> Samantha Markle claimed her 82-year-old father, Thomas Markle, removed his court-ordered ankle monitor during a panic caused by medical distress. She alleged that authorities are severely endangering his life due to his fragile health while moving him cross-country in custody.<br><strong>Key Theme:</strong> Legal / Celebrity<br>---</div>
+        </div>
+        
+        <div class="story">
+            <h2>Don McLean’s girlfriend Paris Dylan, 32, ‘devastated’ by singer’s death at 81</h2>
+            <div class="story-body"><strong>Source:</strong> New York Post<br><strong>Summary:</strong> Singer-songwriter Don McLean, best known for his hit &quot;American Pie,&quot; has passed away at the age of 81. His partner of over a decade, Paris Dylan, publicly expressed her grief following the singer&#x27;s death.<br><strong>Key Theme:</strong> Music / Obituaries<br>---</div>
+        </div>
+        
+        <div class="story">
+            <h2>TV news hourly summary · Dec 10, 21:03 UTC</h2>
+            <div class="story-body"><strong>Source:</strong> Internet Archive TV News<br><strong>Summary:</strong> Gadi Eisenkot has been sworn in as Israel&#x27;s new prime minister after winning a parliamentary vote to replace Benjamin Netanyahu. Meanwhile, broadcaster Diane Rehm announced plans for a doctor-assisted death following a cancer diagnosis, and Nvidia CEO Jensen Huang testified before Congress regarding chip smuggling to China.<br><strong>Key Theme:</strong> World Politics</div>
+        </div>
+        
+        </main>
+
+        
+        <div class='section-title'>Global &amp; Alternative RSS Feeds</div><div class='segmented-grid'>
+            <div class='mini-card rss'>
+                <div class='source-tag'>BBC World News</div>
+                <h3><a href='https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&amp;at_campaign=rss' target='_blank' rel='noopener'>Buyer of Princess Diana&#x27;s $5.8m &#x27;revenge dress&#x27; revealed</a></h3>
+                <p>The buyer plans to display the iconic dress that Princess Diana wore in 1994 as part of an exhibit in Paris next summer....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>BBC World News</div>
+                <h3><a href='https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&amp;at_campaign=rss' target='_blank' rel='noopener'>Ukrainian strike on Russian city of Taganrog kills 14, authorities say</a></h3>
+                <p>Nine people were still missing following the attack on Wednesday, local authorities said....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>BBC World News</div>
+                <h3><a href='https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&amp;at_campaign=rss' target='_blank' rel='noopener'>AI firms want Australia to change copyright laws - artists are crying foul</a></h3>
+                <p>Artists fear the changes could weaken copyright laws , tunring the county into &quot;a kind of pariah&quot;....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Reuters Top News</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMixAFBVV95cUxQS3kxY0QtalBOMnpORzBMRm9xcG5teUNKZEhWQXFmTEx4ZFYzbFJtcVZoWE9mNGdJQXVvTl9FQXhUck9YSmVKTUtKcU5QT3FVNDVTeXJlMi1RSjhSakhlYWlBVnF0TExDWUhDX3h0a2s2akZyT0ZzSFNuQi1XM0FsVXJrcTJoNjU3c0FpTUVHUDBUdHppQnpKMFZOTk9LSVhhSnhCRnZ0UnlUWlJHdmJYbnNrX3Nqb3U3MTFjR01KenBVSlBj?oc=5' target='_blank' rel='noopener'>EXCLUSIVE: US Air Force restricts software delivery platform after Chinese code discovery, sources say - Reuters</a></h3>
+                <p>EXCLUSIVE: US Air Force restricts software delivery platform after Chinese code discovery, sources say Reuters...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Reuters Top News</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMirAFBVV95cUxQbFIwWjJkNkpMZHE5OThqYWVRXzc4dEpTa09oT0J2MjgxWDc3eTJ6VlpwV1NJemxFNXdkMzV3ZG42a3NMSUNZLW83LXhwQ0FUMlVXTlBibWVjbUF3Z0h1Um9PaldaNlRTRkcwbFlaR2piakl2V1paRExVREtUaGxnNWtPeUdzQjNMVkRsekZ3MlpiMmpOUWstekNJNWMwYXg4SDVZQzZaUEIxNzYx?oc=5' target='_blank' rel='noopener'>Foreign adversary hacked two US Cyber Command networks, NBC reports - Reuters</a></h3>
+                <p>Foreign adversary hacked two US Cyber Command networks, NBC reports Reuters...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Reuters Top News</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVDhXS0ZGbzZFNjh5b1E1VzFWVER1RGNhUTZiUXMzRnd3ZGMyNUZvd2xkMlNkMWJsem1MTENtY2tCS3U3eDI3YjcyaWg0N3hUZ1lDUldzRG44UFlBWm45ZjlCWUxZMkk1c3YwVnNjZWhJRXNrSTJKbjhER2RyUEI2X2dJZmZFMnJxTXhEeGt1dTQ3Tk94VUJzVjRKdjZwU1QxSHpMUU5KNEVBQVBORlBrSGVuWWZ5UXhoVEg4NzJ4NS1xdw?oc=5' target='_blank' rel='noopener'>Trump seeks adult prosecution of minors for violent crimes in new executive order - Reuters</a></h3>
+                <p>Trump seeks adult prosecution of minors for violent crimes in new executive order Reuters...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Daily Mail UK</div>
+                <h3><a href='https://www.dailymail.com/news/article-16360279/Eamonn-Holmes-dead-67-Broadcaster-passes-away-following-years-health-battles.html?ns_mchannel=rss&amp;ns_campaign=1490&amp;ito=1490' target='_blank' rel='noopener'>Eamonn Holmes dead at 67: Broadcaster passes away following years of health battles</a></h3>
+                <p>Television legend Eamonn Holmes has died eight months after he suffered a stroke. Friends said his &#x27;heart stopped&#x27; after he was moved to Belfast after months in Kingston Hospital....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Daily Mail UK</div>
+                <h3><a href='https://www.dailymail.com/news/article-16354803/meghan-markle-thomas-markle-child-porn-florida-california.html?ns_mchannel=rss&amp;ns_campaign=1490&amp;ito=1490' target='_blank' rel='noopener'>Thomas Markle&#x27;s daughter Samantha reveals how he cut his court-ordered ankle monitor off in a &#x27;life-or-death panic&#x27;…and claims jailers are &#x27;playing roulette with his life&#x27; as he&#x27;s moved cross-country</a></h3>
+                <p>Samantha Markle claims Thomas Markle, 82, is so physically and mentally fragile that locking him up amounts to playing &#x27;roulette with his life.&#x27;...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Daily Mail UK</div>
+                <h3><a href='https://www.dailymail.com/health/article-16359303/hospital-flu-England-mystery-virus.html?ns_mchannel=rss&amp;ns_campaign=1490&amp;ito=1490' target='_blank' rel='noopener'>More people in hospital with flu than EVER before - cases surge another 50% in a week amid fears of &#x27;mystery virus&#x27; explosion</a></h3>
+                <p>An average of 5,793 patients were in hospital with the virus each day last week, a staggering 51 per cent jump from 3,834 the previous week....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>New York Post</div>
+                <h3><a href='https://pagesix.com/2026/12/10/celebrity-news/don-mcleans-girlfriend-paris-dylan-32-devastated-by-singers-death-at-81/' target='_blank' rel='noopener'>Don McLean’s girlfriend Paris Dylan, 32, ‘devastated’ by singer’s death at 81: ‘My life is destroyed’</a></h3>
+                <p>The &quot;American Pie&quot; singer had been dating the &quot;Catfish&quot; alum for over a decade....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>New York Post</div>
+                <h3><a href='https://nypost.com/2026/12/10/us-news/don-mclean-dead-at-81/' target='_blank' rel='noopener'>Don McLean, singer of iconic hit song ‘American Pie,’ dead at 81</a></h3>
+                <p>He was 81....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>100% Fed Up</div>
+                <h3><a href='https://100percentfedup.com/limited-time-only-its-just-went-up-150-2/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=limited-time-only-its-just-went-up-150-2' target='_blank' rel='noopener'>LIMITED TIME ONLY: It’s Just Went Up To $150 CASH TO YOU…and 50% Off!</a></h3>
+                <p>Noah explains how a limited Starlink promotion can put $100 back in new customers&#x27; pockets while upgrading their home internet service....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>100% Fed Up</div>
+                <h3><a href='https://100percentfedup.com/just-israels-parliament-ushers-new-government-new-prime/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=just-israels-parliament-ushers-new-government-new-prime' target='_blank' rel='noopener'>JUST IN: Israel’s Parliament Ushers In a New Government — and a New Prime Minister</a></h3>
+                <p>A dramatic confidence vote has ended one political era in Jerusalem and installed a fragile new coalition with enormous consequences for Israel and Washington....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>100% Fed Up</div>
+                <h3><a href='https://100percentfedup.com/breaking-trump-administration-ends-temporary-protected-status-lebanon/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=breaking-trump-administration-ends-temporary-protected-status-lebanon' target='_blank' rel='noopener'>BREAKING: Trump Administration Ends Temporary Protected Status For Lebanon</a></h3>
+                <p>The Trump administration is terminating Lebanon&#x27;s Temporary Protected Status designation after DHS concluded the country no longer meets the program&#x27;s legal requirements....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Federalist</div>
+                <h3><a href='https://thefederalist.com/2026/12/10/trump-admin-ends-american-bar-associations-monopoly-on-law-school-accreditation/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=trump-admin-ends-american-bar-associations-monopoly-on-law-school-accreditation' target='_blank' rel='noopener'>Trump Admin Ends American Bar Association’s Monopoly On Law School Accreditation</a></h3>
+                <p>&#x27;America needs law schools that train lawyers committed to upholding the Constitution, not leftist activists,&#x27; Sen. Eric Schmitt said....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Federalist</div>
+                <h3><a href='https://thefederalist.com/2026/12/10/d-c-carjackings-plummet-to-134-this-year-after-trumps-federal-crackdown/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=d-c-carjackings-plummet-to-134-this-year-after-trumps-federal-crackdown' target='_blank' rel='noopener'>D.C. Carjackings Plummet To 134 This Year After Trump’s Federal Crackdown</a></h3>
+                <p>District of Columbia Attorney General Brian Schwalb resigned himself to the inevitability of crime in 2024 at the height of a carjacking epidemic in the nation’s capital, saying the city could not “pr...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Federalist</div>
+                <h3><a href='https://thefederalist.com/2026/12/10/j-d-vances-policies-are-less-national-socialist-than-the-u-s-economic-system/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=j-d-vances-policies-are-less-national-socialist-than-the-u-s-economic-system' target='_blank' rel='noopener'>J.D. Vance’s Policies Are Less ‘National Socialist’ Than The U.S. Economic System</a></h3>
+                <p>In truth, national socialism has already infected the United States....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Blaze</div>
+                <h3><a href='https://www.theblaze.com/news/sex-trafficker-women-tortured-killed-puppies' target='_blank' rel='noopener'>Accused sex trafficker known as &#x27;Yoda&#x27; branded women, tortured or killed their puppies if they broke his rules, police say</a></h3>
+                <p>A Florida man is facing a slew of felony charges after authorities accused him of running a sex trafficking operation and sexually exploiting women and teenage girls. Authorities also allege that he t...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Blaze</div>
+                <h3><a href='https://www.theblaze.com/news/fbi-dnc-russiagate-hoax-declassified' target='_blank' rel='noopener'>FBI followed debunked Democrat tips without skepticism in Russiagate, new documents reveal</a></h3>
+                <p>FBI agents investigating President Donald Trump&#x27;s 2016 campaign followed Democratic National Committee marching orders and were internally referred for misconduct, according to newly declassified...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Blaze</div>
+                <h3><a href='https://www.theblaze.com/shows/making-the-argument-with-nick-freitas/nick-freitas-this-supreme-court-case-could-disarm-tens-of-millions-of-americans' target='_blank' rel='noopener'>Nick Freitas: This Supreme Court case could disarm tens of millions of Americans</a></h3>
+                <p>Why do millions of Americans choose to own AR-15s? According to Supreme Court Justice Sonia Sotomayor, it’s because “they can kill more people faster.” Sotomayor also claimed AR-15s are “used very inf...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Hot Air</div>
+                <h3><a href='https://hotair.com/david-strom/2026/12/10/los-angeles-are-you-ready-for-critical-nigga-theory-to-guide-law-enforcement-n3821796' target='_blank' rel='noopener'>Los Angeles, Are You Ready for &#x27;Critical N***a Theory&#x27; to Guide Law Enforcement?</a></h3>
+                <p>Los Angeles, Are You Ready for &#x27;Critical N***a Theory&#x27; to Guide Law Enforcement?...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Hot Air</div>
+                <h3><a href='https://hotair.com/ed-morrissey/2026/12/10/cnn-dsa-takeover-of-democrats-just-about-complete-n3821789' target='_blank' rel='noopener'>CNN: DSA Takeover of Democrats Just About Complete</a></h3>
+                <p>CNN: DSA Takeover of Democrats Just About Complete...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Hot Air</div>
+                <h3><a href='https://hotair.com/headlines/2026/12/10/federal-flood-insurance-is-a-wasteful-wealth-transfer-congress-should-reform-it-n3821738' target='_blank' rel='noopener'>Federal Flood Insurance Is a Wasteful Wealth Transfer. Congress Should Reform It.</a></h3>
+                <p>Federal Flood Insurance Is a Wasteful Wealth Transfer. Congress Should Reform It....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Judicial Watch</div>
+                <h3><a href='https://www.judicialwatch.org/in-latest-obamacare-scandal-foreigners-illegal-aliens-defraud-u-s-out-of-730-million/' target='_blank' rel='noopener'>In Latest Obamacare Scandal Foreigners, Illegal Aliens Defraud U.S. Out of $730 Million</a></h3>
+                <p>Over a decade after Barack Obama’s disastrous overhaul of the nation’s healthcare system, fraud and corruption continue to…...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Judicial Watch</div>
+                <h3><a href='https://www.judicialwatch.org/u-s-eliminates-vulnerabilities-in-program-thats-given-criminal-aliens-terrorists-path-to-residency/' target='_blank' rel='noopener'>U.S. Eliminates “Vulnerabilities” in Program That’s Given Criminal Aliens, Terrorists Path to Reside...</a></h3>
+                <p>More than a year and a half after the government conceded that violent gang members, murderers, sex offenders…...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Judicial Watch</div>
+                <h3><a href='https://www.judicialwatch.org/victory-records-show-biden-fbi-targeted-trump-ally-michael-caputo-over-documentary-critical-of-biden/' target='_blank' rel='noopener'>Judicial Watch Victory: Records Show Biden FBI Targeted Trump Ally Michael Caputo Over Documentary C...</a></h3>
+                <p>(Washington, DC) –– Judicial Watch announced today that it forced the release of key search warrant records exposing…...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>American Thinker</div>
+                <h3><a href='https://www.americanthinker.com/articles/2026/12/time-to-push-back-defeating-the-socialist-anti-zionist-surge/' target='_blank' rel='noopener'>Time To Push Back: Defeating The Socialist-Anti-Zionist Surge</a></h3>
+                <p>Photo Credit: AI for American Thinker By Kim Ezra Shienbaum America did not become a haven for millions by coddling citizens in socialist bubble wrap; it succeeded by trusting free people to work, bui...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>American Thinker</div>
+                <h3><a href='https://www.americanthinker.com/articles/2026/12/racism-hate-crimes-and-the-culture-of-silence/' target='_blank' rel='noopener'>Racism, Hate Crimes, And The Culture Of Silence</a></h3>
+                <p>Photo Credit: Tony Webster, CC BY 2.0 , via Wikimedia Commons, unaltered. Tony Webster, CC BY 2.0, Wikimedia By JD Kirschner If Americans are serious about reducing racial hostility, then all acts of ...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>American Thinker</div>
+                <h3><a href='https://www.americanthinker.com/articles/2026/12/america-has-become-rome-after-dark/' target='_blank' rel='noopener'>America Has Become Rome After Dark</a></h3>
+                <p>Photo Credit: Vince Coyner AI By Vince Coyner Democrat-Run cities recreate the Eternal City’s nighttime nightmare....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Epoch Times</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMifEFVX3lxTE5sQ3M3ZTFkX19VVEFHSHNEX1BmTmZTZzlkemFnVUZfVjBja010TlFJTmIzaU1IU1BlZVRXRU1vemVIREhQeTNpZktjdEFjeGVCS0R3cXRrYVdkZ3VGRXBteUNHeTZ2UklaaWlpTnk5dEJSbF9wOWJvMFhRVjc?oc=5' target='_blank' rel='noopener'>Spot the Difference Daily- Play Now online &amp; 100% Free - The Epoch Times</a></h3>
+                <p>Spot the Difference Daily- Play Now online &amp; 100% Free The Epoch Times...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Epoch Times</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMiREFVX3lxTFBSU2dZLXZaX21HbzlKWGxkWnM1eEQwNEZ3VE4xUkJFWFJWSkJ3d0pSY2c4MTBKZXctUXdyWWdicWJQaklP?oc=5' target='_blank' rel='noopener'>The Epoch Times | Breaking News, Latest News, World News and Videos - The Epoch Times</a></h3>
+                <p>The Epoch Times | Breaking News, Latest News, World News and Videos The Epoch Times...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Epoch Times</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMivgFBVV95cUxQZ0F0ZmgzWGRwaEdkNEtLWVh5MmJTZUktdlZ6ZjBmQWUzSlRwajJQNV9Nck1Nak94Q3QwQk1kQ0Q0N213MGwtbnB5MF9ESGZnUWxFRFJ4YmdBTzEza3hRRWx6R213VXFWTDlQTnZ2SHMwRFU5a3IzVnNGM3owcE9xb0tYSW5ocGcyRjhIWWlrU0Rkdk9WSWVfQkhqV3lkXzVMRmZSM09WbGk3aGh4YVV3WGJNWW1aeXFIY1dxZEl3?oc=5' target='_blank' rel='noopener'>Brutal New York City Subway Killing Sparks Questions About Juvenile Justice Laws - The Epoch Times</a></h3>
+                <p>Brutal New York City Subway Killing Sparks Questions About Juvenile Justice Laws The Epoch Times...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Internet Archive TV News (hourly summary)</div>
+                <h3><a href='https://mastodon.archive.org/@tv/117764035970629371' target='_blank' rel='noopener'>TV news hourly summary · Dec 10, 21:03 UTC</a></h3>
+                <p>Gadi Eisenkot won parliament’s vote, replaced Benjamin Netanyahu as Israel’s prime minister and was sworn in. Diane Rehm plans a doctor-assisted death after a cancer diagnosis. Nvidia CEO Jensen Huang...</p>
+            </div>
+            </div>
+
+        <footer>
+            Automated Segmented Pipeline powered by HTML Scrapers, 11 Global RSS Feeds &amp; Google Gemini AI &bull; 2026-12-10
+        </footer>
+    </div>
+</body>
+</html>
