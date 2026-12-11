@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-11",
+    "timestamp": "2026-12-11T22:50:49.804222+00:00",
+    "stories_count": 8,
+    "headlines": [
+      "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+      "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+      "Two dead as gunman opens fire at Milwaukee Islamic center, media reports say - Reuters",
+      "Deloitte says US employee payroll data affected by cybersecurity incident - Reuters",
+      "'The greatest gift we can give is to be there': Kate's inspiring message at all-star Christmas carol service as William, Princess Charlotte and Prince Louis join more than 30 royals at Westminster Abbey... but Prince George misses out due to Eton exams"
+    ],
+    "archive_html_path": "data/archive/2026-12-11/index.html",
+    "data_json_path": "data/archive/2026-12-11/data.json"
+  },
+  {
     "date": "2026-12-10",
     "timestamp": "2026-12-10T21:56:51.729766+00:00",
     "stories_count": 8,

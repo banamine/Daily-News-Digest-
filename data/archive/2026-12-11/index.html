@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Intelligence Briefing – 2026-12-11</title>
+    <style>
+        :root {
+            --bg: #0f1115;
+            --card: #1a1d24;
+            --text: #e6e8ec;
+            --muted: #9ba1ad;
+            --accent: #3b82f6;
+            --border: #2a2e38;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; padding: 2rem 1rem; }
+        .container { max-width: 960px; margin: 0 auto; }
+        header { text-align: center; margin-bottom: 2rem; padding-bottom: 1.5rem; border-bottom: 1px solid var(--border); }
+        header h1 { font-size: 2.2rem; font-weight: 800; letter-spacing: -0.5px; margin-bottom: 0.4rem; color: #ffffff; }
+        header .date { color: var(--accent); font-size: 1rem; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; }
+        
+        .hero-image { width: 100%; border-radius: 16px; overflow: hidden; margin-bottom: 2.5rem; box-shadow: 0 16px 40px rgba(0, 0, 0, 0.6); border: 1px solid var(--border); background: #0b0f19; }
+        
+        /* Flexible Photo Collage Component */
+        .collage-wrapper { position: relative; width: 100%; }
+        .collage-header-pill {
+            position: absolute; top: 14px; left: 14px; z-index: 10;
+            background: rgba(15, 23, 42, 0.88); backdrop-filter: blur(8px);
+            border: 1px solid rgba(56, 189, 248, 0.35); color: #38bdf8;
+            padding: 5px 12px; border-radius: 999px; font-size: 11px; font-weight: 800;
+            letter-spacing: 0.5px; display: flex; align-items: center; gap: 6px; box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+        }
+        .collage-container {
+            display: grid; gap: 8px; background: #090d16; padding: 8px; border-radius: 16px; min-height: 280px;
+        }
+        .collage-container.collage-count-1 { grid-template-columns: 1fr; grid-template-rows: 360px; }
+        .collage-container.collage-count-1 .hero-tile { grid-row: auto; }
+
+        .collage-container.collage-count-2 { grid-template-columns: 1fr 1fr; grid-template-rows: 320px; }
+        .collage-container.collage-count-2 .hero-tile { grid-row: auto; }
+
+        .collage-container.collage-count-3 { grid-template-columns: 1.6fr 1fr; grid-template-rows: 170px 170px; }
+        .collage-container.collage-count-3 .hero-tile { grid-row: span 2; }
+
+        .collage-container.collage-count-4 { grid-template-columns: 1.6fr 1fr 1fr; grid-template-rows: 170px 170px; }
+        .collage-container.collage-count-4 .hero-tile { grid-row: span 2; }
+        .collage-container.collage-count-4 .collage-tile:nth-child(4) { grid-column: span 2; }
+
+        .collage-container.collage-count-5 { grid-template-columns: 1.8fr 1fr 1fr; grid-template-rows: 180px 180px; }
+        .collage-container.collage-count-5 .hero-tile { grid-row: span 2; }
+
+        @media (max-width: 768px) {
+            .collage-container,
+            .collage-container.collage-count-2,
+            .collage-container.collage-count-3,
+            .collage-container.collage-count-4,
+            .collage-container.collage-count-5 {
+                grid-template-columns: 1fr; grid-template-rows: auto;
+            }
+            .collage-tile, .hero-tile { min-height: 180px; }
+        }
+        .collage-tile {
+            position: relative; border-radius: 10px; overflow: hidden; background: #131927;
+            border: 1px solid rgba(255, 255, 255, 0.08); transition: transform 0.3s ease;
+        }
+        .collage-tile.hero-tile { grid-row: span 2; }
+        .collage-tile img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.4s ease; }
+        .collage-tile:hover img { transform: scale(1.06); }
+        .collage-overlay {
+            position: absolute; inset: 0;
+            background: linear-gradient(to top, rgba(11, 15, 23, 0.95) 0%, rgba(11, 15, 23, 0.2) 60%, transparent 100%);
+            display: flex; flex-direction: column; justify-content: flex-end; padding: 12px;
+        }
+        .collage-badge {
+            align-self: flex-start; background: rgba(56, 189, 248, 0.2); color: #38bdf8;
+            border: 1px solid rgba(56, 189, 248, 0.4); font-size: 10px; font-weight: 700;
+            text-transform: uppercase; padding: 2px 8px; border-radius: 999px; margin-bottom: 6px;
+        }
+        .collage-badge.hero-badge { background: rgba(16, 185, 129, 0.2); color: #34d399; border-color: rgba(16, 185, 129, 0.4); }
+        .collage-title { color: #ffffff; font-size: 12px; font-weight: 700; line-height: 1.35; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+        .hero-tile .collage-title { font-size: 17px; }
+
+        .stories { display: flex; flex-direction: column; gap: 1.5rem; margin-bottom: 3rem; }
+        .story { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 1.5rem; }
+        .story h2 { font-size: 1.25rem; font-weight: 700; margin-bottom: 0.75rem; color: #f1f3f5; }
+        .story-body { color: var(--muted); font-size: 0.98rem; overflow-wrap: anywhere; word-break: break-word; }
+        .story h2, .mini-card h3, .mini-card p { overflow-wrap: anywhere; }
+        .container { min-width: 0; max-width: 100%; }
+        .section-title { font-size: 1.3rem; font-weight: 800; color: var(--accent); margin: 2rem 0 1rem; border-bottom: 2px solid var(--border); padding-bottom: 0.5rem; }
+        .segmented-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; margin-bottom: 2rem; }
+        .mini-card { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 1rem; }
+        .mini-card.scraped { border-left: 3px solid #8b5cf6; }
+        .mini-card.rss { border-left: 3px solid #3b82f6; }
+        .source-tag { font-size: 0.75rem; font-weight: bold; color: var(--accent); margin-bottom: 0.4rem; }
+        .mini-card h3 { font-size: 0.95rem; font-weight: 700; margin-bottom: 0.4rem; }
+        .mini-card h3 a { color: #f1f3f5; text-decoration: none; }
+        .mini-card h3 a:hover { text-decoration: underline; color: var(--accent); }
+        .mini-card p { font-size: 0.82rem; color: var(--muted); line-height: 1.4; }
+        footer { text-align: center; margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.85rem; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="date">2026-12-11</div>
+            <h1>Daily Intelligence Briefing</h1>
+        </header>
+
+        <div class="hero-image">
+            
+                
+    <div class="collage-wrapper">
+        <div class="collage-header-pill">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7"/><path d="M16 5h5v5"/><path d="m21 5-9 9"/></svg>
+            <span>Parsed Feeds Mixed Photo Collage (5 Photos)</span>
+        </div>
+        <div class="collage-container collage-count-5">
+            <div class="collage-tile hero-tile">
+                <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f7e4/live/56e2c9a0-f578-11f1-bfbb-f7af3aca34ba.jpg" alt="Zelensky condemns &#x27;insane&#x27; Russian strike on bus as attacks kill 29 in Ukraine" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+                <div class="collage-overlay">
+                    <span class="collage-badge hero-badge">BBC World News</span>
+                    <h3 class="collage-title hero-title">Zelensky condemns &#x27;insane&#x27; Russian strike on bus as attacks kill 29 in Ukraine</h3>
+                </div>
+            </div>
+            
+        <div class="collage-tile">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1695/live/1d56ed30-f59e-11f1-9963-4b3a7197140e.jpg" alt="Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires" loading="lazy" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+            <div class="collage-overlay">
+                <span class="collage-badge">BBC World News</span>
+                <h4 class="collage-title">Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires</h4>
+            </div>
+        </div>
+        
+        <div class="collage-tile">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b1c2/live/620a0bb0-f58f-11f1-a11e-7d1d67700488.jpg" alt="Harry, Meghan and ex-PMs&#x27; passports appear to have been exposed in breach" loading="lazy" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+            <div class="collage-overlay">
+                <span class="collage-badge">BBC World News</span>
+                <h4 class="collage-title">Harry, Meghan and ex-PMs&#x27; passports appear to have been exposed in breach</h4>
+            </div>
+        </div>
+        
+        <div class="collage-tile">
+            <img src="https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Two dead as gunman opens fire at Milwaukee Islamic center, media reports say - Reuters" loading="lazy" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+            <div class="collage-overlay">
+                <span class="collage-badge">Reuters Top News</span>
+                <h4 class="collage-title">Two dead as gunman opens fire at Milwaukee Islamic center, media reports say - Reuters</h4>
+            </div>
+        </div>
+        
+        <div class="collage-tile">
+            <img src="https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Deloitte says US employee payroll data affected by cybersecurity incident - Reuters" loading="lazy" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+            <div class="collage-overlay">
+                <span class="collage-badge">Reuters Top News</span>
+                <h4 class="collage-title">Deloitte says US employee payroll data affected by cybersecurity incident - Reuters</h4>
+            </div>
+        </div>
+        
+        </div>
+    </div>
+    
+            
+        </div>
+
+        <main class="stories">
+            
+        <div class="story">
+            <h2>Zelensky condemns &#x27;insane&#x27; Russian strike on bus as attacks kill 29 in Ukraine</h2>
+            <div class="story-body"><strong>Source:</strong> BBC World News<br><strong>Summary:</strong> Russian strikes across Ukraine have killed at least 29 people, including 25 victims in strikes targeting buses in a single city. Ukrainian President Volodymyr Zelensky condemned the actions as &quot;insane&quot; military escalation. The deadly attacks occurred alongside news that three senior Ukrainian military figures died in a car explosion in Kyiv.<br><strong>Key Theme:</strong> Military Conflict<br>---</div>
+        </div>
+        
+        <div class="story">
+            <h2>Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires</h2>
+            <div class="story-body"><strong>Source:</strong> BBC World News<br><strong>Summary:</strong> Russian President Vladimir Putin and Ukrainian President Volodymyr Zelensky held separate telephone conversations with U.S. President Donald Trump. The leaders discussed proposals for temporary ceasefires during the Christmas and New Year holidays as well as a planned prisoner exchange. Both Ukraine and Russia have indicated support for the U.S.-backed holiday truce initiative.<br><strong>Key Theme:</strong> Diplomacy<br>---</div>
+        </div>
+        
+        <div class="story">
+            <h2>Two dead as gunman opens fire at Milwaukee Islamic center, media reports say</h2>
+            <div class="story-body"><strong>Source:</strong> Reuters Top News<br><strong>Summary:</strong> A shooting occurred at an Islamic center in Milwaukee, leaving two people dead according to preliminary media reports. Emergency responders and local authorities contained the scene following the gunfire. Additional details regarding the victims or potential motives were not immediately released in initial statements.<br><strong>Key Theme:</strong> Crime<br>---</div>
+        </div>
+        
+        <div class="story">
+            <h2>Deloitte says US employee payroll data affected by cybersecurity incident</h2>
+            <div class="story-body"><strong>Source:</strong> Reuters Top News<br><strong>Summary:</strong> Professional services firm Deloitte announced that a recent cybersecurity incident impacted its U.S. employee payroll data. The company disclosed the compromise of internal payroll information following the breach. Further specifics regarding the origin of the attack or the exact extent of the exposed data have not yet been disclosed.<br><strong>Key Theme:</strong> Cybersecurity<br>---</div>
+        </div>
+        
+        <div class="story">
+            <h2>&#x27;The greatest gift we can give is to be there&#x27;: Kate&#x27;s inspiring message at all-star Christmas carol service as William, Princess Charlotte and Prince Louis join more than 30 royals at Westminster Abbey... but Prince George misses out due to Eton exams</h2>
+            <div class="story-body"><strong>Source:</strong> Daily Mail UK<br><strong>Summary:</strong> Members of the British Royal Family gathered at Westminster Abbey for the sixth annual &quot;Together at Christmas&quot; carol service hosted by the Princess of Wales. Kate was joined by Prince William, Princess Charlotte, Prince Louis, and over 30 other royals, though Prince George missed the event due to exams at Eton. The service focused on themes of unity and togetherness during the holiday season.<br><strong>Key Theme:</strong> Royalty<br>---</div>
+        </div>
+        
+        <div class="story">
+            <h2>Like a real-life fairytale! &#x27;Exceptionally rare&#x27; Scottish castle with turrets, towers and TWO private islands goes up for sale</h2>
+            <div class="story-body"><strong>Source:</strong> Daily Mail UK<br><strong>Summary:</strong> Glenborrodale Castle, an expansive historic property located in the Scottish Highlands, has been put up for sale. The turreted castle features 15 en-suite bedrooms, 850 meters of private coastline, and two private islands. The rare real estate offering features scenic views across the surrounding Highland countryside.<br><strong>Key Theme:</strong> Real Estate<br>---</div>
+        </div>
+        
+        <div class="story">
+            <h2>Commerce Secretary Lutnick calling GOP senators to accuse Bessent of letting China get AI chips: report</h2>
+            <div class="story-body"><strong>Source:</strong> New York Post<br><strong>Summary:</strong> Commerce Secretary Howard Lutnick is reportedly contacting Republican senators to gain support ahead of upcoming congressional hearings. Lutnick intends to accuse Treasury Secretary Scott Bessent of allowing advanced American artificial intelligence chips, including those from Nvidia, to be acquired by China. His outreach reportedly includes members of the Senate Banking Committee to build a case regarding export control policies.<br><strong>Key Theme:</strong> U.S. Politics<br>---</div>
+        </div>
+        
+        <div class="story">
+            <h2>TV news hourly summary · Dec 11, 22:03 UTC</h2>
+            <div class="story-body"><strong>Source:</strong> Internet Archive TV News<br><strong>Summary:</strong> Broadcast coverage highlighted a fatal shooting at a Milwaukee Islamic Center where a 19-year-old gunman wearing a swastika killed one person before being killed by an armed guard. The summary also noted that the FBI is assisting local authorities and President Trump was briefed on the attack. Additionally, networks reported on recent deadly Russian strikes in Ukraine alongside proposed holiday ceasefire discussions between Trump, Russia, and Ukraine.<br><strong>Key Theme:</strong> News Digest</div>
+        </div>
+        
+        </main>
+
+        
+        <div class='section-title'>Global &amp; Alternative RSS Feeds</div><div class='segmented-grid'>
+            <div class='mini-card rss'>
+                <div class='source-tag'>BBC World News</div>
+                <h3><a href='https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&amp;at_campaign=rss' target='_blank' rel='noopener'>Zelensky condemns &#x27;insane&#x27; Russian strike on bus as attacks kill 29 in Ukraine</a></h3>
+                <p>At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>BBC World News</div>
+                <h3><a href='https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&amp;at_campaign=rss' target='_blank' rel='noopener'>Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires</a></h3>
+                <p>Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>BBC World News</div>
+                <h3><a href='https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&amp;at_campaign=rss' target='_blank' rel='noopener'>Harry, Meghan and ex-PMs&#x27; passports appear to have been exposed in breach</a></h3>
+                <p>The security researcher at the centre of the breach says he exposed flaws in six countries&#x27; immigration systems allowing him to access millions of passports and visas....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Reuters Top News</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMipwFBVV95cUxPUzM2cDdDNi1meWFYbUV2ZzRtNEdTQndrLVIxbkVGY051a0NGNzI5ZmFsd1ZRSTB3YVF5dDhTSmFQeVo3d09uM01GalU0Zjh3cDY3bThQRFF1d0xzcnZCYlh2LVN1c2xyTnJsM2E3NHZGUHFrbnZRUEkwNHFKWVFqUndwVnNOLVVudlMzT1ZhdFl5NkR2YkRUanpYdnRkRnVJTEhBekVVdw?oc=5' target='_blank' rel='noopener'>Two dead as gunman opens fire at Milwaukee Islamic center, media reports say - Reuters</a></h3>
+                <p>Two dead as gunman opens fire at Milwaukee Islamic center, media reports say Reuters...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Reuters Top News</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMivAFBVV95cUxQSE82YlFQcXliNVZXMHZlSTZDZG4zdERfcWtjZ2JSbnE5WU9wU2taaENYTjdlVG9ES2tTdV95QnJxbGhnVnhXVHAtNjRBcmRvdVNFLWE0UFJpeVUxcElhQmhfT0JOUnAwTFRCZFFxLUw1eGhwZDJ6emQzVnlJOUFzSkNzb0xBLXRKNXRTTFB4UmNqMWtxaFFCcHoyMTBBbDBPY1VMWVB0RUtHVHhBRXo2UGRMZ0NDdGY2NnRaMw?oc=5' target='_blank' rel='noopener'>Deloitte says US employee payroll data affected by cybersecurity incident - Reuters</a></h3>
+                <p>Deloitte says US employee payroll data affected by cybersecurity incident Reuters...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Reuters Top News</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ0l3WVFGajh6ZTVmYzdkd19Mcy1jVDg3ZXJVMUtuSjNBRm9YM01Pd0tOaW85YXkxNTlIaGtELVZ3c1dJVTlqZ296Q1NHWEFGTXhjV0E3SEFqTENiQm5nM2VVZ1VFV3J0U1daZEhVWS1xMkgyWGpEX1AtNXdnZjdqNEFtTHJvRjI5LXJ3QndKYzh2Rk80NXNfMUExd0hDUEtHd1U5azBTeFlJdw?oc=5' target='_blank' rel='noopener'>OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic - Reuters</a></h3>
+                <p>OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic Reuters...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Daily Mail UK</div>
+                <h3><a href='https://www.dailymail.com/news/royals/article-16362419/Kate-Christmas-carol-concert-Westminster-Abbey.html?ns_mchannel=rss&amp;ns_campaign=1490&amp;ito=1490' target='_blank' rel='noopener'>&#x27;The greatest gift we can give is to be there&#x27;: Kate&#x27;s inspiring message at all-star Christmas carol service as William, Princess Charlotte and Prince Louis join more than 30 royals at Westminster Abbey... but Prince George misses out due to Eton exams</a></h3>
+                <p>In a striking show of unity, members of the family are expected to gather for Kate&#x27;s Together at Christmas service which is now in its sixth year....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Daily Mail UK</div>
+                <h3><a href='https://www.dailymail.com/travel/article-16359199/scottish-castle-sale-highlands-private-islands-Glenborrodale.html?ns_mchannel=rss&amp;ns_campaign=1490&amp;ito=1490' target='_blank' rel='noopener'>Like a real-life fairytale! &#x27;Exceptionally rare&#x27; Scottish castle with turrets, towers and TWO private islands goes up for sale</a></h3>
+                <p>The historic property boasts 15 en-suite bedrooms, 850m of private shoreline and breathtaking views across the Highlands....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Daily Mail UK</div>
+                <h3><a href='https://www.dailymail.com/news/article-16362123/From-monster-mansion-desolate-wasteland-Owner-FINALLY-demolishes-illegal-300k-home-left-overgrown-eyesore-building-site-middle-estate.html?ns_mchannel=rss&amp;ns_campaign=1490&amp;ito=1490' target='_blank' rel='noopener'>From &#x27;monster mansion&#x27; to &#x27;desolate wasteland&#x27;: Owner FINALLY demolishes illegal £300k home...but has left behind an overgrown &#x27;eyesore&#x27; building site in middle of estate</a></h3>
+                <p>Father-of-two Gurwinder Singh knocked down his modest semi-detached home and replaced it with a four-bedroom house in Willenhall in the West Midlands....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>New York Post</div>
+                <h3><a href='https://nypost.com/2026/12/11/us-news/lutnick-calling-gop-senators-to-accuse-bessent-of-letting-china-get-ai-chips-report/' target='_blank' rel='noopener'>Commerce Secretary Lutnick calling GOP senators to accuse Bessent of letting China get AI chips: report</a></h3>
+                <p>WASHINGTON — Commerce Secretary Howard Lutnick has reportedly been calling Republican senators to gin up support ahead of his hearing to accuse Treasury Secretary Scott Bessent of letting advanced AI ...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>New York Post</div>
+                <h3><a href='https://nypost.com/2026/12/11/sports/miles-mcbride-dealing-with-sports-hernia-again-in-knicks-worry/' target='_blank' rel='noopener'>Miles McBride dealing with a sports hernia again in Knicks injury worry</a></h3>
+                <p>McBride, 26, has continued to struggle this campaign, shooting just 39.3 percent while averaging 6.7 points....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>New York Post</div>
+                <h3><a href='https://nypost.com/2026/12/11/sports/jake-dickerts-attorney-calls-out-wake-forest-ad-in-latest-twist/' target='_blank' rel='noopener'>Jake Dickert’s attorney calls out Wake Forest AD in latest twist to coaching saga</a></h3>
+                <p>Things have taken a turn toward the ugly in Winston-Salem....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>100% Fed Up</div>
+                <h3><a href='https://100percentfedup.com/breaking-president-trump-orders-sweeping-ai-powered-cybersecurity/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=breaking-president-trump-orders-sweeping-ai-powered-cybersecurity' target='_blank' rel='noopener'>BREAKING: President Trump Orders Sweeping AI-Powered Cybersecurity Overhaul</a></h3>
+                <p>President Trump ordered a deadline-driven federal cybersecurity overhaul covering exposed systems, obsolete technology, critical infrastructure, incident response, and advanced defensive tools....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>100% Fed Up</div>
+                <h3><a href='https://100percentfedup.com/unreal-michelle-obama-defends-black-youth-thuggery-they/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=unreal-michelle-obama-defends-black-youth-thuggery-they' target='_blank' rel='noopener'>UNREAL: Michelle Obama Defends Black Youth Thuggery — They do it because they’re angry they don’t own anything!</a></h3>
+                <p>Michelle Obama, I think I can clear this one up for you in about five seconds....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>100% Fed Up</div>
+                <h3><a href='https://100percentfedup.com/warning-graphic-new-video-reveals-vile-things-black/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=warning-graphic-new-video-reveals-vile-things-black' target='_blank' rel='noopener'>WARNING GRAPHIC: New Video Reveals The Vile Things Black Thugs (Allegedly) Yelled Moments Before (Allegedly) BEATING Chinese Chef Jacky Liang TO DEATH</a></h3>
+                <p>New footage captures what two boys allegedly yelled on a Brooklyn D train before the fatal attack on chef Jacky Liang. President Trump has called for tougher penalties....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Federalist</div>
+                <h3><a href='https://thefederalist.com/2026/12/11/kagan-halts-judicial-blockade-against-trumps-bid-to-end-temporary-status-for-venezuelans/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=kagan-halts-judicial-blockade-against-trumps-bid-to-end-temporary-status-for-venezuelans' target='_blank' rel='noopener'>Kagan Halts Judicial Blockade Against Trump’s Bid To End Temporary Status For Venezuelans</a></h3>
+                <p>Supreme Court Justice Elena Kagan paused a lower court blockade against President Trump’s efforts to revoke Temporary Protected Status (TPS) for Venezuelan nationals in America on Friday. The ruling c...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Federalist</div>
+                <h3><a href='https://thefederalist.com/2026/12/11/hey-democrats-you-voted-for-the-senseless-killing-of-jacky-liang/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=hey-democrats-you-voted-for-the-senseless-killing-of-jacky-liang' target='_blank' rel='noopener'>Hey, Democrats. You Voted For The Senseless Killing Of Jacky Liang</a></h3>
+                <p>We don’t just have a crime crisis in America’s bluest cities. We have a criminally stupid voter crisis in much of America....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Federalist</div>
+                <h3><a href='https://thefederalist.com/2026/12/11/the-right-should-fixate-on-the-scammy-immigrant-welfare-industry-instead-of-worrying-about-j-d-vance/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=the-right-should-fixate-on-the-scammy-immigrant-welfare-industry-instead-of-worrying-about-j-d-vance' target='_blank' rel='noopener'>The Right Should Fixate On The Scammy Immigrant-Welfare Industry Instead Of Worrying About J.D. Vance</a></h3>
+                <p>Since Vice President J.D. Vance’s speech last week at Samford University, a lot of the online right — neocons, mostly — has been pretending to fret that Vance is a “socialist.” They can call him whate...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Blaze</div>
+                <h3><a href='https://www.theblaze.com/shows/the-glenn-beck-program/glenn-beck-says-ai-is-americas-economic-lifeline-you-kill-ai-you-kill-the-golden-goose' target='_blank' rel='noopener'>Glenn Beck says AI is America&#x27;s economic lifeline: &#x27;You kill AI, you kill the golden goose&#x27;</a></h3>
+                <p>America is standing on the edge of a massive economic transformation, and Glenn Beck believes it has a chance to lead the way — unless Washington gets in the way. Responding to news of a new congressi...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Blaze</div>
+                <h3><a href='https://www.theblaze.com/news/new-york-city-crime-assault-brookyln' target='_blank' rel='noopener'>Man accused of punching 1-year-old girl freed despite 2 prior assault cases — one alleged victim now carries a weapon</a></h3>
+                <p>A New York City man accused of punching a toddler girl in the face in a shocking caught-on-video attack at a Brooklyn mall has been released on bail, according to reports. The suspect was released des...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Blaze</div>
+                <h3><a href='https://www.theblaze.com/news/trump-grocery-perm-foreign-worker' target='_blank' rel='noopener'>Trump administration FREEZES Kroger’s green-card sponsorship applications amid fraud probe</a></h3>
+                <p>The Trump administration suspended applications to sponsor foreign workers from Kroger pending an investigation into its labor practices. Secretary of Labor Keith Sonderling said Kroger&#x27;s Program...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Hot Air</div>
+                <h3><a href='https://hotair.com/tree-hugging-sister/2026/12/11/no-nonsense-london-police-fire-officer-and-bar-him-from-policing-for-life-n3821830' target='_blank' rel='noopener'>No Nonsense London Police Fire Officer and Bar Him From Policing for Life</a></h3>
+                <p>No Nonsense London Police Fire Officer and Bar Him From Policing for Life...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Hot Air</div>
+                <h3><a href='https://hotair.com/headlines/2026/12/11/us-attorney-bill-essayli-posts-attack-on-oc-sheriff-over-ice-letter-n3821773' target='_blank' rel='noopener'>U.S. Attorney Bill Essayli Posts Attack on OC sheriff Over ICE Letter</a></h3>
+                <p>U.S. Attorney Bill Essayli Posts Attack on OC sheriff Over ICE Letter...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Hot Air</div>
+                <h3><a href='https://hotair.com/david-strom/2026/12/11/seattle-homeless-camps-are-sacred-spaces-for-trans-refugees-n3821832' target='_blank' rel='noopener'>Seattle: Homeless Camps Are &#x27;Sacred Spaces&#x27; for Trans Refugees</a></h3>
+                <p>Seattle: Homeless Camps Are &#x27;Sacred Spaces&#x27; for Trans Refugees...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>American Thinker</div>
+                <h3><a href='https://www.americanthinker.com/articles/2026/12/celebrities-don-t-steal-our-trust-we-hand-it-to-them/' target='_blank' rel='noopener'>Celebrities Don&#x27;t Steal Our Trust -- We Hand It To Them</a></h3>
+                <p>Photo Credit: ChatGPT By Reza Abazari &quot;Authority spillover&quot;: the credit somebody earned, for whatever reason, in one field, one profession, or one area leaks into other fields too, and peopl...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>American Thinker</div>
+                <h3><a href='https://www.americanthinker.com/articles/2026/12/normalizing-insanity/' target='_blank' rel='noopener'>Normalizing Insanity</a></h3>
+                <p>Photo Credit: ChatGPT ChatGPT for American Thinker By Richard Kirk Americans historically got their convictions about morality and life from Christian beliefs rooted in the Jewish scriptures....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>American Thinker</div>
+                <h3><a href='https://www.americanthinker.com/articles/2026/12/american-aid-to-israel-is-ending-and-congress-just-sabotaged-america-s-next-move/' target='_blank' rel='noopener'>American Aid To Israel Is Ending, And Congress Just Sabotaged America’s Next Move</a></h3>
+                <p>Photo Credit: ChatGPT for American Thinker By Daniel Winston Israel will build its defenses either way, with America as a beneficiary or without it....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Epoch Times</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMiREFVX3lxTFBSU2dZLXZaX21HbzlKWGxkWnM1eEQwNEZ3VE4xUkJFWFJWSkJ3d0pSY2c4MTBKZXctUXdyWWdicWJQaklP?oc=5' target='_blank' rel='noopener'>The Epoch Times | Breaking News, Latest News, World News and Videos - The Epoch Times</a></h3>
+                <p>The Epoch Times | Breaking News, Latest News, World News and Videos The Epoch Times...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Epoch Times</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMifEFVX3lxTE5sQ3M3ZTFkX19VVEFHSHNEX1BmTmZTZzlkemFnVUZfVjBja010TlFJTmIzaU1IU1BlZVRXRU1vemVIREhQeTNpZktjdEFjeGVCS0R3cXRrYVdkZ3VGRXBteUNHeTZ2UklaaWlpTnk5dEJSbF9wOWJvMFhRVjc?oc=5' target='_blank' rel='noopener'>Spot the Difference Daily- Play Now online &amp; 100% Free - The Epoch Times</a></h3>
+                <p>Spot the Difference Daily- Play Now online &amp; 100% Free The Epoch Times...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Epoch Times</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMisAFBVV95cUxPOGxaSTlIUmN3STc4LVhkTG4yVmNuaW41aW5TQUhTaHpjUThiekg0MWV6OFB1WWszaW4yNTZ6a2c1dnVpd0U0Z1pKS25HNnhFbHJIc3lXeTJIaGwybHdXMjRxQkNOT3Nfb1B5RGJscHlySG9fMWFlRGhWdnZsdm11YWw0bXB0RFJaTlBhcjhHVXRLdF9CWGZDdktxNVZUdUFhMWdrdm5KYUp2MEY2STlJdg?oc=5' target='_blank' rel='noopener'>13-Year-Old and 17-Year-Old Charged With Murder in Fatal Beating of Chef on NYC Subway - The Epoch Times</a></h3>
+                <p>13-Year-Old and 17-Year-Old Charged With Murder in Fatal Beating of Chef on NYC Subway The Epoch Times...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Internet Archive TV News (hourly summary)</div>
+                <h3><a href='https://mastodon.archive.org/@tv/117769934262649772' target='_blank' rel='noopener'>TV news hourly summary · Dec 11, 22:03 UTC</a></h3>
+                <p>A shooting at Milwaukee’s Islamic Center left two dead, including the suspected shooter, and one injured, according to the AP. The FBI assisted local police. Officials said an armed security guard sto...</p>
+            </div>
+            </div>
+
+        <footer>
+            Automated Segmented Pipeline powered by HTML Scrapers, 11 Global RSS Feeds &amp; Google Gemini AI &bull; 2026-12-11
+        </footer>
+    </div>
+</body>
+</html>
