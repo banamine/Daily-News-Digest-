@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-12",
+    "timestamp": "2026-12-12T21:32:13.592462+00:00",
+    "stories_count": 8,
+    "headlines": [
+      "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+      "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+      "Trump urges Zelenskiy to go to Moscow for peace talks, FT reports - Reuters",
+      "Rome police use water cannon to disperse protesters near the Colosseum - Reuters",
+      "Moment woman ploughs into back of moped rider at 67mph while scrolling on her phone - leaving him with life-changing injuries"
+    ],
+    "archive_html_path": "data/archive/2026-12-12/index.html",
+    "data_json_path": "data/archive/2026-12-12/data.json"
+  },
+  {
     "date": "2026-12-11",
     "timestamp": "2026-12-11T22:50:49.804222+00:00",
     "stories_count": 8,
