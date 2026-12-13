@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Intelligence Briefing – 2026-12-13</title>
+    <style>
+        :root {
+            --bg: #0f1115;
+            --card: #1a1d24;
+            --text: #e6e8ec;
+            --muted: #9ba1ad;
+            --accent: #3b82f6;
+            --border: #2a2e38;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; padding: 2rem 1rem; }
+        .container { max-width: 960px; margin: 0 auto; }
+        header { text-align: center; margin-bottom: 2rem; padding-bottom: 1.5rem; border-bottom: 1px solid var(--border); }
+        header h1 { font-size: 2.2rem; font-weight: 800; letter-spacing: -0.5px; margin-bottom: 0.4rem; color: #ffffff; }
+        header .date { color: var(--accent); font-size: 1rem; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; }
+        
+        .hero-image { width: 100%; border-radius: 16px; overflow: hidden; margin-bottom: 2.5rem; box-shadow: 0 16px 40px rgba(0, 0, 0, 0.6); border: 1px solid var(--border); background: #0b0f19; }
+        
+        /* Flexible Photo Collage Component */
+        .collage-wrapper { position: relative; width: 100%; }
+        .collage-header-pill {
+            position: absolute; top: 14px; left: 14px; z-index: 10;
+            background: rgba(15, 23, 42, 0.88); backdrop-filter: blur(8px);
+            border: 1px solid rgba(56, 189, 248, 0.35); color: #38bdf8;
+            padding: 5px 12px; border-radius: 999px; font-size: 11px; font-weight: 800;
+            letter-spacing: 0.5px; display: flex; align-items: center; gap: 6px; box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+        }
+        .collage-container {
+            display: grid; gap: 8px; background: #090d16; padding: 8px; border-radius: 16px; min-height: 280px;
+        }
+        .collage-container.collage-count-1 { grid-template-columns: 1fr; grid-template-rows: 360px; }
+        .collage-container.collage-count-1 .hero-tile { grid-row: auto; }
+
+        .collage-container.collage-count-2 { grid-template-columns: 1fr 1fr; grid-template-rows: 320px; }
+        .collage-container.collage-count-2 .hero-tile { grid-row: auto; }
+
+        .collage-container.collage-count-3 { grid-template-columns: 1.6fr 1fr; grid-template-rows: 170px 170px; }
+        .collage-container.collage-count-3 .hero-tile { grid-row: span 2; }
+
+        .collage-container.collage-count-4 { grid-template-columns: 1.6fr 1fr 1fr; grid-template-rows: 170px 170px; }
+        .collage-container.collage-count-4 .hero-tile { grid-row: span 2; }
+        .collage-container.collage-count-4 .collage-tile:nth-child(4) { grid-column: span 2; }
+
+        .collage-container.collage-count-5 { grid-template-columns: 1.8fr 1fr 1fr; grid-template-rows: 180px 180px; }
+        .collage-container.collage-count-5 .hero-tile { grid-row: span 2; }
+
+        @media (max-width: 768px) {
+            .collage-container,
+            .collage-container.collage-count-2,
+            .collage-container.collage-count-3,
+            .collage-container.collage-count-4,
+            .collage-container.collage-count-5 {
+                grid-template-columns: 1fr; grid-template-rows: auto;
+            }
+            .collage-tile, .hero-tile { min-height: 180px; }
+        }
+        .collage-tile {
+            position: relative; border-radius: 10px; overflow: hidden; background: #131927;
+            border: 1px solid rgba(255, 255, 255, 0.08); transition: transform 0.3s ease;
+        }
+        .collage-tile.hero-tile { grid-row: span 2; }
+        .collage-tile img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.4s ease; }
+        .collage-tile:hover img { transform: scale(1.06); }
+        .collage-overlay {
+            position: absolute; inset: 0;
+            background: linear-gradient(to top, rgba(11, 15, 23, 0.95) 0%, rgba(11, 15, 23, 0.2) 60%, transparent 100%);
+            display: flex; flex-direction: column; justify-content: flex-end; padding: 12px;
+        }
+        .collage-badge {
+            align-self: flex-start; background: rgba(56, 189, 248, 0.2); color: #38bdf8;
+            border: 1px solid rgba(56, 189, 248, 0.4); font-size: 10px; font-weight: 700;
+            text-transform: uppercase; padding: 2px 8px; border-radius: 999px; margin-bottom: 6px;
+        }
+        .collage-badge.hero-badge { background: rgba(16, 185, 129, 0.2); color: #34d399; border-color: rgba(16, 185, 129, 0.4); }
+        .collage-title { color: #ffffff; font-size: 12px; font-weight: 700; line-height: 1.35; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+        .hero-tile .collage-title { font-size: 17px; }
+
+        .stories { display: flex; flex-direction: column; gap: 1.5rem; margin-bottom: 3rem; }
+        .story { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 1.5rem; }
+        .story h2 { font-size: 1.25rem; font-weight: 700; margin-bottom: 0.75rem; color: #f1f3f5; }
+        .story-body { color: var(--muted); font-size: 0.98rem; overflow-wrap: anywhere; word-break: break-word; }
+        .story h2, .mini-card h3, .mini-card p { overflow-wrap: anywhere; }
+        .container { min-width: 0; max-width: 100%; }
+        .section-title { font-size: 1.3rem; font-weight: 800; color: var(--accent); margin: 2rem 0 1rem; border-bottom: 2px solid var(--border); padding-bottom: 0.5rem; }
+        .segmented-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; margin-bottom: 2rem; }
+        .mini-card { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 1rem; }
+        .mini-card.scraped { border-left: 3px solid #8b5cf6; }
+        .mini-card.rss { border-left: 3px solid #3b82f6; }
+        .source-tag { font-size: 0.75rem; font-weight: bold; color: var(--accent); margin-bottom: 0.4rem; }
+        .mini-card h3 { font-size: 0.95rem; font-weight: 700; margin-bottom: 0.4rem; }
+        .mini-card h3 a { color: #f1f3f5; text-decoration: none; }
+        .mini-card h3 a:hover { text-decoration: underline; color: var(--accent); }
+        .mini-card p { font-size: 0.82rem; color: var(--muted); line-height: 1.4; }
+        footer { text-align: center; margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.85rem; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="date">2026-12-13</div>
+            <h1>Daily Intelligence Briefing</h1>
+        </header>
+
+        <div class="hero-image">
+            
+                
+    <div class="collage-wrapper">
+        <div class="collage-header-pill">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7"/><path d="M16 5h5v5"/><path d="m21 5-9 9"/></svg>
+            <span>Parsed Feeds Mixed Photo Collage (5 Photos)</span>
+        </div>
+        <div class="collage-container collage-count-5">
+            <div class="collage-tile hero-tile">
+                <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Bowne Report: Gates And Obama Scramble To Cover Up USAID Evidence" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+                <div class="collage-overlay">
+                    <span class="collage-badge hero-badge">Alex Jones Live (Scraper)</span>
+                    <h3 class="collage-title hero-title">Bowne Report: Gates And Obama Scramble To Cover Up USAID Evidence</h3>
+                </div>
+            </div>
+            
+        <div class="collage-tile">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a046/live/463ab3f0-f72c-11f1-9e95-1bf3157f852a.jpg" alt="Serbia explosion death toll rises to 14 as thousands still displaced" loading="lazy" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+            <div class="collage-overlay">
+                <span class="collage-badge">BBC World News</span>
+                <h4 class="collage-title">Serbia explosion death toll rises to 14 as thousands still displaced</h4>
+            </div>
+        </div>
+        
+        <div class="collage-tile">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b22c/live/d0377320-f6e3-11f1-a177-cdd300155b36.jpg" alt="Smoke rises from site of Serbia blast as cause remains unclear" loading="lazy" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+            <div class="collage-overlay">
+                <span class="collage-badge">BBC World News</span>
+                <h4 class="collage-title">Smoke rises from site of Serbia blast as cause remains unclear</h4>
+            </div>
+        </div>
+        
+        <div class="collage-tile">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a333/live/26ccfa20-f6e4-11f1-a177-cdd300155b36.jpg" alt="What we know about the deadly Serbia factory blast" loading="lazy" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+            <div class="collage-overlay">
+                <span class="collage-badge">BBC World News</span>
+                <h4 class="collage-title">What we know about the deadly Serbia factory blast</h4>
+            </div>
+        </div>
+        
+        <div class="collage-tile">
+            <img src="https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Somali Airlines resumes flights after 35-year hiatus - Reuters" loading="lazy" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+            <div class="collage-overlay">
+                <span class="collage-badge">Reuters Top News</span>
+                <h4 class="collage-title">Somali Airlines resumes flights after 35-year hiatus - Reuters</h4>
+            </div>
+        </div>
+        
+        </div>
+    </div>
+    
+            
+        </div>
+
+        <main class="stories">
+            
+        <div class="story">
+            <h2>Bowne Report: Gates And Obama Scramble To Cover Up USAID Evidence</h2>
+            <div class="story-body"><strong>Source:</strong> Alex Jones Live (Scraper)<br><strong>Summary:</strong> A report alleges that Bill Gates and former President Barack Obama are working to conceal evidence related to USAID activities. The commentary further claims involvement by figures such as Donald Trump and Elon Musk regarding the non-disclosure of the material. These claims reflect ongoing political commentary surrounding USAID oversight and high-profile public figures.<br><strong>Key Theme:</strong> Politics</div>
+        </div>
+        
+        <div class="story">
+            <h2>Serbia explosion death toll rises to 14 as thousands still displaced</h2>
+            <div class="story-body"><strong>Source:</strong> BBC World News<br><strong>Summary:</strong> The death toll from a massive industrial explosion in Barič, Serbia, has risen to 14, with over 1,700 people injured. Thousands of local residents remain displaced as emergency services secure the area. Serbian officials have warned against public speculation while investigations into the cause of the blast continue.<br><strong>Key Theme:</strong> Disaster</div>
+        </div>
+        
+        <div class="story">
+            <h2>Smoke rises from site of Serbia blast as cause remains unclear</h2>
+            <div class="story-body"><strong>Source:</strong> BBC World News<br><strong>Summary:</strong> Smoke continues to rise from the site of a major explosion in Serbia that has left at least 13 people dead and nearly 1,800 injured. Evacuated residents have not yet been permitted to return to their homes due to safety concerns. Emergency responders remain on the scene while investigators work to determine what triggered the blast.<br><strong>Key Theme:</strong> Disaster</div>
+        </div>
+        
+        <div class="story">
+            <h2>Somali Airlines resumes flights after 35-year hiatus</h2>
+            <div class="story-body"><strong>Source:</strong> Reuters Top News<br><strong>Summary:</strong> Somali Airlines has officially restarted flight operations following a 35-year hiatus. The relaunch represents a significant step toward rebuilding Somalia&#x27;s civil aviation infrastructure and national carrier service. Further operational details regarding flight routes and schedules are expected to follow.<br><strong>Key Theme:</strong> Aviation</div>
+        </div>
+        
+        <div class="story">
+            <h2>Israel&#x27;s new foreign minister says relations with the Palestinians not a &#x27;zero-sum game&#x27;</h2>
+            <div class="story-body"><strong>Source:</strong> Reuters Top News<br><strong>Summary:</strong> Israel&#x27;s newly appointed foreign minister stated publicly that diplomatic relations with the Palestinians should not be treated as a zero-sum game. The statement reflects the official&#x27;s initial diplomatic messaging regarding regional strategy amidst ongoing conflict. International observers continue to monitor potential shifts in foreign policy under the new leadership.<br><strong>Key Theme:</strong> Diplomacy</div>
+        </div>
+        
+        <div class="story">
+            <h2>Who Wants To Be A Millionaire? cheat Charles Ingram to appeal fraud conviction</h2>
+            <div class="story-body"><strong>Source:</strong> Daily Mail UK<br><strong>Summary:</strong> Charles Ingram, who was convicted of cheating on the UK game show &quot;Who Wants To Be A Millionaire?&quot; in 2001, is preparing to appeal his fraud conviction. His legal effort reportedly centers on presenting new evidence to challenge the original verdict. Ingram aims to overturn the conviction and claim the original £1 million jackpot prize.<br><strong>Key Theme:</strong> Legal</div>
+        </div>
+        
+        <div class="story">
+            <h2>RICHARD EDEN: How Harry&#x27;s rift with William has cost him his Cotswolds dream home</h2>
+            <div class="story-body"><strong>Source:</strong> Daily Mail UK<br><strong>Summary:</strong> Prince Harry and Meghan Markle are reportedly searching for a home in the Cotswolds region of England. However, personal tensions within the Royal Family have reportedly affected their options, preventing them from acquiring a property put up for sale by family friend Hugh van Cutsem. The report underscores ongoing personal fallout surrounding the Duke of Sussex&#x27;s UK real estate search.<br><strong>Key Theme:</strong> Royal Family</div>
+        </div>
+        
+        <div class="story">
+            <h2>TV news hourly summary · Dec 13, 20:03 UTC</h2>
+            <div class="story-body"><strong>Source:</strong> Internet Archive TV News (hourly summary)<br><strong>Summary:</strong> Donald Trump hosted a G20 event at his Florida golf club as international leaders arrived in Miami, though Vladimir Putin did not attend. Elsewhere, coverage focused on a deadly factory explosion in Serbia that killed at least 13 and injured 1,700, prompting national mourning. Additional stories included rallies for slain NYC chef Jacky Liang following an arrest, along with Republican victories in two Louisiana House seats.<br><strong>Key Theme:</strong> Global Summary</div>
+        </div>
+        
+        </main>
+
+        <div class='section-title'>Custom HTML Scraped Feeds</div><div class='segmented-grid'>
+            <div class='mini-card scraped'>
+                <div class='source-tag'>Alex Jones Live (Scraper)</div>
+                <h3><a href='https://www.alexjoneslive.com/2026/12/13/bowne-report-gates-and-obama-scramble-to-cover-up-usaid-evidence/' target='_blank' rel='noopener'>Bowne Report: Gates And Obama Scramble To Cover Up USAID Evidence</a></h3>
+                <p>Has the recent rape case in Bernie Sanders’ Vermont made it on AJ live yet? Bowne Report: Gates And Obama Scramble To Cover Up USAID Evidence They need not to worry, Trump the traitor uncovered all of...</p>
+            </div>
+            </div>
+        <div class='section-title'>Global &amp; Alternative RSS Feeds</div><div class='segmented-grid'>
+            <div class='mini-card rss'>
+                <div class='source-tag'>BBC World News</div>
+                <h3><a href='https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&amp;at_campaign=rss' target='_blank' rel='noopener'>Serbia explosion death toll rises to 14 as thousands still displaced</a></h3>
+                <p>The cause of the blast in Barič, which injured more than 1,700 people, is still unclear and officials have warned against speculation....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>BBC World News</div>
+                <h3><a href='https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&amp;at_campaign=rss' target='_blank' rel='noopener'>Smoke rises from site of Serbia blast as cause remains unclear</a></h3>
+                <p>The blast killed 13 people and injured almost 1,800 others, with residents still not allowed to return to their homes....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>BBC World News</div>
+                <h3><a href='https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&amp;at_campaign=rss' target='_blank' rel='noopener'>What we know about the deadly Serbia factory blast</a></h3>
+                <p>Authorities have not ruled out the possibility of sabotage triggering multiple explosions that killed 14 people and injured hundreds....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Reuters Top News</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMiowFBVV95cUxNdWdtN2pTaVNEOUFDYmZPMU5RZnE2cDJXUnpUeDVCNGtQNHVqOXZ3VG9paUtaV1pKREhYbENJbWZNZ2FUblB5RHZlaVhRbHdFSXpBR191dGlIeTF5NnQwX3dabmlMS0F3amxtMW5LZnRqQTV4RTFsV1FLcFAtZEN5M0o3NXB1UFBTMFUyUV9fQzZTUUZCbFpMZUJDWFNHQkZEdWhF?oc=5' target='_blank' rel='noopener'>Somali Airlines resumes flights after 35-year hiatus - Reuters</a></h3>
+                <p>Somali Airlines resumes flights after 35-year hiatus Reuters...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Reuters Top News</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMizgFBVV95cUxPNWdBQjZRXzhvZW5hYjlzWHZ3NzZxd21nN0FZcFZ6VTI5RkliUFNSaWVHaFNxazNpTzY2ZmV6Y1h1M1poUE1UUG1JaWF2NHRZd1lZRVgwMklQNnc2TURKd0ctaHNJM1ZZWXRaT0lrUkRDV0Zja2FBS0ZQVEFnczlndkY1dlNKVVBYVm10YnBlVjZydy00RU1WNGRzYlFqZE5ReWF0TkF6MmktMkROVnlhSjk2SXFDdHFTYkVPRlA1OHZNWG8yQ25jRUlOREkzQQ?oc=5' target='_blank' rel='noopener'>Israel&#x27;s new foreign minister says relations with the Palestinians not a &#x27;zero-sum game&#x27; - Reuters</a></h3>
+                <p>Israel&#x27;s new foreign minister says relations with the Palestinians not a &#x27;zero-sum game&#x27; Reuters...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Reuters Top News</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLVVUTDR5ckRsMlczQTJzTlY4RGItVEo5Zm5CeUdfUVViN2hzU2xjbEgxbUN6U2RmbDlUMW5FS0ZrQ2VLZ1lWTFVDeTRhUlNteF9tQmdzZ1hKZTc4b1FNM1JtQTRlTkVUUkVxaDRpTWQwV2pFdTBES3YzbGFiSS1GZ2ZfV01pOWJOMHpMZnpDYkZ1M1U1ejZ1a0VRN2EyTWdKSVFINngzc0pNdw?oc=5' target='_blank' rel='noopener'>Iran says five tankers hit naval mines in Strait of Hormuz - Reuters</a></h3>
+                <p>Iran says five tankers hit naval mines in Strait of Hormuz Reuters...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Daily Mail UK</div>
+                <h3><a href='https://www.dailymail.com/news/article-16365459/Coughing-Major-Charles-Ingram-appeal-Wants-Millionaire-cheating-scandal-conviction-new-evidence-hopes-hell-awarded-1million-prize.html?ns_mchannel=rss&amp;ns_campaign=1490&amp;ito=1490' target='_blank' rel='noopener'>Who Wants To Be A Millionaire? cheat Charles Ingram to appeal fraud conviction - in the hopes that ITV will cough up £1million prize</a></h3>
+                <p>&#x27;Coughing Major&#x27; Charles Ingram is reportedly set to appeal his conviction after he was found guilty of cheating on ITV game show Who Wants To Be A Millionaire in 2001....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Daily Mail UK</div>
+                <h3><a href='https://www.dailymail.com/tvshowbiz/article-16364997/RICHARD-EDEN-rift-thats-cost-Harry-Cotswold-dream-home.html?ns_mchannel=rss&amp;ns_campaign=1490&amp;ito=1490' target='_blank' rel='noopener'>RICHARD EDEN: How Harry&#x27;s rift with William has cost him his Cotswolds dream home</a></h3>
+                <p>The Duke and Duchess of Sussex are said to be on the lookout for a home in the Cotswolds...but it won&#x27;t be the house one of the duke&#x27;s oldest friends, Hugh van Cutsem, has decided to sell....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Daily Mail UK</div>
+                <h3><a href='https://www.dailymail.com/news/article-16365381/Taxpayers-mammoth-legal-bill-Nowak-murderers-mother.html?ns_mchannel=rss&amp;ns_campaign=1490&amp;ito=1490' target='_blank' rel='noopener'>Taxpayers face mammoth legal aid bill to fund Henry Nowak murderer&#x27;s mother as she fights deportation</a></h3>
+                <p>Kiran Kaur, 53, who was jailed for hiding the knife her son Vickrum Digwa used to stab 18-year-old Mr Nowak to death, is attempting to fight deportation....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>New York Post</div>
+                <h3><a href='https://nypost.com/2026/12/13/lifestyle/california-interior-designers-tout-warm-colors-natural-touches-for-2027/' target='_blank' rel='noopener'>How to make your home stand out in California’s turbulent property market</a></h3>
+                <p>As SoCal&#x27;s real estate market slumps to historic lows, the region&#x27;s top interior designers are revealing which trends will make your home feel current and which styles you should chuck out t...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>New York Post</div>
+                <h3><a href='https://nypost.com/2026/12/13/opinion/anti-israel-apartheid-lie-exposes-democrats-derangement/' target='_blank' rel='noopener'>How the anti-Israel ‘apartheid’ lie exposes Democrats’ derangement</a></h3>
+                <p>The charge of apartheid is leveled almost exclusively against the Middle East&#x27;s most liberal government....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>New York Post</div>
+                <h3><a href='https://nypost.com/2026/12/13/us-news/terrifying-video-captures-angry-python-break-out-of-glass-cage-as-stunned-keeper-rushes-to-contain-him/' target='_blank' rel='noopener'>Terrifying video captures angry python break out of glass cage — as stunned keeper rushes to contain him</a></h3>
+                <p>&quot;Holy f--k! Holy s--t!&quot;...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>100% Fed Up</div>
+                <h3><a href='https://100percentfedup.com/breaking-trump-administration-official-arrested/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=breaking-trump-administration-official-arrested' target='_blank' rel='noopener'>BREAKING: Trump Administration Official Arrested</a></h3>
+                <p>The State Department confirmed Saturday that Joseph Rittenhouse is no longer a federal employee. His attorney says he acted in good faith....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>100% Fed Up</div>
+                <h3><a href='https://100percentfedup.com/speaker-mike-johnson-sets-timeline-major-decision-about/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=speaker-mike-johnson-sets-timeline-major-decision-about' target='_blank' rel='noopener'>Speaker Mike Johnson Sets Timeline For Major Decision About His Future</a></h3>
+                <p>Outgoing House Speaker Mike Johnson says he will decide over Christmas whether his next chapter belongs inside Congress or outside it....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>100% Fed Up</div>
+                <h3><a href='https://100percentfedup.com/pakistan-warns-us-25-terror-groups-afghanistan/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=pakistan-warns-us-25-terror-groups-afghanistan' target='_blank' rel='noopener'>Pakistan Warns U.S.: 25 Terror Groups Operating From Afghanistan</a></h3>
+                <p>Pakistan&#x27;s interior minister told a senior U.S. diplomat that 25 militant organizations are operating from Afghanistan and warned that their cooperation could become a global threat....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Federalist</div>
+                <h3><a href='https://thefederalist.com/2026/12/11/kagan-halts-judicial-blockade-against-trumps-bid-to-end-temporary-status-for-venezuelans/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=kagan-halts-judicial-blockade-against-trumps-bid-to-end-temporary-status-for-venezuelans' target='_blank' rel='noopener'>Kagan Halts Judicial Blockade Against Trump’s Bid To End Temporary Status For Venezuelans</a></h3>
+                <p>Supreme Court Justice Elena Kagan paused a lower court blockade against President Trump’s efforts to revoke Temporary Protected Status (TPS) for Venezuelan nationals in America on Friday. The ruling c...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Federalist</div>
+                <h3><a href='https://thefederalist.com/2026/12/11/hey-democrats-you-voted-for-the-senseless-killing-of-jacky-liang/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=hey-democrats-you-voted-for-the-senseless-killing-of-jacky-liang' target='_blank' rel='noopener'>Hey, Democrats. You Voted For The Senseless Killing Of Jacky Liang</a></h3>
+                <p>We don’t just have a crime crisis in America’s bluest cities. We have a criminally stupid voter crisis in much of America....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Federalist</div>
+                <h3><a href='https://thefederalist.com/2026/12/11/the-right-should-fixate-on-the-scammy-immigrant-welfare-industry-instead-of-worrying-about-j-d-vance/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=the-right-should-fixate-on-the-scammy-immigrant-welfare-industry-instead-of-worrying-about-j-d-vance' target='_blank' rel='noopener'>The Right Should Fixate On The Scammy Immigrant-Welfare Industry Instead Of Worrying About J.D. Vance</a></h3>
+                <p>Since Vice President J.D. Vance’s speech last week at Samford University, a lot of the online right — neocons, mostly — has been pretending to fret that Vance is a “socialist.” They can call him whate...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Blaze</div>
+                <h3><a href='https://www.theblaze.com/columns/opinion/family-worship-americas-moral-crisis-has-a-400-year-old-solution' target='_blank' rel='noopener'>Family worship: America’s moral crisis has a 400-year-old solution</a></h3>
+                <p>What has happened to us as a people? How does a child become capable of stomping on the head of another human being? On December 4, Jie Cai “Jacky” Liang, a 42-year-old Chinese immigrant who worked as...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Blaze</div>
+                <h3><a href='https://www.theblaze.com/shows/steve-deace-show/steve-deace-gives-the-answer-john-wayne-should-have-given-playboy-about-americas-founding' target='_blank' rel='noopener'>Steve Deace gives the answer John Wayne should have given Playboy about America&#x27;s founding</a></h3>
+                <p>John Wayne made headlines in 1971 when he defended America&#x27;s westward expansion in a controversial interview with Playboy , dismissing the idea that settlers had done wrong by taking land from Na...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Blaze</div>
+                <h3><a href='https://www.theblaze.com/lifestyle/carmakers-want-you-to-pay-monthly-for-features-you-already-own' target='_blank' rel='noopener'>Carmakers want you to pay monthly for features you already own</a></h3>
+                <p>BMW wanted customers in some overseas markets to pay monthly for heated seats already installed in their vehicles. Mercedes-Benz offered drivers a subscription for more horsepower. Toyota and Mazda bu...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Hot Air</div>
+                <h3><a href='https://hotair.com/headlines/2026/12/13/dogs-have-5-personality-types-regardless-of-breed-study-finds-which-is-yours-n3821856' target='_blank' rel='noopener'>Dogs Have 5 Personality Types Regardless of Breed, Study Finds. Which Is Yours?</a></h3>
+                <p>Dogs Have 5 Personality Types Regardless of Breed, Study Finds. Which Is Yours?...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Hot Air</div>
+                <h3><a href='https://hotair.com/headlines/2026/12/13/the-iran-war-proved-americas-energy-security-is-moving-beyond-oil-n3821855' target='_blank' rel='noopener'>The Iran War Proved America’s Energy Security Is Moving Beyond Oil</a></h3>
+                <p>The Iran War Proved America’s Energy Security Is Moving Beyond Oil...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Hot Air</div>
+                <h3><a href='https://hotair.com/headlines/2026/12/13/the-mullah-regime-loses-its-appetite-for-further-martyrdom-n3821854' target='_blank' rel='noopener'>The Mullah Regime Loses Its Appetite for Further Martyrdom</a></h3>
+                <p>The Mullah Regime Loses Its Appetite for Further Martyrdom...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>American Thinker</div>
+                <h3><a href='https://www.americanthinker.com/articles/2026/12/all-the-worst-people-love-anthropic/' target='_blank' rel='noopener'>All the Worst People Love Anthropic</a></h3>
+                <p>Photo Credit: Image: Dario Amodei. TechCrunch via Wikimedia Commons , CC BY 2.0 . TechCrunch By J.B. Shurk Tyrants want to tell lies with AI....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>American Thinker</div>
+                <h3><a href='https://www.americanthinker.com/articles/2026/12/hubris-greed-and-ai/' target='_blank' rel='noopener'>Hubris, Greed, and AI</a></h3>
+                <p>Photo Credit: Clarice F By Clarice Feldman The Covid-19 vaccine mandates and Anthropic’s push to control Artificial Intelligence through government action share common features: hubris, greed, and usi...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>American Thinker</div>
+                <h3><a href='https://www.americanthinker.com/articles/2026/12/democrats-just-learned-they-do-not-need-puerto-rico-to-win/' target='_blank' rel='noopener'>Democrats Just Learned They Do Not Need Puerto Rico to Win</a></h3>
+                <p>Photo Credit: AI for American Thinker By Javier A. Hernández Now, both parties should work to end its colonial status, and they can do so without jeopardizing America’s national security....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Epoch Times</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMifEFVX3lxTE5sQ3M3ZTFkX19VVEFHSHNEX1BmTmZTZzlkemFnVUZfVjBja010TlFJTmIzaU1IU1BlZVRXRU1vemVIREhQeTNpZktjdEFjeGVCS0R3cXRrYVdkZ3VGRXBteUNHeTZ2UklaaWlpTnk5dEJSbF9wOWJvMFhRVjc?oc=5' target='_blank' rel='noopener'>Spot the Difference Daily- Play Now online &amp; 100% Free - The Epoch Times</a></h3>
+                <p>Spot the Difference Daily- Play Now online &amp; 100% Free The Epoch Times...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Epoch Times</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMiREFVX3lxTFBSU2dZLXZaX21HbzlKWGxkWnM1eEQwNEZ3VE4xUkJFWFJWSkJ3d0pSY2c4MTBKZXctUXdyWWdicWJQaklP?oc=5' target='_blank' rel='noopener'>The Epoch Times | Breaking News, Latest News, World News and Videos - The Epoch Times</a></h3>
+                <p>The Epoch Times | Breaking News, Latest News, World News and Videos The Epoch Times...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Epoch Times</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ZWFMxWlpDRlozcDR3T0RMNV94THJQbmRtYjAwY3JfSTZzZnAyZE5YU2lsQVczRHVvcUFOeng2ZktFa1RjeTlUVEJkOGoyUVFoY3YySFpmZXdBOXo4MU40NE9kUW8?oc=5' target='_blank' rel='noopener'>Subscribe to The Epoch Times - The Epoch Times</a></h3>
+                <p>Subscribe to The Epoch Times The Epoch Times...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Internet Archive TV News (hourly summary)</div>
+                <h3><a href='https://mastodon.archive.org/@tv/117780786977062870' target='_blank' rel='noopener'>TV news hourly summary · Dec 13, 20:03 UTC</a></h3>
+                <p>Trump hosted a G20 event at his Florida golf club as world leaders arrived in Miami; Putin did not attend. A Serbia explosives-plant blast killed at least 13 and injured about 1,700, prompting evacuat...</p>
+            </div>
+            </div>
+
+        <footer>
+            Automated Segmented Pipeline powered by HTML Scrapers, 11 Global RSS Feeds &amp; Google Gemini AI &bull; 2026-12-13
+        </footer>
+    </div>
+</body>
+</html>

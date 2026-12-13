@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-13",
+    "timestamp": "2026-12-13T20:53:26.157258+00:00",
+    "stories_count": 8,
+    "headlines": [
+      "Bowne Report: Gates And Obama Scramble To Cover Up USAID Evidence",
+      "Serbia explosion death toll rises to 14 as thousands still displaced",
+      "Smoke rises from site of Serbia blast as cause remains unclear",
+      "Somali Airlines resumes flights after 35-year hiatus - Reuters",
+      "Israel's new foreign minister says relations with the Palestinians not a 'zero-sum game' - Reuters"
+    ],
+    "archive_html_path": "data/archive/2026-12-13/index.html",
+    "data_json_path": "data/archive/2026-12-13/data.json"
+  },
+  {
     "date": "2026-12-12",
     "timestamp": "2026-12-12T21:32:13.592462+00:00",
     "stories_count": 8,
