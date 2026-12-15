@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-15",
+    "timestamp": "2026-12-15T00:27:15.855585+00:00",
+    "stories_count": 8,
+    "headlines": [
+      "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
+      "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+      "EXCLUSIVE: Nscale explored Ionic Digital merger in recent days as financial pressures mounted, sources say - Reuters",
+      "Trump approval holds near career low, Americans see a divided nation, Reuters/Ipsos poll finds - Reuters",
+      "Pictured: Teenager found guilty of killing girlfriend after taking her to fight with love rival who stabbed her to death in fight over him"
+    ],
+    "archive_html_path": "data/archive/2026-12-15/index.html",
+    "data_json_path": "data/archive/2026-12-15/data.json"
+  },
+  {
     "date": "2026-12-13",
     "timestamp": "2026-12-13T20:53:26.157258+00:00",
     "stories_count": 8,

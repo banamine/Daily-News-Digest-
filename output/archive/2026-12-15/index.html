@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Intelligence Briefing – 2026-12-15</title>
+    <style>
+        :root {
+            --bg: #0f1115;
+            --card: #1a1d24;
+            --text: #e6e8ec;
+            --muted: #9ba1ad;
+            --accent: #3b82f6;
+            --border: #2a2e38;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; padding: 2rem 1rem; }
+        .container { max-width: 960px; margin: 0 auto; }
+        header { text-align: center; margin-bottom: 2rem; padding-bottom: 1.5rem; border-bottom: 1px solid var(--border); }
+        header h1 { font-size: 2.2rem; font-weight: 800; letter-spacing: -0.5px; margin-bottom: 0.4rem; color: #ffffff; }
+        header .date { color: var(--accent); font-size: 1rem; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; }
+        
+        .hero-image { width: 100%; border-radius: 16px; overflow: hidden; margin-bottom: 2.5rem; box-shadow: 0 16px 40px rgba(0, 0, 0, 0.6); border: 1px solid var(--border); background: #0b0f19; }
+        
+        /* Flexible Photo Collage Component */
+        .collage-wrapper { position: relative; width: 100%; }
+        .collage-header-pill {
+            position: absolute; top: 14px; left: 14px; z-index: 10;
+            background: rgba(15, 23, 42, 0.88); backdrop-filter: blur(8px);
+            border: 1px solid rgba(56, 189, 248, 0.35); color: #38bdf8;
+            padding: 5px 12px; border-radius: 999px; font-size: 11px; font-weight: 800;
+            letter-spacing: 0.5px; display: flex; align-items: center; gap: 6px; box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+        }
+        .collage-container {
+            display: grid; gap: 8px; background: #090d16; padding: 8px; border-radius: 16px; min-height: 280px;
+        }
+        .collage-container.collage-count-1 { grid-template-columns: 1fr; grid-template-rows: 360px; }
+        .collage-container.collage-count-1 .hero-tile { grid-row: auto; }
+
+        .collage-container.collage-count-2 { grid-template-columns: 1fr 1fr; grid-template-rows: 320px; }
+        .collage-container.collage-count-2 .hero-tile { grid-row: auto; }
+
+        .collage-container.collage-count-3 { grid-template-columns: 1.6fr 1fr; grid-template-rows: 170px 170px; }
+        .collage-container.collage-count-3 .hero-tile { grid-row: span 2; }
+
+        .collage-container.collage-count-4 { grid-template-columns: 1.6fr 1fr 1fr; grid-template-rows: 170px 170px; }
+        .collage-container.collage-count-4 .hero-tile { grid-row: span 2; }
+        .collage-container.collage-count-4 .collage-tile:nth-child(4) { grid-column: span 2; }
+
+        .collage-container.collage-count-5 { grid-template-columns: 1.8fr 1fr 1fr; grid-template-rows: 180px 180px; }
+        .collage-container.collage-count-5 .hero-tile { grid-row: span 2; }
+
+        @media (max-width: 768px) {
+            .collage-container,
+            .collage-container.collage-count-2,
+            .collage-container.collage-count-3,
+            .collage-container.collage-count-4,
+            .collage-container.collage-count-5 {
+                grid-template-columns: 1fr; grid-template-rows: auto;
+            }
+            .collage-tile, .hero-tile { min-height: 180px; }
+        }
+        .collage-tile {
+            position: relative; border-radius: 10px; overflow: hidden; background: #131927;
+            border: 1px solid rgba(255, 255, 255, 0.08); transition: transform 0.3s ease;
+        }
+        .collage-tile.hero-tile { grid-row: span 2; }
+        .collage-tile img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.4s ease; }
+        .collage-tile:hover img { transform: scale(1.06); }
+        .collage-overlay {
+            position: absolute; inset: 0;
+            background: linear-gradient(to top, rgba(11, 15, 23, 0.95) 0%, rgba(11, 15, 23, 0.2) 60%, transparent 100%);
+            display: flex; flex-direction: column; justify-content: flex-end; padding: 12px;
+        }
+        .collage-badge {
+            align-self: flex-start; background: rgba(56, 189, 248, 0.2); color: #38bdf8;
+            border: 1px solid rgba(56, 189, 248, 0.4); font-size: 10px; font-weight: 700;
+            text-transform: uppercase; padding: 2px 8px; border-radius: 999px; margin-bottom: 6px;
+        }
+        .collage-badge.hero-badge { background: rgba(16, 185, 129, 0.2); color: #34d399; border-color: rgba(16, 185, 129, 0.4); }
+        .collage-title { color: #ffffff; font-size: 12px; font-weight: 700; line-height: 1.35; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+        .hero-tile .collage-title { font-size: 17px; }
+
+        .stories { display: flex; flex-direction: column; gap: 1.5rem; margin-bottom: 3rem; }
+        .story { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 1.5rem; }
+        .story h2 { font-size: 1.25rem; font-weight: 700; margin-bottom: 0.75rem; color: #f1f3f5; }
+        .story-body { color: var(--muted); font-size: 0.98rem; overflow-wrap: anywhere; word-break: break-word; }
+        .story h2, .mini-card h3, .mini-card p { overflow-wrap: anywhere; }
+        .container { min-width: 0; max-width: 100%; }
+        .section-title { font-size: 1.3rem; font-weight: 800; color: var(--accent); margin: 2rem 0 1rem; border-bottom: 2px solid var(--border); padding-bottom: 0.5rem; }
+        .segmented-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; margin-bottom: 2rem; }
+        .mini-card { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 1rem; }
+        .mini-card.scraped { border-left: 3px solid #8b5cf6; }
+        .mini-card.rss { border-left: 3px solid #3b82f6; }
+        .source-tag { font-size: 0.75rem; font-weight: bold; color: var(--accent); margin-bottom: 0.4rem; }
+        .mini-card h3 { font-size: 0.95rem; font-weight: 700; margin-bottom: 0.4rem; }
+        .mini-card h3 a { color: #f1f3f5; text-decoration: none; }
+        .mini-card h3 a:hover { text-decoration: underline; color: var(--accent); }
+        .mini-card p { font-size: 0.82rem; color: var(--muted); line-height: 1.4; }
+        footer { text-align: center; margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.85rem; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="date">2026-12-15</div>
+            <h1>Daily Intelligence Briefing</h1>
+        </header>
+
+        <div class="hero-image">
+            
+                
+    <div class="collage-wrapper">
+        <div class="collage-header-pill">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7"/><path d="M16 5h5v5"/><path d="m21 5-9 9"/></svg>
+            <span>Parsed Feeds Mixed Photo Collage (5 Photos)</span>
+        </div>
+        <div class="collage-container collage-count-5">
+            <div class="collage-tile hero-tile">
+                <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3eef/live/6436ffd0-f7ea-11f1-8195-9b194497d3ab.jpg" alt="Putin tells G20 Ukraine war is not an invasion as Burnham urges him to &#x27;end killing now&#x27;" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+                <div class="collage-overlay">
+                    <span class="collage-badge hero-badge">BBC World News</span>
+                    <h3 class="collage-title hero-title">Putin tells G20 Ukraine war is not an invasion as Burnham urges him to &#x27;end killing now&#x27;</h3>
+                </div>
+            </div>
+            
+        <div class="collage-tile">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0c69/live/792a4350-f760-11f1-8606-dbcf1cda6cae.jpg" alt="China earthquake kills 61 as rescuers search for survivors in freezing weather" loading="lazy" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+            <div class="collage-overlay">
+                <span class="collage-badge">BBC World News</span>
+                <h4 class="collage-title">China earthquake kills 61 as rescuers search for survivors in freezing weather</h4>
+            </div>
+        </div>
+        
+        <div class="collage-tile">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c9f7/live/de9fe650-f7d2-11f1-8195-9b194497d3ab.jpg" alt="Israel&#x27;s new cabinet approves inquiry into 7 October 2023 attack" loading="lazy" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+            <div class="collage-overlay">
+                <span class="collage-badge">BBC World News</span>
+                <h4 class="collage-title">Israel&#x27;s new cabinet approves inquiry into 7 October 2023 attack</h4>
+            </div>
+        </div>
+        
+        <div class="collage-tile">
+            <img src="https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="EXCLUSIVE: Nscale explored Ionic Digital merger in recent days as financial pressures mounted, sources say - Reuters" loading="lazy" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+            <div class="collage-overlay">
+                <span class="collage-badge">Reuters Top News</span>
+                <h4 class="collage-title">EXCLUSIVE: Nscale explored Ionic Digital merger in recent days as financial pressures mounted, sources say - Reuters</h4>
+            </div>
+        </div>
+        
+        <div class="collage-tile">
+            <img src="https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Trump approval holds near career low, Americans see a divided nation, Reuters/Ipsos poll finds - Reuters" loading="lazy" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+            <div class="collage-overlay">
+                <span class="collage-badge">Reuters Top News</span>
+                <h4 class="collage-title">Trump approval holds near career low, Americans see a divided nation, Reuters/Ipsos poll finds - Reuters</h4>
+            </div>
+        </div>
+        
+        </div>
+    </div>
+    
+            
+        </div>
+
+        <main class="stories">
+            
+        <div class="story">
+            <h2>Putin tells G20 Ukraine war is not an invasion as Burnham urges him to &#x27;end killing now&#x27;</h2>
+            <div class="story-body"><strong>Source:</strong> BBC World News<br><strong>Summary:</strong> Russian President Vladimir Putin addressed world leaders at the G20 summit via video link, defending Russia&#x27;s military actions in Ukraine and denying that the conflict constitutes an invasion. During his speech, Putin also criticized Western sanctions imposed against Russia. In response, UK politician Andy Burnham called on the Russian leader to immediately halt military operations and end the killing.<br><strong>Key Theme:</strong> Foreign Affairs</div>
+        </div>
+        
+        <div class="story">
+            <h2>China earthquake kills 61 as rescuers search for survivors in freezing weather</h2>
+            <div class="story-body"><strong>Source:</strong> BBC World News<br><strong>Summary:</strong> A severe earthquake struck Gansu province in China, killing at least 61 people and causing extensive structural damage. Numerous homes and buildings collapsed, leaving dozens of residents suspected to be trapped under rubble. Emergency crews are conducting search and rescue operations under sub-zero winter temperatures to locate survivors.<br><strong>Key Theme:</strong> Natural Disaster</div>
+        </div>
+        
+        <div class="story">
+            <h2>EXCLUSIVE: Nscale explored Ionic Digital merger in recent days as financial pressures mounted, sources say - Reuters</h2>
+            <div class="story-body"><strong>Source:</strong> Reuters Top News<br><strong>Summary:</strong> Data center firm Nscale recently held preliminary discussions regarding a potential merger with Ionic Digital amid mounting financial pressures, according to sources familiar with the matter. The potential deal underscores ongoing strategic consolidation within the industry as companies navigate capital constraints. It remains unconfirmed whether the talks will result in a formal agreement.<br><strong>Key Theme:</strong> Business</div>
+        </div>
+        
+        <div class="story">
+            <h2>Trump approval holds near career low, Americans see a divided nation, Reuters/Ipsos poll finds - Reuters</h2>
+            <div class="story-body"><strong>Source:</strong> Reuters Top News<br><strong>Summary:</strong> A new Reuters/Ipsos survey shows that former President Donald Trump&#x27;s public approval rating remains near historic lows for his career. The poll indicates that a majority of respondents view the United States as deeply divided politically. The findings highlight persistent voter concerns regarding political polarization and executive leadership.<br><strong>Key Theme:</strong> Politics</div>
+        </div>
+        
+        <div class="story">
+            <h2>Pictured: Teenager found guilty of killing girlfriend after taking her to fight with love rival who stabbed her to death in fight over him</h2>
+            <div class="story-body"><strong>Source:</strong> Daily Mail UK<br><strong>Summary:</strong> Eighteen-year-old Blake Dowling has been convicted at Leeds Crown Court in connection with the death of his 16-year-old girlfriend, Chloe Watson. Court proceedings detailed how Dowling brought Watson to a physical confrontation involving a love rival, during which she suffered fatal stab wounds. Dowling was held criminally responsible for his role in leading up to the fatal altercation.<br><strong>Key Theme:</strong> Crime</div>
+        </div>
+        
+        <div class="story">
+            <h2>Burnham&#x27;s G20 &#x27;call out&#x27; leaves Putin unmoved after Trump sends PM to back of class</h2>
+            <div class="story-body"><strong>Source:</strong> Daily Mail UK<br><strong>Summary:</strong> At the G20 summit in Miami hosted by Donald Trump, Russian President Vladimir Putin delivered a remote address following a key speaking slot. British politician Andy Burnham publicly challenged Putin over Russia&#x27;s actions in Ukraine during the proceedings, though the confrontation appeared to yield no shift in policy. The event highlighted diplomatic friction and varied positioning among attending delegates.<br><strong>Key Theme:</strong> Geopolitics</div>
+        </div>
+        
+        <div class="story">
+            <h2>Arsonist Barack Obama is pouring fuel on the flames of Dem radicalism</h2>
+            <div class="story-body"><strong>Source:</strong> New York Post<br><strong>Summary:</strong> An opinion commentary argues that former President Barack Obama is exacerbating internal divisions and ideological shifting within the Democratic Party. The author asserts that Obama&#x27;s post-presidency public commentary pushes party messaging further to the left. The piece critiques his continued public influence on contemporary political debate.<br><strong>Key Theme:</strong> Opinion</div>
+        </div>
+        
+        <div class="story">
+            <h2>TV news hourly summary · Dec 15, 00:03 UTC</h2>
+            <div class="story-body"><strong>Source:</strong> Internet Archive TV News<br><strong>Summary:</strong> A global broadcast news digest reports on world leaders meeting at the G20 in Miami, where Vladimir Putin remotely defended Russia&#x27;s war effort. Internationally, Israel approved an inquiry into the October 7 attacks, while fatal earthquakes in China and an attack in Colombia resulted in significant casualties. Domestically, criminal court rulings included trying a teenager as an adult in a fatal subway attack and dismissing charges against former FBI Director James Comey.<br><strong>Key Theme:</strong> World News</div>
+        </div>
+        
+        </main>
+
+        
+        <div class='section-title'>Global &amp; Alternative RSS Feeds</div><div class='segmented-grid'>
+            <div class='mini-card rss'>
+                <div class='source-tag'>BBC World News</div>
+                <h3><a href='https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&amp;at_campaign=rss' target='_blank' rel='noopener'>Putin tells G20 Ukraine war is not an invasion as Burnham urges him to &#x27;end killing now&#x27;</a></h3>
+                <p>Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>BBC World News</div>
+                <h3><a href='https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&amp;at_campaign=rss' target='_blank' rel='noopener'>China earthquake kills 61 as rescuers search for survivors in freezing weather</a></h3>
+                <p>Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>BBC World News</div>
+                <h3><a href='https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&amp;at_campaign=rss' target='_blank' rel='noopener'>Israel&#x27;s new cabinet approves inquiry into 7 October 2023 attack</a></h3>
+                <p>It is the first time Israel will investigate the authorities&#x27; failures which enabled the deadly Hamas-led attack....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Reuters Top News</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMiugFBVV95cUxQNGVnME9kNW9FUTlNQnA5U2RVMkREc3RjZjJRd1RPcmlCNElBM2IzTFE0Wl9CUkg4ZjJVVVE0dktvRFNpbm9mWE1wR1pJM3ZGY2JfT29RbnU2eElmbHkyazZONWtjLVl0WmFHTlJUNXNuQzVOeFlnZE5UNEl2MURrd1NicGdrUl9SMXNERm41ZTF1Qm9LZ1htRTdJdFhkT094UHVsbXBUN2U1T0dIT2xtbE5scjgweXQ0UFE?oc=5' target='_blank' rel='noopener'>EXCLUSIVE: Nscale explored Ionic Digital merger in recent days as financial pressures mounted, sources say - Reuters</a></h3>
+                <p>EXCLUSIVE: Nscale explored Ionic Digital merger in recent days as financial pressures mounted, sources say Reuters...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Reuters Top News</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMiwAFBVV95cUxOV09kb0dvR2lBQ24ySUYyS09abXE0cjhSOUlMV3BhamxsbG81X3NsSmxCYmV2VElYa21UOWxwdHhOaFBBWlFUbjhtaWQ0Um5KU05PcVVtcHEwejVXczZmeFJTc0JkLVZaUWV0OVVTTklUdVAyWEFuSFAtLVh3ME0zUV9yanQyYmRicVJFMVpJTVV2TFRVNmxNR1R4a2RUaTdXZjd3QnlrOC13a2ZVT28tdnF2bHEtLXRGVVlFaUVqVEE?oc=5' target='_blank' rel='noopener'>Trump approval holds near career low, Americans see a divided nation, Reuters/Ipsos poll finds - Reuters</a></h3>
+                <p>Trump approval holds near career low, Americans see a divided nation, Reuters/Ipsos poll finds Reuters...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Reuters Top News</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMifEFVX3lxTFB3dWdrb3dxQzBHLTlvNlh5MW1DbFRURS0xRTVCWlRsTWRaNDhkb0ZnOWZZQU5KMHdiTEZOVk1LSHBQSWFnTS1NSHlENVNtcHpKWmJlX2piSWVtWTFCaDdTWnB1WmxtMks1UTF5Ul8wdjJhbUJxQ2RJa3ZIamU?oc=5' target='_blank' rel='noopener'>US and India sign trade deal - Reuters</a></h3>
+                <p>US and India sign trade deal Reuters...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Daily Mail UK</div>
+                <h3><a href='https://www.dailymail.com/news/article-16368595/Teenager-18-guilty-killing-girlfriend-16-stabbed-death-love-rival-fight-him.html?ns_mchannel=rss&amp;ns_campaign=1490&amp;ito=1490' target='_blank' rel='noopener'>Pictured: Teenager found guilty of killing girlfriend after taking her to fight with love rival who stabbed her to death in fight over him</a></h3>
+                <p>Blake Dowling, 18, was convicted at Leeds Crown Court over the death of his girlfriend Chloe Watson, 16....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Daily Mail UK</div>
+                <h3><a href='https://www.dailymail.com/news/article-16368657/Burnham-relegated-G20-family-photo-Putin-gets-prized-second-speaking-slot-meeting-straight-Trump.html?ns_mchannel=rss&amp;ns_campaign=1490&amp;ito=1490' target='_blank' rel='noopener'>Burnham&#x27;s G20 &#x27;call out&#x27; leaves Putin unmoved after Trump sends PM to back of class</a></h3>
+                <p>Andy Burnham lined up alongside Ursula von der Leyen in the &#x27;family photo&#x27; for leaders gathered in Miami....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Daily Mail UK</div>
+                <h3><a href='https://www.dailymail.com/news/article-16367773/Grooming-gangs-inquiry-confront-difficult-questions-ethnicity-religion-culture.html?ns_mchannel=rss&amp;ns_campaign=1490&amp;ito=1490' target='_blank' rel='noopener'>Authorities still won&#x27;t confront questions about race when discussing grooming gangs, inquiry chairman says as Burnham is called to give evidence</a></h3>
+                <p>Baroness Anne Longfield opened the Statutory Independent Inquiry into Grooming Gangs in central London on Monday....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>New York Post</div>
+                <h3><a href='https://nypost.com/2026/12/14/opinion/arsonist-barack-obama-pours-fuel-on-the-flames-of-dem-radicalism/' target='_blank' rel='noopener'>Arsonist Barack Obama is pouring fuel on the flames of Dem radicalism</a></h3>
+                <p>The issue isn&#x27;t that Obama speaks; it&#x27;s what he says when he does....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>New York Post</div>
+                <h3><a href='https://nypost.com/2026/12/14/us-news/ucsb-sorority-launches-fundraiser-for-reyner-bakers-family/' target='_blank' rel='noopener'>Sorority girls at California party college rally after 18-year-old jumped to her death off balcony</a></h3>
+                <p>“She was loved by many, and we are devastated by this news.&quot;...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>New York Post</div>
+                <h3><a href='https://pagesix.com/2026/12/14/celebrity-news/megan-fox-makes-shocking-confession-about-her-sex-life-two-years-after-mgk-split/' target='_blank' rel='noopener'>Megan Fox makes shocking confession about her sex life two years after MGK split</a></h3>
+                <p>The &quot;Jennifer&#x27;s Body&quot; star made the surprising admission while addressing rumors she&#x27;s dating &quot;365 Days&quot; actor Michele Morrone....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>100% Fed Up</div>
+                <h3><a href='https://100percentfedup.com/tuckerrlson-criticizes-potential-marco-rubio-2028-presidential/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=tuckerrlson-criticizes-potential-marco-rubio-2028-presidential' target='_blank' rel='noopener'>Tucker Carlson Criticizes Potential Marco Rubio 2028 Presidential Bid, Addresses Speculation He May Consider White House Run</a></h3>
+                <p>Political commentator Tucker Carlson bashed a potential Marco Rubio 2028 presidential bid, simultaneously dismissing speculation that he’s considering a White […]...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>100% Fed Up</div>
+                <h3><a href='https://100percentfedup.com/declassified-nsa-email-flags-striking-similarities-between-fbi/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=declassified-nsa-email-flags-striking-similarities-between-fbi' target='_blank' rel='noopener'>Declassified NSA Email Flags ‘Striking Similarities’ Between FBI Requests and Trump Dossier</a></h3>
+                <p>The NSA recognized details from FBI requests when the Steele dossier hit the news. The dates explain why that troubled officials who had already helped the bureau....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>100% Fed Up</div>
+                <h3><a href='https://100percentfedup.com/watch-don-lemon-ends-street-interview-after-new/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=watch-don-lemon-ends-street-interview-after-new' target='_blank' rel='noopener'>WATCH: Don Lemon Ends Street Interview After New York Lawyer Asks Where CNN Is in Jacky Liang Case</a></h3>
+                <p>Joe Sweeney wanted a second camera rolling. Inside the Brooklyn courthouse, a judge decided which court would hear the murder case against the oldest teenager charged....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Federalist</div>
+                <h3><a href='https://thefederalist.com/2026/12/14/talarico-comparing-illegals-to-holy-family-isnt-just-illiterate-its-a-communist-subversion-tactic/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=talarico-comparing-illegals-to-holy-family-isnt-just-illiterate-its-a-communist-subversion-tactic' target='_blank' rel='noopener'>Talarico Comparing Illegals To Holy Family Isn’t Just Illiterate, It’s A Communist Subversion Tactic</a></h3>
+                <p>&#x27;He has learned to use your values against you.&#x27;...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Federalist</div>
+                <h3><a href='https://thefederalist.com/2026/12/14/scotus-rejects-challenge-to-texas-law-requiring-ten-commandments-in-classrooms/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=scotus-rejects-challenge-to-texas-law-requiring-ten-commandments-in-classrooms' target='_blank' rel='noopener'>SCOTUS Rejects Challenge To Texas Law Requiring Ten Commandments In Classrooms</a></h3>
+                <p>The U.S. Supreme Court on Monday rejected a left-wing challenge to a Texas law requiring the Ten Commandments to be displayed in public school classrooms. In its latest order list, the high court decl...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Federalist</div>
+                <h3><a href='https://thefederalist.com/2026/12/14/time-magazine-preys-on-vulnerable-womens-miscarriage-fears-to-do-pr-for-abortion-drugs/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=time-magazine-preys-on-vulnerable-womens-miscarriage-fears-to-do-pr-for-abortion-drugs' target='_blank' rel='noopener'>Time Magazine Preys On Vulnerable Women’s Miscarriage Fears To Do PR For Abortion Drugs</a></h3>
+                <p>This abortion activism disguised as concern undoubtedly infringes on the grief of mothers mourning their pregnancy losses....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Blaze</div>
+                <h3><a href='https://www.theblaze.com/news/florida-woman-sexual-abuse-children-alyssa-zinger' target='_blank' rel='noopener'>Woman who posed as girl, 14, to molest middle school boys learns fate; her dad says she has mental capacity of 12-year-old</a></h3>
+                <p>A 25-year-old Florida woman who posed as a 14-year-old girl on social media to prey on middle school boys has learned her fate after reaching a plea agreement with prosecutors. A Hillsborough County j...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Blaze</div>
+                <h3><a href='https://www.theblaze.com/shows/the-liz-wheeler-show/the-most-brilliant-strategy-liz-wheeler-says-stephen-millers-fraud-crackdown-could-balance-the-budget' target='_blank' rel='noopener'>&#x27;The most brilliant strategy&#x27;: Liz Wheeler says Stephen Miller&#x27;s fraud crackdown could balance the budget</a></h3>
+                <p>A massive alleged health insurance fraud scheme involving more than 536,000 fictitious enrollees and an estimated $730 million in taxpayer-funded payments is raising serious questions about how such a...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Blaze</div>
+                <h3><a href='https://www.theblaze.com/news/the-same-people-warming-up-to-political-violence-want-you-disarmed' target='_blank' rel='noopener'>The same people warming up to political violence want YOU disarmed</a></h3>
+                <p>A great many Democrats appear keen on disarming Americans, even after a string of surveys show far too many self-identified Democrats support political violence. A 2022 Rasmussen poll found that 45% o...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Hot Air</div>
+                <h3><a href='https://hotair.com/headlines/2026/12/14/how-is-europe-doing-after-four-years-of-tightening-sanctions-on-russia-n3821880' target='_blank' rel='noopener'>How is Europe Doing After Four Years of Tightening Sanctions on Russia?</a></h3>
+                <p>How is Europe Doing After Four Years of Tightening Sanctions on Russia?...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Hot Air</div>
+                <h3><a href='https://hotair.com/david-strom/2026/12/14/no-matter-how-bad-you-think-the-fraud-was-you-underestimate-it-n3821901' target='_blank' rel='noopener'>No Matter How Bad You Think the Fraud Was, You Underestimate It</a></h3>
+                <p>No Matter How Bad You Think the Fraud Was, You Underestimate It...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Hot Air</div>
+                <h3><a href='https://hotair.com/john-s-2/2026/12/14/charges-against-james-comey-dismissed-n3821902' target='_blank' rel='noopener'>Charges Against James Comey Dismissed...Again</a></h3>
+                <p>Charges Against James Comey Dismissed...Again...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Judicial Watch</div>
+                <h3><a href='https://www.judicialwatch.org/fbi-butler-records-reveal-trump-shooters-kennedy-assassination-research/' target='_blank' rel='noopener'>Judicial Watch: FBI Butler Records Reveal Trump Shooter’s Kennedy Assassination Research</a></h3>
+                <p>(Washington, DC) – Judicial Watch announced that it forced the release of 423 pages of Federal Bureau of…...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Judicial Watch</div>
+                <h3><a href='https://www.judicialwatch.org/new-ilhan-omar-search-warrant-records-show-special-court-ordered-restrictions-to-protect-omar/' target='_blank' rel='noopener'>Judicial Watch Victory: New Ilhan Omar Search Warrant Records Show Special Court-Ordered Restriction...</a></h3>
+                <p>(Washington, DC) – Judicial Watch today announced that it forced the U.S. Department of Justice to release additional…...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Judicial Watch</div>
+                <h3><a href='https://www.judicialwatch.org/court-keeps-ilhan-omar-search-warrant-alleged-crimes-secret-releases-special-search-protection-protocol/' target='_blank' rel='noopener'>Judicial Watch: Court Keeps Ilhan Omar Search Warrant Alleged Crimes Secret, Releases Special Search...</a></h3>
+                <p>(Washington, DC) – Judicial Watch today announced today that Chief Judge James E. Boasberg partially granted its request…...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>American Thinker</div>
+                <h3><a href='https://www.americanthinker.com/articles/2026/12/the-truth-about-low-expectations/' target='_blank' rel='noopener'>The Truth About Low Expectations</a></h3>
+                <p>Photo Credit: Perchance AI By Bob Kingsley After 60+ years of “fighting poverty,” we need to reconsider how we define victory....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>American Thinker</div>
+                <h3><a href='https://www.americanthinker.com/articles/2026/12/the-inversion-of-victimhood/' target='_blank' rel='noopener'>The Inversion Of Victimhood</a></h3>
+                <p>Photo Credit: Perchance AI By Jeannie DeAngelis Since when has the land of opportunity become so morally inverted that riding the subway or opening a nail salon has become a liability for hard-working...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>American Thinker</div>
+                <h3><a href='https://www.americanthinker.com/articles/2026/12/oh-no-peggy-noonan-is-against-ai/' target='_blank' rel='noopener'>Oh No! Peggy Noonan Is Against AI</a></h3>
+                <p>Photo Credit: ChatGPT By Christopher Chantrill Last week America’s official conventional-wisdom adjudicator, Peggy Noonan, came out against AI....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Epoch Times</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMitwFBVV95cUxNdU9VdGhoV25ueDRYeXhoMDZQTWo1NmZQRmQzajVrSzFYeWZGeHcxM0dUZktBa1lfdjJMb0RhZGFKR1NJZmplRVp3cnNIUmgwdzRyRjkxNUJQazRrd0NtaW1CXzFYRWlieS1hQVVvQXRKaF81N1N3bms5cXc0UGQzaVpwMEFxMmcxRDhpTlBKZGpDZXVyRTl4XzNiX0FwZk1LZVBNTDJUQ2MwN2ZmbDY1MVd2cDBxdHM?oc=5' target='_blank' rel='noopener'>Maryland Declares Emergency After Cyberattacks Targeted Government Agencies - The Epoch Times</a></h3>
+                <p>Maryland Declares Emergency After Cyberattacks Targeted Government Agencies The Epoch Times...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Epoch Times</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMifEFVX3lxTE5sQ3M3ZTFkX19VVEFHSHNEX1BmTmZTZzlkemFnVUZfVjBja010TlFJTmIzaU1IU1BlZVRXRU1vemVIREhQeTNpZktjdEFjeGVCS0R3cXRrYVdkZ3VGRXBteUNHeTZ2UklaaWlpTnk5dEJSbF9wOWJvMFhRVjc?oc=5' target='_blank' rel='noopener'>Spot the Difference Daily- Play Now online &amp; 100% Free - The Epoch Times</a></h3>
+                <p>Spot the Difference Daily- Play Now online &amp; 100% Free The Epoch Times...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Epoch Times</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMipwFBVV95cUxNQldFLXpJblQ1dUEwUlBTV2JydWtqMElsTkxwdzZSSG56MXRWcTNHWTJ2ZWRENkZFajhpMTFtaFNpc2YtMTdCeU1GWUN4MDVndVZwTXpLaVBTTE53R3NvaDRkdVpGU0lTREFwdG5SV2FUbVlBaXdsQUxVNjE3UmYtQmxRenQ3eklkckNKbVItUDRqQUdZQklvNTVWOC0wbnBtaUpueklEZw?oc=5' target='_blank' rel='noopener'>Nonprofits Sue IRS Over New Citizenship Question on Tax Returns - The Epoch Times</a></h3>
+                <p>Nonprofits Sue IRS Over New Citizenship Question on Tax Returns The Epoch Times...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Internet Archive TV News (hourly summary)</div>
+                <h3><a href='https://mastodon.archive.org/@tv/117787393064189158' target='_blank' rel='noopener'>TV news hourly summary · Dec 15, 00:03 UTC</a></h3>
+                <p>Trump hosted G20 leaders in Miami as Putin remotely defended Russia’s war in Ukraine; leaders rebuked him. Israel’s new government approved an inquiry into Oct. 7. A judge ruled a 17-year-old accused ...</p>
+            </div>
+            </div>
+
+        <footer>
+            Automated Segmented Pipeline powered by HTML Scrapers, 11 Global RSS Feeds &amp; Google Gemini AI &bull; 2026-12-15
+        </footer>
+    </div>
+</body>
+</html>
