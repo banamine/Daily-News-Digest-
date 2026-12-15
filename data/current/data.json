@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-15T00:27:15.851861+00:00",
+  "last_updated": "2026-12-15T02:04:19.908220+00:00",
   "source": "https://www.alexjoneslive.com/",
   "date": "2026-12-15",
-  "stories_hash": "96b41e09119bfd6b6774f32573f8b96f",
+  "stories_hash": "94ae95d8cfdf2d770ea253c8d1cc2c24",
   "stories_count": 8,
   "scraped_articles_count": 0,
   "rss_articles_count": 34,
@@ -16,8 +16,8 @@
       "link": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
       "excerpt": "Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.",
       "summary": "Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.",
-      "relative_time": "Mon, 14 Dec 2026 19:35:45 GMT",
-      "published": "Mon, 14 Dec 2026 19:35:45 GMT",
+      "relative_time": "Tue, 15 Dec 2026 00:57:29 GMT",
+      "published": "Tue, 15 Dec 2026 00:57:29 GMT",
       "author": "BBC World News",
       "feed": "BBC World News",
       "feedName": "BBC World News",
@@ -26,7 +26,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3eef/live/6436ffd0-f7ea-11f1-8195-9b194497d3ab.jpg",
-      "scraped_at": "2026-12-15T00:26:41.909015+00:00"
+      "scraped_at": "2026-12-15T02:04:16.877790+00:00"
     },
     {
       "id": "eb83c2d2ff0a",
@@ -46,7 +46,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0c69/live/792a4350-f760-11f1-8606-dbcf1cda6cae.jpg",
-      "scraped_at": "2026-12-15T00:26:41.909067+00:00"
+      "scraped_at": "2026-12-15T02:04:16.877832+00:00"
     },
     {
       "id": "2510265edbe9",
@@ -66,7 +66,47 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c9f7/live/de9fe650-f7d2-11f1-8195-9b194497d3ab.jpg",
-      "scraped_at": "2026-12-15T00:26:41.909105+00:00"
+      "scraped_at": "2026-12-15T02:04:16.877860+00:00"
+    },
+    {
+      "id": "824b4936045d",
+      "headline": "In rare move, Australia's central bank sells 36 metric tons of gold reserves - Reuters",
+      "title": "In rare move, Australia's central bank sells 36 metric tons of gold reserves - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTlVMME5WRHlUaHlaSlBNQkZ4SUlnZHd5Y1RFTmZiRzYtRmdlNFVRZlpmaHFMTXMzcnh6RDBaS1dhRG5CbXh4ZThsSTFYTVVWc1VXaXlDR0sxb0ZHMFZ0dDBDQ1E3bHAwRDVuWldoOUpsSV92emJTeHNsYzd5ZmVPamxjR2RWN2dTblFDT0JsTDFSbkpiNGlhVk1tY1VWZE50M0VYOUJwVjhtRVZ2cl9zbGJCNHk2OGN6REJIc1YxSXg?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTlVMME5WRHlUaHlaSlBNQkZ4SUlnZHd5Y1RFTmZiRzYtRmdlNFVRZlpmaHFMTXMzcnh6RDBaS1dhRG5CbXh4ZThsSTFYTVVWc1VXaXlDR0sxb0ZHMFZ0dDBDQ1E3bHAwRDVuWldoOUpsSV92emJTeHNsYzd5ZmVPamxjR2RWN2dTblFDT0JsTDFSbkpiNGlhVk1tY1VWZE50M0VYOUJwVjhtRVZ2cl9zbGJCNHk2OGN6REJIc1YxSXg?oc=5",
+      "excerpt": "In rare move, Australia's central bank sells 36 metric tons of gold reserves Reuters",
+      "summary": "In rare move, Australia's central bank sells 36 metric tons of gold reserves Reuters",
+      "relative_time": "Mon, 14 Dec 2026 23:27:13 GMT",
+      "published": "Mon, 14 Dec 2026 23:27:13 GMT",
+      "author": "Reuters Top News",
+      "feed": "Reuters Top News",
+      "feedName": "Reuters Top News",
+      "feedId": "2a73bb6c12bf",
+      "category": "Global",
+      "ingestionType": "rss",
+      "sourceGroup": "rss",
+      "imageUrl": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
+      "scraped_at": "2026-12-15T02:04:17.058380+00:00"
+    },
+    {
+      "id": "9591baed3394",
+      "headline": "North Korea to revise nuclear buildup plans, names Japan as target - Reuters",
+      "title": "North Korea to revise nuclear buildup plans, names Japan as target - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNd2U4aGhUSVlhMGt0YV9uVmhCRGp0TTRqaEhsZThqUEJYUXloSnhMZGREU0ZOTlkybmVkOG1WV2VTVnBfWkI4VUt5d0d3bFJkd1dwWVF2NTJlejNROUM0YnI3QTdNWTBUQzZzcndjcllVOUtpOWNiNnF0NDVfQWFtbjRuUDAwU3BpbFdMTS0wRkN0cFZqRTV1T1VFcC1ScnBJV01RYnlBWHZYNTVhTi1RaFZoNEJtUExKbTk5WjZNUQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNd2U4aGhUSVlhMGt0YV9uVmhCRGp0TTRqaEhsZThqUEJYUXloSnhMZGREU0ZOTlkybmVkOG1WV2VTVnBfWkI4VUt5d0d3bFJkd1dwWVF2NTJlejNROUM0YnI3QTdNWTBUQzZzcndjcllVOUtpOWNiNnF0NDVfQWFtbjRuUDAwU3BpbFdMTS0wRkN0cFZqRTV1T1VFcC1ScnBJV01RYnlBWHZYNTVhTi1RaFZoNEJtUExKbTk5WjZNUQ?oc=5",
+      "excerpt": "North Korea to revise nuclear buildup plans, names Japan as target Reuters",
+      "summary": "North Korea to revise nuclear buildup plans, names Japan as target Reuters",
+      "relative_time": "Mon, 14 Dec 2026 22:16:44 GMT",
+      "published": "Mon, 14 Dec 2026 22:16:44 GMT",
+      "author": "Reuters Top News",
+      "feed": "Reuters Top News",
+      "feedName": "Reuters Top News",
+      "feedId": "2a73bb6c12bf",
+      "category": "Global",
+      "ingestionType": "rss",
+      "sourceGroup": "rss",
+      "imageUrl": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
+      "scraped_at": "2026-12-15T02:04:17.058425+00:00"
     },
     {
       "id": "df717fa3209b",
@@ -76,8 +116,8 @@
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNGVnME9kNW9FUTlNQnA5U2RVMkREc3RjZjJRd1RPcmlCNElBM2IzTFE0Wl9CUkg4ZjJVVVE0dktvRFNpbm9mWE1wR1pJM3ZGY2JfT29RbnU2eElmbHkyazZONWtjLVl0WmFHTlJUNXNuQzVOeFlnZE5UNEl2MURrd1NicGdrUl9SMXNERm41ZTF1Qm9LZ1htRTdJdFhkT094UHVsbXBUN2U1T0dIT2xtbE5scjgweXQ0UFE?oc=5",
       "excerpt": "EXCLUSIVE: Nscale explored Ionic Digital merger in recent days as financial pressures mounted, sources say Reuters",
       "summary": "EXCLUSIVE: Nscale explored Ionic Digital merger in recent days as financial pressures mounted, sources say Reuters",
-      "relative_time": "Mon, 14 Dec 2026 22:04:04 GMT",
-      "published": "Mon, 14 Dec 2026 22:04:04 GMT",
+      "relative_time": "Mon, 14 Dec 2026 23:36:33 GMT",
+      "published": "Mon, 14 Dec 2026 23:36:33 GMT",
       "author": "Reuters Top News",
       "feed": "Reuters Top News",
       "feedName": "Reuters Top News",
@@ -86,47 +126,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-15T00:26:42.383893+00:00"
-    },
-    {
-      "id": "8b5c0805d81d",
-      "headline": "Trump approval holds near career low, Americans see a divided nation, Reuters/Ipsos poll finds - Reuters",
-      "title": "Trump approval holds near career low, Americans see a divided nation, Reuters/Ipsos poll finds - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOV09kb0dvR2lBQ24ySUYyS09abXE0cjhSOUlMV3BhamxsbG81X3NsSmxCYmV2VElYa21UOWxwdHhOaFBBWlFUbjhtaWQ0Um5KU05PcVVtcHEwejVXczZmeFJTc0JkLVZaUWV0OVVTTklUdVAyWEFuSFAtLVh3ME0zUV9yanQyYmRicVJFMVpJTVV2TFRVNmxNR1R4a2RUaTdXZjd3QnlrOC13a2ZVT28tdnF2bHEtLXRGVVlFaUVqVEE?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOV09kb0dvR2lBQ24ySUYyS09abXE0cjhSOUlMV3BhamxsbG81X3NsSmxCYmV2VElYa21UOWxwdHhOaFBBWlFUbjhtaWQ0Um5KU05PcVVtcHEwejVXczZmeFJTc0JkLVZaUWV0OVVTTklUdVAyWEFuSFAtLVh3ME0zUV9yanQyYmRicVJFMVpJTVV2TFRVNmxNR1R4a2RUaTdXZjd3QnlrOC13a2ZVT28tdnF2bHEtLXRGVVlFaUVqVEE?oc=5",
-      "excerpt": "Trump approval holds near career low, Americans see a divided nation, Reuters/Ipsos poll finds Reuters",
-      "summary": "Trump approval holds near career low, Americans see a divided nation, Reuters/Ipsos poll finds Reuters",
-      "relative_time": "Mon, 14 Dec 2026 22:26:34 GMT",
-      "published": "Mon, 14 Dec 2026 22:26:34 GMT",
-      "author": "Reuters Top News",
-      "feed": "Reuters Top News",
-      "feedName": "Reuters Top News",
-      "feedId": "2a73bb6c12bf",
-      "category": "Global",
-      "ingestionType": "rss",
-      "sourceGroup": "rss",
-      "imageUrl": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-15T00:26:42.383956+00:00"
-    },
-    {
-      "id": "ab97bfa32f6b",
-      "headline": "US and India sign trade deal - Reuters",
-      "title": "US and India sign trade deal - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB3dWdrb3dxQzBHLTlvNlh5MW1DbFRURS0xRTVCWlRsTWRaNDhkb0ZnOWZZQU5KMHdiTEZOVk1LSHBQSWFnTS1NSHlENVNtcHpKWmJlX2piSWVtWTFCaDdTWnB1WmxtMks1UTF5Ul8wdjJhbUJxQ2RJa3ZIamU?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB3dWdrb3dxQzBHLTlvNlh5MW1DbFRURS0xRTVCWlRsTWRaNDhkb0ZnOWZZQU5KMHdiTEZOVk1LSHBQSWFnTS1NSHlENVNtcHpKWmJlX2piSWVtWTFCaDdTWnB1WmxtMks1UTF5Ul8wdjJhbUJxQ2RJa3ZIamU?oc=5",
-      "excerpt": "US and India sign trade deal Reuters",
-      "summary": "US and India sign trade deal Reuters",
-      "relative_time": "Mon, 14 Dec 2026 22:44:15 GMT",
-      "published": "Mon, 14 Dec 2026 22:44:15 GMT",
-      "author": "Reuters Top News",
-      "feed": "Reuters Top News",
-      "feedName": "Reuters Top News",
-      "feedId": "2a73bb6c12bf",
-      "category": "Global",
-      "ingestionType": "rss",
-      "sourceGroup": "rss",
-      "imageUrl": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-15T00:26:42.383986+00:00"
+      "scraped_at": "2026-12-15T02:04:17.058464+00:00"
     },
     {
       "id": "affd3e2a3fc8",
@@ -146,7 +146,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://i.dailymail.com/1s/2026/12/14/16/113081523-0-image-a-2_1797267092824.jpg",
-      "scraped_at": "2026-12-15T00:26:42.787294+00:00"
+      "scraped_at": "2026-12-15T02:04:17.746378+00:00"
     },
     {
       "id": "e6be8069fa9c",
@@ -166,7 +166,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://i.dailymail.com/1s/2026/12/14/17/113082117-0-image-a-30_1797269469219.jpg",
-      "scraped_at": "2026-12-15T00:26:42.787349+00:00"
+      "scraped_at": "2026-12-15T02:04:17.746420+00:00"
     },
     {
       "id": "18eea347e13b",
@@ -186,78 +186,118 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://i.dailymail.com/1s/2026/12/14/10/113074097-0-image-a-3_1797244269048.jpg",
-      "scraped_at": "2026-12-15T00:26:42.787398+00:00"
+      "scraped_at": "2026-12-15T02:04:17.746456+00:00"
     },
     {
-      "id": "eff1cc85bf8d",
-      "headline": "Arsonist Barack Obama is pouring fuel on the flames of Dem radicalism",
-      "title": "Arsonist Barack Obama is pouring fuel on the flames of Dem radicalism",
-      "url": "https://nypost.com/2026/12/14/opinion/arsonist-barack-obama-pours-fuel-on-the-flames-of-dem-radicalism/",
-      "link": "https://nypost.com/2026/12/14/opinion/arsonist-barack-obama-pours-fuel-on-the-flames-of-dem-radicalism/",
-      "excerpt": "The issue isn't that Obama speaks; it's what he says when he does.",
-      "summary": "The issue isn't that Obama speaks; it's what he says when he does.",
-      "relative_time": "Mon, 14 Dec 2026 19:24:25 -0500",
-      "published": "Mon, 14 Dec 2026 19:24:25 -0500",
-      "author": "Isaac Schorr",
+      "id": "b070077cb6fd",
+      "headline": "LA activists fly 6K miles to confront Olympic chiefs \u2014 only to have door slammed in their faces",
+      "title": "LA activists fly 6K miles to confront Olympic chiefs \u2014 only to have door slammed in their faces",
+      "url": "https://nypost.com/2026/12/14/us-news/olympic-chiefs-shut-out-la-union-reps-at-swiss-headquarters/",
+      "link": "https://nypost.com/2026/12/14/us-news/olympic-chiefs-shut-out-la-union-reps-at-swiss-headquarters/",
+      "excerpt": "Furious Los Angeles union bosses flew 6,000 miles to present their labor demands to Olympic chiefs \u2014 only to be shut out at the front door.",
+      "summary": "Furious Los Angeles union bosses flew 6,000 miles to present their labor demands to Olympic chiefs \u2014 only to be shut out at the front door.",
+      "relative_time": "Mon, 14 Dec 2026 20:59:24 -0500",
+      "published": "Mon, 14 Dec 2026 20:59:24 -0500",
+      "author": "Justin Choi",
       "feed": "New York Post",
       "feedName": "New York Post",
       "feedId": "f35f2eec037f",
       "category": "Global",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fformer-u-s-president-barack-151877299.jpg?quality%3D90%26strip%3Dall",
-      "scraped_at": "2026-12-15T00:26:43.627112+00:00"
+      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Frepresentatives-fair-games-coalition-hold-152117032.jpg?w%3D1024",
+      "scraped_at": "2026-12-15T02:04:17.875400+00:00"
     },
     {
-      "id": "c590b6238814",
-      "headline": "Sorority girls at California party college rally after 18-year-old jumped to her death off balcony",
-      "title": "Sorority girls at California party college rally after 18-year-old jumped to her death off balcony",
-      "url": "https://nypost.com/2026/12/14/us-news/ucsb-sorority-launches-fundraiser-for-reyner-bakers-family/",
-      "link": "https://nypost.com/2026/12/14/us-news/ucsb-sorority-launches-fundraiser-for-reyner-bakers-family/",
-      "excerpt": "\u201cShe was loved by many, and we are devastated by this news.\"",
-      "summary": "\u201cShe was loved by many, and we are devastated by this news.\"",
-      "relative_time": "Mon, 14 Dec 2026 19:24:08 -0500",
-      "published": "Mon, 14 Dec 2026 19:24:08 -0500",
-      "author": "Erica Andrews",
+      "id": "5f387577dd1b",
+      "headline": "The mounting defensive issues the Giants need to fix \u2014 fast",
+      "title": "The mounting defensive issues the Giants need to fix \u2014 fast",
+      "url": "https://nypost.com/2026/12/14/sports/the-mounting-defensive-issues-the-giants-need-to-fix-fast/",
+      "link": "https://nypost.com/2026/12/14/sports/the-mounting-defensive-issues-the-giants-need-to-fix-fast/",
+      "excerpt": "The Giants have played the last three games with little resistance to opponents taking away their Defense.",
+      "summary": "The Giants have played the last three games with little resistance to opponents taking away their Defense.",
+      "relative_time": "Mon, 14 Dec 2026 20:52:26 -0500",
+      "published": "Mon, 14 Dec 2026 20:52:26 -0500",
+      "author": "Ryan Dunleavy",
       "feed": "New York Post",
       "feedName": "New York Post",
       "feedId": "f35f2eec037f",
       "category": "Global",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Freyner-baker-uc-santa-barbara-152035241_589ec4.jpg?w%3D821",
-      "scraped_at": "2026-12-15T00:26:43.627168+00:00"
+      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Femanuel-wilson-23-seattle-seahawks-152085264.jpg?w%3D1024",
+      "scraped_at": "2026-12-15T02:04:17.875449+00:00"
     },
     {
-      "id": "adbf26234079",
-      "headline": "Megan Fox makes shocking confession about her sex life two years after MGK split",
-      "title": "Megan Fox makes shocking confession about her sex life two years after MGK split",
-      "url": "https://pagesix.com/2026/12/14/celebrity-news/megan-fox-makes-shocking-confession-about-her-sex-life-two-years-after-mgk-split/",
-      "link": "https://pagesix.com/2026/12/14/celebrity-news/megan-fox-makes-shocking-confession-about-her-sex-life-two-years-after-mgk-split/",
-      "excerpt": "The \"Jennifer's Body\" star made the surprising admission while addressing rumors she's dating \"365 Days\" actor Michele Morrone.",
-      "summary": "The \"Jennifer's Body\" star made the surprising admission while addressing rumors she's dating \"365 Days\" actor Michele Morrone.",
-      "relative_time": "Mon, 14 Dec 2026 19:17:42 -0500",
-      "published": "Mon, 14 Dec 2026 19:17:42 -0500",
-      "author": "Antoinette Bueno",
+      "id": "3d2d70f1152a",
+      "headline": "California\u2019s largest school district braces for chaos as mass protests planned for Tuesday morning",
+      "title": "California\u2019s largest school district braces for chaos as mass protests planned for Tuesday morning",
+      "url": "https://nypost.com/2026/12/14/us-news/la-teachers-picket-tuesday-to-pressure-incoming-gov-becerra/",
+      "link": "https://nypost.com/2026/12/14/us-news/la-teachers-picket-tuesday-to-pressure-incoming-gov-becerra/",
+      "excerpt": "Los Angeles teachers plan Tuesday morning pickets across LAUSD to pressure incoming Gov. Xavier Becerra to halt school funding cuts amid a budget crisis.",
+      "summary": "Los Angeles teachers plan Tuesday morning pickets across LAUSD to pressure incoming Gov. Xavier Becerra to halt school funding cuts amid a budget crisis.",
+      "relative_time": "Mon, 14 Dec 2026 20:50:42 -0500",
+      "published": "Mon, 14 Dec 2026 20:50:42 -0500",
+      "author": "Amanda Monahan",
       "feed": "New York Post",
       "feedName": "New York Post",
       "feedId": "f35f2eec037f",
       "category": "Global",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fwww-instagram-com-p-c6kfdiysbfc-80663415.jpg?w%3D820",
-      "scraped_at": "2026-12-15T00:26:43.627227+00:00"
+      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Flos-angeles-long-beach-harbor-151564123_dac6dc.jpg?w%3D1024",
+      "scraped_at": "2026-12-15T02:04:17.875492+00:00"
     },
     {
-      "id": "5ca2b8087a46",
-      "headline": "Tucker Carlson Criticizes Potential Marco Rubio 2028 Presidential Bid, Addresses Speculation He May Consider White House Run",
-      "title": "Tucker Carlson Criticizes Potential Marco Rubio 2028 Presidential Bid, Addresses Speculation He May Consider White House Run",
-      "url": "https://100percentfedup.com/tuckerrlson-criticizes-potential-marco-rubio-2028-presidential/?utm_source=rss&utm_medium=rss&utm_campaign=tuckerrlson-criticizes-potential-marco-rubio-2028-presidential",
-      "link": "https://100percentfedup.com/tuckerrlson-criticizes-potential-marco-rubio-2028-presidential/?utm_source=rss&utm_medium=rss&utm_campaign=tuckerrlson-criticizes-potential-marco-rubio-2028-presidential",
-      "excerpt": "Political commentator Tucker Carlson bashed a potential Marco Rubio 2028 presidential bid, simultaneously dismissing speculation that he\u2019s considering a White [\u2026]",
-      "summary": "Political commentator Tucker Carlson bashed a potential Marco Rubio 2028 presidential bid, simultaneously dismissing speculation that he\u2019s considering a White [\u2026]",
-      "relative_time": "Tue, 15 Dec 2026 00:11:57 +0000",
-      "published": "Tue, 15 Dec 2026 00:11:57 +0000",
+      "id": "599e3d2e973d",
+      "headline": "James Talarico Puts Baby Jesus In An ICE Cell \u2014 Karoline Leavitt Fires Back",
+      "title": "James Talarico Puts Baby Jesus In An ICE Cell \u2014 Karoline Leavitt Fires Back",
+      "url": "https://100percentfedup.com/james-talarico-baby-jesus-ice-cell-karoline-leavitt/?utm_source=rss&utm_medium=rss&utm_campaign=james-talarico-baby-jesus-ice-cell-karoline-leavitt",
+      "link": "https://100percentfedup.com/james-talarico-baby-jesus-ice-cell-karoline-leavitt/?utm_source=rss&utm_medium=rss&utm_campaign=james-talarico-baby-jesus-ice-cell-karoline-leavitt",
+      "excerpt": "James Talarico used a Christmas sermon to claim ICE would jail the Holy Family, prompting sharp responses from Karoline Leavitt and ICE.",
+      "summary": "James Talarico used a Christmas sermon to claim ICE would jail the Holy Family, prompting sharp responses from Karoline Leavitt and ICE.",
+      "relative_time": "Tue, 15 Dec 2026 01:12:55 +0000",
+      "published": "Tue, 15 Dec 2026 01:12:55 +0000",
+      "author": "Donald",
+      "feed": "100% Fed Up",
+      "feedName": "100% Fed Up",
+      "feedId": "fa340e6e9ab1",
+      "category": "Alternative",
+      "ingestionType": "rss",
+      "sourceGroup": "rss",
+      "imageUrl": "https://100percentfedup.com/wp-content/uploads/2026/12/talarico-ice-1600x900-1.jpg",
+      "scraped_at": "2026-12-15T02:04:18.165967+00:00"
+    },
+    {
+      "id": "49de803834be",
+      "headline": "Fed Governor Lisa Cook Skips White House Hearing Over Mortgage Allegations",
+      "title": "Fed Governor Lisa Cook Skips White House Hearing Over Mortgage Allegations",
+      "url": "https://100percentfedup.com/fed-governor-lisa-cook-skips-white-house-hearing/?utm_source=rss&utm_medium=rss&utm_campaign=fed-governor-lisa-cook-skips-white-house-hearing",
+      "link": "https://100percentfedup.com/fed-governor-lisa-cook-skips-white-house-hearing/?utm_source=rss&utm_medium=rss&utm_campaign=fed-governor-lisa-cook-skips-white-house-hearing",
+      "excerpt": "Federal Reserve Governor Lisa Cook declined to attend a White House hearing considering whether mortgage allegations amount to cause for removal.",
+      "summary": "Federal Reserve Governor Lisa Cook declined to attend a White House hearing considering whether mortgage allegations amount to cause for removal.",
+      "relative_time": "Tue, 15 Dec 2026 01:07:13 +0000",
+      "published": "Tue, 15 Dec 2026 01:07:13 +0000",
+      "author": "Donald",
+      "feed": "100% Fed Up",
+      "feedName": "100% Fed Up",
+      "feedId": "fa340e6e9ab1",
+      "category": "Alternative",
+      "ingestionType": "rss",
+      "sourceGroup": "rss",
+      "imageUrl": "https://100percentfedup.com/wp-content/uploads/2026/12/lisa-cook-1600x900-1.jpg",
+      "scraped_at": "2026-12-15T02:04:18.166016+00:00"
+    },
+    {
+      "id": "4b6b0ce0dc3f",
+      "headline": "Move By Democratic Governor Fuels Speculation Of 2028 White House Run",
+      "title": "Move By Democratic Governor Fuels Speculation Of 2028 White House Run",
+      "url": "https://100percentfedup.com/move-democratic-governor-fuels-speculation-2028-white-house/?utm_source=rss&utm_medium=rss&utm_campaign=move-democratic-governor-fuels-speculation-2028-white-house",
+      "link": "https://100percentfedup.com/move-democratic-governor-fuels-speculation-2028-white-house/?utm_source=rss&utm_medium=rss&utm_campaign=move-democratic-governor-fuels-speculation-2028-white-house",
+      "excerpt": "Kentucky Gov. Andy Beshear has begun hiring staff for an expected 2028 presidential run, Axios reports. Sources told the outlet that the [\u2026]",
+      "summary": "Kentucky Gov. Andy Beshear has begun hiring staff for an expected 2028 presidential run, Axios reports. Sources told the outlet that the [\u2026]",
+      "relative_time": "Tue, 15 Dec 2026 00:37:19 +0000",
+      "published": "Tue, 15 Dec 2026 00:37:19 +0000",
       "author": "Danielle",
       "feed": "100% Fed Up",
       "feedName": "100% Fed Up",
@@ -265,48 +305,8 @@
       "category": "Alternative",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://100percentfedup.com/wp-content/uploads/2026/06/tucker-carlson-angry.jpg",
-      "scraped_at": "2026-12-15T00:26:43.987778+00:00"
-    },
-    {
-      "id": "1165ada73374",
-      "headline": "Declassified NSA Email Flags \u2018Striking Similarities\u2019 Between FBI Requests and Trump Dossier",
-      "title": "Declassified NSA Email Flags \u2018Striking Similarities\u2019 Between FBI Requests and Trump Dossier",
-      "url": "https://100percentfedup.com/declassified-nsa-email-flags-striking-similarities-between-fbi/?utm_source=rss&utm_medium=rss&utm_campaign=declassified-nsa-email-flags-striking-similarities-between-fbi",
-      "link": "https://100percentfedup.com/declassified-nsa-email-flags-striking-similarities-between-fbi/?utm_source=rss&utm_medium=rss&utm_campaign=declassified-nsa-email-flags-striking-similarities-between-fbi",
-      "excerpt": "The NSA recognized details from FBI requests when the Steele dossier hit the news. The dates explain why that troubled officials who had already helped the bureau.",
-      "summary": "The NSA recognized details from FBI requests when the Steele dossier hit the news. The dates explain why that troubled officials who had already helped the bureau.",
-      "relative_time": "Mon, 14 Dec 2026 23:53:06 +0000",
-      "published": "Mon, 14 Dec 2026 23:53:06 +0000",
-      "author": "Isaac",
-      "feed": "100% Fed Up",
-      "feedName": "100% Fed Up",
-      "feedId": "fa340e6e9ab1",
-      "category": "Alternative",
-      "ingestionType": "rss",
-      "sourceGroup": "rss",
-      "imageUrl": "https://100percentfedup.com/wp-content/uploads/2026/12/president-trump-phone-enhanced.jpg",
-      "scraped_at": "2026-12-15T00:26:43.987853+00:00"
-    },
-    {
-      "id": "0ebe512818af",
-      "headline": "WATCH: Don Lemon Ends Street Interview After New York Lawyer Asks Where CNN Is in Jacky Liang Case",
-      "title": "WATCH: Don Lemon Ends Street Interview After New York Lawyer Asks Where CNN Is in Jacky Liang Case",
-      "url": "https://100percentfedup.com/watch-don-lemon-ends-street-interview-after-new/?utm_source=rss&utm_medium=rss&utm_campaign=watch-don-lemon-ends-street-interview-after-new",
-      "link": "https://100percentfedup.com/watch-don-lemon-ends-street-interview-after-new/?utm_source=rss&utm_medium=rss&utm_campaign=watch-don-lemon-ends-street-interview-after-new",
-      "excerpt": "Joe Sweeney wanted a second camera rolling. Inside the Brooklyn courthouse, a judge decided which court would hear the murder case against the oldest teenager charged.",
-      "summary": "Joe Sweeney wanted a second camera rolling. Inside the Brooklyn courthouse, a judge decided which court would hear the murder case against the oldest teenager charged.",
-      "relative_time": "Mon, 14 Dec 2026 23:53:05 +0000",
-      "published": "Mon, 14 Dec 2026 23:53:05 +0000",
-      "author": "Jack",
-      "feed": "100% Fed Up",
-      "feedName": "100% Fed Up",
-      "feedId": "fa340e6e9ab1",
-      "category": "Alternative",
-      "ingestionType": "rss",
-      "sourceGroup": "rss",
-      "imageUrl": "https://100percentfedup.com/wp-content/uploads/2026/12/don_lemon_street_heckled0102.jpg",
-      "scraped_at": "2026-12-15T00:26:43.987912+00:00"
+      "imageUrl": "https://100percentfedup.com/wp-content/uploads/2026/12/article-image-25.jpg",
+      "scraped_at": "2026-12-15T02:04:18.166065+00:00"
     },
     {
       "id": "9917582cae45",
@@ -326,7 +326,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://thefederalist.com/wp-content/uploads/2026/12/Screenshot-2026-12-14-at-12.45.30-PM-scaled-e1797270414551-1200x675.png",
-      "scraped_at": "2026-12-15T00:26:44.094651+00:00"
+      "scraped_at": "2026-12-15T02:04:18.287994+00:00"
     },
     {
       "id": "2536d5be6745",
@@ -346,7 +346,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://thefederalist.com/wp-content/uploads/2026/12/Ten-Commandments-1200x675.jpg",
-      "scraped_at": "2026-12-15T00:26:44.094744+00:00"
+      "scraped_at": "2026-12-15T02:04:18.288067+00:00"
     },
     {
       "id": "c6aada0c2091",
@@ -366,7 +366,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://thefederalist.com/wp-content/uploads/2026/12/Untitled-design-2.jpg",
-      "scraped_at": "2026-12-15T00:26:44.094795+00:00"
+      "scraped_at": "2026-12-15T02:04:18.288104+00:00"
     },
     {
       "id": "d11cca7797c0",
@@ -386,7 +386,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://www.theblaze.com/media-library/image.jpg?id=68925272&width=980",
-      "scraped_at": "2026-12-15T00:26:44.254454+00:00"
+      "scraped_at": "2026-12-15T02:04:18.583015+00:00"
     },
     {
       "id": "82ba12a437db",
@@ -406,7 +406,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://www.theblaze.com/media-library/image.jpg?id=68926576&width=980",
-      "scraped_at": "2026-12-15T00:26:44.254921+00:00"
+      "scraped_at": "2026-12-15T02:04:18.583361+00:00"
     },
     {
       "id": "1a96d52a41c1",
@@ -426,18 +426,38 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://www.theblaze.com/media-library/image.jpg?id=68926843&width=980",
-      "scraped_at": "2026-12-15T00:26:44.255349+00:00"
+      "scraped_at": "2026-12-15T02:04:18.583680+00:00"
     },
     {
-      "id": "20ff674e01a3",
-      "headline": "How is Europe Doing After Four Years of Tightening Sanctions on Russia?",
-      "title": "How is Europe Doing After Four Years of Tightening Sanctions on Russia?",
-      "url": "https://hotair.com/headlines/2026/12/14/how-is-europe-doing-after-four-years-of-tightening-sanctions-on-russia-n3821880",
-      "link": "https://hotair.com/headlines/2026/12/14/how-is-europe-doing-after-four-years-of-tightening-sanctions-on-russia-n3821880",
-      "excerpt": "How is Europe Doing After Four Years of Tightening Sanctions on Russia?",
-      "summary": "How is Europe Doing After Four Years of Tightening Sanctions on Russia?",
-      "relative_time": "Mon, 14 Dec 2026 19:00:00 -0500",
-      "published": "Mon, 14 Dec 2026 19:00:00 -0500",
+      "id": "d017a0faa34e",
+      "headline": "A Whiff of Super Charged Estrogen Hangs in the Smog as Feminist Colonizers Conclude Conquest Rituals",
+      "title": "A Whiff of Super Charged Estrogen Hangs in the Smog as Feminist Colonizers Conclude Conquest Rituals",
+      "url": "https://hotair.com/tree-hugging-sister/2026/12/14/a-whiff-of-super-charged-estrogen-hangs-in-the-smog-as-feminist-colonizers-conclude-conquest-rituals-n3821903",
+      "link": "https://hotair.com/tree-hugging-sister/2026/12/14/a-whiff-of-super-charged-estrogen-hangs-in-the-smog-as-feminist-colonizers-conclude-conquest-rituals-n3821903",
+      "excerpt": "A Whiff of Super Charged Estrogen Hangs in the Smog as Feminist Colonizers Conclude Conquest Rituals",
+      "summary": "A Whiff of Super Charged Estrogen Hangs in the Smog as Feminist Colonizers Conclude Conquest Rituals",
+      "relative_time": "Mon, 14 Dec 2026 20:30:10 -0500",
+      "published": "Mon, 14 Dec 2026 20:30:10 -0500",
+      "author": "Hot Air",
+      "feed": "Hot Air",
+      "feedName": "Hot Air",
+      "feedId": "9c153127586e",
+      "category": "Alternative",
+      "ingestionType": "rss",
+      "sourceGroup": "rss",
+      "imageUrl": "https://media.townhall.com/cdn/hodl/2026/309/186f0629-8b42-45c8-bfe1-e2792e5666ed.jpg",
+      "scraped_at": "2026-12-15T02:04:18.660580+00:00"
+    },
+    {
+      "id": "fbe5d0ea687a",
+      "headline": "DOJ Withdraws 1988 Memo That Counted Illegal Aliens for House Apportionment",
+      "title": "DOJ Withdraws 1988 Memo That Counted Illegal Aliens for House Apportionment",
+      "url": "https://hotair.com/headlines/2026/12/14/doj-withdraws-1988-memo-that-counted-illegal-aliens-for-house-apportionment-n3821881",
+      "link": "https://hotair.com/headlines/2026/12/14/doj-withdraws-1988-memo-that-counted-illegal-aliens-for-house-apportionment-n3821881",
+      "excerpt": "DOJ Withdraws 1988 Memo That Counted Illegal Aliens for House Apportionment",
+      "summary": "DOJ Withdraws 1988 Memo That Counted Illegal Aliens for House Apportionment",
+      "relative_time": "Mon, 14 Dec 2026 20:00:00 -0500",
+      "published": "Mon, 14 Dec 2026 20:00:00 -0500",
       "author": "Hot Air",
       "feed": "Hot Air",
       "feedName": "Hot Air",
@@ -446,18 +466,18 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-15T00:26:44.340738+00:00"
+      "scraped_at": "2026-12-15T02:04:18.660615+00:00"
     },
     {
-      "id": "0b83f27c5d82",
-      "headline": "No Matter How Bad You Think the Fraud Was, You Underestimate It",
-      "title": "No Matter How Bad You Think the Fraud Was, You Underestimate It",
-      "url": "https://hotair.com/david-strom/2026/12/14/no-matter-how-bad-you-think-the-fraud-was-you-underestimate-it-n3821901",
-      "link": "https://hotair.com/david-strom/2026/12/14/no-matter-how-bad-you-think-the-fraud-was-you-underestimate-it-n3821901",
-      "excerpt": "No Matter How Bad You Think the Fraud Was, You Underestimate It",
-      "summary": "No Matter How Bad You Think the Fraud Was, You Underestimate It",
-      "relative_time": "Mon, 14 Dec 2026 18:50:00 -0500",
-      "published": "Mon, 14 Dec 2026 18:50:00 -0500",
+      "id": "940c426ce308",
+      "headline": "Putin's Appearance at the G20",
+      "title": "Putin's Appearance at the G20",
+      "url": "https://hotair.com/john-s-2/2026/12/14/putins-appearance-at-the-g20-n3821904",
+      "link": "https://hotair.com/john-s-2/2026/12/14/putins-appearance-at-the-g20-n3821904",
+      "excerpt": "Putin's Appearance at the G20",
+      "summary": "Putin's Appearance at the G20",
+      "relative_time": "Mon, 14 Dec 2026 19:40:30 -0500",
+      "published": "Mon, 14 Dec 2026 19:40:30 -0500",
       "author": "Hot Air",
       "feed": "Hot Air",
       "feedName": "Hot Air",
@@ -465,28 +485,8 @@
       "category": "Alternative",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://media.townhall.com/cdn/hodl/ha/images/2026/319/3c739fdf-3112-4b4c-90db-7666cc8fa718.jpg",
-      "scraped_at": "2026-12-15T00:26:44.340772+00:00"
-    },
-    {
-      "id": "2d300f5135bc",
-      "headline": "Charges Against James Comey Dismissed...Again",
-      "title": "Charges Against James Comey Dismissed...Again",
-      "url": "https://hotair.com/john-s-2/2026/12/14/charges-against-james-comey-dismissed-n3821902",
-      "link": "https://hotair.com/john-s-2/2026/12/14/charges-against-james-comey-dismissed-n3821902",
-      "excerpt": "Charges Against James Comey Dismissed...Again",
-      "summary": "Charges Against James Comey Dismissed...Again",
-      "relative_time": "Mon, 14 Dec 2026 18:00:44 -0500",
-      "published": "Mon, 14 Dec 2026 18:00:44 -0500",
-      "author": "Hot Air",
-      "feed": "Hot Air",
-      "feedName": "Hot Air",
-      "feedId": "9c153127586e",
-      "category": "Alternative",
-      "ingestionType": "rss",
-      "sourceGroup": "rss",
-      "imageUrl": "https://media.townhall.com/cdn/hodl/2018/199/d6f4b78c-300c-456a-8b9a-0e8069ba8020.jpg",
-      "scraped_at": "2026-12-15T00:26:44.340791+00:00"
+      "imageUrl": "https://media.townhall.com/cdn/hodl/2026/348/5c8a7523-ff4e-4800-8cdd-cc1a050f10e3.jpg",
+      "scraped_at": "2026-12-15T02:04:18.660628+00:00"
     },
     {
       "id": "1cfffbcac072",
@@ -506,7 +506,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-15T00:26:44.645711+00:00"
+      "scraped_at": "2026-12-15T02:04:18.901040+00:00"
     },
     {
       "id": "0ea5427d07a5",
@@ -526,7 +526,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-15T00:26:44.645787+00:00"
+      "scraped_at": "2026-12-15T02:04:18.901097+00:00"
     },
     {
       "id": "2cb7b9a949f4",
@@ -546,7 +546,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-15T00:26:44.645846+00:00"
+      "scraped_at": "2026-12-15T02:04:18.901138+00:00"
     },
     {
       "id": "00ec837a36da",
@@ -566,7 +566,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.americanthinker.com/ks/ks34bnjgzn2wtw6cgwhg_640.jpg",
-      "scraped_at": "2026-12-15T00:26:44.754388+00:00"
+      "scraped_at": "2026-12-15T02:04:19.078642+00:00"
     },
     {
       "id": "2ca44cd2e952",
@@ -586,7 +586,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.americanthinker.com/r6/r6qcuej8b957p4onzcqz_640.jpg",
-      "scraped_at": "2026-12-15T00:26:44.754666+00:00"
+      "scraped_at": "2026-12-15T02:04:19.078869+00:00"
     },
     {
       "id": "c55055135fe7",
@@ -606,18 +606,18 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.americanthinker.com/ez/ezqwjq46s3icz7ii3zkw_640.jpg",
-      "scraped_at": "2026-12-15T00:26:44.754976+00:00"
+      "scraped_at": "2026-12-15T02:04:19.079169+00:00"
     },
     {
-      "id": "5461c7c8879c",
-      "headline": "Maryland Declares Emergency After Cyberattacks Targeted Government Agencies - The Epoch Times",
-      "title": "Maryland Declares Emergency After Cyberattacks Targeted Government Agencies - The Epoch Times",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdU9VdGhoV25ueDRYeXhoMDZQTWo1NmZQRmQzajVrSzFYeWZGeHcxM0dUZktBa1lfdjJMb0RhZGFKR1NJZmplRVp3cnNIUmgwdzRyRjkxNUJQazRrd0NtaW1CXzFYRWlieS1hQVVvQXRKaF81N1N3bms5cXc0UGQzaVpwMEFxMmcxRDhpTlBKZGpDZXVyRTl4XzNiX0FwZk1LZVBNTDJUQ2MwN2ZmbDY1MVd2cDBxdHM?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdU9VdGhoV25ueDRYeXhoMDZQTWo1NmZQRmQzajVrSzFYeWZGeHcxM0dUZktBa1lfdjJMb0RhZGFKR1NJZmplRVp3cnNIUmgwdzRyRjkxNUJQazRrd0NtaW1CXzFYRWlieS1hQVVvQXRKaF81N1N3bms5cXc0UGQzaVpwMEFxMmcxRDhpTlBKZGpDZXVyRTl4XzNiX0FwZk1LZVBNTDJUQ2MwN2ZmbDY1MVd2cDBxdHM?oc=5",
-      "excerpt": "Maryland Declares Emergency After Cyberattacks Targeted Government Agencies The Epoch Times",
-      "summary": "Maryland Declares Emergency After Cyberattacks Targeted Government Agencies The Epoch Times",
-      "relative_time": "Fri, 11 Dec 2026 22:07:29 GMT",
-      "published": "Fri, 11 Dec 2026 22:07:29 GMT",
+      "id": "373547fec632",
+      "headline": "The Epoch Times | Breaking News, Latest News, World News and Videos - The Epoch Times",
+      "title": "The Epoch Times | Breaking News, Latest News, World News and Videos - The Epoch Times",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBSU2dZLXZaX21HbzlKWGxkWnM1eEQwNEZ3VE4xUkJFWFJWSkJ3d0pSY2c4MTBKZXctUXdyWWdicWJQaklP?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBSU2dZLXZaX21HbzlKWGxkWnM1eEQwNEZ3VE4xUkJFWFJWSkJ3d0pSY2c4MTBKZXctUXdyWWdicWJQaklP?oc=5",
+      "excerpt": "The Epoch Times | Breaking News, Latest News, World News and Videos The Epoch Times",
+      "summary": "The Epoch Times | Breaking News, Latest News, World News and Videos The Epoch Times",
+      "relative_time": "Sun, 07 May 2006 21:22:47 GMT",
+      "published": "Sun, 07 May 2006 21:22:47 GMT",
       "author": "Epoch Times",
       "feed": "Epoch Times",
       "feedName": "Epoch Times",
@@ -626,7 +626,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-15T00:26:45.161552+00:00"
+      "scraped_at": "2026-12-15T02:04:19.581452+00:00"
     },
     {
       "id": "983644140dac",
@@ -646,18 +646,18 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-15T00:26:45.161611+00:00"
+      "scraped_at": "2026-12-15T02:04:19.581496+00:00"
     },
     {
-      "id": "b11528e4b48b",
-      "headline": "Nonprofits Sue IRS Over New Citizenship Question on Tax Returns - The Epoch Times",
-      "title": "Nonprofits Sue IRS Over New Citizenship Question on Tax Returns - The Epoch Times",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQldFLXpJblQ1dUEwUlBTV2JydWtqMElsTkxwdzZSSG56MXRWcTNHWTJ2ZWRENkZFajhpMTFtaFNpc2YtMTdCeU1GWUN4MDVndVZwTXpLaVBTTE53R3NvaDRkdVpGU0lTREFwdG5SV2FUbVlBaXdsQUxVNjE3UmYtQmxRenQ3eklkckNKbVItUDRqQUdZQklvNTVWOC0wbnBtaUpueklEZw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQldFLXpJblQ1dUEwUlBTV2JydWtqMElsTkxwdzZSSG56MXRWcTNHWTJ2ZWRENkZFajhpMTFtaFNpc2YtMTdCeU1GWUN4MDVndVZwTXpLaVBTTE53R3NvaDRkdVpGU0lTREFwdG5SV2FUbVlBaXdsQUxVNjE3UmYtQmxRenQ3eklkckNKbVItUDRqQUdZQklvNTVWOC0wbnBtaUpueklEZw?oc=5",
-      "excerpt": "Nonprofits Sue IRS Over New Citizenship Question on Tax Returns The Epoch Times",
-      "summary": "Nonprofits Sue IRS Over New Citizenship Question on Tax Returns The Epoch Times",
-      "relative_time": "Fri, 11 Dec 2026 17:44:36 GMT",
-      "published": "Fri, 11 Dec 2026 17:44:36 GMT",
+      "id": "5461c7c8879c",
+      "headline": "Maryland Declares Emergency After Cyberattacks Targeted Government Agencies - The Epoch Times",
+      "title": "Maryland Declares Emergency After Cyberattacks Targeted Government Agencies - The Epoch Times",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdU9VdGhoV25ueDRYeXhoMDZQTWo1NmZQRmQzajVrSzFYeWZGeHcxM0dUZktBa1lfdjJMb0RhZGFKR1NJZmplRVp3cnNIUmgwdzRyRjkxNUJQazRrd0NtaW1CXzFYRWlieS1hQVVvQXRKaF81N1N3bms5cXc0UGQzaVpwMEFxMmcxRDhpTlBKZGpDZXVyRTl4XzNiX0FwZk1LZVBNTDJUQ2MwN2ZmbDY1MVd2cDBxdHM?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdU9VdGhoV25ueDRYeXhoMDZQTWo1NmZQRmQzajVrSzFYeWZGeHcxM0dUZktBa1lfdjJMb0RhZGFKR1NJZmplRVp3cnNIUmgwdzRyRjkxNUJQazRrd0NtaW1CXzFYRWlieS1hQVVvQXRKaF81N1N3bms5cXc0UGQzaVpwMEFxMmcxRDhpTlBKZGpDZXVyRTl4XzNiX0FwZk1LZVBNTDJUQ2MwN2ZmbDY1MVd2cDBxdHM?oc=5",
+      "excerpt": "Maryland Declares Emergency After Cyberattacks Targeted Government Agencies The Epoch Times",
+      "summary": "Maryland Declares Emergency After Cyberattacks Targeted Government Agencies The Epoch Times",
+      "relative_time": "Fri, 11 Dec 2026 22:07:29 GMT",
+      "published": "Fri, 11 Dec 2026 22:07:29 GMT",
       "author": "Epoch Times",
       "feed": "Epoch Times",
       "feedName": "Epoch Times",
@@ -666,18 +666,18 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-15T00:26:45.161656+00:00"
+      "scraped_at": "2026-12-15T02:04:19.581527+00:00"
     },
     {
-      "id": "a414d3ae1936",
-      "headline": "TV news hourly summary \u00b7 Dec 15, 00:03 UTC",
-      "title": "TV news hourly summary \u00b7 Dec 15, 00:03 UTC",
-      "url": "https://mastodon.archive.org/@tv/117787393064189158",
-      "link": "https://mastodon.archive.org/@tv/117787393064189158",
-      "excerpt": "Trump hosted G20 leaders in Miami as Putin remotely defended Russia\u2019s war in Ukraine; leaders rebuked him. Israel\u2019s new government approved an inquiry into Oct. 7. A judge ruled a 17-year-old accused in Jacky Liang\u2019s subway killing will be tried as an adult; he pleaded not guilty. A judge dismissed charges against former FBI Director James Comey. Earthquakes in China killed more than 60; an attack in Colombia killed at least 13.",
-      "summary": "Trump hosted G20 leaders in Miami as Putin remotely defended Russia\u2019s war in Ukraine; leaders rebuked him. Israel\u2019s new government approved an inquiry into Oct. 7. A judge ruled a 17-year-old accused in Jacky Liang\u2019s subway killing will be tried as an adult; he pleaded not guilty. A judge dismissed charges against former FBI Director James Comey. Earthquakes in China killed more than 60; an attack in Colombia killed at least 13.",
-      "relative_time": "Tue, 15 Dec 2026 00:03:04 +0000",
-      "published": "Tue, 15 Dec 2026 00:03:04 +0000",
+      "id": "c73b80476513",
+      "headline": "TV news hourly summary \u00b7 Dec 15, 02:03 UTC",
+      "title": "TV news hourly summary \u00b7 Dec 15, 02:03 UTC",
+      "url": "https://mastodon.archive.org/@tv/117787864952266969",
+      "link": "https://mastodon.archive.org/@tv/117787864952266969",
+      "excerpt": "Trump hosted G20 leaders at Mar-a-Lago, defending the choice of his own resort; Huang declined an invitation. Leaders pushed Putin to end the war in Ukraine, and Trump and China\u2019s Xi are set to meet. A judge dismissed the criminal leak case against James Comey. New video showed a fatal NYC subway attack; a 17-year-old suspect will be tried as an adult and pleaded not guilty. An Oklahoma police force resigned after an officer repeatedly tased a 70-year-old woman.",
+      "summary": "Trump hosted G20 leaders at Mar-a-Lago, defending the choice of his own resort; Huang declined an invitation. Leaders pushed Putin to end the war in Ukraine, and Trump and China\u2019s Xi are set to meet. A judge dismissed the criminal leak case against James Comey. New video showed a fatal NYC subway attack; a 17-year-old suspect will be tried as an adult and pleaded not guilty. An Oklahoma police force resigned after an officer repeatedly tased a 70-year-old woman.",
+      "relative_time": "Tue, 15 Dec 2026 02:03:05 +0000",
+      "published": "Tue, 15 Dec 2026 02:03:05 +0000",
       "author": "Internet Archive TV News",
       "feed": "Internet Archive TV News (hourly summary)",
       "feedName": "Internet Archive TV News (hourly summary)",
@@ -686,7 +686,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "",
-      "scraped_at": "2026-12-15T00:26:45.746250+00:00"
+      "scraped_at": "2026-12-15T02:04:19.907425+00:00"
     }
   ],
   "stories": [
@@ -698,8 +698,8 @@
       "link": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
       "excerpt": "Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.",
       "summary": "Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.",
-      "relative_time": "Mon, 14 Dec 2026 19:35:45 GMT",
-      "published": "Mon, 14 Dec 2026 19:35:45 GMT",
+      "relative_time": "Tue, 15 Dec 2026 00:57:29 GMT",
+      "published": "Tue, 15 Dec 2026 00:57:29 GMT",
       "author": "BBC World News",
       "feed": "BBC World News",
       "feedName": "BBC World News",
@@ -708,7 +708,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3eef/live/6436ffd0-f7ea-11f1-8195-9b194497d3ab.jpg",
-      "scraped_at": "2026-12-15T00:26:41.909015+00:00"
+      "scraped_at": "2026-12-15T02:04:16.877790+00:00"
     },
     {
       "id": "eb83c2d2ff0a",
@@ -728,18 +728,18 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0c69/live/792a4350-f760-11f1-8606-dbcf1cda6cae.jpg",
-      "scraped_at": "2026-12-15T00:26:41.909067+00:00"
+      "scraped_at": "2026-12-15T02:04:16.877832+00:00"
     },
     {
-      "id": "df717fa3209b",
-      "headline": "EXCLUSIVE: Nscale explored Ionic Digital merger in recent days as financial pressures mounted, sources say - Reuters",
-      "title": "EXCLUSIVE: Nscale explored Ionic Digital merger in recent days as financial pressures mounted, sources say - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNGVnME9kNW9FUTlNQnA5U2RVMkREc3RjZjJRd1RPcmlCNElBM2IzTFE0Wl9CUkg4ZjJVVVE0dktvRFNpbm9mWE1wR1pJM3ZGY2JfT29RbnU2eElmbHkyazZONWtjLVl0WmFHTlJUNXNuQzVOeFlnZE5UNEl2MURrd1NicGdrUl9SMXNERm41ZTF1Qm9LZ1htRTdJdFhkT094UHVsbXBUN2U1T0dIT2xtbE5scjgweXQ0UFE?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNGVnME9kNW9FUTlNQnA5U2RVMkREc3RjZjJRd1RPcmlCNElBM2IzTFE0Wl9CUkg4ZjJVVVE0dktvRFNpbm9mWE1wR1pJM3ZGY2JfT29RbnU2eElmbHkyazZONWtjLVl0WmFHTlJUNXNuQzVOeFlnZE5UNEl2MURrd1NicGdrUl9SMXNERm41ZTF1Qm9LZ1htRTdJdFhkT094UHVsbXBUN2U1T0dIT2xtbE5scjgweXQ0UFE?oc=5",
-      "excerpt": "EXCLUSIVE: Nscale explored Ionic Digital merger in recent days as financial pressures mounted, sources say Reuters",
-      "summary": "EXCLUSIVE: Nscale explored Ionic Digital merger in recent days as financial pressures mounted, sources say Reuters",
-      "relative_time": "Mon, 14 Dec 2026 22:04:04 GMT",
-      "published": "Mon, 14 Dec 2026 22:04:04 GMT",
+      "id": "824b4936045d",
+      "headline": "In rare move, Australia's central bank sells 36 metric tons of gold reserves - Reuters",
+      "title": "In rare move, Australia's central bank sells 36 metric tons of gold reserves - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTlVMME5WRHlUaHlaSlBNQkZ4SUlnZHd5Y1RFTmZiRzYtRmdlNFVRZlpmaHFMTXMzcnh6RDBaS1dhRG5CbXh4ZThsSTFYTVVWc1VXaXlDR0sxb0ZHMFZ0dDBDQ1E3bHAwRDVuWldoOUpsSV92emJTeHNsYzd5ZmVPamxjR2RWN2dTblFDT0JsTDFSbkpiNGlhVk1tY1VWZE50M0VYOUJwVjhtRVZ2cl9zbGJCNHk2OGN6REJIc1YxSXg?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTlVMME5WRHlUaHlaSlBNQkZ4SUlnZHd5Y1RFTmZiRzYtRmdlNFVRZlpmaHFMTXMzcnh6RDBaS1dhRG5CbXh4ZThsSTFYTVVWc1VXaXlDR0sxb0ZHMFZ0dDBDQ1E3bHAwRDVuWldoOUpsSV92emJTeHNsYzd5ZmVPamxjR2RWN2dTblFDT0JsTDFSbkpiNGlhVk1tY1VWZE50M0VYOUJwVjhtRVZ2cl9zbGJCNHk2OGN6REJIc1YxSXg?oc=5",
+      "excerpt": "In rare move, Australia's central bank sells 36 metric tons of gold reserves Reuters",
+      "summary": "In rare move, Australia's central bank sells 36 metric tons of gold reserves Reuters",
+      "relative_time": "Mon, 14 Dec 2026 23:27:13 GMT",
+      "published": "Mon, 14 Dec 2026 23:27:13 GMT",
       "author": "Reuters Top News",
       "feed": "Reuters Top News",
       "feedName": "Reuters Top News",
@@ -748,18 +748,18 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-15T00:26:42.383893+00:00"
+      "scraped_at": "2026-12-15T02:04:17.058380+00:00"
     },
     {
-      "id": "8b5c0805d81d",
-      "headline": "Trump approval holds near career low, Americans see a divided nation, Reuters/Ipsos poll finds - Reuters",
-      "title": "Trump approval holds near career low, Americans see a divided nation, Reuters/Ipsos poll finds - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOV09kb0dvR2lBQ24ySUYyS09abXE0cjhSOUlMV3BhamxsbG81X3NsSmxCYmV2VElYa21UOWxwdHhOaFBBWlFUbjhtaWQ0Um5KU05PcVVtcHEwejVXczZmeFJTc0JkLVZaUWV0OVVTTklUdVAyWEFuSFAtLVh3ME0zUV9yanQyYmRicVJFMVpJTVV2TFRVNmxNR1R4a2RUaTdXZjd3QnlrOC13a2ZVT28tdnF2bHEtLXRGVVlFaUVqVEE?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOV09kb0dvR2lBQ24ySUYyS09abXE0cjhSOUlMV3BhamxsbG81X3NsSmxCYmV2VElYa21UOWxwdHhOaFBBWlFUbjhtaWQ0Um5KU05PcVVtcHEwejVXczZmeFJTc0JkLVZaUWV0OVVTTklUdVAyWEFuSFAtLVh3ME0zUV9yanQyYmRicVJFMVpJTVV2TFRVNmxNR1R4a2RUaTdXZjd3QnlrOC13a2ZVT28tdnF2bHEtLXRGVVlFaUVqVEE?oc=5",
-      "excerpt": "Trump approval holds near career low, Americans see a divided nation, Reuters/Ipsos poll finds Reuters",
-      "summary": "Trump approval holds near career low, Americans see a divided nation, Reuters/Ipsos poll finds Reuters",
-      "relative_time": "Mon, 14 Dec 2026 22:26:34 GMT",
-      "published": "Mon, 14 Dec 2026 22:26:34 GMT",
+      "id": "9591baed3394",
+      "headline": "North Korea to revise nuclear buildup plans, names Japan as target - Reuters",
+      "title": "North Korea to revise nuclear buildup plans, names Japan as target - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNd2U4aGhUSVlhMGt0YV9uVmhCRGp0TTRqaEhsZThqUEJYUXloSnhMZGREU0ZOTlkybmVkOG1WV2VTVnBfWkI4VUt5d0d3bFJkd1dwWVF2NTJlejNROUM0YnI3QTdNWTBUQzZzcndjcllVOUtpOWNiNnF0NDVfQWFtbjRuUDAwU3BpbFdMTS0wRkN0cFZqRTV1T1VFcC1ScnBJV01RYnlBWHZYNTVhTi1RaFZoNEJtUExKbTk5WjZNUQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNd2U4aGhUSVlhMGt0YV9uVmhCRGp0TTRqaEhsZThqUEJYUXloSnhMZGREU0ZOTlkybmVkOG1WV2VTVnBfWkI4VUt5d0d3bFJkd1dwWVF2NTJlejNROUM0YnI3QTdNWTBUQzZzcndjcllVOUtpOWNiNnF0NDVfQWFtbjRuUDAwU3BpbFdMTS0wRkN0cFZqRTV1T1VFcC1ScnBJV01RYnlBWHZYNTVhTi1RaFZoNEJtUExKbTk5WjZNUQ?oc=5",
+      "excerpt": "North Korea to revise nuclear buildup plans, names Japan as target Reuters",
+      "summary": "North Korea to revise nuclear buildup plans, names Japan as target Reuters",
+      "relative_time": "Mon, 14 Dec 2026 22:16:44 GMT",
+      "published": "Mon, 14 Dec 2026 22:16:44 GMT",
       "author": "Reuters Top News",
       "feed": "Reuters Top News",
       "feedName": "Reuters Top News",
@@ -768,7 +768,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-15T00:26:42.383956+00:00"
+      "scraped_at": "2026-12-15T02:04:17.058425+00:00"
     },
     {
       "id": "affd3e2a3fc8",
@@ -788,7 +788,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://i.dailymail.com/1s/2026/12/14/16/113081523-0-image-a-2_1797267092824.jpg",
-      "scraped_at": "2026-12-15T00:26:42.787294+00:00"
+      "scraped_at": "2026-12-15T02:04:17.746378+00:00"
     },
     {
       "id": "e6be8069fa9c",
@@ -808,38 +808,38 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://i.dailymail.com/1s/2026/12/14/17/113082117-0-image-a-30_1797269469219.jpg",
-      "scraped_at": "2026-12-15T00:26:42.787349+00:00"
+      "scraped_at": "2026-12-15T02:04:17.746420+00:00"
     },
     {
-      "id": "eff1cc85bf8d",
-      "headline": "Arsonist Barack Obama is pouring fuel on the flames of Dem radicalism",
-      "title": "Arsonist Barack Obama is pouring fuel on the flames of Dem radicalism",
-      "url": "https://nypost.com/2026/12/14/opinion/arsonist-barack-obama-pours-fuel-on-the-flames-of-dem-radicalism/",
-      "link": "https://nypost.com/2026/12/14/opinion/arsonist-barack-obama-pours-fuel-on-the-flames-of-dem-radicalism/",
-      "excerpt": "The issue isn't that Obama speaks; it's what he says when he does.",
-      "summary": "The issue isn't that Obama speaks; it's what he says when he does.",
-      "relative_time": "Mon, 14 Dec 2026 19:24:25 -0500",
-      "published": "Mon, 14 Dec 2026 19:24:25 -0500",
-      "author": "Isaac Schorr",
+      "id": "b070077cb6fd",
+      "headline": "LA activists fly 6K miles to confront Olympic chiefs \u2014 only to have door slammed in their faces",
+      "title": "LA activists fly 6K miles to confront Olympic chiefs \u2014 only to have door slammed in their faces",
+      "url": "https://nypost.com/2026/12/14/us-news/olympic-chiefs-shut-out-la-union-reps-at-swiss-headquarters/",
+      "link": "https://nypost.com/2026/12/14/us-news/olympic-chiefs-shut-out-la-union-reps-at-swiss-headquarters/",
+      "excerpt": "Furious Los Angeles union bosses flew 6,000 miles to present their labor demands to Olympic chiefs \u2014 only to be shut out at the front door.",
+      "summary": "Furious Los Angeles union bosses flew 6,000 miles to present their labor demands to Olympic chiefs \u2014 only to be shut out at the front door.",
+      "relative_time": "Mon, 14 Dec 2026 20:59:24 -0500",
+      "published": "Mon, 14 Dec 2026 20:59:24 -0500",
+      "author": "Justin Choi",
       "feed": "New York Post",
       "feedName": "New York Post",
       "feedId": "f35f2eec037f",
       "category": "Global",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fformer-u-s-president-barack-151877299.jpg?quality%3D90%26strip%3Dall",
-      "scraped_at": "2026-12-15T00:26:43.627112+00:00"
+      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Frepresentatives-fair-games-coalition-hold-152117032.jpg?w%3D1024",
+      "scraped_at": "2026-12-15T02:04:17.875400+00:00"
     },
     {
-      "id": "a414d3ae1936",
-      "headline": "TV news hourly summary \u00b7 Dec 15, 00:03 UTC",
-      "title": "TV news hourly summary \u00b7 Dec 15, 00:03 UTC",
-      "url": "https://mastodon.archive.org/@tv/117787393064189158",
-      "link": "https://mastodon.archive.org/@tv/117787393064189158",
-      "excerpt": "Trump hosted G20 leaders in Miami as Putin remotely defended Russia\u2019s war in Ukraine; leaders rebuked him. Israel\u2019s new government approved an inquiry into Oct. 7. A judge ruled a 17-year-old accused in Jacky Liang\u2019s subway killing will be tried as an adult; he pleaded not guilty. A judge dismissed charges against former FBI Director James Comey. Earthquakes in China killed more than 60; an attack in Colombia killed at least 13.",
-      "summary": "Trump hosted G20 leaders in Miami as Putin remotely defended Russia\u2019s war in Ukraine; leaders rebuked him. Israel\u2019s new government approved an inquiry into Oct. 7. A judge ruled a 17-year-old accused in Jacky Liang\u2019s subway killing will be tried as an adult; he pleaded not guilty. A judge dismissed charges against former FBI Director James Comey. Earthquakes in China killed more than 60; an attack in Colombia killed at least 13.",
-      "relative_time": "Tue, 15 Dec 2026 00:03:04 +0000",
-      "published": "Tue, 15 Dec 2026 00:03:04 +0000",
+      "id": "c73b80476513",
+      "headline": "TV news hourly summary \u00b7 Dec 15, 02:03 UTC",
+      "title": "TV news hourly summary \u00b7 Dec 15, 02:03 UTC",
+      "url": "https://mastodon.archive.org/@tv/117787864952266969",
+      "link": "https://mastodon.archive.org/@tv/117787864952266969",
+      "excerpt": "Trump hosted G20 leaders at Mar-a-Lago, defending the choice of his own resort; Huang declined an invitation. Leaders pushed Putin to end the war in Ukraine, and Trump and China\u2019s Xi are set to meet. A judge dismissed the criminal leak case against James Comey. New video showed a fatal NYC subway attack; a 17-year-old suspect will be tried as an adult and pleaded not guilty. An Oklahoma police force resigned after an officer repeatedly tased a 70-year-old woman.",
+      "summary": "Trump hosted G20 leaders at Mar-a-Lago, defending the choice of his own resort; Huang declined an invitation. Leaders pushed Putin to end the war in Ukraine, and Trump and China\u2019s Xi are set to meet. A judge dismissed the criminal leak case against James Comey. New video showed a fatal NYC subway attack; a 17-year-old suspect will be tried as an adult and pleaded not guilty. An Oklahoma police force resigned after an officer repeatedly tased a 70-year-old woman.",
+      "relative_time": "Tue, 15 Dec 2026 02:03:05 +0000",
+      "published": "Tue, 15 Dec 2026 02:03:05 +0000",
       "author": "Internet Archive TV News",
       "feed": "Internet Archive TV News (hourly summary)",
       "feedName": "Internet Archive TV News (hourly summary)",
@@ -848,7 +848,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "",
-      "scraped_at": "2026-12-15T00:26:45.746250+00:00"
+      "scraped_at": "2026-12-15T02:04:19.907425+00:00"
     }
   ],
   "raw_summary": "### Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'\n**Source:** BBC World News\n**Summary:** Russian President Vladimir Putin addressed world leaders at the G20 summit via video link, defending Russia's military actions in Ukraine and denying that the conflict constitutes an invasion. During his speech, Putin also criticized Western sanctions imposed against Russia. In response, UK politician Andy Burnham called on the Russian leader to immediately halt military operations and end the killing.\n**Key Theme:** Foreign Affairs\n\n### China earthquake kills 61 as rescuers search for survivors in freezing weather\n**Source:** BBC World News\n**Summary:** A severe earthquake struck Gansu province in China, killing at least 61 people and causing extensive structural damage. Numerous homes and buildings collapsed, leaving dozens of residents suspected to be trapped under rubble. Emergency crews are conducting search and rescue operations under sub-zero winter temperatures to locate survivors.\n**Key Theme:** Natural Disaster\n\n### EXCLUSIVE: Nscale explored Ionic Digital merger in recent days as financial pressures mounted, sources say - Reuters\n**Source:** Reuters Top News\n**Summary:** Data center firm Nscale recently held preliminary discussions regarding a potential merger with Ionic Digital amid mounting financial pressures, according to sources familiar with the matter. The potential deal underscores ongoing strategic consolidation within the industry as companies navigate capital constraints. It remains unconfirmed whether the talks will result in a formal agreement.\n**Key Theme:** Business\n\n### Trump approval holds near career low, Americans see a divided nation, Reuters/Ipsos poll finds - Reuters\n**Source:** Reuters Top News\n**Summary:** A new Reuters/Ipsos survey shows that former President Donald Trump's public approval rating remains near historic lows for his career. The poll indicates that a majority of respondents view the United States as deeply divided politically. The findings highlight persistent voter concerns regarding political polarization and executive leadership.\n**Key Theme:** Politics\n\n### Pictured: Teenager found guilty of killing girlfriend after taking her to fight with love rival who stabbed her to death in fight over him\n**Source:** Daily Mail UK\n**Summary:** Eighteen-year-old Blake Dowling has been convicted at Leeds Crown Court in connection with the death of his 16-year-old girlfriend, Chloe Watson. Court proceedings detailed how Dowling brought Watson to a physical confrontation involving a love rival, during which she suffered fatal stab wounds. Dowling was held criminally responsible for his role in leading up to the fatal altercation.\n**Key Theme:** Crime\n\n### Burnham's G20 'call out' leaves Putin unmoved after Trump sends PM to back of class\n**Source:** Daily Mail UK\n**Summary:** At the G20 summit in Miami hosted by Donald Trump, Russian President Vladimir Putin delivered a remote address following a key speaking slot. British politician Andy Burnham publicly challenged Putin over Russia's actions in Ukraine during the proceedings, though the confrontation appeared to yield no shift in policy. The event highlighted diplomatic friction and varied positioning among attending delegates.\n**Key Theme:** Geopolitics\n\n### Arsonist Barack Obama is pouring fuel on the flames of Dem radicalism\n**Source:** New York Post\n**Summary:** An opinion commentary argues that former President Barack Obama is exacerbating internal divisions and ideological shifting within the Democratic Party. The author asserts that Obama's post-presidency public commentary pushes party messaging further to the left. The piece critiques his continued public influence on contemporary political debate.\n**Key Theme:** Opinion\n\n### TV news hourly summary \u00b7 Dec 15, 00:03 UTC\n**Source:** Internet Archive TV News\n**Summary:** A global broadcast news digest reports on world leaders meeting at the G20 in Miami, where Vladimir Putin remotely defended Russia's war effort. Internationally, Israel approved an inquiry into the October 7 attacks, while fatal earthquakes in China and an attack in Colombia resulted in significant casualties. Domestically, criminal court rulings included trying a teenager as an adult in a fatal subway attack and dismissing charges against former FBI Director James Comey.\n**Key Theme:** World News",
@@ -857,5 +857,6 @@
   "current_html_path": "output/current/index.html",
   "data_current_html_path": "data/current/index.html",
   "archive_html_path": "output/archive/2026-12-15/index.html",
-  "data_archive_html_path": "data/archive/2026-12-15/index.html"
+  "data_archive_html_path": "data/archive/2026-12-15/index.html",
+  "feed_hash": "a3af67c94a37baa176966b9ea84b9db8"
 }
