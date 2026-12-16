@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-16",
+    "timestamp": "2026-12-16T01:54:13.936170+00:00",
+    "stories_count": 8,
+    "headlines": [
+      "G20 exposes rifts between Trump and allies on Russia",
+      "Russia and Ukraine begin largest prisoner exchange of the war",
+      "Nvidia CEO Huang disclosed more sexual encounters with foreign nationals, NYT reports - Reuters",
+      "Allstate investigates AI-driven cyberattacks, sees no material financial impact - Reuters",
+      "Britain's 100 WORST savings accounts: Today I name and shame the banks that make my blood boil by offering pitiful rates. Here's what to do it yours is on the list, by SYLVIA MORRIS"
+    ],
+    "archive_html_path": "data/archive/2026-12-16/index.html",
+    "data_json_path": "data/archive/2026-12-16/data.json"
+  },
+  {
     "date": "2026-12-15",
     "timestamp": "2026-12-15T00:27:15.855585+00:00",
     "stories_count": 8,
