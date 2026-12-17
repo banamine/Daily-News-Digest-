@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Intelligence Briefing – 2026-12-17</title>
+    <style>
+        :root {
+            --bg: #0f1115;
+            --card: #1a1d24;
+            --text: #e6e8ec;
+            --muted: #9ba1ad;
+            --accent: #3b82f6;
+            --border: #2a2e38;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; padding: 2rem 1rem; }
+        .container { max-width: 960px; margin: 0 auto; }
+        header { text-align: center; margin-bottom: 2rem; padding-bottom: 1.5rem; border-bottom: 1px solid var(--border); }
+        header h1 { font-size: 2.2rem; font-weight: 800; letter-spacing: -0.5px; margin-bottom: 0.4rem; color: #ffffff; }
+        header .date { color: var(--accent); font-size: 1rem; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; }
+        
+        .hero-image { width: 100%; border-radius: 16px; overflow: hidden; margin-bottom: 2.5rem; box-shadow: 0 16px 40px rgba(0, 0, 0, 0.6); border: 1px solid var(--border); background: #0b0f19; }
+        
+        /* Flexible Photo Collage Component */
+        .collage-wrapper { position: relative; width: 100%; }
+        .collage-header-pill {
+            position: absolute; top: 14px; left: 14px; z-index: 10;
+            background: rgba(15, 23, 42, 0.88); backdrop-filter: blur(8px);
+            border: 1px solid rgba(56, 189, 248, 0.35); color: #38bdf8;
+            padding: 5px 12px; border-radius: 999px; font-size: 11px; font-weight: 800;
+            letter-spacing: 0.5px; display: flex; align-items: center; gap: 6px; box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+        }
+        .collage-container {
+            display: grid; gap: 8px; background: #090d16; padding: 8px; border-radius: 16px; min-height: 280px;
+        }
+        .collage-container.collage-count-1 { grid-template-columns: 1fr; grid-template-rows: 360px; }
+        .collage-container.collage-count-1 .hero-tile { grid-row: auto; }
+
+        .collage-container.collage-count-2 { grid-template-columns: 1fr 1fr; grid-template-rows: 320px; }
+        .collage-container.collage-count-2 .hero-tile { grid-row: auto; }
+
+        .collage-container.collage-count-3 { grid-template-columns: 1.6fr 1fr; grid-template-rows: 170px 170px; }
+        .collage-container.collage-count-3 .hero-tile { grid-row: span 2; }
+
+        .collage-container.collage-count-4 { grid-template-columns: 1.6fr 1fr 1fr; grid-template-rows: 170px 170px; }
+        .collage-container.collage-count-4 .hero-tile { grid-row: span 2; }
+        .collage-container.collage-count-4 .collage-tile:nth-child(4) { grid-column: span 2; }
+
+        .collage-container.collage-count-5 { grid-template-columns: 1.8fr 1fr 1fr; grid-template-rows: 180px 180px; }
+        .collage-container.collage-count-5 .hero-tile { grid-row: span 2; }
+
+        @media (max-width: 768px) {
+            .collage-container,
+            .collage-container.collage-count-2,
+            .collage-container.collage-count-3,
+            .collage-container.collage-count-4,
+            .collage-container.collage-count-5 {
+                grid-template-columns: 1fr; grid-template-rows: auto;
+            }
+            .collage-tile, .hero-tile { min-height: 180px; }
+        }
+        .collage-tile {
+            position: relative; border-radius: 10px; overflow: hidden; background: #131927;
+            border: 1px solid rgba(255, 255, 255, 0.08); transition: transform 0.3s ease;
+        }
+        .collage-tile.hero-tile { grid-row: span 2; }
+        .collage-tile img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.4s ease; }
+        .collage-tile:hover img { transform: scale(1.06); }
+        .collage-overlay {
+            position: absolute; inset: 0;
+            background: linear-gradient(to top, rgba(11, 15, 23, 0.95) 0%, rgba(11, 15, 23, 0.2) 60%, transparent 100%);
+            display: flex; flex-direction: column; justify-content: flex-end; padding: 12px;
+        }
+        .collage-badge {
+            align-self: flex-start; background: rgba(56, 189, 248, 0.2); color: #38bdf8;
+            border: 1px solid rgba(56, 189, 248, 0.4); font-size: 10px; font-weight: 700;
+            text-transform: uppercase; padding: 2px 8px; border-radius: 999px; margin-bottom: 6px;
+        }
+        .collage-badge.hero-badge { background: rgba(16, 185, 129, 0.2); color: #34d399; border-color: rgba(16, 185, 129, 0.4); }
+        .collage-title { color: #ffffff; font-size: 12px; font-weight: 700; line-height: 1.35; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+        .hero-tile .collage-title { font-size: 17px; }
+
+        .stories { display: flex; flex-direction: column; gap: 1.5rem; margin-bottom: 3rem; }
+        .story { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 1.5rem; }
+        .story h2 { font-size: 1.25rem; font-weight: 700; margin-bottom: 0.75rem; color: #f1f3f5; }
+        .story-body { color: var(--muted); font-size: 0.98rem; overflow-wrap: anywhere; word-break: break-word; }
+        .story h2, .mini-card h3, .mini-card p { overflow-wrap: anywhere; }
+        .container { min-width: 0; max-width: 100%; }
+        .section-title { font-size: 1.3rem; font-weight: 800; color: var(--accent); margin: 2rem 0 1rem; border-bottom: 2px solid var(--border); padding-bottom: 0.5rem; }
+        .segmented-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; margin-bottom: 2rem; }
+        .mini-card { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 1rem; }
+        .mini-card.scraped { border-left: 3px solid #8b5cf6; }
+        .mini-card.rss { border-left: 3px solid #3b82f6; }
+        .source-tag { font-size: 0.75rem; font-weight: bold; color: var(--accent); margin-bottom: 0.4rem; }
+        .mini-card h3 { font-size: 0.95rem; font-weight: 700; margin-bottom: 0.4rem; }
+        .mini-card h3 a { color: #f1f3f5; text-decoration: none; }
+        .mini-card h3 a:hover { text-decoration: underline; color: var(--accent); }
+        .mini-card p { font-size: 0.82rem; color: var(--muted); line-height: 1.4; }
+        footer { text-align: center; margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.85rem; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="date">2026-12-17</div>
+            <h1>Daily Intelligence Briefing</h1>
+        </header>
+
+        <div class="hero-image">
+            
+                
+    <div class="collage-wrapper">
+        <div class="collage-header-pill">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7"/><path d="M16 5h5v5"/><path d="m21 5-9 9"/></svg>
+            <span>Parsed Feeds Mixed Photo Collage (5 Photos)</span>
+        </div>
+        <div class="collage-container collage-count-5">
+            <div class="collage-tile hero-tile">
+                <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/93dd/live/4eaed790-f9ee-11f1-b462-6bbda1ac84cb.jpg" alt="Congress to vote on overriding Trump after he vetoes new Epstein bill" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+                <div class="collage-overlay">
+                    <span class="collage-badge hero-badge">BBC World News</span>
+                    <h3 class="collage-title hero-title">Congress to vote on overriding Trump after he vetoes new Epstein bill</h3>
+                </div>
+            </div>
+            
+        <div class="collage-tile">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/053f/live/9edc31c0-fa04-11f1-b462-6bbda1ac84cb.jpg" alt="What&#x27;s in the new Epstein bill and why is Trump trying to block it?" loading="lazy" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+            <div class="collage-overlay">
+                <span class="collage-badge">BBC World News</span>
+                <h4 class="collage-title">What&#x27;s in the new Epstein bill and why is Trump trying to block it?</h4>
+            </div>
+        </div>
+        
+        <div class="collage-tile">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/409a/live/1c8687d0-fa12-11f1-83aa-1be806eb3ef7.jpg" alt="Sara Duterte ousted as Philippines vice-president and banned from politics" loading="lazy" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+            <div class="collage-overlay">
+                <span class="collage-badge">BBC World News</span>
+                <h4 class="collage-title">Sara Duterte ousted as Philippines vice-president and banned from politics</h4>
+            </div>
+        </div>
+        
+        <div class="collage-tile">
+            <img src="https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="TikTok fined €1.91 billion by EU over harmful addictive designs - Reuters" loading="lazy" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+            <div class="collage-overlay">
+                <span class="collage-badge">Reuters Top News</span>
+                <h4 class="collage-title">TikTok fined €1.91 billion by EU over harmful addictive designs - Reuters</h4>
+            </div>
+        </div>
+        
+        <div class="collage-tile">
+            <img src="https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="EU adopts 22nd package of sanctions against Russia - Reuters" loading="lazy" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+            <div class="collage-overlay">
+                <span class="collage-badge">Reuters Top News</span>
+                <h4 class="collage-title">EU adopts 22nd package of sanctions against Russia - Reuters</h4>
+            </div>
+        </div>
+        
+        </div>
+    </div>
+    
+            
+        </div>
+
+        <main class="stories">
+            
+        <div class="story">
+            <h2>Congress to vote on overriding Trump after he vetoes new Epstein bill</h2>
+            <div class="story-body"><strong>Source:</strong> BBC World News<br><strong>Summary:</strong> U.S. lawmakers are preparing to vote on Thursday to override President Donald Trump&#x27;s last-minute veto of a new bill related to Jeffrey Epstein. The legislation seeks to compel the release of additional government documents regarding the late convicted sex offender. Congress appears positioned to defy the president&#x27;s veto to force the file disclosure.<br><strong>Key Theme:</strong> US Politics</div>
+        </div>
+        
+        <div class="story">
+            <h2>What&#x27;s in the new Epstein bill and why is Trump trying to block it?</h2>
+            <div class="story-body"><strong>Source:</strong> BBC World News<br><strong>Summary:</strong> U.S. lawmakers are currently engaged in a legislative battle to mandate the public release of further files related to convicted sex offender Jeffrey Epstein. The proposed legislation outlines measures to increase transparency surrounding the late financier&#x27;s network and activities. The effort faces resistance following executive action taken by President Trump to stop the measure.<br><strong>Key Theme:</strong> Transparency / Legislation</div>
+        </div>
+        
+        <div class="story">
+            <h2>TikTok fined €1.91 billion by EU over harmful addictive designs - Reuters</h2>
+            <div class="story-body"><strong>Source:</strong> Reuters Top News<br><strong>Summary:</strong> The European Union has issued a €1.91 billion fine against the video-sharing platform TikTok. The regulatory penalty was imposed over concerns regarding the app&#x27;s potentially harmful and addictive design features. The decision represents one of the largest financial enforcement actions taken by the EU against a major social media network.<br><strong>Key Theme:</strong> Tech Regulation</div>
+        </div>
+        
+        <div class="story">
+            <h2>EU adopts 22nd package of sanctions against Russia - Reuters</h2>
+            <div class="story-body"><strong>Source:</strong> Reuters Top News<br><strong>Summary:</strong> The European Union has formally adopted its 22nd sanctions package targeting Russia. The measures mark the latest installment in the trade bloc&#x27;s ongoing diplomatic and economic response to Russian actions. The newly approved restrictions aim to increase economic pressure across designated sectors.<br><strong>Key Theme:</strong> International Sanctions</div>
+        </div>
+        
+        <div class="story">
+            <h2>Net migration of more than two million and 350,000 small boat arrivals during Burnham&#x27;s 10 year plan, predicts Reform</h2>
+            <div class="story-body"><strong>Source:</strong> Daily Mail UK<br><strong>Summary:</strong> The political party Reform UK has released projections criticising regional immigration strategies, estimating that net migration could exceed two million over the next decade. The party stated that under current trends and proposed plans, total UK arrivals could reach seven million, alongside 350,000 small boat crossings. The estimates form part of Reform&#x27;s critique of policy frameworks proposed by local leadership.<br><strong>Key Theme:</strong> UK Immigration</div>
+        </div>
+        
+        <div class="story">
+            <h2>Early Christmas present for borrowers as Bank of England HOLDS interest rates at 4% - defying expectations of another painful hike</h2>
+            <div class="story-body"><strong>Source:</strong> Daily Mail UK<br><strong>Summary:</strong> The Bank of England has decided to maintain its benchmark interest rate at 4 percent, choosing not to implement another rate increase. The decision unexpectedly defied broader market predictions that had anticipated a painful hike for borrowers. The move provides immediate financial stability for households, businesses, and broader financial markets.<br><strong>Key Theme:</strong> Economics</div>
+        </div>
+        
+        <div class="story">
+            <h2>Read Trump’s full message vetoing bill to release more Epstein files</h2>
+            <div class="story-body"><strong>Source:</strong> New York Post<br><strong>Summary:</strong> President Donald Trump vetoed the Epstein Files Transparency Act II shortly before it was set to automatically become law. The action blocks a Congressional initiative that mandated the public disclosure of additional records related to Jeffrey Epstein. Accompanying the veto was an official presidential statement detailing his reasoning for blocking the transparency legislation.<br><strong>Key Theme:</strong> US Governance</div>
+        </div>
+        
+        <div class="story">
+            <h2>TV news hourly summary · Dec 17, 07:03 UTC</h2>
+            <div class="story-body"><strong>Source:</strong> Internet Archive TV News (hourly summary)<br><strong>Summary:</strong> A global broadcast summary detailed key headlines, including President Trump&#x27;s veto of an Epstein file transparency bill and an upcoming Senate hearing for Commerce Secretary Lutnick regarding Nvidia. Additional stories highlighted a fatal San Francisco road-rage incident involving an off-duty federal officer, a major prisoner exchange between Russia and Ukraine, and proposed UK public transit fare caps.<br><strong>Key Theme:</strong> Global News</div>
+        </div>
+        
+        </main>
+
+        
+        <div class='section-title'>Global &amp; Alternative RSS Feeds</div><div class='segmented-grid'>
+            <div class='mini-card rss'>
+                <div class='source-tag'>BBC World News</div>
+                <h3><a href='https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&amp;at_campaign=rss' target='_blank' rel='noopener'>Congress to vote on overriding Trump after he vetoes new Epstein bill</a></h3>
+                <p>The president blocked the bill at the last minute, but lawmakers look poised to defy him on Thursday....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>BBC World News</div>
+                <h3><a href='https://www.bbc.co.uk/news/articles/cme399v0xq9ro?at_medium=RSS&amp;at_campaign=rss' target='_blank' rel='noopener'>What&#x27;s in the new Epstein bill and why is Trump trying to block it?</a></h3>
+                <p>US lawmakers are battling to compel the release of more files related to Epstein, the late convicted sex offender....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>BBC World News</div>
+                <h3><a href='https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&amp;at_campaign=rss' target='_blank' rel='noopener'>Sara Duterte ousted as Philippines vice-president and banned from politics</a></h3>
+                <p>The Senate impeachment court convicts the 48-year-old of unexplained wealth....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Reuters Top News</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMipgFBVV95cUxPZG5iS0ZlVGkzLUtxRHdFS1MxRl9MVG1MTFZob2JrM0xNUnl4QW9ESXpNRDZCUjF6a183REp0MkVFNHBXZFd0WmdodWVEQ2ljTEVicXh6dWlkdXpnWVdHRFRPbzZjT2tGUHdUWGhwc0htck5OUm5LdlhTUmtDOFR0Qi04QWRPdkMwaXpGRnprVGs3N3R6ZTNlR2xUX2FQMTQzN1h6THlB?oc=5' target='_blank' rel='noopener'>TikTok fined €1.91 billion by EU over harmful addictive designs - Reuters</a></h3>
+                <p>TikTok fined €1.91 billion by EU over harmful addictive designs Reuters...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Reuters Top News</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMikwFBVV95cUxQQ0JrbDVzdkFma3N3Q3JrbE1aZlpYOEk1b3JMal9PVU5lTU9zYlRTMzZzR0pkV1lrNl9uVG82LTh3QTh0Q3VoV0Y1UXo4T19UOGJNYy12bS1pM09fUmdfTS1rM3R3WlU0dzBFV3Z6WWpfX1JpWlBJTERLZVB3TzZTdWFmUkUyNzVGM29oVWdTaFdXcHc?oc=5' target='_blank' rel='noopener'>EU adopts 22nd package of sanctions against Russia - Reuters</a></h3>
+                <p>EU adopts 22nd package of sanctions against Russia Reuters...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Reuters Top News</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMixgFBVV95cUxPbGE5aVp0RGdLZXpOTmdXSE1yWTlzVnFYY3RLOVZkUWVxSU81T1NWWE4xZjQzdEUxVTRWUkRLMk9XUjlRSlpYWEg1ZkpsRktVQVBLMGY1Tk5jZUN1Z0h2cUd6cDNZdlQ2cEtMd1U2T2FrWGVNWmNMZ05MdExCVHFvMTdPSHBQMGt4MVE4Wmg5dzVzc3l4Z3FEc1BxOER5a3JHWHFZWHpWSlc0TXBPTHFQMnFaQ3ZqRVZueVNnRnpxVVJnTHh5aVE?oc=5' target='_blank' rel='noopener'>Trump gambles on Saudi nuclear deal to win Israel recognition, Riyadh holds firm - Reuters</a></h3>
+                <p>Trump gambles on Saudi nuclear deal to win Israel recognition, Riyadh holds firm Reuters...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Daily Mail UK</div>
+                <h3><a href='https://www.dailymail.com/news/article-16371275/Net-migration-two-million-350-000-small-boat-arrivals-Burnhams-10-year-plan-predicts-Reform.html?ns_mchannel=rss&amp;ns_campaign=1490&amp;ito=1490' target='_blank' rel='noopener'>Net migration of more than two million and 350,000 small boat arrivals during Burnham&#x27;s 10 year plan, predicts Reform</a></h3>
+                <p>Nigel Farage&#x27;s party said that if current levels are maintained over the next decade, seven million migrants will have arrived in the UK....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Daily Mail UK</div>
+                <h3><a href='https://www.dailymail.com/money/markets/article-16376523/Early-Christmas-present-borrowers-Bank-England-HOLDS-rates-4-defying-expectations-painful-hike.html?ns_mchannel=rss&amp;ns_campaign=1490&amp;ito=1490' target='_blank' rel='noopener'>Early Christmas present for borrowers as Bank of England HOLDS interest rates at 4% - defying expectations of another painful hike</a></h3>
+                <p>In a move that took the City, households and businesses by surprise, the Bank of England held rates at 4 per cent....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Daily Mail UK</div>
+                <h3><a href='https://www.dailymail.com/news/article-16376229/Burnham-vows-trim-rail-fares-teenagers-free-bus-passes-10-year-plan-long-distance-trains-funding-comes-cutting-waste.html?ns_mchannel=rss&amp;ns_campaign=1490&amp;ito=1490' target='_blank' rel='noopener'>Is that it, Andy? PM unveils &#x27;10-year plan&#x27; with uncertain Lords abolition, vague water reforms, recycled &#x27;council house&#x27; push, and unfunded rail fare cuts</a></h3>
+                <p>After a dire fortnight including fury at the announcement of a BBC &#x27;poll tax&#x27; yesterday, Andy Burnham is announcing details of his much-hyped proposals to MPs....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>New York Post</div>
+                <h3><a href='https://nypost.com/2026/12/17/us-news/read-trumps-full-message-vetoing-bill-to-release-more-epstein-files/' target='_blank' rel='noopener'>Read Trump’s full message vetoing bill to release more Epstein files</a></h3>
+                <p>President Trump vetoed the Epstein Files Transparency Act II late Wednesday, just minutes before it was set to become law. Read his full statement here....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>New York Post</div>
+                <h3><a href='https://nypost.com/2026/12/17/lifestyle/americans-are-experiencing-the-most-expensive-december-expert-says/' target='_blank' rel='noopener'>Cash-strapped Americans are enduring the most expensive December in history, expert fears</a></h3>
+                <p>&quot;Inflation is not something we can’t survive, but it does make everybody feel the pain.&quot;...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>New York Post</div>
+                <h3><a href='https://nypost.com/2026/12/17/betting/betr-picks-promo-code-nypbonus-get-up-to-200-back-in-bonus-four-no-sweat-tokens-plus-a-free-pick-for-49ers-vs-chargers/' target='_blank' rel='noopener'>Betr Picks promo code NYPBONUS: Get up to $200 back in bonus, four no-sweat tokens, plus a free pick for 49ers vs. Chargers</a></h3>
+                <p>Use Betr promo code NYPBONUS for 49ers vs. Chargers to unlock a $200 bonus, four no-sweat tokens, and a free pick for Thursday Night Football....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>100% Fed Up</div>
+                <h3><a href='https://100percentfedup.com/president-trump-scores-major-trade-win-as-colombia/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=president-trump-scores-major-trade-win-as-colombia' target='_blank' rel='noopener'>President Trump Scores Major Trade Win As Colombia Agrees To Drop Farm Tariffs</a></h3>
+                <p>Colombia has agreed to eliminate its remaining tariffs and quotas on American agricultural products under President Trump&#x27;s new reciprocal-trade framework....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>100% Fed Up</div>
+                <h3><a href='https://100percentfedup.com/dhs-demands-georgia-honor-ice-detainer-illegal-alien/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=dhs-demands-georgia-honor-ice-detainer-illegal-alien' target='_blank' rel='noopener'>DHS Demands Georgia Honor ICE Detainer For Illegal Alien Accused Of Torching Nursing Home</a></h3>
+                <p>Eight elderly residents escaped alive. Now Homeland Security is demanding that Fayette County keep the accused arsonist available for ICE....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>100% Fed Up</div>
+                <h3><a href='https://100percentfedup.com/trump-vetoes-second-epstein-files-bill-that-would/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=trump-vetoes-second-epstein-files-bill-that-would' target='_blank' rel='noopener'>Trump Vetoes Second Epstein Files Bill That Would Let Victims Sue Over DOJ Redactions</a></h3>
+                <p>The House passed the bill 419 to 4. Now lawmakers could vote Thursday on whether to override President Trump’s veto....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Federalist</div>
+                <h3><a href='https://thefederalist.com/2026/12/16/marco-rubio-being-popular-among-foreigners-isnt-the-win-politico-says-it-is/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=marco-rubio-being-popular-among-foreigners-isnt-the-win-politico-says-it-is' target='_blank' rel='noopener'>Marco Rubio Being Popular Among Foreigners Isn’t The Win Politico Says It Is</a></h3>
+                <p>There’s no pressure for any voter to decide who he’s supporting for the 2028 GOP nomination at the moment, but while some of the online right desperately attempts to force Marco Rubio into the race, i...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Federalist</div>
+                <h3><a href='https://thefederalist.com/2026/12/16/comically-inept-propublica-publishes-cartoonish-conspiracy-theories-about-georgia-election-board/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=comically-inept-propublica-publishes-cartoonish-conspiracy-theories-about-georgia-election-board' target='_blank' rel='noopener'>Comically Inept ProPublica Publishes Cartoonish Conspiracy Theories About Georgia Election Board</a></h3>
+                <p>ProPublica: The conservatives on the election board are trying to &#x27;split the board from the secretary of state&#x27;s office.&#x27; Georgia state law: &#x27;The board shall neither be under the j...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Federalist</div>
+                <h3><a href='https://thefederalist.com/2026/12/16/dems-after-turning-cities-into-war-zones-over-immigration-why-would-trump-do-this/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=dems-after-turning-cities-into-war-zones-over-immigration-why-would-trump-do-this' target='_blank' rel='noopener'>Dems, After Turning Cities Into War Zones Over Immigration: Why Would Trump Do This?</a></h3>
+                <p>A Border Patrol agent was charged Tuesday in the shooting death of Alex Pretti. During a press conference, Minnesota Attorney General Keith Ellison claimed President Donald Trump “lit the fuse” that l...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Blaze</div>
+                <h3><a href='https://www.theblaze.com/news/loud-mouthed-democrat-ex-mayor-federally-charged-for-alleged-embezzlement' target='_blank' rel='noopener'>Loud-mouthed Democrat ex-mayor federally charged for alleged embezzlement</a></h3>
+                <p>Tiffany Henyard, the notorious former mayor of Dolton, Illinois, has had a rough couple of months. First, she was practically shut out in her run for a seat on the Fulton County Board of Commissioners...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Blaze</div>
+                <h3><a href='https://www.theblaze.com/columns/opinion/jacky-liang-chose-america-now-america-should-claim-him-as-its-own' target='_blank' rel='noopener'>Jacky Liang chose America. Now America should claim him as its own.</a></h3>
+                <p>Dear President Trump, Please work with Congress to grant Jie Cai “Jacky” Liang honorary U.S. citizenship posthumously. America was the country Jacky chose, the country where he worked, and the country...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Blaze</div>
+                <h3><a href='https://www.theblaze.com/shows/sara-gonzales-unfiltered/sara-gonzales-nancy-pelosi-seems-straight-up-drunk-in-off-the-rails-cnn-interview' target='_blank' rel='noopener'>Sara Gonzales: Nancy Pelosi seems straight-up drunk in OFF THE RAILS CNN interview</a></h3>
+                <p>Nancy Pelosi’s time in Congress may be winding down, but apparently her bizarre interview moments are here to stay. During a sit-down with CNN’s Dana Bash, the longtime California Democrat discussed h...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Hot Air</div>
+                <h3><a href='https://hotair.com/ed-morrissey/2026/12/16/wednesdays-final-word-n3821971' target='_blank' rel='noopener'>Wednesday&#x27;s Final Word</a></h3>
+                <p>Wednesday&#x27;s Final Word...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Hot Air</div>
+                <h3><a href='https://hotair.com/john-s-2/2026/12/16/ai-agents-outnumber-people-at-anthropic-and-discover-bureaucracy-n3821982' target='_blank' rel='noopener'>AI Agents Outnumber People at Anthropic (and Discover Bureaucracy)</a></h3>
+                <p>AI Agents Outnumber People at Anthropic (and Discover Bureaucracy)...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Hot Air</div>
+                <h3><a href='https://hotair.com/tree-hugging-sister/2026/12/16/chips-ahoy-singh-me-a-song-of-highwaymen-n3821980' target='_blank' rel='noopener'>Chips, Ahoy! Singh Me a Song of Highwaymen</a></h3>
+                <p>Chips, Ahoy! Singh Me a Song of Highwaymen...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Judicial Watch</div>
+                <h3><a href='https://www.judicialwatch.org/in-yet-another-covid-relief-fraud-case-250-mil-to-feed-poor-kids-siphoned-in-minn/' target='_blank' rel='noopener'>In Yet Another COVID Relief Fraud Case $250 Mil to Feed Poor Kids Siphoned in Minn.</a></h3>
+                <p>The costly effects of the Biden administration’s multitrillion-dollar COVID-19 relief program continue to slam American taxpayers with yet…...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Judicial Watch</div>
+                <h3><a href='https://www.judicialwatch.org/sues-homeland-security-body-cam-footage-ilhan-omar-home-search/' target='_blank' rel='noopener'>Judicial Watch Sues Homeland Security for Body-Cam Footage of Ilhan Omar Home Search</a></h3>
+                <p>(Washington, DC) – Judicial Watch announced today that it filed a Freedom of Information Act (FOIA) lawsuit against…...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Judicial Watch</div>
+                <h3><a href='https://www.judicialwatch.org/trumps-redacted-raid-affidavit-was-released-in-18-days-ilhan-omars-remains-sealed/' target='_blank' rel='noopener'>Trump’s Redacted Raid Affidavit Was Released in 18 Days. Ilhan Omar’s Remains Sealed.</a></h3>
+                <p>Judicial Watch on Monday announced the release of additional search warrant records detailing the restrictions imposed on federal…...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>American Thinker</div>
+                <h3><a href='https://www.americanthinker.com/articles/2026/12/betraying-our-afghan-allies-who-helped-us-fight-the-war/' target='_blank' rel='noopener'>Betraying Our Afghan Allies Who Helped Us Fight The War</a></h3>
+                <p>Photo Credit: AI for American Thinker By Susan Quinn Caught in red tape and inertia, those who put their lives at great risk during the war are now in limbo, with some still facing terrible danger....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>American Thinker</div>
+                <h3><a href='https://www.americanthinker.com/articles/2026/12/a-first-tate-of-things-to-come/' target='_blank' rel='noopener'>A First Taste Of Things To Come</a></h3>
+                <p>Photo Credit: Image: Giorgia Meloni. Credit: Italian Government , CC BY-SA 3.0 . Italian Government By Thomas Kolbe Difficult years lie ahead for the advocates of Brussels-style centralism....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>American Thinker</div>
+                <h3><a href='https://www.americanthinker.com/articles/2026/12/the-unhealed-wound/' target='_blank' rel='noopener'>The Unhealed Wound</a></h3>
+                <p>Photo Credit: Public Domain By Lars Møller Christian fraternity on the Western front and the melancholy of the West....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Epoch Times</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMiREFVX3lxTFBSU2dZLXZaX21HbzlKWGxkWnM1eEQwNEZ3VE4xUkJFWFJWSkJ3d0pSY2c4MTBKZXctUXdyWWdicWJQaklP?oc=5' target='_blank' rel='noopener'>The Epoch Times | Breaking News, Latest News, World News and Videos - The Epoch Times</a></h3>
+                <p>The Epoch Times | Breaking News, Latest News, World News and Videos The Epoch Times...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Epoch Times</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMirgFBVV95cUxNZjlUR2oxMVZjbFZfNm8wNVMyQy1GMTlnQXM4VVQ4SEZCSGVsQWcyMkJwTGl1ZEl1cEk3Z2RuMVQ0LWZRbFZXWHk3dENNVXNCSmpkR0V3elhiTENtZDU2S3dmaldaMm12ME9XbkVhejUwampaaUR0V05FNVhKbHhITEdGaWk1WUVlY05jTDBuVmNQTDNUNTNTeDFmY25ac2Rvd1FsWU4wTUtLTmdsSHc?oc=5' target='_blank' rel='noopener'>Supreme Court Allows Texas to Require Ten Commandments in Classrooms - The Epoch Times</a></h3>
+                <p>Supreme Court Allows Texas to Require Ten Commandments in Classrooms The Epoch Times...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Epoch Times</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMikAFBVV95cUxPZC1lQ0NKcmFLUnpuTEdtaUFBaHY4WjZZU2hrczVvV1ZZNUk3Yy15bWNCMmNwWHcza29FRGU4YXpKX3VwQjZHSng3WXQwRTZaMFN6Zkt5bXNEc2xXOXpDVjRvS0piYmN6elE4TzFTRWZNdF9uNk9Fb0NHX3U2eEc5Mlk0ejBHS0E0LTBYRWFmbGw?oc=5' target='_blank' rel='noopener'>Spot the Difference Daily - Version 2 - The Epoch Times</a></h3>
+                <p>Spot the Difference Daily - Version 2 The Epoch Times...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Internet Archive TV News (hourly summary)</div>
+                <h3><a href='https://mastodon.archive.org/@tv/117800369156331010' target='_blank' rel='noopener'>TV news hourly summary · Dec 17, 07:03 UTC</a></h3>
+                <p>Trump vetoed an Epstein files transparency bill. Commerce Secretary Lutnick is due to testify in a Senate hearing over Nvidia, including questions about his ties to CEO Jensen Huang. Other headlines i...</p>
+            </div>
+            </div>
+
+        <footer>
+            Automated Segmented Pipeline powered by HTML Scrapers, 11 Global RSS Feeds &amp; Google Gemini AI &bull; 2026-12-17
+        </footer>
+    </div>
+</body>
+</html>

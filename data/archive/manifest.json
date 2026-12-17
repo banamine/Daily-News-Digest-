@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-17",
+    "timestamp": "2026-12-17T12:22:02.315842+00:00",
+    "stories_count": 8,
+    "headlines": [
+      "Congress to vote on overriding Trump after he vetoes new Epstein bill",
+      "What's in the new Epstein bill and why is Trump trying to block it?",
+      "TikTok fined \u20ac1.91 billion by EU over harmful addictive designs - Reuters",
+      "EU adopts 22nd package of sanctions against Russia - Reuters",
+      "Net migration of more than two million and 350,000 small boat arrivals during Burnham's 10 year plan, predicts Reform"
+    ],
+    "archive_html_path": "data/archive/2026-12-17/index.html",
+    "data_json_path": "data/archive/2026-12-17/data.json"
+  },
+  {
     "date": "2026-12-16",
     "timestamp": "2026-12-16T17:03:36.640609+00:00",
     "stories_count": 8,
