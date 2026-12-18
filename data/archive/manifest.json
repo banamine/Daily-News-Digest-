@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-18",
+    "timestamp": "2026-12-18T11:57:39.844142+00:00",
+    "stories_count": 8,
+    "headlines": [
+      "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+      "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
+      "Japan's biggest postwar military buildup reaches factories and homes - Reuters",
+      "Ukraine attacks Crimean Bridge a week before US-negotiated holiday ceasefire - Reuters",
+      "Louise Redknapp enjoys late night out with hunky Apple marketing director James Bundy at private members' club following split from Drew Michael"
+    ],
+    "archive_html_path": "data/archive/2026-12-18/index.html",
+    "data_json_path": "data/archive/2026-12-18/data.json"
+  },
+  {
     "date": "2026-12-17",
     "timestamp": "2026-12-17T12:22:02.315842+00:00",
     "stories_count": 8,
