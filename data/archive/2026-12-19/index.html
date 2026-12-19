@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Intelligence Briefing – 2026-12-19</title>
+    <style>
+        :root {
+            --bg: #0f1115;
+            --card: #1a1d24;
+            --text: #e6e8ec;
+            --muted: #9ba1ad;
+            --accent: #3b82f6;
+            --border: #2a2e38;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; padding: 2rem 1rem; }
+        .container { max-width: 960px; margin: 0 auto; }
+        header { text-align: center; margin-bottom: 2rem; padding-bottom: 1.5rem; border-bottom: 1px solid var(--border); }
+        header h1 { font-size: 2.2rem; font-weight: 800; letter-spacing: -0.5px; margin-bottom: 0.4rem; color: #ffffff; }
+        header .date { color: var(--accent); font-size: 1rem; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; }
+        
+        .hero-image { width: 100%; border-radius: 16px; overflow: hidden; margin-bottom: 2.5rem; box-shadow: 0 16px 40px rgba(0, 0, 0, 0.6); border: 1px solid var(--border); background: #0b0f19; }
+        
+        /* Flexible Photo Collage Component */
+        .collage-wrapper { position: relative; width: 100%; }
+        .collage-header-pill {
+            position: absolute; top: 14px; left: 14px; z-index: 10;
+            background: rgba(15, 23, 42, 0.88); backdrop-filter: blur(8px);
+            border: 1px solid rgba(56, 189, 248, 0.35); color: #38bdf8;
+            padding: 5px 12px; border-radius: 999px; font-size: 11px; font-weight: 800;
+            letter-spacing: 0.5px; display: flex; align-items: center; gap: 6px; box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+        }
+        .collage-container {
+            display: grid; gap: 8px; background: #090d16; padding: 8px; border-radius: 16px; min-height: 280px;
+        }
+        .collage-container.collage-count-1 { grid-template-columns: 1fr; grid-template-rows: 360px; }
+        .collage-container.collage-count-1 .hero-tile { grid-row: auto; }
+
+        .collage-container.collage-count-2 { grid-template-columns: 1fr 1fr; grid-template-rows: 320px; }
+        .collage-container.collage-count-2 .hero-tile { grid-row: auto; }
+
+        .collage-container.collage-count-3 { grid-template-columns: 1.6fr 1fr; grid-template-rows: 170px 170px; }
+        .collage-container.collage-count-3 .hero-tile { grid-row: span 2; }
+
+        .collage-container.collage-count-4 { grid-template-columns: 1.6fr 1fr 1fr; grid-template-rows: 170px 170px; }
+        .collage-container.collage-count-4 .hero-tile { grid-row: span 2; }
+        .collage-container.collage-count-4 .collage-tile:nth-child(4) { grid-column: span 2; }
+
+        .collage-container.collage-count-5 { grid-template-columns: 1.8fr 1fr 1fr; grid-template-rows: 180px 180px; }
+        .collage-container.collage-count-5 .hero-tile { grid-row: span 2; }
+
+        @media (max-width: 768px) {
+            .collage-container,
+            .collage-container.collage-count-2,
+            .collage-container.collage-count-3,
+            .collage-container.collage-count-4,
+            .collage-container.collage-count-5 {
+                grid-template-columns: 1fr; grid-template-rows: auto;
+            }
+            .collage-tile, .hero-tile { min-height: 180px; }
+        }
+        .collage-tile {
+            position: relative; border-radius: 10px; overflow: hidden; background: #131927;
+            border: 1px solid rgba(255, 255, 255, 0.08); transition: transform 0.3s ease;
+        }
+        .collage-tile.hero-tile { grid-row: span 2; }
+        .collage-tile img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.4s ease; }
+        .collage-tile:hover img { transform: scale(1.06); }
+        .collage-overlay {
+            position: absolute; inset: 0;
+            background: linear-gradient(to top, rgba(11, 15, 23, 0.95) 0%, rgba(11, 15, 23, 0.2) 60%, transparent 100%);
+            display: flex; flex-direction: column; justify-content: flex-end; padding: 12px;
+        }
+        .collage-badge {
+            align-self: flex-start; background: rgba(56, 189, 248, 0.2); color: #38bdf8;
+            border: 1px solid rgba(56, 189, 248, 0.4); font-size: 10px; font-weight: 700;
+            text-transform: uppercase; padding: 2px 8px; border-radius: 999px; margin-bottom: 6px;
+        }
+        .collage-badge.hero-badge { background: rgba(16, 185, 129, 0.2); color: #34d399; border-color: rgba(16, 185, 129, 0.4); }
+        .collage-title { color: #ffffff; font-size: 12px; font-weight: 700; line-height: 1.35; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+        .hero-tile .collage-title { font-size: 17px; }
+
+        .stories { display: flex; flex-direction: column; gap: 1.5rem; margin-bottom: 3rem; }
+        .story { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 1.5rem; }
+        .story h2 { font-size: 1.25rem; font-weight: 700; margin-bottom: 0.75rem; color: #f1f3f5; }
+        .story-body { color: var(--muted); font-size: 0.98rem; overflow-wrap: anywhere; word-break: break-word; }
+        .story h2, .mini-card h3, .mini-card p { overflow-wrap: anywhere; }
+        .container { min-width: 0; max-width: 100%; }
+        .section-title { font-size: 1.3rem; font-weight: 800; color: var(--accent); margin: 2rem 0 1rem; border-bottom: 2px solid var(--border); padding-bottom: 0.5rem; }
+        .segmented-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; margin-bottom: 2rem; }
+        .mini-card { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 1rem; }
+        .mini-card.scraped { border-left: 3px solid #8b5cf6; }
+        .mini-card.rss { border-left: 3px solid #3b82f6; }
+        .source-tag { font-size: 0.75rem; font-weight: bold; color: var(--accent); margin-bottom: 0.4rem; }
+        .mini-card h3 { font-size: 0.95rem; font-weight: 700; margin-bottom: 0.4rem; }
+        .mini-card h3 a { color: #f1f3f5; text-decoration: none; }
+        .mini-card h3 a:hover { text-decoration: underline; color: var(--accent); }
+        .mini-card p { font-size: 0.82rem; color: var(--muted); line-height: 1.4; }
+        footer { text-align: center; margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.85rem; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="date">2026-12-19</div>
+            <h1>Daily Intelligence Briefing</h1>
+        </header>
+
+        <div class="hero-image">
+            
+                
+    <div class="collage-wrapper">
+        <div class="collage-header-pill">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7"/><path d="M16 5h5v5"/><path d="m21 5-9 9"/></svg>
+            <span>Parsed Feeds Mixed Photo Collage (5 Photos)</span>
+        </div>
+        <div class="collage-container collage-count-5">
+            <div class="collage-tile hero-tile">
+                <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/026f/live/b6169770-fb2d-11f1-8cff-032d5705a4e0.jpg" alt="Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+                <div class="collage-overlay">
+                    <span class="collage-badge hero-badge">BBC World News</span>
+                    <h3 class="collage-title hero-title">Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO</h3>
+                </div>
+            </div>
+            
+        <div class="collage-tile">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg" alt="Chinese premiere of Dune: Part Three cancelled" loading="lazy" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+            <div class="collage-overlay">
+                <span class="collage-badge">BBC World News</span>
+                <h4 class="collage-title">Chinese premiere of Dune: Part Three cancelled</h4>
+            </div>
+        </div>
+        
+        <div class="collage-tile">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d5f1/live/c31d2760-fb71-11f1-ac4f-8f30bb2726a5.jpg" alt="US says thousands of Somali refugees could be deported" loading="lazy" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+            <div class="collage-overlay">
+                <span class="collage-badge">BBC World News</span>
+                <h4 class="collage-title">US says thousands of Somali refugees could be deported</h4>
+            </div>
+        </div>
+        
+        <div class="collage-tile">
+            <img src="https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="China cancels premiere, early screenings of &quot;Dune: Part Three&quot; over reported Dalai Lama link - Reuters" loading="lazy" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+            <div class="collage-overlay">
+                <span class="collage-badge">Reuters Top News</span>
+                <h4 class="collage-title">China cancels premiere, early screenings of &quot;Dune: Part Three&quot; over reported Dalai Lama link - Reuters</h4>
+            </div>
+        </div>
+        
+        <div class="collage-tile">
+            <img src="https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Fire breaks out at Safran plant in eastern France, local authorities say - Reuters" loading="lazy" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+            <div class="collage-overlay">
+                <span class="collage-badge">Reuters Top News</span>
+                <h4 class="collage-title">Fire breaks out at Safran plant in eastern France, local authorities say - Reuters</h4>
+            </div>
+        </div>
+        
+        </div>
+    </div>
+    
+            
+        </div>
+
+        <main class="stories">
+            
+        <div class="story">
+            <h2>Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO</h2>
+            <div class="story-body"><strong>Source:</strong> BBC World News<br><strong>Summary:</strong> Luigi Mangione has been sentenced to more than 35 years in prison for the targeted killing of healthcare executive Brian Thompson. Prior to the judge delivering the sentence, Thompson&#x27;s family presented emotional testimony regarding their loss. Mangione offered a detailed apology during the court proceedings.<br><strong>Key Theme:</strong> Legal / Crime<br>---</div>
+        </div>
+        
+        <div class="story">
+            <h2>Chinese premiere of Dune: Part Three cancelled</h2>
+            <div class="story-body"><strong>Source:</strong> BBC World News<br><strong>Summary:</strong> The Chinese premiere of the feature film *Dune: Part Three* has been officially cancelled. Following the decision, cinemas across multiple cities in China have also withdrawn advance screenings of the movie. No official alternative release schedule was immediately announced.<br><strong>Key Theme:</strong> Film Censorship<br>---</div>
+        </div>
+        
+        <div class="story">
+            <h2>China cancels premiere, early screenings of &quot;Dune: Part Three&quot; over reported Dalai Lama link</h2>
+            <div class="story-body"><strong>Source:</strong> Reuters Top News<br><strong>Summary:</strong> Chinese authorities have cancelled the national premiere and early screenings for *Dune: Part Three*. The abrupt cancellation reportedly stems from perceived ties between the production or associated figures and the Dalai Lama. The move reflects China&#x27;s ongoing strict cultural oversight regarding sensitive political figures.<br><strong>Key Theme:</strong> Film Censorship<br>---</div>
+        </div>
+        
+        <div class="story">
+            <h2>Fire breaks out at Safran plant in eastern France, local authorities say</h2>
+            <div class="story-body"><strong>Source:</strong> Reuters Top News<br><strong>Summary:</strong> Emergency services responded to a fire that erupted at an industrial facility operated by aerospace manufacturer Safran in eastern France. Local officials confirmed the outbreak of the blaze at the location. Further details regarding potential injuries or the operational impact on the plant were not immediately released.<br><strong>Key Theme:</strong> Industrial Incident<br>---</div>
+        </div>
+        
+        <div class="story">
+            <h2>Louise Redknapp enjoys late night out with hunky Apple marketing director James Bundy at private members&#x27; club following split from Drew Michael</h2>
+            <div class="story-body"><strong>Source:</strong> Daily Mail UK<br><strong>Summary:</strong> Media personality Louise Redknapp was photographed during a late-night outing at a private members&#x27; club accompanied by Apple marketing executive James Bundy. The public appearance follows her recent split from partner Drew Michael.<br><strong>Key Theme:</strong> Celebrity News<br>---</div>
+        </div>
+        
+        <div class="story">
+            <h2>Ukraine strikes Putin&#x27;s £3billion Crimea bridge in fresh attack weeks after missiles destroyed road arch</h2>
+            <div class="story-body"><strong>Source:</strong> Daily Mail UK<br><strong>Summary:</strong> Ukrainian forces executed a combined missile and drone attack targeting the Crimean Bridge. Video evidence captured an explosion at the key infrastructure site at approximately 3:30 a.m. local time. The assault follows earlier strikes that damaged the bridge&#x27;s road span just weeks prior.<br><strong>Key Theme:</strong> Military Conflict<br>---</div>
+        </div>
+        
+        <div class="story">
+            <h2>NFL Week 15 predictions, best bets: Picks against the spread for every game, including “MNF”</h2>
+            <div class="story-body"><strong>Source:</strong> New York Post<br><strong>Summary:</strong> The New York Post published its analysis, predictions, and point-spread betting recommendations for Week 15 of the NFL season. The coverage highlights key matchups, including the New York Giants&#x27; game strategy following earlier quarterback roster changes.<br><strong>Key Theme:</strong> Sports Betting<br>---</div>
+        </div>
+        
+        <div class="story">
+            <h2>TV news hourly summary · Dec 19, 11:03 UTC</h2>
+            <div class="story-body"><strong>Source:</strong> Internet Archive TV News<br><strong>Summary:</strong> A global news roundup highlights the 35-year sentencing of Luigi Mangione, funeral services following a fatal New York City subway attack, and discussions involving U.S. policy regarding Cuba. Additional broadcasts covered continuing military escalation in Ukraine, ongoing labor protests in France, and proposed municipal legislation concerning Amazon in New York.<br><strong>Key Theme:</strong> News Summary</div>
+        </div>
+        
+        </main>
+
+        
+        <div class='section-title'>Global &amp; Alternative RSS Feeds</div><div class='segmented-grid'>
+            <div class='mini-card rss'>
+                <div class='source-tag'>BBC World News</div>
+                <h3><a href='https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&amp;at_campaign=rss' target='_blank' rel='noopener'>Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO</a></h3>
+                <p>Before the sentence, Brian Thompson&#x27;s family offered tearful testimony and Mangione gave a detailed apology in the targeted killing....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>BBC World News</div>
+                <h3><a href='https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&amp;at_campaign=rss' target='_blank' rel='noopener'>Chinese premiere of Dune: Part Three cancelled</a></h3>
+                <p>Cinemas in several Chinese cities have also pulled advance screenings....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>BBC World News</div>
+                <h3><a href='https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&amp;at_campaign=rss' target='_blank' rel='noopener'>US says thousands of Somali refugees could be deported</a></h3>
+                <p>The State Department claims Somali refugees present a &quot;persistent terrorist threat&quot; to the US....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Reuters Top News</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZTlsNmFVYXVQT0tGVUpuQkFQanNRZzVFS0gtSGZZQnNKMk9aaTlIRkdNdG9Id1dtby02ZVJYUm9SNXVGSm5Qb1c3RXlWenp6cEFXb01DTXZZaG8tZDhndXBRLU1hcUNlZDRRWnJPWGhhZmlaMWl0YXI2Z1hod081UHRfUjN1SU1zYlU2UTJPQjBEUXA1Wm5vUHhVYVFoaHZsd2xZcUlJc2s4Wm9mSGlZaGlVelY4cTY2UGxibVMta3ROOE42X0x0Z1QxandaSGFoT1BNbG93?oc=5' target='_blank' rel='noopener'>China cancels premiere, early screenings of &quot;Dune: Part Three&quot; over reported Dalai Lama link - Reuters</a></h3>
+                <p>China cancels premiere, early screenings of &quot;Dune: Part Three&quot; over reported Dalai Lama link Reuters...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Reuters Top News</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMixwFBVV95cUxQM3QyYkQ0bHRlN2cwSHBJb2lCQ3lBaFZWdHRVdHh5NUYzNTFmdGpTbzNPcnFoMUUzRlVMU3NmclI0Q1Y5WFBsX3lqNFRILUFGdjJQeWZlb3l2aEsxMWZzb3ZHaW9hODVwZWhkdVZxdmhLa3Z3Q3lBSF85S2tjekQtV1psR19oRnh6ZjdUdGlEc2dSbDBkVEgzeGFlbkNlcGR2SXpFbUlUQ0htSW50V1lndmdzN1lFS2tzYlktZ2k5eVR2RXBaZHZV?oc=5' target='_blank' rel='noopener'>Fire breaks out at Safran plant in eastern France, local authorities say - Reuters</a></h3>
+                <p>Fire breaks out at Safran plant in eastern France, local authorities say Reuters...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Reuters Top News</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMizAFBVV95cUxQeG1Sa0dkcWFLRS03YlVtQnozdE92dnJsbktBLUUtdkY5WV9kRUNzbFo2Um5adUlvZzNMekh5VlN2RUlndjJmU0VSVkZocFYydXdmZEViaEFJeHFTRkRWMVJqZVJnT3RlUjhXS2FWeThSeG9JdGhLVEJsQkd5XzZxM0ZDcUFOUG1jOTFKeXVoSmxwN0hUUWpVZ1dVRHM3eXVCd1NBdlVwak5NUFc4Q1dSb0dUSTdyUXV0ekF5RExTeUFZR213a2VlSFRsYUE?oc=5' target='_blank' rel='noopener'>Cambridge University chancellor steps back from duties over &#x27;serious misconduct&#x27; allegations - Reuters</a></h3>
+                <p>Cambridge University chancellor steps back from duties over &#x27;serious misconduct&#x27; allegations Reuters...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Daily Mail UK</div>
+                <h3><a href='https://www.dailymail.com/tvshowbiz/article-16379277/Louise-Redknapp-enjoys-night-hunky-Apple-marketing-director-James-club-split-Drew-Michael.html?ns_mchannel=rss&amp;ns_campaign=1490&amp;ito=1490' target='_blank' rel='noopener'>Louise Redknapp enjoys late night out with hunky Apple marketing director James Bundy at private members&#x27; club following split from Drew Michael</a></h3>
+                <p>Louise Redknapp let her hair down as she enjoyed a night out with her pal hunky Apple marketing director James Bundy on Thursday....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Daily Mail UK</div>
+                <h3><a href='https://www.dailymail.com/news/article-16379283/Ukraine-strikes-Putins-3billion-Crimea-bridge-fresh-attack-weeks-missiles-destroyed-road-arch.html?ns_mchannel=rss&amp;ns_campaign=1490&amp;ito=1490' target='_blank' rel='noopener'>Ukraine strikes Putin&#x27;s £3billion Crimea bridge in fresh attack weeks after missiles destroyed road arch</a></h3>
+                <p>Video footage shows an explosion at the bridge at around 3:30am as a combined missile and drone attack was launched....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Daily Mail UK</div>
+                <h3><a href='https://www.dailymail.com/tvshowbiz/article-16379325/Kylie-Jenner-Birkin-Louis-Vuitton-Kim-Kardashian.html?ns_mchannel=rss&amp;ns_campaign=1490&amp;ito=1490' target='_blank' rel='noopener'>Kylie Jenner ditches her $300,000 giant Birkin for a micro Louis Vuitton as she leaves hotel in nude top and PVC skirt with former nemesis Jordyn Woods</a></h3>
+                <p>Kylie Jenner looked incredible in a figure-hugging SKIMS nude top and PVC skirt as she enjoyed a girls&#x27; night out with her best pal Anastasia Karanikolaou on Thursday....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>New York Post</div>
+                <h3><a href='https://nypost.com/2026/12/19/betting/nfl-week-15-predictions-best-bets-picks-against-the-spread-for-every-game-2/' target='_blank' rel='noopener'>NFL Week 15 predictions, best bets: Picks against the spread for every game, including “MNF”</a></h3>
+                <p>Whoever thought at the beginning of the season that the Giants’ biggest obstacle to making the playoffs would not end up being the season-ending injury to their starter, Jaxson Dart, in the second gam...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>New York Post</div>
+                <h3><a href='https://nypost.com/2026/12/19/world-news/japan-issues-megaquake-warning-after-magnitude-7-4-earthquake/' target='_blank' rel='noopener'>Japan issues ‘megaquake’ warning after magnitude 7.4 earthquake</a></h3>
+                <p>A powerful offshore quake registering a magnitude of 7.4 struck near Japan’s northern main island of Hokkaido on Friday, but there was no danger of a tsunami, the country’s meteorological agency said....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>New York Post</div>
+                <h3><a href='https://nypost.com/2026/12/19/us-news/arkansas-supreme-court-chief-justice-karen-baker-appeals-suspension-after-bar-exam-scandal/' target='_blank' rel='noopener'>Arkansas Supreme Court chief justice challenges suspension amid bar exam scandal</a></h3>
+                <p>The chief justice of the Arkansas Supreme Court has challenged her suspension from the bench following a grade-tampering scandal that elevated bar exam scores of dozens of aspiring attorneys....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>100% Fed Up</div>
+                <h3><a href='https://100percentfedup.com/president-trump-warns-south-korea-he-could-pull/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=president-trump-warns-south-korea-he-could-pull' target='_blank' rel='noopener'>President Trump Warns South Korea He Could Pull U.S. Troops, Then Brings Up Kim Jong Un</a></h3>
+                <p>With South Korea’s president beside him at Mar-a-Lago, President Trump laid out what it would take for American troops to stay and discussed a possible meeting with Kim Jong Un....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>100% Fed Up</div>
+                <h3><a href='https://100percentfedup.com/classified-report-2026-midterms-heads-president-trump-when/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=classified-report-2026-midterms-heads-president-trump-when' target='_blank' rel='noopener'>Classified Report on 2026 Midterms Heads to President Trump – When Will Americans See the Findings?</a></h3>
+                <p>The intelligence community finished its assessment 45 days after Election Day. Congress set a separate deadline for releasing the findings to voters....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>100% Fed Up</div>
+                <h3><a href='https://100percentfedup.com/netanyahu-says-he-will-join-tel-aviv-protest/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=netanyahu-says-he-will-join-tel-aviv-protest' target='_blank' rel='noopener'>Netanyahu Says He Will Join Tel Aviv Protest Against Israel’s New Government</a></h3>
+                <p>Benjamin Netanyahu plans to join protesters in Tel Aviv in person after addressing them by video last Saturday. Security officials reportedly object to his use of the main stage....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Federalist</div>
+                <h3><a href='https://thefederalist.com/2026/12/19/jack-smiths-dragnet-swept-up-senators-fundraising-drafts-doj-lawyers-family-finances/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=jack-smiths-dragnet-swept-up-senators-fundraising-drafts-doj-lawyers-family-finances' target='_blank' rel='noopener'>Jack Smith’s Dragnet Swept Up Senator’s Fundraising Drafts, DOJ Lawyer’s Family Finances</a></h3>
+                <p>The report adds further evidence Democrats used the Jan. 6, 2021, riot as a cover for massive government persecution of innocent Americans apparently based solely on their speech....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Federalist</div>
+                <h3><a href='https://thefederalist.com/2026/12/18/tmi-michelle-obama/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=tmi-michelle-obama' target='_blank' rel='noopener'>TMI, Michelle Obama</a></h3>
+                <p>So Michelle Obama, who was born in 1964, grew up in the Victorian era, when no one ever talked about sex....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Federalist</div>
+                <h3><a href='https://thefederalist.com/2026/12/18/doj-staffer-who-greenlit-arctic-frost-shielded-clinton-helped-irs-target-conservatives/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=doj-staffer-who-greenlit-arctic-frost-shielded-clinton-helped-irs-target-conservatives' target='_blank' rel='noopener'>DOJ Staffer Who Greenlit Arctic Frost Shielded Clinton, Helped IRS Target Conservatives</a></h3>
+                <p>Pilger also offered his assistance to the IRS&#x27;s Lois Lerner in building potential criminal cases against conservative nonprofits....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Blaze</div>
+                <h3><a href='https://www.theblaze.com/shows/steve-deace-show/why-steve-deace-says-one-4-statistic-explains-america-s-unraveling' target='_blank' rel='noopener'>Steve Deace says one 4% statistic explains &#x27;why this country is broken&#x27;</a></h3>
+                <p>On Dec. 2, George Barna&#x27;s Cultural Research Center at Arizona Christian University released a study on how different faith groups voted in the 2026 midterms: who turned out, which party they back...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Blaze</div>
+                <h3><a href='https://www.theblaze.com/news/robin-williams-advice-child-actor' target='_blank' rel='noopener'>Former child star: Robin Williams warned me about Hollywood — and I listened</a></h3>
+                <p>Child actor Charlie Korsmo had already starred alongside Warren Beatty and Bill Murray when he received some unexpected career advice from two of the biggest stars in Hollywood. “Get out while you sti...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Blaze</div>
+                <h3><a href='https://www.theblaze.com/news/robert-pattinson-masculinity-heroism-film' target='_blank' rel='noopener'>Is the next James Bond the man to bring ‘virile heroism’ back to Hollywood?</a></h3>
+                <p>Fans worried that James Bond is circling the woke drain may find some comfort in what the man taking over the role thinks is missing from Hollywood these days. Two words: &quot;Virile heroism.” &#x27;...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Hot Air</div>
+                <h3><a href='https://hotair.com/ed-morrissey/2026/12/18/fridays-final-word-n3822055' target='_blank' rel='noopener'>Friday&#x27;s Final Word</a></h3>
+                <p>Friday&#x27;s Final Word...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Hot Air</div>
+                <h3><a href='https://hotair.com/john-s-2/2026/12/18/ukraine-hits-the-kerch-bridge-again-traffic-stopped-n3822068' target='_blank' rel='noopener'>Ukraine Hits the Kerch Bridge Again, Traffic Stopped</a></h3>
+                <p>Ukraine Hits the Kerch Bridge Again, Traffic Stopped...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Hot Air</div>
+                <h3><a href='https://hotair.com/tree-hugging-sister/2026/12/18/luigi-mangione-gets-35-years-n3822066' target='_blank' rel='noopener'>Luigi Mangione Gets 35 Years</a></h3>
+                <p>Luigi Mangione Gets 35 Years...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Judicial Watch</div>
+                <h3><a href='https://www.judicialwatch.org/trump-shooter-researched-kennedy-assassination/' target='_blank' rel='noopener'>Trump Shooter Researched Kennedy Assassination</a></h3>
+                <p>Trump Shooter Researched Kennedy Assassination Judicial Watch Victory: Records Show Court Restrictions to Protect Omar Judicial Watch Sues…...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Judicial Watch</div>
+                <h3><a href='https://www.judicialwatch.org/in-yet-another-covid-relief-fraud-case-250-mil-to-feed-poor-kids-siphoned-in-minn/' target='_blank' rel='noopener'>In Yet Another COVID Relief Fraud Case $250 Mil to Feed Poor Kids Siphoned in Minn.</a></h3>
+                <p>The costly effects of the Biden administration’s multitrillion-dollar COVID-19 relief program continue to slam American taxpayers with yet…...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Judicial Watch</div>
+                <h3><a href='https://www.judicialwatch.org/sues-homeland-security-body-cam-footage-ilhan-omar-home-search/' target='_blank' rel='noopener'>Judicial Watch Sues Homeland Security for Body-Cam Footage of Ilhan Omar Home Search</a></h3>
+                <p>(Washington, DC) – Judicial Watch announced today that it filed a Freedom of Information Act (FOIA) lawsuit against…...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>American Thinker</div>
+                <h3><a href='https://www.americanthinker.com/articles/2026/12/enough-with-the-nonsense-about-china/' target='_blank' rel='noopener'>Enough With The Nonsense About China</a></h3>
+                <p>Photo Credit: Christophe Meneboeuf By John Conlin Don’t swallow the nonsense that we stumbled into this. Republican and Democratic administrations alike chose this road....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>American Thinker</div>
+                <h3><a href='https://www.americanthinker.com/articles/2026/12/republicans-must-deliver-on-maha-to-win-in-2028/' target='_blank' rel='noopener'>Republicans Must Deliver On MAHA To Win In 2028</a></h3>
+                <p>Photo Credit: AI for American Thinker By John Klar It’s easy, bipartisan, and populist (in a good way)....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>American Thinker</div>
+                <h3><a href='https://www.americanthinker.com/articles/2026/12/cuba-the-streets-are-speaking-and-the-regime-is-afraid/' target='_blank' rel='noopener'>Cuba: The Streets Are Speaking And The Regime Is Afraid</a></h3>
+                <p>Photo Credit: Cuba, illustration AI-generated illustration By Luis Gonzalez Growing protests, work stoppages, public defiance, and a reactionary crackdown reveal a Cuban population increasingly unwill...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Epoch Times</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNk9KRVVCWTFHZ0ZjYVJTeXBJRW1XWVpTYVRCaFVOaV9TWkc4ZXN3a2o3cURSNnRLRXh1LURkQjRFQ0NrSVd2WmZrSXVDWFV5cVluY1pmOGRQdG1yeWJvUnU3OGswWFJkcGk1MzZ1SGhpaHpXckJJSjlvVDQzdXJrU2hzVHMzZHVIUFJvRXNjdm13Qy1DRjhIeVRuWEVCRmdWWUk5QVpGc29XTmFqdWVWc2s5eXE0emJRaEh6X04xUVFONnFPT2JwWDVaMkJ6VzkyZXJlbXpVdw?oc=5' target='_blank' rel='noopener'>Beijing Devised Plan to Exploit Security Channels With US to Target Shen Yun: Internal Document - The Epoch Times</a></h3>
+                <p>Beijing Devised Plan to Exploit Security Channels With US to Target Shen Yun: Internal Document The Epoch Times...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Epoch Times</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMirwFBVV95cUxNLUF5cEYteVZCaXhjdVZmaFlfcFpkS2J3OGxJaHpzLU1iYi0yRHZXY29PeVU4Z1JHVl9MdXNJR05rVGYyeHlhbHVKbF9EcEVDT2Z6ckJ2R05YR2phVlF3MFFPeUVpR2hwQ0s3cy1mNmlkOVhBczB1X29Ybjg3RUNsLThtdUNNTjJoSW83WUowVHZYZVhaZmdRVVQwaWU5cTV2NmNPdUo2eGJRZmQweFlF?oc=5' target='_blank' rel='noopener'>Vaccine Panel Picks Woman Who Supports Refusing Vaccines as New Chair - The Epoch Times</a></h3>
+                <p>Vaccine Panel Picks Woman Who Supports Refusing Vaccines as New Chair The Epoch Times...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Epoch Times</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ZWFMxWlpDRlozcDR3T0RMNV94THJQbmRtYjAwY3JfSTZzZnAyZE5YU2lsQVczRHVvcUFOeng2ZktFa1RjeTlUVEJkOGoyUVFoY3YySFpmZXdBOXo4MU40NE9kUW8?oc=5' target='_blank' rel='noopener'>Subscribe to The Epoch Times - The Epoch Times</a></h3>
+                <p>Subscribe to The Epoch Times The Epoch Times...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Internet Archive TV News (hourly summary)</div>
+                <h3><a href='https://mastodon.archive.org/@tv/117812637475292582' target='_blank' rel='noopener'>TV news hourly summary · Dec 19, 11:03 UTC</a></h3>
+                <p>Luigi Mangione was sentenced to 35 years and five months in prison for murdering a healthcare CEO. Jacky Liang was laid to rest after a fatal subway attack; three teens were charged in connection with...</p>
+            </div>
+            </div>
+
+        <footer>
+            Automated Segmented Pipeline powered by HTML Scrapers, 11 Global RSS Feeds &amp; Google Gemini AI &bull; 2026-12-19
+        </footer>
+    </div>
+</body>
+</html>

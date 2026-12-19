@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-19",
+    "timestamp": "2026-12-19T11:30:26.999330+00:00",
+    "stories_count": 8,
+    "headlines": [
+      "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+      "Chinese premiere of Dune: Part Three cancelled",
+      "China cancels premiere, early screenings of \"Dune: Part Three\" over reported Dalai Lama link - Reuters",
+      "Fire breaks out at Safran plant in eastern France, local authorities say - Reuters",
+      "Louise Redknapp enjoys late night out with hunky Apple marketing director James Bundy at private members' club following split from Drew Michael"
+    ],
+    "archive_html_path": "data/archive/2026-12-19/index.html",
+    "data_json_path": "data/archive/2026-12-19/data.json"
+  },
+  {
     "date": "2026-12-18",
     "timestamp": "2026-12-18T11:57:39.844142+00:00",
     "stories_count": 8,

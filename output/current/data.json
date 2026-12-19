@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-19T08:10:47.160715+00:00",
+  "last_updated": "2026-12-19T11:30:26.996949+00:00",
   "source": "https://www.alexjoneslive.com/",
   "date": "2026-12-19",
-  "stories_hash": "85c71c29b4c514b43703e760435ea9a7",
+  "stories_hash": "6bd46655baca0276eff0ab3621638dae",
   "stories_count": 8,
   "scraped_articles_count": 0,
   "rss_articles_count": 34,
@@ -26,18 +26,18 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/026f/live/b6169770-fb2d-11f1-8cff-032d5705a4e0.jpg",
-      "scraped_at": "2026-12-19T08:10:42.977360+00:00"
+      "scraped_at": "2026-12-19T11:28:32.213758+00:00"
     },
     {
-      "id": "f06e89a6bcfb",
-      "headline": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
-      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
-      "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
-      "link": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
-      "excerpt": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
-      "summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
-      "relative_time": "Sat, 19 Dec 2026 00:12:39 GMT",
-      "published": "Sat, 19 Dec 2026 00:12:39 GMT",
+      "id": "6d6eb200567a",
+      "headline": "Chinese premiere of Dune: Part Three cancelled",
+      "title": "Chinese premiere of Dune: Part Three cancelled",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+      "excerpt": "Cinemas in several Chinese cities have also pulled advance screenings.",
+      "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
+      "relative_time": "Sat, 19 Dec 2026 08:04:25 GMT",
+      "published": "Sat, 19 Dec 2026 08:04:25 GMT",
       "author": "BBC World News",
       "feed": "BBC World News",
       "feedName": "BBC World News",
@@ -45,19 +45,19 @@
       "category": "Global",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/66ea/live/651e0590-fb39-11f1-aee0-8b21f96a9291.jpg",
-      "scraped_at": "2026-12-19T08:10:42.977414+00:00"
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg",
+      "scraped_at": "2026-12-19T11:28:32.213790+00:00"
     },
     {
-      "id": "f4bf5f37d766",
-      "headline": "Ukraine strikes Russian bridge to Crimea, Russia says",
-      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-      "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-      "excerpt": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-      "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-      "relative_time": "Sat, 19 Dec 2026 05:13:33 GMT",
-      "published": "Sat, 19 Dec 2026 05:13:33 GMT",
+      "id": "5155e23b2d23",
+      "headline": "US says thousands of Somali refugees could be deported",
+      "title": "US says thousands of Somali refugees could be deported",
+      "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+      "excerpt": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
+      "summary": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
+      "relative_time": "Sat, 19 Dec 2026 07:27:23 GMT",
+      "published": "Sat, 19 Dec 2026 07:27:23 GMT",
       "author": "BBC World News",
       "feed": "BBC World News",
       "feedName": "BBC World News",
@@ -65,19 +65,19 @@
       "category": "Global",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg",
-      "scraped_at": "2026-12-19T08:10:42.977443+00:00"
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d5f1/live/c31d2760-fb71-11f1-ac4f-8f30bb2726a5.jpg",
+      "scraped_at": "2026-12-19T11:28:32.213810+00:00"
     },
     {
-      "id": "f58cdaa488bd",
-      "headline": "Rubio lays groundwork to deport Somali refugees from US - Reuters",
-      "title": "Rubio lays groundwork to deport Somali refugees from US - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSU5ueXdvN3RETUZOb2tySUhrckE4RUIwUHVmUm5rNHZOdThPYmZxWnc1VUs4VWFacllRUEJxR1JjbTJFRm9qWmNRSWZibHAzME5QSUxLbzhfRzFDcXBfZ2w4N0pDVFJ5QVlIbFpiVlREQmUwanAybVR6ZHdUbmxJMWh5NHp1bXBQcWIwWkZieE5RNGRBTFJXNnRBV0RkaEExcmlrQ0NB?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSU5ueXdvN3RETUZOb2tySUhrckE4RUIwUHVmUm5rNHZOdThPYmZxWnc1VUs4VWFacllRUEJxR1JjbTJFRm9qWmNRSWZibHAzME5QSUxLbzhfRzFDcXBfZ2w4N0pDVFJ5QVlIbFpiVlREQmUwanAybVR6ZHdUbmxJMWh5NHp1bXBQcWIwWkZieE5RNGRBTFJXNnRBV0RkaEExcmlrQ0NB?oc=5",
-      "excerpt": "Rubio lays groundwork to deport Somali refugees from US Reuters",
-      "summary": "Rubio lays groundwork to deport Somali refugees from US Reuters",
-      "relative_time": "Sat, 19 Dec 2026 03:52:12 GMT",
-      "published": "Sat, 19 Dec 2026 03:52:12 GMT",
+      "id": "93514ab85595",
+      "headline": "China cancels premiere, early screenings of \"Dune: Part Three\" over reported Dalai Lama link - Reuters",
+      "title": "China cancels premiere, early screenings of \"Dune: Part Three\" over reported Dalai Lama link - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZTlsNmFVYXVQT0tGVUpuQkFQanNRZzVFS0gtSGZZQnNKMk9aaTlIRkdNdG9Id1dtby02ZVJYUm9SNXVGSm5Qb1c3RXlWenp6cEFXb01DTXZZaG8tZDhndXBRLU1hcUNlZDRRWnJPWGhhZmlaMWl0YXI2Z1hod081UHRfUjN1SU1zYlU2UTJPQjBEUXA1Wm5vUHhVYVFoaHZsd2xZcUlJc2s4Wm9mSGlZaGlVelY4cTY2UGxibVMta3ROOE42X0x0Z1QxandaSGFoT1BNbG93?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZTlsNmFVYXVQT0tGVUpuQkFQanNRZzVFS0gtSGZZQnNKMk9aaTlIRkdNdG9Id1dtby02ZVJYUm9SNXVGSm5Qb1c3RXlWenp6cEFXb01DTXZZaG8tZDhndXBRLU1hcUNlZDRRWnJPWGhhZmlaMWl0YXI2Z1hod081UHRfUjN1SU1zYlU2UTJPQjBEUXA1Wm5vUHhVYVFoaHZsd2xZcUlJc2s4Wm9mSGlZaGlVelY4cTY2UGxibVMta3ROOE42X0x0Z1QxandaSGFoT1BNbG93?oc=5",
+      "excerpt": "China cancels premiere, early screenings of \"Dune: Part Three\" over reported Dalai Lama link Reuters",
+      "summary": "China cancels premiere, early screenings of \"Dune: Part Three\" over reported Dalai Lama link Reuters",
+      "relative_time": "Sat, 19 Dec 2026 10:59:40 GMT",
+      "published": "Sat, 19 Dec 2026 10:59:40 GMT",
       "author": "Reuters Top News",
       "feed": "Reuters Top News",
       "feedName": "Reuters Top News",
@@ -86,18 +86,18 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-19T08:10:43.449491+00:00"
+      "scraped_at": "2026-12-19T11:28:32.332229+00:00"
     },
     {
-      "id": "403848b5abef",
-      "headline": "FAA imposes ground stop at Los Angeles airport over radar outage - Reuters",
-      "title": "FAA imposes ground stop at Los Angeles airport over radar outage - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObnNoTTIwRVhPZjQyOHlRblFrejU1M2dQem92VGg4NkhlLWZlQk5HXzhtQ0JJMWFtdHRKS2U3V3BZemRNNWNpbU5YTC1sWFV2Z3A3aTNyemhOYVYwLTFtWGU0SUtoc1lab1BzUldMQ1U0eVhsNC15ZzlJWlZTdHE5cVZ4U21Udkh6eGRhazhOS3FiZGpNY1RRdDY3Q3VOejBQYXVucHoyZlREZw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObnNoTTIwRVhPZjQyOHlRblFrejU1M2dQem92VGg4NkhlLWZlQk5HXzhtQ0JJMWFtdHRKS2U3V3BZemRNNWNpbU5YTC1sWFV2Z3A3aTNyemhOYVYwLTFtWGU0SUtoc1lab1BzUldMQ1U0eVhsNC15ZzlJWlZTdHE5cVZ4U21Udkh6eGRhazhOS3FiZGpNY1RRdDY3Q3VOejBQYXVucHoyZlREZw?oc=5",
-      "excerpt": "FAA imposes ground stop at Los Angeles airport over radar outage Reuters",
-      "summary": "FAA imposes ground stop at Los Angeles airport over radar outage Reuters",
-      "relative_time": "Sat, 19 Dec 2026 02:34:43 GMT",
-      "published": "Sat, 19 Dec 2026 02:34:43 GMT",
+      "id": "33196ff61b35",
+      "headline": "Fire breaks out at Safran plant in eastern France, local authorities say - Reuters",
+      "title": "Fire breaks out at Safran plant in eastern France, local authorities say - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQM3QyYkQ0bHRlN2cwSHBJb2lCQ3lBaFZWdHRVdHh5NUYzNTFmdGpTbzNPcnFoMUUzRlVMU3NmclI0Q1Y5WFBsX3lqNFRILUFGdjJQeWZlb3l2aEsxMWZzb3ZHaW9hODVwZWhkdVZxdmhLa3Z3Q3lBSF85S2tjekQtV1psR19oRnh6ZjdUdGlEc2dSbDBkVEgzeGFlbkNlcGR2SXpFbUlUQ0htSW50V1lndmdzN1lFS2tzYlktZ2k5eVR2RXBaZHZV?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQM3QyYkQ0bHRlN2cwSHBJb2lCQ3lBaFZWdHRVdHh5NUYzNTFmdGpTbzNPcnFoMUUzRlVMU3NmclI0Q1Y5WFBsX3lqNFRILUFGdjJQeWZlb3l2aEsxMWZzb3ZHaW9hODVwZWhkdVZxdmhLa3Z3Q3lBSF85S2tjekQtV1psR19oRnh6ZjdUdGlEc2dSbDBkVEgzeGFlbkNlcGR2SXpFbUlUQ0htSW50V1lndmdzN1lFS2tzYlktZ2k5eVR2RXBaZHZV?oc=5",
+      "excerpt": "Fire breaks out at Safran plant in eastern France, local authorities say Reuters",
+      "summary": "Fire breaks out at Safran plant in eastern France, local authorities say Reuters",
+      "relative_time": "Sat, 19 Dec 2026 09:55:54 GMT",
+      "published": "Sat, 19 Dec 2026 09:55:54 GMT",
       "author": "Reuters Top News",
       "feed": "Reuters Top News",
       "feedName": "Reuters Top News",
@@ -106,18 +106,18 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-19T08:10:43.449538+00:00"
+      "scraped_at": "2026-12-19T11:28:32.332266+00:00"
     },
     {
-      "id": "5c8805ae11b7",
-      "headline": "Anthropic expands Claude safeguards on AI research - Reuters",
-      "title": "Anthropic expands Claude safeguards on AI research - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYjFsOWpZZmhyZEVFSTVtWnRpWVZfWXNXLTRpLXktd2c5cUUweC0xOEhiSEFqTWZydzAyaS1mRzZmUXJZNDg4a3VtMmJMQmFEeUpLRmdJOUlXYzZkeVRUZWdoMWtRYVVPdkh1QVRqODZvNUJiY0llOWtmX3BCUnBtQkdkNTkzM29YMmlocUNoNzd0S0dYWUwxLURNYkFsb3hjdzZSWjNFWFZhMTA?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYjFsOWpZZmhyZEVFSTVtWnRpWVZfWXNXLTRpLXktd2c5cUUweC0xOEhiSEFqTWZydzAyaS1mRzZmUXJZNDg4a3VtMmJMQmFEeUpLRmdJOUlXYzZkeVRUZWdoMWtRYVVPdkh1QVRqODZvNUJiY0llOWtmX3BCUnBtQkdkNTkzM29YMmlocUNoNzd0S0dYWUwxLURNYkFsb3hjdzZSWjNFWFZhMTA?oc=5",
-      "excerpt": "Anthropic expands Claude safeguards on AI research Reuters",
-      "summary": "Anthropic expands Claude safeguards on AI research Reuters",
-      "relative_time": "Sat, 19 Dec 2026 05:19:09 GMT",
-      "published": "Sat, 19 Dec 2026 05:19:09 GMT",
+      "id": "2aff60448eac",
+      "headline": "Cambridge University chancellor steps back from duties over 'serious misconduct' allegations - Reuters",
+      "title": "Cambridge University chancellor steps back from duties over 'serious misconduct' allegations - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQeG1Sa0dkcWFLRS03YlVtQnozdE92dnJsbktBLUUtdkY5WV9kRUNzbFo2Um5adUlvZzNMekh5VlN2RUlndjJmU0VSVkZocFYydXdmZEViaEFJeHFTRkRWMVJqZVJnT3RlUjhXS2FWeThSeG9JdGhLVEJsQkd5XzZxM0ZDcUFOUG1jOTFKeXVoSmxwN0hUUWpVZ1dVRHM3eXVCd1NBdlVwak5NUFc4Q1dSb0dUSTdyUXV0ekF5RExTeUFZR213a2VlSFRsYUE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQeG1Sa0dkcWFLRS03YlVtQnozdE92dnJsbktBLUUtdkY5WV9kRUNzbFo2Um5adUlvZzNMekh5VlN2RUlndjJmU0VSVkZocFYydXdmZEViaEFJeHFTRkRWMVJqZVJnT3RlUjhXS2FWeThSeG9JdGhLVEJsQkd5XzZxM0ZDcUFOUG1jOTFKeXVoSmxwN0hUUWpVZ1dVRHM3eXVCd1NBdlVwak5NUFc4Q1dSb0dUSTdyUXV0ekF5RExTeUFZR213a2VlSFRsYUE?oc=5",
+      "excerpt": "Cambridge University chancellor steps back from duties over 'serious misconduct' allegations Reuters",
+      "summary": "Cambridge University chancellor steps back from duties over 'serious misconduct' allegations Reuters",
+      "relative_time": "Sat, 19 Dec 2026 08:52:44 GMT",
+      "published": "Sat, 19 Dec 2026 08:52:44 GMT",
       "author": "Reuters Top News",
       "feed": "Reuters Top News",
       "feedName": "Reuters Top News",
@@ -126,7 +126,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-19T08:10:43.449565+00:00"
+      "scraped_at": "2026-12-19T11:28:32.332289+00:00"
     },
     {
       "id": "c8df611234ed",
@@ -146,7 +146,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://i.dailymail.com/1s/2026/12/18/09/113162597-0-image-a-26_1797587039939.jpg",
-      "scraped_at": "2026-12-19T08:10:43.875603+00:00"
+      "scraped_at": "2026-12-19T11:28:32.887448+00:00"
     },
     {
       "id": "586f3b47ae74",
@@ -166,7 +166,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://i.dailymail.com/1s/2026/12/18/12/113165599-0-image-a-3_1797598151697.jpg",
-      "scraped_at": "2026-12-19T08:10:43.875661+00:00"
+      "scraped_at": "2026-12-19T11:28:32.887490+00:00"
     },
     {
       "id": "c0ce49a27f84",
@@ -186,18 +186,38 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://i.dailymail.com/1s/2026/12/18/10/113163221-0-image-a-6_1797589416643.jpg",
-      "scraped_at": "2026-12-19T08:10:43.875713+00:00"
+      "scraped_at": "2026-12-19T11:28:32.887523+00:00"
     },
     {
-      "id": "b6f0efcca974",
-      "headline": "Ohio mom accused in fatal shootings of 2 girls outside school fired at 1 victim who was fleeing, prosecutor says",
-      "title": "Ohio mom accused in fatal shootings of 2 girls outside school fired at 1 victim who was fleeing, prosecutor says",
-      "url": "https://nypost.com/2026/12/19/us-news/ohio-woman-allesha-young-accused-of-killing-2-girls-outside-school-fired-at-1-victim-who-was-fleeing/",
-      "link": "https://nypost.com/2026/12/19/us-news/ohio-woman-allesha-young-accused-of-killing-2-girls-outside-school-fired-at-1-victim-who-was-fleeing/",
-      "excerpt": "Allesha Young, charged in the fatal shooting of two girls at a Columbus bus stop, shot one victim in the back while she fled, a prosecutor says.",
-      "summary": "Allesha Young, charged in the fatal shooting of two girls at a Columbus bus stop, shot one victim in the back while she fled, a prosecutor says.",
-      "relative_time": "Sat, 19 Dec 2026 03:02:22 -0500",
-      "published": "Sat, 19 Dec 2026 03:02:22 -0500",
+      "id": "a316f55dbe5a",
+      "headline": "NFL Week 15 predictions, best bets: Picks against the spread for every game, including \u201cMNF\u201d",
+      "title": "NFL Week 15 predictions, best bets: Picks against the spread for every game, including \u201cMNF\u201d",
+      "url": "https://nypost.com/2026/12/19/betting/nfl-week-15-predictions-best-bets-picks-against-the-spread-for-every-game-2/",
+      "link": "https://nypost.com/2026/12/19/betting/nfl-week-15-predictions-best-bets-picks-against-the-spread-for-every-game-2/",
+      "excerpt": "Whoever thought at the beginning of the season that the Giants\u2019 biggest obstacle to making the playoffs would not end up being the season-ending injury to their starter, Jaxson Dart, in the second game of the season, but rather having to face the functionally blacklisted Shedeur Sanders in Week 15? In essence, that\u2019s the major...",
+      "summary": "Whoever thought at the beginning of the season that the Giants\u2019 biggest obstacle to making the playoffs would not end up being the season-ending injury to their starter, Jaxson Dart, in the second game of the season, but rather having to face the functionally blacklisted Shedeur Sanders in Week 15? In essence, that\u2019s the major...",
+      "relative_time": "Sat, 19 Dec 2026 06:00:00 -0500",
+      "published": "Sat, 19 Dec 2026 06:00:00 -0500",
+      "author": "Dave Blezow",
+      "feed": "New York Post",
+      "feedName": "New York Post",
+      "feedId": "f35f2eec037f",
+      "category": "Global",
+      "ingestionType": "rss",
+      "sourceGroup": "rss",
+      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fshutterstock_editorial_NFL_Falcons_Browns_Cleveland_O_17483724q_05a6e4.jpg?w%3D1024",
+      "scraped_at": "2026-12-19T11:28:33.001567+00:00"
+    },
+    {
+      "id": "9249bd0067e6",
+      "headline": "Japan issues \u2018megaquake\u2019 warning after magnitude 7.4 earthquake",
+      "title": "Japan issues \u2018megaquake\u2019 warning after magnitude 7.4 earthquake",
+      "url": "https://nypost.com/2026/12/19/world-news/japan-issues-megaquake-warning-after-magnitude-7-4-earthquake/",
+      "link": "https://nypost.com/2026/12/19/world-news/japan-issues-megaquake-warning-after-magnitude-7-4-earthquake/",
+      "excerpt": "A powerful offshore quake registering a magnitude of 7.4 struck near Japan\u2019s northern main island of Hokkaido on Friday, but there was no danger of a tsunami, the country\u2019s meteorological agency said.",
+      "summary": "A powerful offshore quake registering a magnitude of 7.4 struck near Japan\u2019s northern main island of Hokkaido on Friday, but there was no danger of a tsunami, the country\u2019s meteorological agency said.",
+      "relative_time": "Sat, 19 Dec 2026 04:57:11 -0500",
+      "published": "Sat, 19 Dec 2026 04:57:11 -0500",
       "author": "Associated Press",
       "feed": "New York Post",
       "feedName": "New York Post",
@@ -205,19 +225,19 @@
       "category": "Global",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fallesha-deone-young-37-columbus-152581136.jpg?w%3D1024",
-      "scraped_at": "2026-12-19T08:10:44.681415+00:00"
+      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fofficial-japans-national-disaster-management-152575277.jpg?w%3D1024",
+      "scraped_at": "2026-12-19T11:28:33.001608+00:00"
     },
     {
-      "id": "36de618d4caa",
-      "headline": "Alabama man made up story of attack by Black assailant to hide college graduation lie: police",
-      "title": "Alabama man made up story of attack by Black assailant to hide college graduation lie: police",
-      "url": "https://nypost.com/2026/12/19/us-news/alabama-man-jacob-deady-made-up-story-of-attack-by-black-assailant-to-hide-college-graduation-lie-police/",
-      "link": "https://nypost.com/2026/12/19/us-news/alabama-man-jacob-deady-made-up-story-of-attack-by-black-assailant-to-hide-college-graduation-lie-police/",
-      "excerpt": "Jacob Deady, 23, was charged with felony swatting after police say he falsely reported an assault by a Black man to cover up a graduation lie.",
-      "summary": "Jacob Deady, 23, was charged with felony swatting after police say he falsely reported an assault by a Black man to cover up a graduation lie.",
-      "relative_time": "Sat, 19 Dec 2026 02:54:25 -0500",
-      "published": "Sat, 19 Dec 2026 02:54:25 -0500",
+      "id": "677442477661",
+      "headline": "Arkansas Supreme Court chief justice challenges suspension amid bar exam scandal",
+      "title": "Arkansas Supreme Court chief justice challenges suspension amid bar exam scandal",
+      "url": "https://nypost.com/2026/12/19/us-news/arkansas-supreme-court-chief-justice-karen-baker-appeals-suspension-after-bar-exam-scandal/",
+      "link": "https://nypost.com/2026/12/19/us-news/arkansas-supreme-court-chief-justice-karen-baker-appeals-suspension-after-bar-exam-scandal/",
+      "excerpt": "The chief justice of the Arkansas Supreme Court has challenged her suspension from the bench following a grade-tampering scandal that elevated bar exam scores of dozens of aspiring attorneys.",
+      "summary": "The chief justice of the Arkansas Supreme Court has challenged her suspension from the bench following a grade-tampering scandal that elevated bar exam scores of dozens of aspiring attorneys.",
+      "relative_time": "Sat, 19 Dec 2026 04:36:47 -0500",
+      "published": "Sat, 19 Dec 2026 04:36:47 -0500",
       "author": "Associated Press",
       "feed": "New York Post",
       "feedName": "New York Post",
@@ -225,28 +245,28 @@
       "category": "Global",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fpolice-jacob-deady-23-claimed-152629085.jpg?w%3D763",
-      "scraped_at": "2026-12-19T08:10:44.681465+00:00"
+      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fsupreme-court-chief-justice-karen-152381169.jpg?w%3D818",
+      "scraped_at": "2026-12-19T11:28:33.001636+00:00"
     },
     {
-      "id": "c1cd0045352f",
-      "headline": "Natalee Holloway\u2019s death under new investigation as Dutch authorities build case against Joran van der Sloot",
-      "title": "Natalee Holloway\u2019s death under new investigation as Dutch authorities build case against Joran van der Sloot",
-      "url": "https://nypost.com/2026/12/19/us-news/natalee-holloways-death-under-new-investigation-in-netherlands-around-joran-van-der-sloot/",
-      "link": "https://nypost.com/2026/12/19/us-news/natalee-holloways-death-under-new-investigation-in-netherlands-around-joran-van-der-sloot/",
-      "excerpt": "The Dutch Public Prosecution Service said a team traveled to the United States and Aruba to gather investigative data, adding both countries fully cooperated.",
-      "summary": "The Dutch Public Prosecution Service said a team traveled to the United States and Aruba to gather investigative data, adding both countries fully cooperated.",
-      "relative_time": "Sat, 19 Dec 2026 02:43:41 -0500",
-      "published": "Sat, 19 Dec 2026 02:43:41 -0500",
-      "author": "ageartynyp, Fox News",
-      "feed": "New York Post",
-      "feedName": "New York Post",
-      "feedId": "f35f2eec037f",
-      "category": "Global",
+      "id": "822a684e440a",
+      "headline": "President Trump Warns South Korea He Could Pull U.S. Troops, Then Brings Up Kim Jong Un",
+      "title": "President Trump Warns South Korea He Could Pull U.S. Troops, Then Brings Up Kim Jong Un",
+      "url": "https://100percentfedup.com/president-trump-warns-south-korea-he-could-pull/?utm_source=rss&utm_medium=rss&utm_campaign=president-trump-warns-south-korea-he-could-pull",
+      "link": "https://100percentfedup.com/president-trump-warns-south-korea-he-could-pull/?utm_source=rss&utm_medium=rss&utm_campaign=president-trump-warns-south-korea-he-could-pull",
+      "excerpt": "With South Korea\u2019s president beside him at Mar-a-Lago, President Trump laid out what it would take for American troops to stay and discussed a possible meeting with Kim Jong Un.",
+      "summary": "With South Korea\u2019s president beside him at Mar-a-Lago, President Trump laid out what it would take for American troops to stay and discussed a possible meeting with Kim Jong Un.",
+      "relative_time": "Sat, 19 Dec 2026 10:53:09 +0000",
+      "published": "Sat, 19 Dec 2026 10:53:09 +0000",
+      "author": "Jack",
+      "feed": "100% Fed Up",
+      "feedName": "100% Fed Up",
+      "feedId": "fa340e6e9ab1",
+      "category": "Alternative",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F2012-dutch-national-joran-van-152628241.jpg?w%3D1024",
-      "scraped_at": "2026-12-19T08:10:44.681518+00:00"
+      "imageUrl": "https://100percentfedup.com/wp-content/uploads/2026/12/trump-kim-handshake-korea-talks-121926.jpg",
+      "scraped_at": "2026-12-19T11:28:33.465382+00:00"
     },
     {
       "id": "144777755c2a",
@@ -266,7 +286,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://100percentfedup.com/wp-content/uploads/2026/12/president-trump-final-midterm-push.jpg",
-      "scraped_at": "2026-12-19T08:10:44.949629+00:00"
+      "scraped_at": "2026-12-19T11:28:33.465428+00:00"
     },
     {
       "id": "426643f4df0c",
@@ -286,27 +306,27 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://100percentfedup.com/wp-content/uploads/2026/12/netanyahu-tel-aviv-1600x900-1.png",
-      "scraped_at": "2026-12-19T08:10:44.949690+00:00"
+      "scraped_at": "2026-12-19T11:28:33.465459+00:00"
     },
     {
-      "id": "531ee02f8c97",
-      "headline": "Lost Fragment of Bible Book Foretelling Christ\u2019s Return Found in Egypt",
-      "title": "Lost Fragment of Bible Book Foretelling Christ\u2019s Return Found in Egypt",
-      "url": "https://100percentfedup.com/lost-fragment-bible-book-foretelling-christs-return-found/?utm_source=rss&utm_medium=rss&utm_campaign=lost-fragment-bible-book-foretelling-christs-return-found",
-      "link": "https://100percentfedup.com/lost-fragment-bible-book-foretelling-christs-return-found/?utm_source=rss&utm_medium=rss&utm_campaign=lost-fragment-bible-book-foretelling-christs-return-found",
-      "excerpt": "Someone in Egypt saved a sheet of papyrus after a property deal. Later, a scribe put the other side to use.",
-      "summary": "Someone in Egypt saved a sheet of papyrus after a property deal. Later, a scribe put the other side to use.",
-      "relative_time": "Sat, 19 Dec 2026 01:38:03 +0000",
-      "published": "Sat, 19 Dec 2026 01:38:03 +0000",
-      "author": "Isaac",
-      "feed": "100% Fed Up",
-      "feedName": "100% Fed Up",
-      "feedId": "fa340e6e9ab1",
+      "id": "5203aa79e7e8",
+      "headline": "Jack Smith\u2019s Dragnet Swept Up Senator\u2019s Fundraising Drafts, DOJ Lawyer\u2019s Family Finances",
+      "title": "Jack Smith\u2019s Dragnet Swept Up Senator\u2019s Fundraising Drafts, DOJ Lawyer\u2019s Family Finances",
+      "url": "https://thefederalist.com/2026/12/19/jack-smiths-dragnet-swept-up-senators-fundraising-drafts-doj-lawyers-family-finances/?utm_source=rss&utm_medium=rss&utm_campaign=jack-smiths-dragnet-swept-up-senators-fundraising-drafts-doj-lawyers-family-finances",
+      "link": "https://thefederalist.com/2026/12/19/jack-smiths-dragnet-swept-up-senators-fundraising-drafts-doj-lawyers-family-finances/?utm_source=rss&utm_medium=rss&utm_campaign=jack-smiths-dragnet-swept-up-senators-fundraising-drafts-doj-lawyers-family-finances",
+      "excerpt": "The report adds further evidence Democrats used the Jan. 6, 2021, riot as a cover for massive government persecution of innocent Americans apparently based solely on their speech.",
+      "summary": "The report adds further evidence Democrats used the Jan. 6, 2021, riot as a cover for massive government persecution of innocent Americans apparently based solely on their speech.",
+      "relative_time": "Sat, 19 Dec 2026 10:30:00 +0000",
+      "published": "Sat, 19 Dec 2026 10:30:00 +0000",
+      "author": "Joy Pullmann",
+      "feed": "The Federalist",
+      "feedName": "The Federalist",
+      "feedId": "89a563ceae0b",
       "category": "Alternative",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://100percentfedup.com/wp-content/uploads/2026/12/holy-bible-on-lectern.jpg",
-      "scraped_at": "2026-12-19T08:10:44.949731+00:00"
+      "imageUrl": "https://thefederalist.com/wp-content/uploads/2026/12/smith-testimony-1200x675.jpg",
+      "scraped_at": "2026-12-19T11:28:33.630835+00:00"
     },
     {
       "id": "dac16b19821a",
@@ -326,7 +346,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://thefederalist.com/wp-content/uploads/2026/12/Screenshot-2026-12-18-at-4.44.44-PM-e1797634280571-1200x675.png",
-      "scraped_at": "2026-12-19T08:10:45.145220+00:00"
+      "scraped_at": "2026-12-19T11:28:33.630862+00:00"
     },
     {
       "id": "f70a0b3957b9",
@@ -346,27 +366,27 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://thefederalist.com/wp-content/uploads/2026/12/Copy-of-Untitled-30-1200x675.png",
-      "scraped_at": "2026-12-19T08:10:45.145268+00:00"
+      "scraped_at": "2026-12-19T11:28:33.630884+00:00"
     },
     {
-      "id": "4b5e415faf52",
-      "headline": "The University Of Texas Still Has Doubts About The First Amendment",
-      "title": "The University Of Texas Still Has Doubts About The First Amendment",
-      "url": "https://thefederalist.com/2026/12/18/the-university-of-texas-still-has-doubts-about-the-first-amendment/?utm_source=rss&utm_medium=rss&utm_campaign=the-university-of-texas-still-has-doubts-about-the-first-amendment",
-      "link": "https://thefederalist.com/2026/12/18/the-university-of-texas-still-has-doubts-about-the-first-amendment/?utm_source=rss&utm_medium=rss&utm_campaign=the-university-of-texas-still-has-doubts-about-the-first-amendment",
-      "excerpt": "Can you offend an academic administrator without going to jail, or does any random associate dean have the authority to impose a heckler's veto over public speech?",
-      "summary": "Can you offend an academic administrator without going to jail, or does any random associate dean have the authority to impose a heckler's veto over public speech?",
-      "relative_time": "Fri, 18 Dec 2026 21:06:27 +0000",
-      "published": "Fri, 18 Dec 2026 21:06:27 +0000",
-      "author": "Chris Bray",
-      "feed": "The Federalist",
-      "feedName": "The Federalist",
-      "feedId": "89a563ceae0b",
+      "id": "7aed4472fdc2",
+      "headline": "Steve Deace says one 4% statistic explains 'why this country is broken'",
+      "title": "Steve Deace says one 4% statistic explains 'why this country is broken'",
+      "url": "https://www.theblaze.com/shows/steve-deace-show/why-steve-deace-says-one-4-statistic-explains-america-s-unraveling",
+      "link": "https://www.theblaze.com/shows/steve-deace-show/why-steve-deace-says-one-4-statistic-explains-america-s-unraveling",
+      "excerpt": "On Dec. 2, George Barna's Cultural Research Center at Arizona Christian University released a study on how different faith groups voted in the 2026 midterms: who turned out, which party they backed, and what drove their choices. One finding stunned BlazeTV host Steve Deace. Out of the nine influences on voters the survey measured, church or pastor ranked dead last. Only 4% of voters said it had a meaningful effect on whether or how they voted. Further, in no faith group, evangelicals included, did even 1 in 10 credit their church or pastor as influential over their voting behavior. \u201cIf you want to know why this country is broken \u2014 and...",
+      "summary": "On Dec. 2, George Barna's Cultural Research Center at Arizona Christian University released a study on how different faith groups voted in the 2026 midterms: who turned out, which party they backed, and what drove their choices. One finding stunned BlazeTV host Steve Deace. Out of the nine influences on voters the survey measured, church or pastor ranked dead last. Only 4% of voters said it had a meaningful effect on whether or how they voted. Further, in no faith group, evangelicals included, did even 1 in 10 credit their church or pastor as influential over their voting behavior. \u201cIf you want to know why this country is broken \u2014 and...",
+      "relative_time": "Sat, 19 Dec 2026 10:00:00 +0000",
+      "published": "Sat, 19 Dec 2026 10:00:00 +0000",
+      "author": "BlazeTV Staff",
+      "feed": "The Blaze",
+      "feedName": "The Blaze",
+      "feedId": "ebb74cbdeb82",
       "category": "Alternative",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://thefederalist.com/wp-content/uploads/2026/12/Copy-of-Untitled-29-1200x675.png",
-      "scraped_at": "2026-12-19T08:10:45.145304+00:00"
+      "imageUrl": "https://www.theblaze.com/media-library/image.jpg?id=68935748&width=980",
+      "scraped_at": "2026-12-19T11:28:33.809249+00:00"
     },
     {
       "id": "892c5505dc5b",
@@ -386,7 +406,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://www.theblaze.com/media-library/image.png?id=68958265&width=980",
-      "scraped_at": "2026-12-19T08:10:45.446321+00:00"
+      "scraped_at": "2026-12-19T11:28:33.809582+00:00"
     },
     {
       "id": "dd37fcd45a6a",
@@ -406,27 +426,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://www.theblaze.com/media-library/image.png?id=68957339&width=980",
-      "scraped_at": "2026-12-19T08:10:45.446885+00:00"
-    },
-    {
-      "id": "6a1c2461f801",
-      "headline": "\u2018Who is an American?\u2019 Auron MacIntyre, Dinesh D\u2019Souza clash at AmericaFest",
-      "title": "\u2018Who is an American?\u2019 Auron MacIntyre, Dinesh D\u2019Souza clash at AmericaFest",
-      "url": "https://www.theblaze.com/shows/the-auron-macintyre-show/who-is-an-american-auron-macintyre-dinesh-dsouza-clash-at-americafest",
-      "link": "https://www.theblaze.com/shows/the-auron-macintyre-show/who-is-an-american-auron-macintyre-dinesh-dsouza-clash-at-americafest",
-      "excerpt": "Turning Point USA's sixth annual AmericaFest , the flagship conference of the group the late Charlie Kirk co-founded, has brought thousands of young conservatives to the Phoenix Convention Center this week for four days of speeches, panels, and debates. Currently one of the most divisive arguments on the conservative right is what makes someone an American. Is it a shared creed, or is it heritage and ties to the nation going back generations? Friday night, that argument went to the main stage, as BlazeTV host Auron MacIntyre and filmmaker Dinesh D'Souza squared off over the question \"Who is an American?\" with fellow BlazeTV host Steve Deace...",
-      "summary": "Turning Point USA's sixth annual AmericaFest , the flagship conference of the group the late Charlie Kirk co-founded, has brought thousands of young conservatives to the Phoenix Convention Center this week for four days of speeches, panels, and debates. Currently one of the most divisive arguments on the conservative right is what makes someone an American. Is it a shared creed, or is it heritage and ties to the nation going back generations? Friday night, that argument went to the main stage, as BlazeTV host Auron MacIntyre and filmmaker Dinesh D'Souza squared off over the question \"Who is an American?\" with fellow BlazeTV host Steve Deace...",
-      "relative_time": "Sat, 19 Dec 2026 02:29:41 +0000",
-      "published": "Sat, 19 Dec 2026 02:29:41 +0000",
-      "author": "BlazeTV Staff",
-      "feed": "The Blaze",
-      "feedName": "The Blaze",
-      "feedId": "ebb74cbdeb82",
-      "category": "Alternative",
-      "ingestionType": "rss",
-      "sourceGroup": "rss",
-      "imageUrl": "https://www.theblaze.com/media-library/image.jpg?id=68964100&width=980",
-      "scraped_at": "2026-12-19T08:10:45.447388+00:00"
+      "scraped_at": "2026-12-19T11:28:33.809912+00:00"
     },
     {
       "id": "dc08ad51d385",
@@ -446,7 +446,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://media.townhall.com/cdn/hodl/2026/352/0ae157ba-468b-4545-a932-643949174f49.jpg",
-      "scraped_at": "2026-12-19T08:10:45.571142+00:00"
+      "scraped_at": "2026-12-19T11:28:33.915956+00:00"
     },
     {
       "id": "e81a9abc54ce",
@@ -466,7 +466,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://media.townhall.com/cdn/hodl/2018/136/fcd24f0e-7f04-4d97-b922-bb284bc5b238.jpg",
-      "scraped_at": "2026-12-19T08:10:45.571169+00:00"
+      "scraped_at": "2026-12-19T11:28:33.915977+00:00"
     },
     {
       "id": "0de991d3d075",
@@ -486,7 +486,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://media.townhall.com/cdn/hodl/2026/352/ef1b5b19-fa2e-40e7-aefd-ebc48ce52e29.jpg",
-      "scraped_at": "2026-12-19T08:10:45.571181+00:00"
+      "scraped_at": "2026-12-19T11:28:33.915985+00:00"
     },
     {
       "id": "8e70d7dbe0e5",
@@ -506,7 +506,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-19T08:10:45.764245+00:00"
+      "scraped_at": "2026-12-19T11:28:34.183249+00:00"
     },
     {
       "id": "8268a62fb827",
@@ -526,7 +526,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-19T08:10:45.764311+00:00"
+      "scraped_at": "2026-12-19T11:28:34.183294+00:00"
     },
     {
       "id": "9cba648ed7d4",
@@ -546,18 +546,18 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-19T08:10:45.764361+00:00"
+      "scraped_at": "2026-12-19T11:28:34.183322+00:00"
     },
     {
-      "id": "1f36d645bbe8",
-      "headline": "The Plumbers Were Right",
-      "title": "The Plumbers Were Right",
-      "url": "https://www.americanthinker.com/articles/2026/12/the-plumbers-were-right/",
-      "link": "https://www.americanthinker.com/articles/2026/12/the-plumbers-were-right/",
-      "excerpt": "Photo Credit: Raw Pixel By Micheal S. Parkhurst The jobs we looked down on are the ones AI cannot do.",
-      "summary": "Photo Credit: Raw Pixel By Micheal S. Parkhurst The jobs we looked down on are the ones AI cannot do.",
-      "relative_time": "Fri, 18 Dec 2026 00:00:00 -0500",
-      "published": "Fri, 18 Dec 2026 00:00:00 -0500",
+      "id": "bb3389a4e724",
+      "headline": "Enough With The Nonsense About China",
+      "title": "Enough With The Nonsense About China",
+      "url": "https://www.americanthinker.com/articles/2026/12/enough-with-the-nonsense-about-china/",
+      "link": "https://www.americanthinker.com/articles/2026/12/enough-with-the-nonsense-about-china/",
+      "excerpt": "Photo Credit: Christophe Meneboeuf By John Conlin Don\u2019t swallow the nonsense that we stumbled into this. Republican and Democratic administrations alike chose this road.",
+      "summary": "Photo Credit: Christophe Meneboeuf By John Conlin Don\u2019t swallow the nonsense that we stumbled into this. Republican and Democratic administrations alike chose this road.",
+      "relative_time": "Sat, 19 Dec 2026 00:00:00 -0500",
+      "published": "Sat, 19 Dec 2026 00:00:00 -0500",
       "author": "American Thinker",
       "feed": "American Thinker",
       "feedName": "American Thinker",
@@ -565,19 +565,19 @@
       "category": "Alternative",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://images.americanthinker.com/kx/kxnij0ikbnvkkwybawzx_640.jpg",
-      "scraped_at": "2026-12-19T08:10:45.937229+00:00"
+      "imageUrl": "https://images.americanthinker.com/vl/vlzlfbfqumg8bozmf9he_640.jpg",
+      "scraped_at": "2026-12-19T11:28:34.596903+00:00"
     },
     {
-      "id": "f8ff6d6b7eab",
-      "headline": "America\u2019s Elections Shouldn\u2019t Be A Black Box",
-      "title": "America\u2019s Elections Shouldn\u2019t Be A Black Box",
-      "url": "https://www.americanthinker.com/articles/2026/12/america-s-elections-shouldn-t-be-a-black-box/",
-      "link": "https://www.americanthinker.com/articles/2026/12/america-s-elections-shouldn-t-be-a-black-box/",
-      "excerpt": "Photo Credit: AI for American Thinker By Ron Wright We desperately need election reforms that let Americans verify, not just trust, the reported results.",
-      "summary": "Photo Credit: AI for American Thinker By Ron Wright We desperately need election reforms that let Americans verify, not just trust, the reported results.",
-      "relative_time": "Fri, 18 Dec 2026 00:00:00 -0500",
-      "published": "Fri, 18 Dec 2026 00:00:00 -0500",
+      "id": "acc077085533",
+      "headline": "Republicans Must Deliver On MAHA To Win In 2028",
+      "title": "Republicans Must Deliver On MAHA To Win In 2028",
+      "url": "https://www.americanthinker.com/articles/2026/12/republicans-must-deliver-on-maha-to-win-in-2028/",
+      "link": "https://www.americanthinker.com/articles/2026/12/republicans-must-deliver-on-maha-to-win-in-2028/",
+      "excerpt": "Photo Credit: AI for American Thinker By John Klar It\u2019s easy, bipartisan, and populist (in a good way).",
+      "summary": "Photo Credit: AI for American Thinker By John Klar It\u2019s easy, bipartisan, and populist (in a good way).",
+      "relative_time": "Sat, 19 Dec 2026 00:00:00 -0500",
+      "published": "Sat, 19 Dec 2026 00:00:00 -0500",
       "author": "American Thinker",
       "feed": "American Thinker",
       "feedName": "American Thinker",
@@ -585,19 +585,19 @@
       "category": "Alternative",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://images.americanthinker.com/pw/pwmignr6uzjfcyk5rhnw_640.jpg",
-      "scraped_at": "2026-12-19T08:10:45.937478+00:00"
+      "imageUrl": "https://images.americanthinker.com/ls/lsrtldemtx9qegmsfovu_640.jpg",
+      "scraped_at": "2026-12-19T11:28:34.597060+00:00"
     },
     {
-      "id": "f138daeaaa24",
-      "headline": "Bruce Springsteen, Elon Musk, And An AI Waif Named Claudia",
-      "title": "Bruce Springsteen, Elon Musk, And An AI Waif Named Claudia",
-      "url": "https://www.americanthinker.com/articles/2026/12/bruce-springsteen-elon-musk-and-an-ai-waif-named-claudia/",
-      "link": "https://www.americanthinker.com/articles/2026/12/bruce-springsteen-elon-musk-and-an-ai-waif-named-claudia/",
-      "excerpt": "Photo Credit: AI for American Thinker By Vince Coyner Elon Musk imagines a world in which AI satisfies all of our material needs, but if the machines are doing all the work, what\u2019s left for us?",
-      "summary": "Photo Credit: AI for American Thinker By Vince Coyner Elon Musk imagines a world in which AI satisfies all of our material needs, but if the machines are doing all the work, what\u2019s left for us?",
-      "relative_time": "Fri, 18 Dec 2026 00:00:00 -0500",
-      "published": "Fri, 18 Dec 2026 00:00:00 -0500",
+      "id": "46789957dd9b",
+      "headline": "Cuba: The Streets Are Speaking And The Regime Is Afraid",
+      "title": "Cuba: The Streets Are Speaking And The Regime Is Afraid",
+      "url": "https://www.americanthinker.com/articles/2026/12/cuba-the-streets-are-speaking-and-the-regime-is-afraid/",
+      "link": "https://www.americanthinker.com/articles/2026/12/cuba-the-streets-are-speaking-and-the-regime-is-afraid/",
+      "excerpt": "Photo Credit: Cuba, illustration AI-generated illustration By Luis Gonzalez Growing protests, work stoppages, public defiance, and a reactionary crackdown reveal a Cuban population increasingly unwilling to remain silent.",
+      "summary": "Photo Credit: Cuba, illustration AI-generated illustration By Luis Gonzalez Growing protests, work stoppages, public defiance, and a reactionary crackdown reveal a Cuban population increasingly unwilling to remain silent.",
+      "relative_time": "Sat, 19 Dec 2026 00:00:00 -0500",
+      "published": "Sat, 19 Dec 2026 00:00:00 -0500",
       "author": "American Thinker",
       "feed": "American Thinker",
       "feedName": "American Thinker",
@@ -605,8 +605,8 @@
       "category": "Alternative",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://images.americanthinker.com/ho/hogublqquowy3gxvof7j_640.jpg",
-      "scraped_at": "2026-12-19T08:10:45.937806+00:00"
+      "imageUrl": "https://images.americanthinker.com/zf/zfprasz8jqdfitzelrno_640.jpg",
+      "scraped_at": "2026-12-19T11:28:34.597190+00:00"
     },
     {
       "id": "615de68d39a4",
@@ -626,7 +626,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-19T08:10:46.646265+00:00"
+      "scraped_at": "2026-12-19T11:28:35.209977+00:00"
     },
     {
       "id": "919dc19498e5",
@@ -646,7 +646,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-19T08:10:46.646316+00:00"
+      "scraped_at": "2026-12-19T11:28:35.210013+00:00"
     },
     {
       "id": "db611cceef8e",
@@ -666,18 +666,18 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-19T08:10:46.646342+00:00"
+      "scraped_at": "2026-12-19T11:28:35.210031+00:00"
     },
     {
-      "id": "c2974bca7d80",
-      "headline": "TV news hourly summary \u00b7 Dec 19, 08:03 UTC",
-      "title": "TV news hourly summary \u00b7 Dec 19, 08:03 UTC",
-      "url": "https://mastodon.archive.org/@tv/117811929672118432",
-      "link": "https://mastodon.archive.org/@tv/117811929672118432",
-      "excerpt": "The U.S. is reportedly planning a possible military operation in Cuba as it increases pressure and sanctions; Cuba is preparing defenses. Commerce Secretary Howard Lutnick faced bipartisan anger over Senate testimony and his role in an Nvidia scandal, while Treasury Secretary Scott Bessent was reportedly angered by Lutnick\u2019s comments. Luigi Mangione was sentenced to just over 35 years in federal prison and faces state charges.",
-      "summary": "The U.S. is reportedly planning a possible military operation in Cuba as it increases pressure and sanctions; Cuba is preparing defenses. Commerce Secretary Howard Lutnick faced bipartisan anger over Senate testimony and his role in an Nvidia scandal, while Treasury Secretary Scott Bessent was reportedly angered by Lutnick\u2019s comments. Luigi Mangione was sentenced to just over 35 years in federal prison and faces state charges.",
-      "relative_time": "Sat, 19 Dec 2026 08:03:03 +0000",
-      "published": "Sat, 19 Dec 2026 08:03:03 +0000",
+      "id": "f480f270de68",
+      "headline": "TV news hourly summary \u00b7 Dec 19, 11:03 UTC",
+      "title": "TV news hourly summary \u00b7 Dec 19, 11:03 UTC",
+      "url": "https://mastodon.archive.org/@tv/117812637475292582",
+      "link": "https://mastodon.archive.org/@tv/117812637475292582",
+      "excerpt": "Luigi Mangione was sentenced to 35 years and five months in prison for murdering a healthcare CEO. Jacky Liang was laid to rest after a fatal subway attack; three teens were charged in connection with his death. Trump met with Bessent and Lutnick, downplayed Congress overriding his Epstein bill veto, and sources said planning was underway for possible U.S. action in Cuba. Other reports included deadly Ukraine strikes, France protests and NYC\u2019s anti-Amazon bill.",
+      "summary": "Luigi Mangione was sentenced to 35 years and five months in prison for murdering a healthcare CEO. Jacky Liang was laid to rest after a fatal subway attack; three teens were charged in connection with his death. Trump met with Bessent and Lutnick, downplayed Congress overriding his Epstein bill veto, and sources said planning was underway for possible U.S. action in Cuba. Other reports included deadly Ukraine strikes, France protests and NYC\u2019s anti-Amazon bill.",
+      "relative_time": "Sat, 19 Dec 2026 11:03:04 +0000",
+      "published": "Sat, 19 Dec 2026 11:03:04 +0000",
       "author": "Internet Archive TV News",
       "feed": "Internet Archive TV News (hourly summary)",
       "feedName": "Internet Archive TV News (hourly summary)",
@@ -686,7 +686,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "",
-      "scraped_at": "2026-12-19T08:10:47.159866+00:00"
+      "scraped_at": "2026-12-19T11:28:35.482892+00:00"
     }
   ],
   "stories": [
@@ -708,18 +708,18 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/026f/live/b6169770-fb2d-11f1-8cff-032d5705a4e0.jpg",
-      "scraped_at": "2026-12-19T08:10:42.977360+00:00"
+      "scraped_at": "2026-12-19T11:28:32.213758+00:00"
     },
     {
-      "id": "f06e89a6bcfb",
-      "headline": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
-      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
-      "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
-      "link": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
-      "excerpt": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
-      "summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
-      "relative_time": "Sat, 19 Dec 2026 00:12:39 GMT",
-      "published": "Sat, 19 Dec 2026 00:12:39 GMT",
+      "id": "6d6eb200567a",
+      "headline": "Chinese premiere of Dune: Part Three cancelled",
+      "title": "Chinese premiere of Dune: Part Three cancelled",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+      "excerpt": "Cinemas in several Chinese cities have also pulled advance screenings.",
+      "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
+      "relative_time": "Sat, 19 Dec 2026 08:04:25 GMT",
+      "published": "Sat, 19 Dec 2026 08:04:25 GMT",
       "author": "BBC World News",
       "feed": "BBC World News",
       "feedName": "BBC World News",
@@ -727,19 +727,19 @@
       "category": "Global",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/66ea/live/651e0590-fb39-11f1-aee0-8b21f96a9291.jpg",
-      "scraped_at": "2026-12-19T08:10:42.977414+00:00"
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg",
+      "scraped_at": "2026-12-19T11:28:32.213790+00:00"
     },
     {
-      "id": "f58cdaa488bd",
-      "headline": "Rubio lays groundwork to deport Somali refugees from US - Reuters",
-      "title": "Rubio lays groundwork to deport Somali refugees from US - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSU5ueXdvN3RETUZOb2tySUhrckE4RUIwUHVmUm5rNHZOdThPYmZxWnc1VUs4VWFacllRUEJxR1JjbTJFRm9qWmNRSWZibHAzME5QSUxLbzhfRzFDcXBfZ2w4N0pDVFJ5QVlIbFpiVlREQmUwanAybVR6ZHdUbmxJMWh5NHp1bXBQcWIwWkZieE5RNGRBTFJXNnRBV0RkaEExcmlrQ0NB?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSU5ueXdvN3RETUZOb2tySUhrckE4RUIwUHVmUm5rNHZOdThPYmZxWnc1VUs4VWFacllRUEJxR1JjbTJFRm9qWmNRSWZibHAzME5QSUxLbzhfRzFDcXBfZ2w4N0pDVFJ5QVlIbFpiVlREQmUwanAybVR6ZHdUbmxJMWh5NHp1bXBQcWIwWkZieE5RNGRBTFJXNnRBV0RkaEExcmlrQ0NB?oc=5",
-      "excerpt": "Rubio lays groundwork to deport Somali refugees from US Reuters",
-      "summary": "Rubio lays groundwork to deport Somali refugees from US Reuters",
-      "relative_time": "Sat, 19 Dec 2026 03:52:12 GMT",
-      "published": "Sat, 19 Dec 2026 03:52:12 GMT",
+      "id": "93514ab85595",
+      "headline": "China cancels premiere, early screenings of \"Dune: Part Three\" over reported Dalai Lama link - Reuters",
+      "title": "China cancels premiere, early screenings of \"Dune: Part Three\" over reported Dalai Lama link - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZTlsNmFVYXVQT0tGVUpuQkFQanNRZzVFS0gtSGZZQnNKMk9aaTlIRkdNdG9Id1dtby02ZVJYUm9SNXVGSm5Qb1c3RXlWenp6cEFXb01DTXZZaG8tZDhndXBRLU1hcUNlZDRRWnJPWGhhZmlaMWl0YXI2Z1hod081UHRfUjN1SU1zYlU2UTJPQjBEUXA1Wm5vUHhVYVFoaHZsd2xZcUlJc2s4Wm9mSGlZaGlVelY4cTY2UGxibVMta3ROOE42X0x0Z1QxandaSGFoT1BNbG93?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZTlsNmFVYXVQT0tGVUpuQkFQanNRZzVFS0gtSGZZQnNKMk9aaTlIRkdNdG9Id1dtby02ZVJYUm9SNXVGSm5Qb1c3RXlWenp6cEFXb01DTXZZaG8tZDhndXBRLU1hcUNlZDRRWnJPWGhhZmlaMWl0YXI2Z1hod081UHRfUjN1SU1zYlU2UTJPQjBEUXA1Wm5vUHhVYVFoaHZsd2xZcUlJc2s4Wm9mSGlZaGlVelY4cTY2UGxibVMta3ROOE42X0x0Z1QxandaSGFoT1BNbG93?oc=5",
+      "excerpt": "China cancels premiere, early screenings of \"Dune: Part Three\" over reported Dalai Lama link Reuters",
+      "summary": "China cancels premiere, early screenings of \"Dune: Part Three\" over reported Dalai Lama link Reuters",
+      "relative_time": "Sat, 19 Dec 2026 10:59:40 GMT",
+      "published": "Sat, 19 Dec 2026 10:59:40 GMT",
       "author": "Reuters Top News",
       "feed": "Reuters Top News",
       "feedName": "Reuters Top News",
@@ -748,18 +748,18 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-19T08:10:43.449491+00:00"
+      "scraped_at": "2026-12-19T11:28:32.332229+00:00"
     },
     {
-      "id": "403848b5abef",
-      "headline": "FAA imposes ground stop at Los Angeles airport over radar outage - Reuters",
-      "title": "FAA imposes ground stop at Los Angeles airport over radar outage - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObnNoTTIwRVhPZjQyOHlRblFrejU1M2dQem92VGg4NkhlLWZlQk5HXzhtQ0JJMWFtdHRKS2U3V3BZemRNNWNpbU5YTC1sWFV2Z3A3aTNyemhOYVYwLTFtWGU0SUtoc1lab1BzUldMQ1U0eVhsNC15ZzlJWlZTdHE5cVZ4U21Udkh6eGRhazhOS3FiZGpNY1RRdDY3Q3VOejBQYXVucHoyZlREZw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObnNoTTIwRVhPZjQyOHlRblFrejU1M2dQem92VGg4NkhlLWZlQk5HXzhtQ0JJMWFtdHRKS2U3V3BZemRNNWNpbU5YTC1sWFV2Z3A3aTNyemhOYVYwLTFtWGU0SUtoc1lab1BzUldMQ1U0eVhsNC15ZzlJWlZTdHE5cVZ4U21Udkh6eGRhazhOS3FiZGpNY1RRdDY3Q3VOejBQYXVucHoyZlREZw?oc=5",
-      "excerpt": "FAA imposes ground stop at Los Angeles airport over radar outage Reuters",
-      "summary": "FAA imposes ground stop at Los Angeles airport over radar outage Reuters",
-      "relative_time": "Sat, 19 Dec 2026 02:34:43 GMT",
-      "published": "Sat, 19 Dec 2026 02:34:43 GMT",
+      "id": "33196ff61b35",
+      "headline": "Fire breaks out at Safran plant in eastern France, local authorities say - Reuters",
+      "title": "Fire breaks out at Safran plant in eastern France, local authorities say - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQM3QyYkQ0bHRlN2cwSHBJb2lCQ3lBaFZWdHRVdHh5NUYzNTFmdGpTbzNPcnFoMUUzRlVMU3NmclI0Q1Y5WFBsX3lqNFRILUFGdjJQeWZlb3l2aEsxMWZzb3ZHaW9hODVwZWhkdVZxdmhLa3Z3Q3lBSF85S2tjekQtV1psR19oRnh6ZjdUdGlEc2dSbDBkVEgzeGFlbkNlcGR2SXpFbUlUQ0htSW50V1lndmdzN1lFS2tzYlktZ2k5eVR2RXBaZHZV?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQM3QyYkQ0bHRlN2cwSHBJb2lCQ3lBaFZWdHRVdHh5NUYzNTFmdGpTbzNPcnFoMUUzRlVMU3NmclI0Q1Y5WFBsX3lqNFRILUFGdjJQeWZlb3l2aEsxMWZzb3ZHaW9hODVwZWhkdVZxdmhLa3Z3Q3lBSF85S2tjekQtV1psR19oRnh6ZjdUdGlEc2dSbDBkVEgzeGFlbkNlcGR2SXpFbUlUQ0htSW50V1lndmdzN1lFS2tzYlktZ2k5eVR2RXBaZHZV?oc=5",
+      "excerpt": "Fire breaks out at Safran plant in eastern France, local authorities say Reuters",
+      "summary": "Fire breaks out at Safran plant in eastern France, local authorities say Reuters",
+      "relative_time": "Sat, 19 Dec 2026 09:55:54 GMT",
+      "published": "Sat, 19 Dec 2026 09:55:54 GMT",
       "author": "Reuters Top News",
       "feed": "Reuters Top News",
       "feedName": "Reuters Top News",
@@ -768,7 +768,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-19T08:10:43.449538+00:00"
+      "scraped_at": "2026-12-19T11:28:32.332266+00:00"
     },
     {
       "id": "c8df611234ed",
@@ -788,7 +788,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://i.dailymail.com/1s/2026/12/18/09/113162597-0-image-a-26_1797587039939.jpg",
-      "scraped_at": "2026-12-19T08:10:43.875603+00:00"
+      "scraped_at": "2026-12-19T11:28:32.887448+00:00"
     },
     {
       "id": "586f3b47ae74",
@@ -808,38 +808,38 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://i.dailymail.com/1s/2026/12/18/12/113165599-0-image-a-3_1797598151697.jpg",
-      "scraped_at": "2026-12-19T08:10:43.875661+00:00"
+      "scraped_at": "2026-12-19T11:28:32.887490+00:00"
     },
     {
-      "id": "b6f0efcca974",
-      "headline": "Ohio mom accused in fatal shootings of 2 girls outside school fired at 1 victim who was fleeing, prosecutor says",
-      "title": "Ohio mom accused in fatal shootings of 2 girls outside school fired at 1 victim who was fleeing, prosecutor says",
-      "url": "https://nypost.com/2026/12/19/us-news/ohio-woman-allesha-young-accused-of-killing-2-girls-outside-school-fired-at-1-victim-who-was-fleeing/",
-      "link": "https://nypost.com/2026/12/19/us-news/ohio-woman-allesha-young-accused-of-killing-2-girls-outside-school-fired-at-1-victim-who-was-fleeing/",
-      "excerpt": "Allesha Young, charged in the fatal shooting of two girls at a Columbus bus stop, shot one victim in the back while she fled, a prosecutor says.",
-      "summary": "Allesha Young, charged in the fatal shooting of two girls at a Columbus bus stop, shot one victim in the back while she fled, a prosecutor says.",
-      "relative_time": "Sat, 19 Dec 2026 03:02:22 -0500",
-      "published": "Sat, 19 Dec 2026 03:02:22 -0500",
-      "author": "Associated Press",
+      "id": "a316f55dbe5a",
+      "headline": "NFL Week 15 predictions, best bets: Picks against the spread for every game, including \u201cMNF\u201d",
+      "title": "NFL Week 15 predictions, best bets: Picks against the spread for every game, including \u201cMNF\u201d",
+      "url": "https://nypost.com/2026/12/19/betting/nfl-week-15-predictions-best-bets-picks-against-the-spread-for-every-game-2/",
+      "link": "https://nypost.com/2026/12/19/betting/nfl-week-15-predictions-best-bets-picks-against-the-spread-for-every-game-2/",
+      "excerpt": "Whoever thought at the beginning of the season that the Giants\u2019 biggest obstacle to making the playoffs would not end up being the season-ending injury to their starter, Jaxson Dart, in the second game of the season, but rather having to face the functionally blacklisted Shedeur Sanders in Week 15? In essence, that\u2019s the major...",
+      "summary": "Whoever thought at the beginning of the season that the Giants\u2019 biggest obstacle to making the playoffs would not end up being the season-ending injury to their starter, Jaxson Dart, in the second game of the season, but rather having to face the functionally blacklisted Shedeur Sanders in Week 15? In essence, that\u2019s the major...",
+      "relative_time": "Sat, 19 Dec 2026 06:00:00 -0500",
+      "published": "Sat, 19 Dec 2026 06:00:00 -0500",
+      "author": "Dave Blezow",
       "feed": "New York Post",
       "feedName": "New York Post",
       "feedId": "f35f2eec037f",
       "category": "Global",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fallesha-deone-young-37-columbus-152581136.jpg?w%3D1024",
-      "scraped_at": "2026-12-19T08:10:44.681415+00:00"
+      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fshutterstock_editorial_NFL_Falcons_Browns_Cleveland_O_17483724q_05a6e4.jpg?w%3D1024",
+      "scraped_at": "2026-12-19T11:28:33.001567+00:00"
     },
     {
-      "id": "c2974bca7d80",
-      "headline": "TV news hourly summary \u00b7 Dec 19, 08:03 UTC",
-      "title": "TV news hourly summary \u00b7 Dec 19, 08:03 UTC",
-      "url": "https://mastodon.archive.org/@tv/117811929672118432",
-      "link": "https://mastodon.archive.org/@tv/117811929672118432",
-      "excerpt": "The U.S. is reportedly planning a possible military operation in Cuba as it increases pressure and sanctions; Cuba is preparing defenses. Commerce Secretary Howard Lutnick faced bipartisan anger over Senate testimony and his role in an Nvidia scandal, while Treasury Secretary Scott Bessent was reportedly angered by Lutnick\u2019s comments. Luigi Mangione was sentenced to just over 35 years in federal prison and faces state charges.",
-      "summary": "The U.S. is reportedly planning a possible military operation in Cuba as it increases pressure and sanctions; Cuba is preparing defenses. Commerce Secretary Howard Lutnick faced bipartisan anger over Senate testimony and his role in an Nvidia scandal, while Treasury Secretary Scott Bessent was reportedly angered by Lutnick\u2019s comments. Luigi Mangione was sentenced to just over 35 years in federal prison and faces state charges.",
-      "relative_time": "Sat, 19 Dec 2026 08:03:03 +0000",
-      "published": "Sat, 19 Dec 2026 08:03:03 +0000",
+      "id": "f480f270de68",
+      "headline": "TV news hourly summary \u00b7 Dec 19, 11:03 UTC",
+      "title": "TV news hourly summary \u00b7 Dec 19, 11:03 UTC",
+      "url": "https://mastodon.archive.org/@tv/117812637475292582",
+      "link": "https://mastodon.archive.org/@tv/117812637475292582",
+      "excerpt": "Luigi Mangione was sentenced to 35 years and five months in prison for murdering a healthcare CEO. Jacky Liang was laid to rest after a fatal subway attack; three teens were charged in connection with his death. Trump met with Bessent and Lutnick, downplayed Congress overriding his Epstein bill veto, and sources said planning was underway for possible U.S. action in Cuba. Other reports included deadly Ukraine strikes, France protests and NYC\u2019s anti-Amazon bill.",
+      "summary": "Luigi Mangione was sentenced to 35 years and five months in prison for murdering a healthcare CEO. Jacky Liang was laid to rest after a fatal subway attack; three teens were charged in connection with his death. Trump met with Bessent and Lutnick, downplayed Congress overriding his Epstein bill veto, and sources said planning was underway for possible U.S. action in Cuba. Other reports included deadly Ukraine strikes, France protests and NYC\u2019s anti-Amazon bill.",
+      "relative_time": "Sat, 19 Dec 2026 11:03:04 +0000",
+      "published": "Sat, 19 Dec 2026 11:03:04 +0000",
       "author": "Internet Archive TV News",
       "feed": "Internet Archive TV News (hourly summary)",
       "feedName": "Internet Archive TV News (hourly summary)",
@@ -848,15 +848,14 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "",
-      "scraped_at": "2026-12-19T08:10:47.159866+00:00"
+      "scraped_at": "2026-12-19T11:28:35.482892+00:00"
     }
   ],
-  "raw_summary": "### Trump says he has 'nothing to hide' after Congress overrides Epstein files veto\n**Source:** BBC World News\n**Summary:** The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\"....\n\n### Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says\n**Source:** BBC World News\n**Summary:** The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December....\n\n### Japan's biggest postwar military buildup reaches factories and homes - Reuters\n**Source:** Reuters Top News\n**Summary:** Japan's biggest postwar military buildup reaches factories and homes Reuters...\n\n### Ukraine attacks Crimean Bridge a week before US-negotiated holiday ceasefire - Reuters\n**Source:** Reuters Top News\n**Summary:** Ukraine attacks Crimean Bridge a week before US-negotiated holiday ceasefire Reuters...\n\n### Louise Redknapp enjoys late night out with hunky Apple marketing director James Bundy at private members' club following split from Drew Michael\n**Source:** Daily Mail UK\n**Summary:** Louise Redknapp let her hair down as she enjoyed a night out with her pal hunky Apple marketing director James Bundy on Thursday....\n\n### When it comes to pushy mum Cherie Blair, you could toast a muffin on heat of her hypocrisy: JAN MOIR\n**Source:** Daily Mail UK\n**Summary:** The Fence reported that, in 2002, when the Blairs were still in office, Cherie called an Oxford admissions don and asked him to admit her son who had missed his grades....\n\n### Retired teacher claims Arizona HOA blocked her from building dream home, costing her savings\n**Source:** New York Post\n**Summary:** \"They are denying me my home, my art and have cost me my savings.\"...\n\n### TV news hourly summary \u00b7 Dec 18, 11:03 UTC\n**Source:** Internet Archive TV News (hourly summary)\n**Summary:** Commerce Secretary Howard Lutnick faced tough Senate questioning over Nvidia AI-chip exports to China and alleged smuggling; lawmakers also examined delayed blacklist decisions. Congress overrode Trump\u2019s veto of a bill on Epstein files, as survivors ...\n",
-  "image_prompt": "Create a hyper-detailed, cinematic digital illustration in a dramatic, high-stakes news aesthetic that captures the key global events and themes of today.\n\nComposition:\nWide cinematic 16:9 frame. Multi-layered collage-style scene with strong diagonal composition. Foreground: metallic newsroom monitors, glowing holographic data streams, and dark reflective glass surfaces. Midground: split visual screens displaying global maps, satellite tracks, financial tickers, and high-contrast headlines. Background: dramatic city skyline at twilight with searchlights and volumetric atmospheric haze.\n\nLighting:\nHigh-contrast noir-cinematic lighting. Cold cyan and deep electric blue key lights combined with warm amber warning alerts.\n\nColor Palette:\nDeep midnight blue, dark slate gray, crimson red alert accents, neon cyan data overlays, and stark gold warm highlights.\n\nKey News Themes & Summaries of the Day to Visualise Conceptually:\n### Trump says he has 'nothing to hide' after Congress overrides Epstein files veto\n**Source:** BBC World News\n**Summary:** The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\"....\n\n### Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says\n**Source:** BBC World News\n**Summary:** The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December....\n\n### Japan's biggest postwar military buildup reaches factories and homes - Reuters\n**Source:** Reuters Top News\n**Summary:** Japan's biggest postwar military buildup reaches factories and homes Reuters...\n\n### Ukraine attacks Crimean Bridge a week before US-negotiated holiday ceasefire - Reuters\n**Source:** Reuters Top News\n**Summary:** Ukraine attacks Crimean Bridge a week before US-negotiated holiday ceasefire Reuters...\n\n### Louise Redknapp enjoys late night out with hunky Apple marketing director James Bundy at private members' club following split from Drew Michael\n**Source:** Daily Mail UK\n**Summary:** Louise Redknapp let her hair down as she enjoyed a night out with her pal hunky Apple marketing director James Bundy on Thursday....\n\n### When it comes to pushy mum Cherie Blair, you could toast a muffin on heat of her hypocrisy: JAN MOIR\n**Source:** Daily Mail UK\n**Summary:** The Fence reported that, in 2002, when the Blairs were still in office, Cherie called an O\n\nVisual Style:\nPhotorealistic cinematic artwork, octane render detail, crisp vector interfaces, volumetric god rays. No readable text overlays.",
+  "raw_summary": "### Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO\n**Source:** BBC World News  \n**Summary:** Luigi Mangione has been sentenced to more than 35 years in prison for the targeted killing of healthcare executive Brian Thompson. Prior to the judge delivering the sentence, Thompson's family presented emotional testimony regarding their loss. Mangione offered a detailed apology during the court proceedings.  \n**Key Theme:** Legal / Crime\n\n---\n\n### Chinese premiere of Dune: Part Three cancelled\n**Source:** BBC World News  \n**Summary:** The Chinese premiere of the feature film *Dune: Part Three* has been officially cancelled. Following the decision, cinemas across multiple cities in China have also withdrawn advance screenings of the movie. No official alternative release schedule was immediately announced.  \n**Key Theme:** Film Censorship\n\n---\n\n### China cancels premiere, early screenings of \"Dune: Part Three\" over reported Dalai Lama link\n**Source:** Reuters Top News  \n**Summary:** Chinese authorities have cancelled the national premiere and early screenings for *Dune: Part Three*. The abrupt cancellation reportedly stems from perceived ties between the production or associated figures and the Dalai Lama. The move reflects China's ongoing strict cultural oversight regarding sensitive political figures.  \n**Key Theme:** Film Censorship\n\n---\n\n### Fire breaks out at Safran plant in eastern France, local authorities say\n**Source:** Reuters Top News  \n**Summary:** Emergency services responded to a fire that erupted at an industrial facility operated by aerospace manufacturer Safran in eastern France. Local officials confirmed the outbreak of the blaze at the location. Further details regarding potential injuries or the operational impact on the plant were not immediately released.  \n**Key Theme:** Industrial Incident\n\n---\n\n### Louise Redknapp enjoys late night out with hunky Apple marketing director James Bundy at private members' club following split from Drew Michael\n**Source:** Daily Mail UK  \n**Summary:** Media personality Louise Redknapp was photographed during a late-night outing at a private members' club accompanied by Apple marketing executive James Bundy. The public appearance follows her recent split from partner Drew Michael.  \n**Key Theme:** Celebrity News\n\n---\n\n### Ukraine strikes Putin's \u00a33billion Crimea bridge in fresh attack weeks after missiles destroyed road arch\n**Source:** Daily Mail UK  \n**Summary:** Ukrainian forces executed a combined missile and drone attack targeting the Crimean Bridge. Video evidence captured an explosion at the key infrastructure site at approximately 3:30 a.m. local time. The assault follows earlier strikes that damaged the bridge's road span just weeks prior.  \n**Key Theme:** Military Conflict\n\n---\n\n### NFL Week 15 predictions, best bets: Picks against the spread for every game, including \u201cMNF\u201d\n**Source:** New York Post  \n**Summary:** The New York Post published its analysis, predictions, and point-spread betting recommendations for Week 15 of the NFL season. The coverage highlights key matchups, including the New York Giants' game strategy following earlier quarterback roster changes.  \n**Key Theme:** Sports Betting\n\n---\n\n### TV news hourly summary \u00b7 Dec 19, 11:03 UTC\n**Source:** Internet Archive TV News  \n**Summary:** A global news roundup highlights the 35-year sentencing of Luigi Mangione, funeral services following a fatal New York City subway attack, and discussions involving U.S. policy regarding Cuba. Additional broadcasts covered continuing military escalation in Ukraine, ongoing labor protests in France, and proposed municipal legislation concerning Amazon in New York.  \n**Key Theme:** News Summary",
+  "image_prompt": "Create a hyper-detailed, cinematic digital illustration in a dramatic, high-stakes news aesthetic that captures the key global events and themes of today.\n\nComposition:\nWide cinematic 16:9 frame. Multi-layered collage-style scene with strong diagonal composition. Foreground: metallic newsroom monitors, glowing holographic data streams, and dark reflective glass surfaces. Midground: split visual screens displaying global maps, satellite tracks, financial tickers, and high-contrast headlines. Background: dramatic city skyline at twilight with searchlights and volumetric atmospheric haze.\n\nLighting:\nHigh-contrast noir-cinematic lighting. Cold cyan and deep electric blue key lights combined with warm amber warning alerts.\n\nColor Palette:\nDeep midnight blue, dark slate gray, crimson red alert accents, neon cyan data overlays, and stark gold warm highlights.\n\nKey News Themes & Summaries of the Day to Visualise Conceptually:\n### Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO\n**Source:** BBC World News  \n**Summary:** Luigi Mangione has been sentenced to more than 35 years in prison for the targeted killing of healthcare executive Brian Thompson. Prior to the judge delivering the sentence, Thompson's family presented emotional testimony regarding their loss. Mangione offered a detailed apology during the court proceedings.  \n**Key Theme:** Legal / Crime\n\n---\n\n### Chinese premiere of Dune: Part Three cancelled\n**Source:** BBC World News  \n**Summary:** The Chinese premiere of the feature film *Dune: Part Three* has been officially cancelled. Following the decision, cinemas across multiple cities in China have also withdrawn advance screenings of the movie. No official alternative release schedule was immediately announced.  \n**Key Theme:** Film Censorship\n\n---\n\n### China cancels premiere, early screenings of \"Dune: Part Three\" over reported Dalai Lama link\n**Source:** Reuters Top News  \n**Summary:** Chinese authorities have cancelled the national premiere and early screenings for *Dune: Part Three*. The abrupt cancellation reportedly stems from perceived ties between the production or associated figures and the Dalai Lama. The move reflects China's ongoing strict cultural oversight regarding sensitive political figures.  \n**Key Theme:** Film Censorship\n\n---\n\n### Fire breaks out at Safran plant in eastern France, local authorities say\n**Source:** Reuters Top News  \n\nVisual Style:\nPhotorealistic cinematic artwork, octane render detail, crisp vector interfaces, volumetric god rays. No readable text overlays.",
   "public_index_path": "index.html",
   "current_html_path": "output/current/index.html",
   "data_current_html_path": "data/current/index.html",
-  "archive_html_path": "output/archive/2026-12-18/index.html",
-  "data_archive_html_path": "data/archive/2026-12-18/index.html",
-  "feed_hash": "24eac9ca916c74a60dcbdb5d48bcdd3c"
+  "archive_html_path": "output/archive/2026-12-19/index.html",
+  "data_archive_html_path": "data/archive/2026-12-19/index.html"
 }
