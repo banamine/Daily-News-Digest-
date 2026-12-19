@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-19T11:30:26.996949+00:00",
+  "last_updated": "2026-12-19T14:18:02.638465+00:00",
   "source": "https://www.alexjoneslive.com/",
   "date": "2026-12-19",
-  "stories_hash": "6bd46655baca0276eff0ab3621638dae",
+  "stories_hash": "04c69916c5d6510e8543bba37b9f3e9b",
   "stories_count": 8,
   "scraped_articles_count": 0,
   "rss_articles_count": 34,
@@ -26,18 +26,18 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/026f/live/b6169770-fb2d-11f1-8cff-032d5705a4e0.jpg",
-      "scraped_at": "2026-12-19T11:28:32.213758+00:00"
+      "scraped_at": "2026-12-19T14:17:59.244637+00:00"
     },
     {
-      "id": "6d6eb200567a",
-      "headline": "Chinese premiere of Dune: Part Three cancelled",
-      "title": "Chinese premiere of Dune: Part Three cancelled",
+      "id": "c0b518f5cfc9",
+      "headline": "Dune apologises for costume designer's comments after China premiere cancelled",
+      "title": "Dune apologises for costume designer's comments after China premiere cancelled",
       "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
       "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
       "excerpt": "Cinemas in several Chinese cities have also pulled advance screenings.",
       "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
-      "relative_time": "Sat, 19 Dec 2026 08:04:25 GMT",
-      "published": "Sat, 19 Dec 2026 08:04:25 GMT",
+      "relative_time": "Sat, 19 Dec 2026 12:37:58 GMT",
+      "published": "Sat, 19 Dec 2026 12:37:58 GMT",
       "author": "BBC World News",
       "feed": "BBC World News",
       "feedName": "BBC World News",
@@ -45,8 +45,8 @@
       "category": "Global",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg",
-      "scraped_at": "2026-12-19T11:28:32.213790+00:00"
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4952/live/48a17c60-fbae-11f1-9e45-9b61e08bd868.jpg",
+      "scraped_at": "2026-12-19T14:17:59.244672+00:00"
     },
     {
       "id": "5155e23b2d23",
@@ -66,7 +66,47 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d5f1/live/c31d2760-fb71-11f1-ac4f-8f30bb2726a5.jpg",
-      "scraped_at": "2026-12-19T11:28:32.213810+00:00"
+      "scraped_at": "2026-12-19T14:17:59.244692+00:00"
+    },
+    {
+      "id": "78d4869cb8bc",
+      "headline": "EXCLUSIVE: US Senate will probe how Trump took US to war in Iran, senior lawmaker says - Reuters",
+      "title": "EXCLUSIVE: US Senate will probe how Trump took US to war in Iran, senior lawmaker says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSmVfZUJHRDhkLVhvMlVVRHo2NDJvQTdENFRTdUVQNHRHZFNqMWh4UEtWUWcxSTZFNkNMRlhoS0k4UXlqRmVVR3gzN2RON21VZHU2T2JZb0toa01BYldBamFoUEdHTWQwQVlHVXRkRkhnczNxWFpONkN3a0tEQjZ6NUc4N01tTWZ6VGFVWGJ3ZG1ldTNqdEdJRHd5a3E5VEFFdWJTMEhEdGtzNUNVcERyYnJtaw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSmVfZUJHRDhkLVhvMlVVRHo2NDJvQTdENFRTdUVQNHRHZFNqMWh4UEtWUWcxSTZFNkNMRlhoS0k4UXlqRmVVR3gzN2RON21VZHU2T2JZb0toa01BYldBamFoUEdHTWQwQVlHVXRkRkhnczNxWFpONkN3a0tEQjZ6NUc4N01tTWZ6VGFVWGJ3ZG1ldTNqdEdJRHd5a3E5VEFFdWJTMEhEdGtzNUNVcERyYnJtaw?oc=5",
+      "excerpt": "EXCLUSIVE: US Senate will probe how Trump took US to war in Iran, senior lawmaker says Reuters",
+      "summary": "EXCLUSIVE: US Senate will probe how Trump took US to war in Iran, senior lawmaker says Reuters",
+      "relative_time": "Sat, 19 Dec 2026 11:57:14 GMT",
+      "published": "Sat, 19 Dec 2026 11:57:14 GMT",
+      "author": "Reuters Top News",
+      "feed": "Reuters Top News",
+      "feedName": "Reuters Top News",
+      "feedId": "2a73bb6c12bf",
+      "category": "Global",
+      "ingestionType": "rss",
+      "sourceGroup": "rss",
+      "imageUrl": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
+      "scraped_at": "2026-12-19T14:17:59.333342+00:00"
+    },
+    {
+      "id": "64698be6b0ae",
+      "headline": "Cigarette-smuggling balloons strike parked Ryanair jet in Lithuania - Reuters",
+      "title": "Cigarette-smuggling balloons strike parked Ryanair jet in Lithuania - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPR1d1UDg1V2d4cDdvcTdFQUx6VmJfMHl4ZzlXN2Q1bndEMU1tTnRmampMbDJEamRUSjQyX2RVa09OZG12MGdpMXJGMm1uLVVENGFYV1M0UFJydG1MeC1paXVVWjU1RWQ2RzZoOG5VYzVNbFBXMy1taHo3cEpMeXVOSVZIS0dMdGF1aHhsUURiZmxrV05wQmdsQS1uamh0OTlBa3J1ci14QVdCdw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPR1d1UDg1V2d4cDdvcTdFQUx6VmJfMHl4ZzlXN2Q1bndEMU1tTnRmampMbDJEamRUSjQyX2RVa09OZG12MGdpMXJGMm1uLVVENGFYV1M0UFJydG1MeC1paXVVWjU1RWQ2RzZoOG5VYzVNbFBXMy1taHo3cEpMeXVOSVZIS0dMdGF1aHhsUURiZmxrV05wQmdsQS1uamh0OTlBa3J1ci14QVdCdw?oc=5",
+      "excerpt": "Cigarette-smuggling balloons strike parked Ryanair jet in Lithuania Reuters",
+      "summary": "Cigarette-smuggling balloons strike parked Ryanair jet in Lithuania Reuters",
+      "relative_time": "Sat, 19 Dec 2026 13:26:20 GMT",
+      "published": "Sat, 19 Dec 2026 13:26:20 GMT",
+      "author": "Reuters Top News",
+      "feed": "Reuters Top News",
+      "feedName": "Reuters Top News",
+      "feedId": "2a73bb6c12bf",
+      "category": "Global",
+      "ingestionType": "rss",
+      "sourceGroup": "rss",
+      "imageUrl": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
+      "scraped_at": "2026-12-19T14:17:59.333377+00:00"
     },
     {
       "id": "93514ab85595",
@@ -76,8 +116,8 @@
       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZTlsNmFVYXVQT0tGVUpuQkFQanNRZzVFS0gtSGZZQnNKMk9aaTlIRkdNdG9Id1dtby02ZVJYUm9SNXVGSm5Qb1c3RXlWenp6cEFXb01DTXZZaG8tZDhndXBRLU1hcUNlZDRRWnJPWGhhZmlaMWl0YXI2Z1hod081UHRfUjN1SU1zYlU2UTJPQjBEUXA1Wm5vUHhVYVFoaHZsd2xZcUlJc2s4Wm9mSGlZaGlVelY4cTY2UGxibVMta3ROOE42X0x0Z1QxandaSGFoT1BNbG93?oc=5",
       "excerpt": "China cancels premiere, early screenings of \"Dune: Part Three\" over reported Dalai Lama link Reuters",
       "summary": "China cancels premiere, early screenings of \"Dune: Part Three\" over reported Dalai Lama link Reuters",
-      "relative_time": "Sat, 19 Dec 2026 10:59:40 GMT",
-      "published": "Sat, 19 Dec 2026 10:59:40 GMT",
+      "relative_time": "Sat, 19 Dec 2026 12:10:28 GMT",
+      "published": "Sat, 19 Dec 2026 12:10:28 GMT",
       "author": "Reuters Top News",
       "feed": "Reuters Top News",
       "feedName": "Reuters Top News",
@@ -86,47 +126,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-19T11:28:32.332229+00:00"
-    },
-    {
-      "id": "33196ff61b35",
-      "headline": "Fire breaks out at Safran plant in eastern France, local authorities say - Reuters",
-      "title": "Fire breaks out at Safran plant in eastern France, local authorities say - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQM3QyYkQ0bHRlN2cwSHBJb2lCQ3lBaFZWdHRVdHh5NUYzNTFmdGpTbzNPcnFoMUUzRlVMU3NmclI0Q1Y5WFBsX3lqNFRILUFGdjJQeWZlb3l2aEsxMWZzb3ZHaW9hODVwZWhkdVZxdmhLa3Z3Q3lBSF85S2tjekQtV1psR19oRnh6ZjdUdGlEc2dSbDBkVEgzeGFlbkNlcGR2SXpFbUlUQ0htSW50V1lndmdzN1lFS2tzYlktZ2k5eVR2RXBaZHZV?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQM3QyYkQ0bHRlN2cwSHBJb2lCQ3lBaFZWdHRVdHh5NUYzNTFmdGpTbzNPcnFoMUUzRlVMU3NmclI0Q1Y5WFBsX3lqNFRILUFGdjJQeWZlb3l2aEsxMWZzb3ZHaW9hODVwZWhkdVZxdmhLa3Z3Q3lBSF85S2tjekQtV1psR19oRnh6ZjdUdGlEc2dSbDBkVEgzeGFlbkNlcGR2SXpFbUlUQ0htSW50V1lndmdzN1lFS2tzYlktZ2k5eVR2RXBaZHZV?oc=5",
-      "excerpt": "Fire breaks out at Safran plant in eastern France, local authorities say Reuters",
-      "summary": "Fire breaks out at Safran plant in eastern France, local authorities say Reuters",
-      "relative_time": "Sat, 19 Dec 2026 09:55:54 GMT",
-      "published": "Sat, 19 Dec 2026 09:55:54 GMT",
-      "author": "Reuters Top News",
-      "feed": "Reuters Top News",
-      "feedName": "Reuters Top News",
-      "feedId": "2a73bb6c12bf",
-      "category": "Global",
-      "ingestionType": "rss",
-      "sourceGroup": "rss",
-      "imageUrl": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-19T11:28:32.332266+00:00"
-    },
-    {
-      "id": "2aff60448eac",
-      "headline": "Cambridge University chancellor steps back from duties over 'serious misconduct' allegations - Reuters",
-      "title": "Cambridge University chancellor steps back from duties over 'serious misconduct' allegations - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQeG1Sa0dkcWFLRS03YlVtQnozdE92dnJsbktBLUUtdkY5WV9kRUNzbFo2Um5adUlvZzNMekh5VlN2RUlndjJmU0VSVkZocFYydXdmZEViaEFJeHFTRkRWMVJqZVJnT3RlUjhXS2FWeThSeG9JdGhLVEJsQkd5XzZxM0ZDcUFOUG1jOTFKeXVoSmxwN0hUUWpVZ1dVRHM3eXVCd1NBdlVwak5NUFc4Q1dSb0dUSTdyUXV0ekF5RExTeUFZR213a2VlSFRsYUE?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQeG1Sa0dkcWFLRS03YlVtQnozdE92dnJsbktBLUUtdkY5WV9kRUNzbFo2Um5adUlvZzNMekh5VlN2RUlndjJmU0VSVkZocFYydXdmZEViaEFJeHFTRkRWMVJqZVJnT3RlUjhXS2FWeThSeG9JdGhLVEJsQkd5XzZxM0ZDcUFOUG1jOTFKeXVoSmxwN0hUUWpVZ1dVRHM3eXVCd1NBdlVwak5NUFc4Q1dSb0dUSTdyUXV0ekF5RExTeUFZR213a2VlSFRsYUE?oc=5",
-      "excerpt": "Cambridge University chancellor steps back from duties over 'serious misconduct' allegations Reuters",
-      "summary": "Cambridge University chancellor steps back from duties over 'serious misconduct' allegations Reuters",
-      "relative_time": "Sat, 19 Dec 2026 08:52:44 GMT",
-      "published": "Sat, 19 Dec 2026 08:52:44 GMT",
-      "author": "Reuters Top News",
-      "feed": "Reuters Top News",
-      "feedName": "Reuters Top News",
-      "feedId": "2a73bb6c12bf",
-      "category": "Global",
-      "ingestionType": "rss",
-      "sourceGroup": "rss",
-      "imageUrl": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-19T11:28:32.332289+00:00"
+      "scraped_at": "2026-12-19T14:17:59.333407+00:00"
     },
     {
       "id": "c8df611234ed",
@@ -146,7 +146,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://i.dailymail.com/1s/2026/12/18/09/113162597-0-image-a-26_1797587039939.jpg",
-      "scraped_at": "2026-12-19T11:28:32.887448+00:00"
+      "scraped_at": "2026-12-19T14:17:59.811921+00:00"
     },
     {
       "id": "586f3b47ae74",
@@ -166,7 +166,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://i.dailymail.com/1s/2026/12/18/12/113165599-0-image-a-3_1797598151697.jpg",
-      "scraped_at": "2026-12-19T11:28:32.887490+00:00"
+      "scraped_at": "2026-12-19T14:17:59.811968+00:00"
     },
     {
       "id": "c0ce49a27f84",
@@ -186,67 +186,87 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://i.dailymail.com/1s/2026/12/18/10/113163221-0-image-a-6_1797589416643.jpg",
-      "scraped_at": "2026-12-19T11:28:32.887523+00:00"
+      "scraped_at": "2026-12-19T14:17:59.812010+00:00"
     },
     {
-      "id": "a316f55dbe5a",
-      "headline": "NFL Week 15 predictions, best bets: Picks against the spread for every game, including \u201cMNF\u201d",
-      "title": "NFL Week 15 predictions, best bets: Picks against the spread for every game, including \u201cMNF\u201d",
-      "url": "https://nypost.com/2026/12/19/betting/nfl-week-15-predictions-best-bets-picks-against-the-spread-for-every-game-2/",
-      "link": "https://nypost.com/2026/12/19/betting/nfl-week-15-predictions-best-bets-picks-against-the-spread-for-every-game-2/",
-      "excerpt": "Whoever thought at the beginning of the season that the Giants\u2019 biggest obstacle to making the playoffs would not end up being the season-ending injury to their starter, Jaxson Dart, in the second game of the season, but rather having to face the functionally blacklisted Shedeur Sanders in Week 15? In essence, that\u2019s the major...",
-      "summary": "Whoever thought at the beginning of the season that the Giants\u2019 biggest obstacle to making the playoffs would not end up being the season-ending injury to their starter, Jaxson Dart, in the second game of the season, but rather having to face the functionally blacklisted Shedeur Sanders in Week 15? In essence, that\u2019s the major...",
-      "relative_time": "Sat, 19 Dec 2026 06:00:00 -0500",
-      "published": "Sat, 19 Dec 2026 06:00:00 -0500",
-      "author": "Dave Blezow",
+      "id": "ca6682166c9f",
+      "headline": "Samuel L. Jackson breaks down stunning \u2018Frisco King\u2019 speech: \u2018One of those Taylor things\u2019",
+      "title": "Samuel L. Jackson breaks down stunning \u2018Frisco King\u2019 speech: \u2018One of those Taylor things\u2019",
+      "url": "https://decider.com/2026/12/19/samuel-l-jackson-frisco-king-givers-takers-takeawayers-speech/",
+      "link": "https://decider.com/2026/12/19/samuel-l-jackson-frisco-king-givers-takers-takeawayers-speech/",
+      "excerpt": "Are you a giver, a taker, or a take-awayer?",
+      "summary": "Are you a giver, a taker, or a take-awayer?",
+      "relative_time": "Sat, 19 Dec 2026 09:15:00 -0500",
+      "published": "Sat, 19 Dec 2026 09:15:00 -0500",
+      "author": "mliss1578",
       "feed": "New York Post",
       "feedName": "New York Post",
       "feedId": "f35f2eec037f",
       "category": "Global",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fshutterstock_editorial_NFL_Falcons_Browns_Cleveland_O_17483724q_05a6e4.jpg?w%3D1024",
-      "scraped_at": "2026-12-19T11:28:33.001567+00:00"
+      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2FFriscoKing_SamuelLJackson_NOLA1.jpg?quality%3D90%26strip%3Dall",
+      "scraped_at": "2026-12-19T14:18:00.787331+00:00"
     },
     {
-      "id": "9249bd0067e6",
-      "headline": "Japan issues \u2018megaquake\u2019 warning after magnitude 7.4 earthquake",
-      "title": "Japan issues \u2018megaquake\u2019 warning after magnitude 7.4 earthquake",
-      "url": "https://nypost.com/2026/12/19/world-news/japan-issues-megaquake-warning-after-magnitude-7-4-earthquake/",
-      "link": "https://nypost.com/2026/12/19/world-news/japan-issues-megaquake-warning-after-magnitude-7-4-earthquake/",
-      "excerpt": "A powerful offshore quake registering a magnitude of 7.4 struck near Japan\u2019s northern main island of Hokkaido on Friday, but there was no danger of a tsunami, the country\u2019s meteorological agency said.",
-      "summary": "A powerful offshore quake registering a magnitude of 7.4 struck near Japan\u2019s northern main island of Hokkaido on Friday, but there was no danger of a tsunami, the country\u2019s meteorological agency said.",
-      "relative_time": "Sat, 19 Dec 2026 04:57:11 -0500",
-      "published": "Sat, 19 Dec 2026 04:57:11 -0500",
-      "author": "Associated Press",
+      "id": "547ee6163b72",
+      "headline": "Ilhan Omar\u2019s failed-vintner hubby tries to explain $30M mistake to House investigators",
+      "title": "Ilhan Omar\u2019s failed-vintner hubby tries to explain $30M mistake to House investigators",
+      "url": "https://nypost.com/2026/12/19/us-news/ilhan-omars-husband-admits-to-bone-headed-accounting-moves/",
+      "link": "https://nypost.com/2026/12/19/us-news/ilhan-omars-husband-admits-to-bone-headed-accounting-moves/",
+      "excerpt": "Rep. Ilhan Omar\u2019s husband Tim Mynett admitted making rudimentary accounting mistakes that inflated the reported value of his business ventures by up to $30 million -- and told House investigators he's now a \u201cstay-at-home dad.\u201d",
+      "summary": "Rep. Ilhan Omar\u2019s husband Tim Mynett admitted making rudimentary accounting mistakes that inflated the reported value of his business ventures by up to $30 million -- and told House investigators he's now a \u201cstay-at-home dad.\u201d",
+      "relative_time": "Sat, 19 Dec 2026 09:00:10 -0500",
+      "published": "Sat, 19 Dec 2026 09:00:10 -0500",
+      "author": "Geoff Earle",
       "feed": "New York Post",
       "feedName": "New York Post",
       "feedId": "f35f2eec037f",
       "category": "Global",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fofficial-japans-national-disaster-management-152575277.jpg?w%3D1024",
-      "scraped_at": "2026-12-19T11:28:33.001608+00:00"
+      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fexclusive-washington-dc-tim-mynett-152357946_c82571.jpg?w%3D1024",
+      "scraped_at": "2026-12-19T14:18:00.787389+00:00"
     },
     {
-      "id": "677442477661",
-      "headline": "Arkansas Supreme Court chief justice challenges suspension amid bar exam scandal",
-      "title": "Arkansas Supreme Court chief justice challenges suspension amid bar exam scandal",
-      "url": "https://nypost.com/2026/12/19/us-news/arkansas-supreme-court-chief-justice-karen-baker-appeals-suspension-after-bar-exam-scandal/",
-      "link": "https://nypost.com/2026/12/19/us-news/arkansas-supreme-court-chief-justice-karen-baker-appeals-suspension-after-bar-exam-scandal/",
-      "excerpt": "The chief justice of the Arkansas Supreme Court has challenged her suspension from the bench following a grade-tampering scandal that elevated bar exam scores of dozens of aspiring attorneys.",
-      "summary": "The chief justice of the Arkansas Supreme Court has challenged her suspension from the bench following a grade-tampering scandal that elevated bar exam scores of dozens of aspiring attorneys.",
-      "relative_time": "Sat, 19 Dec 2026 04:36:47 -0500",
-      "published": "Sat, 19 Dec 2026 04:36:47 -0500",
-      "author": "Associated Press",
+      "id": "96d4982adfa0",
+      "headline": "Santa need a new tool for his shop? Get 50% off DeWalt tools for Super Saturday",
+      "title": "Santa need a new tool for his shop? Get 50% off DeWalt tools for Super Saturday",
+      "url": "https://nypost.com/2026/12/19/shopping/dewalts-screwdriver-set-is-50-off-for-super-saturday-arrives-before-christmas/",
+      "link": "https://nypost.com/2026/12/19/shopping/dewalts-screwdriver-set-is-50-off-for-super-saturday-arrives-before-christmas/",
+      "excerpt": "Time to hammer out some savings.",
+      "summary": "Time to hammer out some savings.",
+      "relative_time": "Sat, 19 Dec 2026 09:00:00 -0500",
+      "published": "Sat, 19 Dec 2026 09:00:00 -0500",
+      "author": "Carrie Berk",
       "feed": "New York Post",
       "feedName": "New York Post",
       "feedId": "f35f2eec037f",
       "category": "Global",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fsupreme-court-chief-justice-karen-152381169.jpg?w%3D818",
-      "scraped_at": "2026-12-19T11:28:33.001636+00:00"
+      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2FUntitled-Design-42.png",
+      "scraped_at": "2026-12-19T14:18:00.787411+00:00"
+    },
+    {
+      "id": "b9c38510a220",
+      "headline": "SpaceX Has Two Super Heavy Boosters on Launch Pads in Texas and Florida",
+      "title": "SpaceX Has Two Super Heavy Boosters on Launch Pads in Texas and Florida",
+      "url": "https://100percentfedup.com/spacex-has-two-super-heavy-boosters-launch-pads/?utm_source=rss&utm_medium=rss&utm_campaign=spacex-has-two-super-heavy-boosters-launch-pads",
+      "link": "https://100percentfedup.com/spacex-has-two-super-heavy-boosters-launch-pads/?utm_source=rss&utm_medium=rss&utm_campaign=spacex-has-two-super-heavy-boosters-launch-pads",
+      "excerpt": "Florida crews tested a booster without engines while the Texas team lifted another onto the pad after firing all 33 Raptors.",
+      "summary": "Florida crews tested a booster without engines while the Texas team lifted another onto the pad after firing all 33 Raptors.",
+      "relative_time": "Sat, 19 Dec 2026 11:35:59 +0000",
+      "published": "Sat, 19 Dec 2026 11:35:59 +0000",
+      "author": "Isaac",
+      "feed": "100% Fed Up",
+      "feedName": "100% Fed Up",
+      "feedId": "fa340e6e9ab1",
+      "category": "Alternative",
+      "ingestionType": "rss",
+      "sourceGroup": "rss",
+      "imageUrl": "https://100percentfedup.com/wp-content/uploads/2026/12/super-heavy-starship-flight.jpg",
+      "scraped_at": "2026-12-19T14:18:01.201082+00:00"
     },
     {
       "id": "822a684e440a",
@@ -266,7 +286,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://100percentfedup.com/wp-content/uploads/2026/12/trump-kim-handshake-korea-talks-121926.jpg",
-      "scraped_at": "2026-12-19T11:28:33.465382+00:00"
+      "scraped_at": "2026-12-19T14:18:01.201141+00:00"
     },
     {
       "id": "144777755c2a",
@@ -286,27 +306,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://100percentfedup.com/wp-content/uploads/2026/12/president-trump-final-midterm-push.jpg",
-      "scraped_at": "2026-12-19T11:28:33.465428+00:00"
-    },
-    {
-      "id": "426643f4df0c",
-      "headline": "Netanyahu Says He Will Join Tel Aviv Protest Against Israel\u2019s New Government",
-      "title": "Netanyahu Says He Will Join Tel Aviv Protest Against Israel\u2019s New Government",
-      "url": "https://100percentfedup.com/netanyahu-says-he-will-join-tel-aviv-protest/?utm_source=rss&utm_medium=rss&utm_campaign=netanyahu-says-he-will-join-tel-aviv-protest",
-      "link": "https://100percentfedup.com/netanyahu-says-he-will-join-tel-aviv-protest/?utm_source=rss&utm_medium=rss&utm_campaign=netanyahu-says-he-will-join-tel-aviv-protest",
-      "excerpt": "Benjamin Netanyahu plans to join protesters in Tel Aviv in person after addressing them by video last Saturday. Security officials reportedly object to his use of the main stage.",
-      "summary": "Benjamin Netanyahu plans to join protesters in Tel Aviv in person after addressing them by video last Saturday. Security officials reportedly object to his use of the main stage.",
-      "relative_time": "Sat, 19 Dec 2026 04:06:41 +0000",
-      "published": "Sat, 19 Dec 2026 04:06:41 +0000",
-      "author": "Jack",
-      "feed": "100% Fed Up",
-      "feedName": "100% Fed Up",
-      "feedId": "fa340e6e9ab1",
-      "category": "Alternative",
-      "ingestionType": "rss",
-      "sourceGroup": "rss",
-      "imageUrl": "https://100percentfedup.com/wp-content/uploads/2026/12/netanyahu-tel-aviv-1600x900-1.png",
-      "scraped_at": "2026-12-19T11:28:33.465459+00:00"
+      "scraped_at": "2026-12-19T14:18:01.201185+00:00"
     },
     {
       "id": "5203aa79e7e8",
@@ -326,7 +326,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://thefederalist.com/wp-content/uploads/2026/12/smith-testimony-1200x675.jpg",
-      "scraped_at": "2026-12-19T11:28:33.630835+00:00"
+      "scraped_at": "2026-12-19T14:18:01.267649+00:00"
     },
     {
       "id": "dac16b19821a",
@@ -346,7 +346,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://thefederalist.com/wp-content/uploads/2026/12/Screenshot-2026-12-18-at-4.44.44-PM-e1797634280571-1200x675.png",
-      "scraped_at": "2026-12-19T11:28:33.630862+00:00"
+      "scraped_at": "2026-12-19T14:18:01.267678+00:00"
     },
     {
       "id": "f70a0b3957b9",
@@ -366,7 +366,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://thefederalist.com/wp-content/uploads/2026/12/Copy-of-Untitled-30-1200x675.png",
-      "scraped_at": "2026-12-19T11:28:33.630884+00:00"
+      "scraped_at": "2026-12-19T14:18:01.267706+00:00"
     },
     {
       "id": "7aed4472fdc2",
@@ -386,7 +386,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://www.theblaze.com/media-library/image.jpg?id=68935748&width=980",
-      "scraped_at": "2026-12-19T11:28:33.809249+00:00"
+      "scraped_at": "2026-12-19T14:18:01.395420+00:00"
     },
     {
       "id": "892c5505dc5b",
@@ -406,7 +406,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://www.theblaze.com/media-library/image.png?id=68958265&width=980",
-      "scraped_at": "2026-12-19T11:28:33.809582+00:00"
+      "scraped_at": "2026-12-19T14:18:01.395861+00:00"
     },
     {
       "id": "dd37fcd45a6a",
@@ -426,18 +426,18 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://www.theblaze.com/media-library/image.png?id=68957339&width=980",
-      "scraped_at": "2026-12-19T11:28:33.809912+00:00"
+      "scraped_at": "2026-12-19T14:18:01.396286+00:00"
     },
     {
-      "id": "dc08ad51d385",
-      "headline": "Friday's Final Word",
-      "title": "Friday's Final Word",
-      "url": "https://hotair.com/ed-morrissey/2026/12/18/fridays-final-word-n3822055",
-      "link": "https://hotair.com/ed-morrissey/2026/12/18/fridays-final-word-n3822055",
-      "excerpt": "Friday's Final Word",
-      "summary": "Friday's Final Word",
-      "relative_time": "Fri, 18 Dec 2026 22:00:00 -0500",
-      "published": "Fri, 18 Dec 2026 22:00:00 -0500",
+      "id": "6baa13500074",
+      "headline": "\u2018Monster\u2019 Accused Of Torching Nursing Home Was An Illegal Alien",
+      "title": "\u2018Monster\u2019 Accused Of Torching Nursing Home Was An Illegal Alien",
+      "url": "https://hotair.com/headlines/2026/12/19/monster-accused-of-torching-nursing-home-was-an-illegal-alien-n3822000",
+      "link": "https://hotair.com/headlines/2026/12/19/monster-accused-of-torching-nursing-home-was-an-illegal-alien-n3822000",
+      "excerpt": "\u2018Monster\u2019 Accused Of Torching Nursing Home Was An Illegal Alien",
+      "summary": "\u2018Monster\u2019 Accused Of Torching Nursing Home Was An Illegal Alien",
+      "relative_time": "Sat, 19 Dec 2026 09:00:00 -0500",
+      "published": "Sat, 19 Dec 2026 09:00:00 -0500",
       "author": "Hot Air",
       "feed": "Hot Air",
       "feedName": "Hot Air",
@@ -445,19 +445,19 @@
       "category": "Alternative",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://media.townhall.com/cdn/hodl/2026/352/0ae157ba-468b-4545-a932-643949174f49.jpg",
-      "scraped_at": "2026-12-19T11:28:33.915956+00:00"
+      "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
+      "scraped_at": "2026-12-19T14:18:01.474699+00:00"
     },
     {
-      "id": "e81a9abc54ce",
-      "headline": "Ukraine Hits the Kerch Bridge Again, Traffic Stopped",
-      "title": "Ukraine Hits the Kerch Bridge Again, Traffic Stopped",
-      "url": "https://hotair.com/john-s-2/2026/12/18/ukraine-hits-the-kerch-bridge-again-traffic-stopped-n3822068",
-      "link": "https://hotair.com/john-s-2/2026/12/18/ukraine-hits-the-kerch-bridge-again-traffic-stopped-n3822068",
-      "excerpt": "Ukraine Hits the Kerch Bridge Again, Traffic Stopped",
-      "summary": "Ukraine Hits the Kerch Bridge Again, Traffic Stopped",
-      "relative_time": "Fri, 18 Dec 2026 21:20:50 -0500",
-      "published": "Fri, 18 Dec 2026 21:20:50 -0500",
+      "id": "f710705a6f29",
+      "headline": "The End of Johnson\u2019s Speakership and the Battle for America\u2019s Future",
+      "title": "The End of Johnson\u2019s Speakership and the Battle for America\u2019s Future",
+      "url": "https://hotair.com/videos/2026/12/19/the-end-of-johnsons-speakership-and-the-battle-for-americas-future-n3822084",
+      "link": "https://hotair.com/videos/2026/12/19/the-end-of-johnsons-speakership-and-the-battle-for-americas-future-n3822084",
+      "excerpt": "U.S. House Speaker MIKE JOHNSON (R-LA) is in the final days of his Speakership, and joins us for two segments looking back\u2014and ahead\u2014on Congress\u2019 need to govern with wisdom. Newsmax chief Washington correspondent JAMES ROSEN breaks down the GOP-led Congress overriding President DONALD J. TRUMP\u2019s veto of legislation forcing more Epstein files to be released, and whether it presages a new GOP independence from the President. Louisiana Solicitor General BEN AQUINAGA reacts to the Supreme Court refusing to bar Texas and Louisiana from displaying The Ten Commandments in public schools. And TONY PERKINS wonders aloud if going forward, America...",
+      "summary": "U.S. House Speaker MIKE JOHNSON (R-LA) is in the final days of his Speakership, and joins us for two segments looking back\u2014and ahead\u2014on Congress\u2019 need to govern with wisdom. Newsmax chief Washington correspondent JAMES ROSEN breaks down the GOP-led Congress overriding President DONALD J. TRUMP\u2019s veto of legislation forcing more Epstein files to be released, and whether it presages a new GOP independence from the President. Louisiana Solicitor General BEN AQUINAGA reacts to the Supreme Court refusing to bar Texas and Louisiana from displaying The Ten Commandments in public schools. And TONY PERKINS wonders aloud if going forward, America...",
+      "relative_time": "Sat, 19 Dec 2026 08:30:08 -0500",
+      "published": "Sat, 19 Dec 2026 08:30:08 -0500",
       "author": "Hot Air",
       "feed": "Hot Air",
       "feedName": "Hot Air",
@@ -465,19 +465,19 @@
       "category": "Alternative",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://media.townhall.com/cdn/hodl/2018/136/fcd24f0e-7f04-4d97-b922-bb284bc5b238.jpg",
-      "scraped_at": "2026-12-19T11:28:33.915977+00:00"
+      "imageUrl": "https://media.townhall.com/cdn/hodl/video/brid/2938576_sd_6b2684ccf1425_1797686476.jpg",
+      "scraped_at": "2026-12-19T14:18:01.474808+00:00"
     },
     {
-      "id": "0de991d3d075",
-      "headline": "Luigi Mangione Gets 35 Years",
-      "title": "Luigi Mangione Gets 35 Years",
-      "url": "https://hotair.com/tree-hugging-sister/2026/12/18/luigi-mangione-gets-35-years-n3822066",
-      "link": "https://hotair.com/tree-hugging-sister/2026/12/18/luigi-mangione-gets-35-years-n3822066",
-      "excerpt": "Luigi Mangione Gets 35 Years",
-      "summary": "Luigi Mangione Gets 35 Years",
-      "relative_time": "Fri, 18 Dec 2026 20:30:09 -0500",
-      "published": "Fri, 18 Dec 2026 20:30:09 -0500",
+      "id": "cef33bc40c57",
+      "headline": "Term Limits Now, More Than Ever",
+      "title": "Term Limits Now, More Than Ever",
+      "url": "https://hotair.com/stephen-moore/2026/12/19/term-limits-now-more-than-ever-n3822027",
+      "link": "https://hotair.com/stephen-moore/2026/12/19/term-limits-now-more-than-ever-n3822027",
+      "excerpt": "Term Limits Now, More Than Ever",
+      "summary": "Term Limits Now, More Than Ever",
+      "relative_time": "Sat, 19 Dec 2026 08:30:00 -0500",
+      "published": "Sat, 19 Dec 2026 08:30:00 -0500",
       "author": "Hot Air",
       "feed": "Hot Air",
       "feedName": "Hot Air",
@@ -485,8 +485,8 @@
       "category": "Alternative",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://media.townhall.com/cdn/hodl/2026/352/ef1b5b19-fa2e-40e7-aefd-ebc48ce52e29.jpg",
-      "scraped_at": "2026-12-19T11:28:33.915985+00:00"
+      "imageUrl": "https://media.townhall.com/cdn/hodl/2025/159/f61142aa-79dc-4bf8-b282-bea47257111c.jpg",
+      "scraped_at": "2026-12-19T14:18:01.474821+00:00"
     },
     {
       "id": "8e70d7dbe0e5",
@@ -506,7 +506,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-19T11:28:34.183249+00:00"
+      "scraped_at": "2026-12-19T14:18:01.779054+00:00"
     },
     {
       "id": "8268a62fb827",
@@ -526,7 +526,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-19T11:28:34.183294+00:00"
+      "scraped_at": "2026-12-19T14:18:01.779107+00:00"
     },
     {
       "id": "9cba648ed7d4",
@@ -546,7 +546,27 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-19T11:28:34.183322+00:00"
+      "scraped_at": "2026-12-19T14:18:01.779142+00:00"
+    },
+    {
+      "id": "7767d6c50768",
+      "headline": "The Nukie Who Modernized The Fleet",
+      "title": "The Nukie Who Modernized The Fleet",
+      "url": "https://www.americanthinker.com/articles/2026/12/the-nukie-who-modernized-the-fleet/",
+      "link": "https://www.americanthinker.com/articles/2026/12/the-nukie-who-modernized-the-fleet/",
+      "excerpt": "Photo Credit: Picryl By Joe David Here is a little-known giant of the Navy, primed perfectly to inspire a new generation of Americans.",
+      "summary": "Photo Credit: Picryl By Joe David Here is a little-known giant of the Navy, primed perfectly to inspire a new generation of Americans.",
+      "relative_time": "Sat, 19 Dec 2026 00:00:00 -0500",
+      "published": "Sat, 19 Dec 2026 00:00:00 -0500",
+      "author": "American Thinker",
+      "feed": "American Thinker",
+      "feedName": "American Thinker",
+      "feedId": "1181565f1d86",
+      "category": "Alternative",
+      "ingestionType": "rss",
+      "sourceGroup": "rss",
+      "imageUrl": "https://images.americanthinker.com/is/ispfhgwzyxocepjywgbp_640.jpg",
+      "scraped_at": "2026-12-19T14:18:01.956932+00:00"
     },
     {
       "id": "bb3389a4e724",
@@ -566,7 +586,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.americanthinker.com/vl/vlzlfbfqumg8bozmf9he_640.jpg",
-      "scraped_at": "2026-12-19T11:28:34.596903+00:00"
+      "scraped_at": "2026-12-19T14:18:01.957161+00:00"
     },
     {
       "id": "acc077085533",
@@ -586,27 +606,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.americanthinker.com/ls/lsrtldemtx9qegmsfovu_640.jpg",
-      "scraped_at": "2026-12-19T11:28:34.597060+00:00"
-    },
-    {
-      "id": "46789957dd9b",
-      "headline": "Cuba: The Streets Are Speaking And The Regime Is Afraid",
-      "title": "Cuba: The Streets Are Speaking And The Regime Is Afraid",
-      "url": "https://www.americanthinker.com/articles/2026/12/cuba-the-streets-are-speaking-and-the-regime-is-afraid/",
-      "link": "https://www.americanthinker.com/articles/2026/12/cuba-the-streets-are-speaking-and-the-regime-is-afraid/",
-      "excerpt": "Photo Credit: Cuba, illustration AI-generated illustration By Luis Gonzalez Growing protests, work stoppages, public defiance, and a reactionary crackdown reveal a Cuban population increasingly unwilling to remain silent.",
-      "summary": "Photo Credit: Cuba, illustration AI-generated illustration By Luis Gonzalez Growing protests, work stoppages, public defiance, and a reactionary crackdown reveal a Cuban population increasingly unwilling to remain silent.",
-      "relative_time": "Sat, 19 Dec 2026 00:00:00 -0500",
-      "published": "Sat, 19 Dec 2026 00:00:00 -0500",
-      "author": "American Thinker",
-      "feed": "American Thinker",
-      "feedName": "American Thinker",
-      "feedId": "1181565f1d86",
-      "category": "Alternative",
-      "ingestionType": "rss",
-      "sourceGroup": "rss",
-      "imageUrl": "https://images.americanthinker.com/zf/zfprasz8jqdfitzelrno_640.jpg",
-      "scraped_at": "2026-12-19T11:28:34.597190+00:00"
+      "scraped_at": "2026-12-19T14:18:01.957365+00:00"
     },
     {
       "id": "615de68d39a4",
@@ -626,27 +626,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-19T11:28:35.209977+00:00"
-    },
-    {
-      "id": "919dc19498e5",
-      "headline": "Vaccine Panel Picks Woman Who Supports Refusing Vaccines as New Chair - The Epoch Times",
-      "title": "Vaccine Panel Picks Woman Who Supports Refusing Vaccines as New Chair - The Epoch Times",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNLUF5cEYteVZCaXhjdVZmaFlfcFpkS2J3OGxJaHpzLU1iYi0yRHZXY29PeVU4Z1JHVl9MdXNJR05rVGYyeHlhbHVKbF9EcEVDT2Z6ckJ2R05YR2phVlF3MFFPeUVpR2hwQ0s3cy1mNmlkOVhBczB1X29Ybjg3RUNsLThtdUNNTjJoSW83WUowVHZYZVhaZmdRVVQwaWU5cTV2NmNPdUo2eGJRZmQweFlF?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNLUF5cEYteVZCaXhjdVZmaFlfcFpkS2J3OGxJaHpzLU1iYi0yRHZXY29PeVU4Z1JHVl9MdXNJR05rVGYyeHlhbHVKbF9EcEVDT2Z6ckJ2R05YR2phVlF3MFFPeUVpR2hwQ0s3cy1mNmlkOVhBczB1X29Ybjg3RUNsLThtdUNNTjJoSW83WUowVHZYZVhaZmdRVVQwaWU5cTV2NmNPdUo2eGJRZmQweFlF?oc=5",
-      "excerpt": "Vaccine Panel Picks Woman Who Supports Refusing Vaccines as New Chair The Epoch Times",
-      "summary": "Vaccine Panel Picks Woman Who Supports Refusing Vaccines as New Chair The Epoch Times",
-      "relative_time": "Thu, 17 Dec 2026 22:43:31 GMT",
-      "published": "Thu, 17 Dec 2026 22:43:31 GMT",
-      "author": "Epoch Times",
-      "feed": "Epoch Times",
-      "feedName": "Epoch Times",
-      "feedId": "0c3ddaca4649",
-      "category": "Alternative",
-      "ingestionType": "rss",
-      "sourceGroup": "rss",
-      "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-19T11:28:35.210013+00:00"
+      "scraped_at": "2026-12-19T14:18:02.396320+00:00"
     },
     {
       "id": "db611cceef8e",
@@ -666,18 +646,38 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-19T11:28:35.210031+00:00"
+      "scraped_at": "2026-12-19T14:18:02.396355+00:00"
     },
     {
-      "id": "f480f270de68",
-      "headline": "TV news hourly summary \u00b7 Dec 19, 11:03 UTC",
-      "title": "TV news hourly summary \u00b7 Dec 19, 11:03 UTC",
-      "url": "https://mastodon.archive.org/@tv/117812637475292582",
-      "link": "https://mastodon.archive.org/@tv/117812637475292582",
-      "excerpt": "Luigi Mangione was sentenced to 35 years and five months in prison for murdering a healthcare CEO. Jacky Liang was laid to rest after a fatal subway attack; three teens were charged in connection with his death. Trump met with Bessent and Lutnick, downplayed Congress overriding his Epstein bill veto, and sources said planning was underway for possible U.S. action in Cuba. Other reports included deadly Ukraine strikes, France protests and NYC\u2019s anti-Amazon bill.",
-      "summary": "Luigi Mangione was sentenced to 35 years and five months in prison for murdering a healthcare CEO. Jacky Liang was laid to rest after a fatal subway attack; three teens were charged in connection with his death. Trump met with Bessent and Lutnick, downplayed Congress overriding his Epstein bill veto, and sources said planning was underway for possible U.S. action in Cuba. Other reports included deadly Ukraine strikes, France protests and NYC\u2019s anti-Amazon bill.",
-      "relative_time": "Sat, 19 Dec 2026 11:03:04 +0000",
-      "published": "Sat, 19 Dec 2026 11:03:04 +0000",
+      "id": "f229362b52f0",
+      "headline": "CDC Warns About Potential Downsides of MMR Vaccination for Babies - The Epoch Times",
+      "title": "CDC Warns About Potential Downsides of MMR Vaccination for Babies - The Epoch Times",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdmMxMzJoYUw2TVR4M1EzQ0dLU0k2N0lMREJPQVlncTlaR09MbS1iZEg5bnd4N3c1aC11S3FUM19EVWQ4TzhraDl6RzBGeFUyeVdJWUduWXpTbWtxdklfaWxtTnlGa25uU1pnOHg3OWlRLXhqYTN1ODlhaWQyNmZrVkR3NGJWcXNyOF9wQ201Y19XM2RzTklDejIyWE83X2FETmpDcUhhTGt4UQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdmMxMzJoYUw2TVR4M1EzQ0dLU0k2N0lMREJPQVlncTlaR09MbS1iZEg5bnd4N3c1aC11S3FUM19EVWQ4TzhraDl6RzBGeFUyeVdJWUduWXpTbWtxdklfaWxtTnlGa25uU1pnOHg3OWlRLXhqYTN1ODlhaWQyNmZrVkR3NGJWcXNyOF9wQ201Y19XM2RzTklDejIyWE83X2FETmpDcUhhTGt4UQ?oc=5",
+      "excerpt": "CDC Warns About Potential Downsides of MMR Vaccination for Babies The Epoch Times",
+      "summary": "CDC Warns About Potential Downsides of MMR Vaccination for Babies The Epoch Times",
+      "relative_time": "Wed, 16 Dec 2026 13:16:40 GMT",
+      "published": "Wed, 16 Dec 2026 13:16:40 GMT",
+      "author": "Epoch Times",
+      "feed": "Epoch Times",
+      "feedName": "Epoch Times",
+      "feedId": "0c3ddaca4649",
+      "category": "Alternative",
+      "ingestionType": "rss",
+      "sourceGroup": "rss",
+      "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
+      "scraped_at": "2026-12-19T14:18:02.396382+00:00"
+    },
+    {
+      "id": "5ba742df9fd9",
+      "headline": "TV news hourly summary \u00b7 Dec 19, 14:03 UTC",
+      "title": "TV news hourly summary \u00b7 Dec 19, 14:03 UTC",
+      "url": "https://mastodon.archive.org/@tv/117813345268754785",
+      "link": "https://mastodon.archive.org/@tv/117813345268754785",
+      "excerpt": "NYC leaders called for changes to juvenile justice laws after Jacky Liang\u2019s killing; mourners, including Mayor Mamdani, honored him at his funeral. A Queens hospital faces scrutiny over medication allegedly given to pregnant patients without informed consent. A family is fighting to bring home an 8-year-old taken by ICE. Democrats outlined priorities for Congress, including affordability and anti-corruption. Congress passed a bill to preserve Tulsa\u2019s Black Wall Street site.",
+      "summary": "NYC leaders called for changes to juvenile justice laws after Jacky Liang\u2019s killing; mourners, including Mayor Mamdani, honored him at his funeral. A Queens hospital faces scrutiny over medication allegedly given to pregnant patients without informed consent. A family is fighting to bring home an 8-year-old taken by ICE. Democrats outlined priorities for Congress, including affordability and anti-corruption. Congress passed a bill to preserve Tulsa\u2019s Black Wall Street site.",
+      "relative_time": "Sat, 19 Dec 2026 14:03:04 +0000",
+      "published": "Sat, 19 Dec 2026 14:03:04 +0000",
       "author": "Internet Archive TV News",
       "feed": "Internet Archive TV News (hourly summary)",
       "feedName": "Internet Archive TV News (hourly summary)",
@@ -686,7 +686,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "",
-      "scraped_at": "2026-12-19T11:28:35.482892+00:00"
+      "scraped_at": "2026-12-19T14:18:02.637743+00:00"
     }
   ],
   "stories": [
@@ -708,18 +708,18 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/026f/live/b6169770-fb2d-11f1-8cff-032d5705a4e0.jpg",
-      "scraped_at": "2026-12-19T11:28:32.213758+00:00"
+      "scraped_at": "2026-12-19T14:17:59.244637+00:00"
     },
     {
-      "id": "6d6eb200567a",
-      "headline": "Chinese premiere of Dune: Part Three cancelled",
-      "title": "Chinese premiere of Dune: Part Three cancelled",
+      "id": "c0b518f5cfc9",
+      "headline": "Dune apologises for costume designer's comments after China premiere cancelled",
+      "title": "Dune apologises for costume designer's comments after China premiere cancelled",
       "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
       "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
       "excerpt": "Cinemas in several Chinese cities have also pulled advance screenings.",
       "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
-      "relative_time": "Sat, 19 Dec 2026 08:04:25 GMT",
-      "published": "Sat, 19 Dec 2026 08:04:25 GMT",
+      "relative_time": "Sat, 19 Dec 2026 12:37:58 GMT",
+      "published": "Sat, 19 Dec 2026 12:37:58 GMT",
       "author": "BBC World News",
       "feed": "BBC World News",
       "feedName": "BBC World News",
@@ -727,19 +727,19 @@
       "category": "Global",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg",
-      "scraped_at": "2026-12-19T11:28:32.213790+00:00"
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4952/live/48a17c60-fbae-11f1-9e45-9b61e08bd868.jpg",
+      "scraped_at": "2026-12-19T14:17:59.244672+00:00"
     },
     {
-      "id": "93514ab85595",
-      "headline": "China cancels premiere, early screenings of \"Dune: Part Three\" over reported Dalai Lama link - Reuters",
-      "title": "China cancels premiere, early screenings of \"Dune: Part Three\" over reported Dalai Lama link - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZTlsNmFVYXVQT0tGVUpuQkFQanNRZzVFS0gtSGZZQnNKMk9aaTlIRkdNdG9Id1dtby02ZVJYUm9SNXVGSm5Qb1c3RXlWenp6cEFXb01DTXZZaG8tZDhndXBRLU1hcUNlZDRRWnJPWGhhZmlaMWl0YXI2Z1hod081UHRfUjN1SU1zYlU2UTJPQjBEUXA1Wm5vUHhVYVFoaHZsd2xZcUlJc2s4Wm9mSGlZaGlVelY4cTY2UGxibVMta3ROOE42X0x0Z1QxandaSGFoT1BNbG93?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZTlsNmFVYXVQT0tGVUpuQkFQanNRZzVFS0gtSGZZQnNKMk9aaTlIRkdNdG9Id1dtby02ZVJYUm9SNXVGSm5Qb1c3RXlWenp6cEFXb01DTXZZaG8tZDhndXBRLU1hcUNlZDRRWnJPWGhhZmlaMWl0YXI2Z1hod081UHRfUjN1SU1zYlU2UTJPQjBEUXA1Wm5vUHhVYVFoaHZsd2xZcUlJc2s4Wm9mSGlZaGlVelY4cTY2UGxibVMta3ROOE42X0x0Z1QxandaSGFoT1BNbG93?oc=5",
-      "excerpt": "China cancels premiere, early screenings of \"Dune: Part Three\" over reported Dalai Lama link Reuters",
-      "summary": "China cancels premiere, early screenings of \"Dune: Part Three\" over reported Dalai Lama link Reuters",
-      "relative_time": "Sat, 19 Dec 2026 10:59:40 GMT",
-      "published": "Sat, 19 Dec 2026 10:59:40 GMT",
+      "id": "78d4869cb8bc",
+      "headline": "EXCLUSIVE: US Senate will probe how Trump took US to war in Iran, senior lawmaker says - Reuters",
+      "title": "EXCLUSIVE: US Senate will probe how Trump took US to war in Iran, senior lawmaker says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSmVfZUJHRDhkLVhvMlVVRHo2NDJvQTdENFRTdUVQNHRHZFNqMWh4UEtWUWcxSTZFNkNMRlhoS0k4UXlqRmVVR3gzN2RON21VZHU2T2JZb0toa01BYldBamFoUEdHTWQwQVlHVXRkRkhnczNxWFpONkN3a0tEQjZ6NUc4N01tTWZ6VGFVWGJ3ZG1ldTNqdEdJRHd5a3E5VEFFdWJTMEhEdGtzNUNVcERyYnJtaw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSmVfZUJHRDhkLVhvMlVVRHo2NDJvQTdENFRTdUVQNHRHZFNqMWh4UEtWUWcxSTZFNkNMRlhoS0k4UXlqRmVVR3gzN2RON21VZHU2T2JZb0toa01BYldBamFoUEdHTWQwQVlHVXRkRkhnczNxWFpONkN3a0tEQjZ6NUc4N01tTWZ6VGFVWGJ3ZG1ldTNqdEdJRHd5a3E5VEFFdWJTMEhEdGtzNUNVcERyYnJtaw?oc=5",
+      "excerpt": "EXCLUSIVE: US Senate will probe how Trump took US to war in Iran, senior lawmaker says Reuters",
+      "summary": "EXCLUSIVE: US Senate will probe how Trump took US to war in Iran, senior lawmaker says Reuters",
+      "relative_time": "Sat, 19 Dec 2026 11:57:14 GMT",
+      "published": "Sat, 19 Dec 2026 11:57:14 GMT",
       "author": "Reuters Top News",
       "feed": "Reuters Top News",
       "feedName": "Reuters Top News",
@@ -748,18 +748,18 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-19T11:28:32.332229+00:00"
+      "scraped_at": "2026-12-19T14:17:59.333342+00:00"
     },
     {
-      "id": "33196ff61b35",
-      "headline": "Fire breaks out at Safran plant in eastern France, local authorities say - Reuters",
-      "title": "Fire breaks out at Safran plant in eastern France, local authorities say - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQM3QyYkQ0bHRlN2cwSHBJb2lCQ3lBaFZWdHRVdHh5NUYzNTFmdGpTbzNPcnFoMUUzRlVMU3NmclI0Q1Y5WFBsX3lqNFRILUFGdjJQeWZlb3l2aEsxMWZzb3ZHaW9hODVwZWhkdVZxdmhLa3Z3Q3lBSF85S2tjekQtV1psR19oRnh6ZjdUdGlEc2dSbDBkVEgzeGFlbkNlcGR2SXpFbUlUQ0htSW50V1lndmdzN1lFS2tzYlktZ2k5eVR2RXBaZHZV?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQM3QyYkQ0bHRlN2cwSHBJb2lCQ3lBaFZWdHRVdHh5NUYzNTFmdGpTbzNPcnFoMUUzRlVMU3NmclI0Q1Y5WFBsX3lqNFRILUFGdjJQeWZlb3l2aEsxMWZzb3ZHaW9hODVwZWhkdVZxdmhLa3Z3Q3lBSF85S2tjekQtV1psR19oRnh6ZjdUdGlEc2dSbDBkVEgzeGFlbkNlcGR2SXpFbUlUQ0htSW50V1lndmdzN1lFS2tzYlktZ2k5eVR2RXBaZHZV?oc=5",
-      "excerpt": "Fire breaks out at Safran plant in eastern France, local authorities say Reuters",
-      "summary": "Fire breaks out at Safran plant in eastern France, local authorities say Reuters",
-      "relative_time": "Sat, 19 Dec 2026 09:55:54 GMT",
-      "published": "Sat, 19 Dec 2026 09:55:54 GMT",
+      "id": "64698be6b0ae",
+      "headline": "Cigarette-smuggling balloons strike parked Ryanair jet in Lithuania - Reuters",
+      "title": "Cigarette-smuggling balloons strike parked Ryanair jet in Lithuania - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPR1d1UDg1V2d4cDdvcTdFQUx6VmJfMHl4ZzlXN2Q1bndEMU1tTnRmampMbDJEamRUSjQyX2RVa09OZG12MGdpMXJGMm1uLVVENGFYV1M0UFJydG1MeC1paXVVWjU1RWQ2RzZoOG5VYzVNbFBXMy1taHo3cEpMeXVOSVZIS0dMdGF1aHhsUURiZmxrV05wQmdsQS1uamh0OTlBa3J1ci14QVdCdw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPR1d1UDg1V2d4cDdvcTdFQUx6VmJfMHl4ZzlXN2Q1bndEMU1tTnRmampMbDJEamRUSjQyX2RVa09OZG12MGdpMXJGMm1uLVVENGFYV1M0UFJydG1MeC1paXVVWjU1RWQ2RzZoOG5VYzVNbFBXMy1taHo3cEpMeXVOSVZIS0dMdGF1aHhsUURiZmxrV05wQmdsQS1uamh0OTlBa3J1ci14QVdCdw?oc=5",
+      "excerpt": "Cigarette-smuggling balloons strike parked Ryanair jet in Lithuania Reuters",
+      "summary": "Cigarette-smuggling balloons strike parked Ryanair jet in Lithuania Reuters",
+      "relative_time": "Sat, 19 Dec 2026 13:26:20 GMT",
+      "published": "Sat, 19 Dec 2026 13:26:20 GMT",
       "author": "Reuters Top News",
       "feed": "Reuters Top News",
       "feedName": "Reuters Top News",
@@ -768,7 +768,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-19T11:28:32.332266+00:00"
+      "scraped_at": "2026-12-19T14:17:59.333377+00:00"
     },
     {
       "id": "c8df611234ed",
@@ -788,7 +788,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://i.dailymail.com/1s/2026/12/18/09/113162597-0-image-a-26_1797587039939.jpg",
-      "scraped_at": "2026-12-19T11:28:32.887448+00:00"
+      "scraped_at": "2026-12-19T14:17:59.811921+00:00"
     },
     {
       "id": "586f3b47ae74",
@@ -808,38 +808,38 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://i.dailymail.com/1s/2026/12/18/12/113165599-0-image-a-3_1797598151697.jpg",
-      "scraped_at": "2026-12-19T11:28:32.887490+00:00"
+      "scraped_at": "2026-12-19T14:17:59.811968+00:00"
     },
     {
-      "id": "a316f55dbe5a",
-      "headline": "NFL Week 15 predictions, best bets: Picks against the spread for every game, including \u201cMNF\u201d",
-      "title": "NFL Week 15 predictions, best bets: Picks against the spread for every game, including \u201cMNF\u201d",
-      "url": "https://nypost.com/2026/12/19/betting/nfl-week-15-predictions-best-bets-picks-against-the-spread-for-every-game-2/",
-      "link": "https://nypost.com/2026/12/19/betting/nfl-week-15-predictions-best-bets-picks-against-the-spread-for-every-game-2/",
-      "excerpt": "Whoever thought at the beginning of the season that the Giants\u2019 biggest obstacle to making the playoffs would not end up being the season-ending injury to their starter, Jaxson Dart, in the second game of the season, but rather having to face the functionally blacklisted Shedeur Sanders in Week 15? In essence, that\u2019s the major...",
-      "summary": "Whoever thought at the beginning of the season that the Giants\u2019 biggest obstacle to making the playoffs would not end up being the season-ending injury to their starter, Jaxson Dart, in the second game of the season, but rather having to face the functionally blacklisted Shedeur Sanders in Week 15? In essence, that\u2019s the major...",
-      "relative_time": "Sat, 19 Dec 2026 06:00:00 -0500",
-      "published": "Sat, 19 Dec 2026 06:00:00 -0500",
-      "author": "Dave Blezow",
+      "id": "ca6682166c9f",
+      "headline": "Samuel L. Jackson breaks down stunning \u2018Frisco King\u2019 speech: \u2018One of those Taylor things\u2019",
+      "title": "Samuel L. Jackson breaks down stunning \u2018Frisco King\u2019 speech: \u2018One of those Taylor things\u2019",
+      "url": "https://decider.com/2026/12/19/samuel-l-jackson-frisco-king-givers-takers-takeawayers-speech/",
+      "link": "https://decider.com/2026/12/19/samuel-l-jackson-frisco-king-givers-takers-takeawayers-speech/",
+      "excerpt": "Are you a giver, a taker, or a take-awayer?",
+      "summary": "Are you a giver, a taker, or a take-awayer?",
+      "relative_time": "Sat, 19 Dec 2026 09:15:00 -0500",
+      "published": "Sat, 19 Dec 2026 09:15:00 -0500",
+      "author": "mliss1578",
       "feed": "New York Post",
       "feedName": "New York Post",
       "feedId": "f35f2eec037f",
       "category": "Global",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fshutterstock_editorial_NFL_Falcons_Browns_Cleveland_O_17483724q_05a6e4.jpg?w%3D1024",
-      "scraped_at": "2026-12-19T11:28:33.001567+00:00"
+      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2FFriscoKing_SamuelLJackson_NOLA1.jpg?quality%3D90%26strip%3Dall",
+      "scraped_at": "2026-12-19T14:18:00.787331+00:00"
     },
     {
-      "id": "f480f270de68",
-      "headline": "TV news hourly summary \u00b7 Dec 19, 11:03 UTC",
-      "title": "TV news hourly summary \u00b7 Dec 19, 11:03 UTC",
-      "url": "https://mastodon.archive.org/@tv/117812637475292582",
-      "link": "https://mastodon.archive.org/@tv/117812637475292582",
-      "excerpt": "Luigi Mangione was sentenced to 35 years and five months in prison for murdering a healthcare CEO. Jacky Liang was laid to rest after a fatal subway attack; three teens were charged in connection with his death. Trump met with Bessent and Lutnick, downplayed Congress overriding his Epstein bill veto, and sources said planning was underway for possible U.S. action in Cuba. Other reports included deadly Ukraine strikes, France protests and NYC\u2019s anti-Amazon bill.",
-      "summary": "Luigi Mangione was sentenced to 35 years and five months in prison for murdering a healthcare CEO. Jacky Liang was laid to rest after a fatal subway attack; three teens were charged in connection with his death. Trump met with Bessent and Lutnick, downplayed Congress overriding his Epstein bill veto, and sources said planning was underway for possible U.S. action in Cuba. Other reports included deadly Ukraine strikes, France protests and NYC\u2019s anti-Amazon bill.",
-      "relative_time": "Sat, 19 Dec 2026 11:03:04 +0000",
-      "published": "Sat, 19 Dec 2026 11:03:04 +0000",
+      "id": "5ba742df9fd9",
+      "headline": "TV news hourly summary \u00b7 Dec 19, 14:03 UTC",
+      "title": "TV news hourly summary \u00b7 Dec 19, 14:03 UTC",
+      "url": "https://mastodon.archive.org/@tv/117813345268754785",
+      "link": "https://mastodon.archive.org/@tv/117813345268754785",
+      "excerpt": "NYC leaders called for changes to juvenile justice laws after Jacky Liang\u2019s killing; mourners, including Mayor Mamdani, honored him at his funeral. A Queens hospital faces scrutiny over medication allegedly given to pregnant patients without informed consent. A family is fighting to bring home an 8-year-old taken by ICE. Democrats outlined priorities for Congress, including affordability and anti-corruption. Congress passed a bill to preserve Tulsa\u2019s Black Wall Street site.",
+      "summary": "NYC leaders called for changes to juvenile justice laws after Jacky Liang\u2019s killing; mourners, including Mayor Mamdani, honored him at his funeral. A Queens hospital faces scrutiny over medication allegedly given to pregnant patients without informed consent. A family is fighting to bring home an 8-year-old taken by ICE. Democrats outlined priorities for Congress, including affordability and anti-corruption. Congress passed a bill to preserve Tulsa\u2019s Black Wall Street site.",
+      "relative_time": "Sat, 19 Dec 2026 14:03:04 +0000",
+      "published": "Sat, 19 Dec 2026 14:03:04 +0000",
       "author": "Internet Archive TV News",
       "feed": "Internet Archive TV News (hourly summary)",
       "feedName": "Internet Archive TV News (hourly summary)",
@@ -848,7 +848,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "",
-      "scraped_at": "2026-12-19T11:28:35.482892+00:00"
+      "scraped_at": "2026-12-19T14:18:02.637743+00:00"
     }
   ],
   "raw_summary": "### Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO\n**Source:** BBC World News  \n**Summary:** Luigi Mangione has been sentenced to more than 35 years in prison for the targeted killing of healthcare executive Brian Thompson. Prior to the judge delivering the sentence, Thompson's family presented emotional testimony regarding their loss. Mangione offered a detailed apology during the court proceedings.  \n**Key Theme:** Legal / Crime\n\n---\n\n### Chinese premiere of Dune: Part Three cancelled\n**Source:** BBC World News  \n**Summary:** The Chinese premiere of the feature film *Dune: Part Three* has been officially cancelled. Following the decision, cinemas across multiple cities in China have also withdrawn advance screenings of the movie. No official alternative release schedule was immediately announced.  \n**Key Theme:** Film Censorship\n\n---\n\n### China cancels premiere, early screenings of \"Dune: Part Three\" over reported Dalai Lama link\n**Source:** Reuters Top News  \n**Summary:** Chinese authorities have cancelled the national premiere and early screenings for *Dune: Part Three*. The abrupt cancellation reportedly stems from perceived ties between the production or associated figures and the Dalai Lama. The move reflects China's ongoing strict cultural oversight regarding sensitive political figures.  \n**Key Theme:** Film Censorship\n\n---\n\n### Fire breaks out at Safran plant in eastern France, local authorities say\n**Source:** Reuters Top News  \n**Summary:** Emergency services responded to a fire that erupted at an industrial facility operated by aerospace manufacturer Safran in eastern France. Local officials confirmed the outbreak of the blaze at the location. Further details regarding potential injuries or the operational impact on the plant were not immediately released.  \n**Key Theme:** Industrial Incident\n\n---\n\n### Louise Redknapp enjoys late night out with hunky Apple marketing director James Bundy at private members' club following split from Drew Michael\n**Source:** Daily Mail UK  \n**Summary:** Media personality Louise Redknapp was photographed during a late-night outing at a private members' club accompanied by Apple marketing executive James Bundy. The public appearance follows her recent split from partner Drew Michael.  \n**Key Theme:** Celebrity News\n\n---\n\n### Ukraine strikes Putin's \u00a33billion Crimea bridge in fresh attack weeks after missiles destroyed road arch\n**Source:** Daily Mail UK  \n**Summary:** Ukrainian forces executed a combined missile and drone attack targeting the Crimean Bridge. Video evidence captured an explosion at the key infrastructure site at approximately 3:30 a.m. local time. The assault follows earlier strikes that damaged the bridge's road span just weeks prior.  \n**Key Theme:** Military Conflict\n\n---\n\n### NFL Week 15 predictions, best bets: Picks against the spread for every game, including \u201cMNF\u201d\n**Source:** New York Post  \n**Summary:** The New York Post published its analysis, predictions, and point-spread betting recommendations for Week 15 of the NFL season. The coverage highlights key matchups, including the New York Giants' game strategy following earlier quarterback roster changes.  \n**Key Theme:** Sports Betting\n\n---\n\n### TV news hourly summary \u00b7 Dec 19, 11:03 UTC\n**Source:** Internet Archive TV News  \n**Summary:** A global news roundup highlights the 35-year sentencing of Luigi Mangione, funeral services following a fatal New York City subway attack, and discussions involving U.S. policy regarding Cuba. Additional broadcasts covered continuing military escalation in Ukraine, ongoing labor protests in France, and proposed municipal legislation concerning Amazon in New York.  \n**Key Theme:** News Summary",
@@ -857,5 +857,6 @@
   "current_html_path": "output/current/index.html",
   "data_current_html_path": "data/current/index.html",
   "archive_html_path": "output/archive/2026-12-19/index.html",
-  "data_archive_html_path": "data/archive/2026-12-19/index.html"
+  "data_archive_html_path": "data/archive/2026-12-19/index.html",
+  "feed_hash": "d462f21af32c925ea2e4ed83fe315c39"
 }
