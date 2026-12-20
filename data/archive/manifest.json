@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-20",
+    "timestamp": "2026-12-20T11:37:07.107893+00:00",
+    "stories_count": 8,
+    "headlines": [
+      "Eisenkot says government 'will not surrender' as Israel protests turn violent",
+      "Serbia seeks international help to investigate factory explosion",
+      "US Senate blocks defense policy bill; approves FISA renewal - Reuters",
+      "India and Pakistan summon diplomats over border gunfire incident - Reuters",
+      "Ukraine strikes Putin's \u00a33billion Crimea bridge in fresh attack weeks after missiles destroyed road arch"
+    ],
+    "archive_html_path": "data/archive/2026-12-20/index.html",
+    "data_json_path": "data/archive/2026-12-20/data.json"
+  },
+  {
     "date": "2026-12-19",
     "timestamp": "2026-12-19T11:30:26.999330+00:00",
     "stories_count": 8,

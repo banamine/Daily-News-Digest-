@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Intelligence Briefing – 2026-12-20</title>
+    <style>
+        :root {
+            --bg: #0f1115;
+            --card: #1a1d24;
+            --text: #e6e8ec;
+            --muted: #9ba1ad;
+            --accent: #3b82f6;
+            --border: #2a2e38;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; padding: 2rem 1rem; }
+        .container { max-width: 960px; margin: 0 auto; }
+        header { text-align: center; margin-bottom: 2rem; padding-bottom: 1.5rem; border-bottom: 1px solid var(--border); }
+        header h1 { font-size: 2.2rem; font-weight: 800; letter-spacing: -0.5px; margin-bottom: 0.4rem; color: #ffffff; }
+        header .date { color: var(--accent); font-size: 1rem; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; }
+        
+        .hero-image { width: 100%; border-radius: 16px; overflow: hidden; margin-bottom: 2.5rem; box-shadow: 0 16px 40px rgba(0, 0, 0, 0.6); border: 1px solid var(--border); background: #0b0f19; }
+        
+        /* Flexible Photo Collage Component */
+        .collage-wrapper { position: relative; width: 100%; }
+        .collage-header-pill {
+            position: absolute; top: 14px; left: 14px; z-index: 10;
+            background: rgba(15, 23, 42, 0.88); backdrop-filter: blur(8px);
+            border: 1px solid rgba(56, 189, 248, 0.35); color: #38bdf8;
+            padding: 5px 12px; border-radius: 999px; font-size: 11px; font-weight: 800;
+            letter-spacing: 0.5px; display: flex; align-items: center; gap: 6px; box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+        }
+        .collage-container {
+            display: grid; gap: 8px; background: #090d16; padding: 8px; border-radius: 16px; min-height: 280px;
+        }
+        .collage-container.collage-count-1 { grid-template-columns: 1fr; grid-template-rows: 360px; }
+        .collage-container.collage-count-1 .hero-tile { grid-row: auto; }
+
+        .collage-container.collage-count-2 { grid-template-columns: 1fr 1fr; grid-template-rows: 320px; }
+        .collage-container.collage-count-2 .hero-tile { grid-row: auto; }
+
+        .collage-container.collage-count-3 { grid-template-columns: 1.6fr 1fr; grid-template-rows: 170px 170px; }
+        .collage-container.collage-count-3 .hero-tile { grid-row: span 2; }
+
+        .collage-container.collage-count-4 { grid-template-columns: 1.6fr 1fr 1fr; grid-template-rows: 170px 170px; }
+        .collage-container.collage-count-4 .hero-tile { grid-row: span 2; }
+        .collage-container.collage-count-4 .collage-tile:nth-child(4) { grid-column: span 2; }
+
+        .collage-container.collage-count-5 { grid-template-columns: 1.8fr 1fr 1fr; grid-template-rows: 180px 180px; }
+        .collage-container.collage-count-5 .hero-tile { grid-row: span 2; }
+
+        @media (max-width: 768px) {
+            .collage-container,
+            .collage-container.collage-count-2,
+            .collage-container.collage-count-3,
+            .collage-container.collage-count-4,
+            .collage-container.collage-count-5 {
+                grid-template-columns: 1fr; grid-template-rows: auto;
+            }
+            .collage-tile, .hero-tile { min-height: 180px; }
+        }
+        .collage-tile {
+            position: relative; border-radius: 10px; overflow: hidden; background: #131927;
+            border: 1px solid rgba(255, 255, 255, 0.08); transition: transform 0.3s ease;
+        }
+        .collage-tile.hero-tile { grid-row: span 2; }
+        .collage-tile img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.4s ease; }
+        .collage-tile:hover img { transform: scale(1.06); }
+        .collage-overlay {
+            position: absolute; inset: 0;
+            background: linear-gradient(to top, rgba(11, 15, 23, 0.95) 0%, rgba(11, 15, 23, 0.2) 60%, transparent 100%);
+            display: flex; flex-direction: column; justify-content: flex-end; padding: 12px;
+        }
+        .collage-badge {
+            align-self: flex-start; background: rgba(56, 189, 248, 0.2); color: #38bdf8;
+            border: 1px solid rgba(56, 189, 248, 0.4); font-size: 10px; font-weight: 700;
+            text-transform: uppercase; padding: 2px 8px; border-radius: 999px; margin-bottom: 6px;
+        }
+        .collage-badge.hero-badge { background: rgba(16, 185, 129, 0.2); color: #34d399; border-color: rgba(16, 185, 129, 0.4); }
+        .collage-title { color: #ffffff; font-size: 12px; font-weight: 700; line-height: 1.35; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+        .hero-tile .collage-title { font-size: 17px; }
+
+        .stories { display: flex; flex-direction: column; gap: 1.5rem; margin-bottom: 3rem; }
+        .story { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 1.5rem; }
+        .story h2 { font-size: 1.25rem; font-weight: 700; margin-bottom: 0.75rem; color: #f1f3f5; }
+        .story-body { color: var(--muted); font-size: 0.98rem; overflow-wrap: anywhere; word-break: break-word; }
+        .story h2, .mini-card h3, .mini-card p { overflow-wrap: anywhere; }
+        .container { min-width: 0; max-width: 100%; }
+        .section-title { font-size: 1.3rem; font-weight: 800; color: var(--accent); margin: 2rem 0 1rem; border-bottom: 2px solid var(--border); padding-bottom: 0.5rem; }
+        .segmented-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; margin-bottom: 2rem; }
+        .mini-card { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 1rem; }
+        .mini-card.scraped { border-left: 3px solid #8b5cf6; }
+        .mini-card.rss { border-left: 3px solid #3b82f6; }
+        .source-tag { font-size: 0.75rem; font-weight: bold; color: var(--accent); margin-bottom: 0.4rem; }
+        .mini-card h3 { font-size: 0.95rem; font-weight: 700; margin-bottom: 0.4rem; }
+        .mini-card h3 a { color: #f1f3f5; text-decoration: none; }
+        .mini-card h3 a:hover { text-decoration: underline; color: var(--accent); }
+        .mini-card p { font-size: 0.82rem; color: var(--muted); line-height: 1.4; }
+        footer { text-align: center; margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.85rem; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="date">2026-12-20</div>
+            <h1>Daily Intelligence Briefing</h1>
+        </header>
+
+        <div class="hero-image">
+            
+                
+    <div class="collage-wrapper">
+        <div class="collage-header-pill">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7"/><path d="M16 5h5v5"/><path d="m21 5-9 9"/></svg>
+            <span>Parsed Feeds Mixed Photo Collage (5 Photos)</span>
+        </div>
+        <div class="collage-container collage-count-5">
+            <div class="collage-tile hero-tile">
+                <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/142f/live/e27483b0-fc61-11f1-857b-116d6e26972c.jpg" alt="Eisenkot says government &#x27;will not surrender&#x27; as Israel protests turn violent" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+                <div class="collage-overlay">
+                    <span class="collage-badge hero-badge">BBC World News</span>
+                    <h3 class="collage-title hero-title">Eisenkot says government &#x27;will not surrender&#x27; as Israel protests turn violent</h3>
+                </div>
+            </div>
+            
+        <div class="collage-tile">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7944/live/23d48cf0-fc0e-11f1-857b-116d6e26972c.jpg" alt="Serbia seeks international help to investigate factory explosion" loading="lazy" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+            <div class="collage-overlay">
+                <span class="collage-badge">BBC World News</span>
+                <h4 class="collage-title">Serbia seeks international help to investigate factory explosion</h4>
+            </div>
+        </div>
+        
+        <div class="collage-tile">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8316/live/0ba106a0-fc58-11f1-857b-116d6e26972c.jpg" alt="Jordan executes three men over deadly church shooting" loading="lazy" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+            <div class="collage-overlay">
+                <span class="collage-badge">BBC World News</span>
+                <h4 class="collage-title">Jordan executes three men over deadly church shooting</h4>
+            </div>
+        </div>
+        
+        <div class="collage-tile">
+            <img src="https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="US Senate blocks defense policy bill; approves FISA renewal - Reuters" loading="lazy" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+            <div class="collage-overlay">
+                <span class="collage-badge">Reuters Top News</span>
+                <h4 class="collage-title">US Senate blocks defense policy bill; approves FISA renewal - Reuters</h4>
+            </div>
+        </div>
+        
+        <div class="collage-tile">
+            <img src="https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="India and Pakistan summon diplomats over border gunfire incident - Reuters" loading="lazy" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+            <div class="collage-overlay">
+                <span class="collage-badge">Reuters Top News</span>
+                <h4 class="collage-title">India and Pakistan summon diplomats over border gunfire incident - Reuters</h4>
+            </div>
+        </div>
+        
+        </div>
+    </div>
+    
+            
+        </div>
+
+        <main class="stories">
+            
+        <div class="story">
+            <h2>Eisenkot says government &#x27;will not surrender&#x27; as Israel protests turn violent</h2>
+            <div class="story-body"><strong>Source:</strong> BBC World News<br><strong>Summary:</strong> Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu....</div>
+        </div>
+        
+        <div class="story">
+            <h2>Serbia seeks international help to investigate factory explosion</h2>
+            <div class="story-body"><strong>Source:</strong> BBC World News<br><strong>Summary:</strong> Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies....</div>
+        </div>
+        
+        <div class="story">
+            <h2>US Senate blocks defense policy bill; approves FISA renewal - Reuters</h2>
+            <div class="story-body"><strong>Source:</strong> Reuters Top News<br><strong>Summary:</strong> US Senate blocks defense policy bill; approves FISA renewal Reuters...</div>
+        </div>
+        
+        <div class="story">
+            <h2>India and Pakistan summon diplomats over border gunfire incident - Reuters</h2>
+            <div class="story-body"><strong>Source:</strong> Reuters Top News<br><strong>Summary:</strong> India and Pakistan summon diplomats over border gunfire incident Reuters...</div>
+        </div>
+        
+        <div class="story">
+            <h2>Ukraine strikes Putin&#x27;s £3billion Crimea bridge in fresh attack weeks after missiles destroyed road arch</h2>
+            <div class="story-body"><strong>Source:</strong> Daily Mail UK<br><strong>Summary:</strong> Video footage shows an explosion at the bridge at around 3:30am as a combined missile and drone attack was launched....</div>
+        </div>
+        
+        <div class="story">
+            <h2>Britain&#x27;s oldest Indian restaurant will be forced to close as it loses court battle against eviction to make way for offices</h2>
+            <div class="story-body"><strong>Source:</strong> Daily Mail UK<br><strong>Summary:</strong> Prestigious Michelin-starred Veeraswamy has served diners at its prime location in Victory House for a century, with Winston Churchill, Marlon Brando and Charlie Chaplin all eating there....</div>
+        </div>
+        
+        <div class="story">
+            <h2>The Post’s 225 icons: Once a candy shop, Lucali is now one of NYC’s most famous pizzerias</h2>
+            <div class="story-body"><strong>Source:</strong> New York Post<br><strong>Summary:</strong> Lucali founder Mark Iacono saved a local candy shop and turned it into a celebrity hot-spot along with the restaurant getting a reputation as one of NYC’s top pizza spots....</div>
+        </div>
+        
+        <div class="story">
+            <h2>TV news hourly summary · Dec 20, 11:03 UTC</h2>
+            <div class="story-body"><strong>Source:</strong> Internet Archive TV News (hourly summary)<br><strong>Summary:</strong> Cuba faces fuel shortages and fears possible U.S. military action, with reports alleging U.S. special forces involvement. Congress approved a college sports overhaul and short-term surveillance renewal; the Senate blocked a defense authorization bill...</div>
+        </div>
+        
+        </main>
+
+        
+        <div class='section-title'>Global &amp; Alternative RSS Feeds</div><div class='segmented-grid'>
+            <div class='mini-card rss'>
+                <div class='source-tag'>BBC World News</div>
+                <h3><a href='https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&amp;at_campaign=rss' target='_blank' rel='noopener'>Eisenkot says government &#x27;will not surrender&#x27; as Israel protests turn violent</a></h3>
+                <p>Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>BBC World News</div>
+                <h3><a href='https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&amp;at_campaign=rss' target='_blank' rel='noopener'>Serbia seeks international help to investigate factory explosion</a></h3>
+                <p>Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>BBC World News</div>
+                <h3><a href='https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&amp;at_campaign=rss' target='_blank' rel='noopener'>Jordan executes three men over deadly church shooting</a></h3>
+                <p>They were executed alongside six others in what is the country&#x27;s biggest mass execution in nearly a decade....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Reuters Top News</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMipgFBVV95cUxQUjZyX0xhaDlVaGpVVXJySktPcElnR3p4T09BMXluVEY0cUZsYm1QNkgzMDJlemFDUzFTMTdFVG5XenBGLXN5d1RHSVYyUG1WUDhJcV8tNXVrR1NwSU92dE5MMlFWNnZhNVkwUkRBMUdYSUltTV9uTFl2VnJuLVlaQlV2RjJWeXpEZ2ZfMjQ5RUtIME1KYWdITXZ6cV8tM0VWT0RGSFNB?oc=5' target='_blank' rel='noopener'>US Senate blocks defense policy bill; approves FISA renewal - Reuters</a></h3>
+                <p>US Senate blocks defense policy bill; approves FISA renewal Reuters...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Reuters Top News</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMiogFBVV95cUxPMDNlb3g2LWxiMUFYb3RZV0FSdnFPZWdmM0pCem9HYXZEakFodlhOVTRfREZ0WTRhcTQ0MVhVWi0tTWotVk9Ham5ubFN0TFBRYWwySGRxMmZCdWQ5V2xIVTF4RXVsc294b2VodjY4c3o2RW9uakJNYXVydXN5R0V0d0NFTmxzak5lQk1VR0czVjFERGptakNUS2Z6dDl4M0EwWkE?oc=5' target='_blank' rel='noopener'>India and Pakistan summon diplomats over border gunfire incident - Reuters</a></h3>
+                <p>India and Pakistan summon diplomats over border gunfire incident Reuters...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Reuters Top News</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWFN0V21fMG9ITE55eXQ5MEZGSWgwU19ERHFMT3dlVFdQSWFEZVlPMDBPT2dsYnV4MFpGQmhacVpZMFE0X1FESXJwbG9kd1NRZlZlMlZrS0lUSHVwNnoxamNRdGIta2J0akFfMnB3WHk4anBkNkJCSGJYdkRiUDBBVW5ET0Q2bkFPVVFEVURmWTJpeERGVUhlWEQtS3RNTXdaRkwxSmlGUm1oZFJjWWh6ZU5OSTVZSXYz?oc=5' target='_blank' rel='noopener'>Saudi-led coalition says Houthi drone struck gas company in Jeddah - Reuters</a></h3>
+                <p>Saudi-led coalition says Houthi drone struck gas company in Jeddah Reuters...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Daily Mail UK</div>
+                <h3><a href='https://www.dailymail.com/news/article-16379283/Ukraine-strikes-Putins-3billion-Crimea-bridge-fresh-attack-weeks-missiles-destroyed-road-arch.html?ns_mchannel=rss&amp;ns_campaign=1490&amp;ito=1490' target='_blank' rel='noopener'>Ukraine strikes Putin&#x27;s £3billion Crimea bridge in fresh attack weeks after missiles destroyed road arch</a></h3>
+                <p>Video footage shows an explosion at the bridge at around 3:30am as a combined missile and drone attack was launched....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Daily Mail UK</div>
+                <h3><a href='https://www.dailymail.com/news/article-16379319/UK-oldest-Indian-restaurant-seeks-new-home-Veeraswamy-eviction.html?ns_mchannel=rss&amp;ns_campaign=1490&amp;ito=1490' target='_blank' rel='noopener'>Britain&#x27;s oldest Indian restaurant will be forced to close as it loses court battle against eviction to make way for offices</a></h3>
+                <p>Prestigious Michelin-starred Veeraswamy has served diners at its prime location in Victory House for a century, with Winston Churchill, Marlon Brando and Charlie Chaplin all eating there....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Daily Mail UK</div>
+                <h3><a href='https://www.dailymail.com/tvshowbiz/article-16378881/Justin-Timberlake-sexually-abused-age-three.html?ns_mchannel=rss&amp;ns_campaign=1490&amp;ito=1490' target='_blank' rel='noopener'>Justin Timberlake reveals he was sexually abused aged three while at church daycare, as singer fights back tears recalling &#x27;heartbreak&#x27;</a></h3>
+                <p>The musician, 45, shared that he was abused at a church daycare at just three years old, on the third episode of his Apple TV docuseries Timberlake....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>New York Post</div>
+                <h3><a href='https://nypost.com/2026/12/20/us-news/the-posts-225-icons-once-a-candy-shop-lucali-is-now-one-of-nycs-most-famous-pizzerias/' target='_blank' rel='noopener'>The Post’s 225 icons: Once a candy shop, Lucali is now one of NYC’s most famous pizzerias</a></h3>
+                <p>Lucali founder Mark Iacono saved a local candy shop and turned it into a celebrity hot-spot along with the restaurant getting a reputation as one of NYC’s top pizza spots....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>New York Post</div>
+                <h3><a href='https://nypost.com/2026/12/20/sports/antti-niemi-blackhawks-stanley-cup-champion-and-nhl-goalie-dead-at-43/' target='_blank' rel='noopener'>Stanley Cup champion Antti Niemi dead at 43</a></h3>
+                <p>Stanley Cup-winning goaltender Antti Niemi has died. He was 43....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>New York Post</div>
+                <h3><a href='https://nypost.com/2026/12/20/us-news/son-of-nyc-woman-raped-strangled-by-illegal-immigrant-fights-for-justice/' target='_blank' rel='noopener'>Son of NYC woman raped, strangled by illegal immigrant recidivist in Chinatown fights for justice: ‘Punish the perpetrator!’</a></h3>
+                <p>Zongzheng Liu is begging for help after his 62-year-old mother, Jinhua Yu, was killed in her Chinatown apartment by a repeat offender illegal immigrant....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>100% Fed Up</div>
+                <h3><a href='https://100percentfedup.com/u-s-military-kills-fourribbean-boat-strike/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=u-s-military-kills-fourribbean-boat-strike' target='_blank' rel='noopener'>U.S. Military Kills Four in Caribbean Boat Strike One Day After Three Survive Pacific Attack</a></h3>
+                <p>The U.S. military killed four people Saturday when it struck a speedboat in the Caribbean that commanders say was running […]...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>100% Fed Up</div>
+                <h3><a href='https://100percentfedup.com/flashback-donald-trumps-butler-tells-all-his-secrets-3/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=flashback-donald-trumps-butler-tells-all-his-secrets-3' target='_blank' rel='noopener'>FLASHBACK: Donald Trump’s Butler Tells All His Secrets</a></h3>
+                <p>This is from several years ago, and I just came across it again and I thought it was so fascinating […]...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>100% Fed Up</div>
+                <h3><a href='https://100percentfedup.com/house-democrats-want-ice-give-airlines-advance-notice/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=house-democrats-want-ice-give-airlines-advance-notice' target='_blank' rel='noopener'>House Democrats Want ICE to Give Airlines Advance Notice Before Airport Arrests</a></h3>
+                <p>Two House Democrats want ICE to notify airlines before taking action at airports. A Washington sheriff has a different idea....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Federalist</div>
+                <h3><a href='https://thefederalist.com/2026/12/19/report-fbi-agent-key-to-special-counsel-probe-connected-with-russia-hoax-instigators/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=report-fbi-agent-key-to-special-counsel-probe-connected-with-russia-hoax-instigators' target='_blank' rel='noopener'>Report: FBI Agent Key To Special Counsel Probe Connected With Russia Hoax Instigators</a></h3>
+                <p>The FBI agent who was accused of blocking investigation into Hunter Biden and who played a central role in opening the Arctic Frost investigation into Donald Trump connected with the people behind the...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Federalist</div>
+                <h3><a href='https://thefederalist.com/2026/12/19/jack-smiths-dragnet-swept-up-senators-fundraising-drafts-doj-lawyers-family-finances/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=jack-smiths-dragnet-swept-up-senators-fundraising-drafts-doj-lawyers-family-finances' target='_blank' rel='noopener'>Jack Smith’s Dragnet Swept Up Senator’s Fundraising Drafts, DOJ Lawyer’s Family Finances</a></h3>
+                <p>The report adds further evidence Democrats used the Jan. 6, 2021, riot as a cover for massive government persecution of innocent Americans apparently based solely on their speech....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Federalist</div>
+                <h3><a href='https://thefederalist.com/2026/12/18/tmi-michelle-obama/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=tmi-michelle-obama' target='_blank' rel='noopener'>TMI, Michelle Obama</a></h3>
+                <p>So Michelle Obama, who was born in 1964, grew up in the Victorian era, when no one ever talked about sex....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Blaze</div>
+                <h3><a href='https://www.theblaze.com/shows/strange-encounters/ready-disney-s-new-witch-movie-hexed-is-a-huge-mistake-for-kids-rick-burgess-warns' target='_blank' rel='noopener'>Disney&#x27;s new witch movie &#x27;Hexed&#x27; is a &#x27;huge mistake&#x27; for kids, Rick Burgess warns</a></h3>
+                <p>For years, conservatives have accused Disney of indoctrinating children with harmful ideologies — and its newest animated film, &quot;Hexed,&quot; is giving them fresh ammunition. The movie, which hit...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Blaze</div>
+                <h3><a href='https://www.theblaze.com/columns/opinion/trump-just-broke-the-lefts-grip-on-law-schools-but-the-fight-isnt-over' target='_blank' rel='noopener'>Trump just broke the left’s grip on law schools. But the fight isn’t over.</a></h3>
+                <p>Last week, the Trump administration made a dramatic — and long-awaited — move: The Department of Education terminated the accreditation authority of the American Bar Association, the nation’s largest ...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Blaze</div>
+                <h3><a href='https://www.theblaze.com/shows/sara-gonzales-unfiltered/disney-adults-beg-strangers-to-fund-luxury-vacation-after-missing-their-usual-multiple-trips-a-year' target='_blank' rel='noopener'>Disney adults beg strangers to fund luxury vacation after missing their usual MULTIPLE trips a year</a></h3>
+                <p>Apparently, going to Disney World several times a year is a necessity — and when the money runs dry, strangers are supposed to pick up the tab. A man has launched a GoFundMe to bankroll a return trip ...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Hot Air</div>
+                <h3><a href='https://hotair.com/headlines/2026/12/20/human-civilization-became-more-advanced-for-thousands-of-years-so-why-did-people-get-shorter-n3822077' target='_blank' rel='noopener'>Human Civilization Became More Advanced for Thousands of Years. So, Why Did People Get Shorter?</a></h3>
+                <p>Human Civilization Became More Advanced for Thousands of Years. So, Why Did People Get Shorter?...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Hot Air</div>
+                <h3><a href='https://hotair.com/headlines/2026/12/19/what-would-john-wayne-do-n3822044' target='_blank' rel='noopener'>What Would John Wayne Do?</a></h3>
+                <p>What Would John Wayne Do?...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Hot Air</div>
+                <h3><a href='https://hotair.com/headlines/2026/12/19/valley-forge-leadership-when-the-future-seemed-bleak-n3822040' target='_blank' rel='noopener'>Valley Forge: Leadership When the Future Seemed Bleak</a></h3>
+                <p>Valley Forge: Leadership When the Future Seemed Bleak...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Judicial Watch</div>
+                <h3><a href='https://www.judicialwatch.org/trump-shooter-researched-kennedy-assassination/' target='_blank' rel='noopener'>Trump Shooter Researched Kennedy Assassination</a></h3>
+                <p>Trump Shooter Researched Kennedy Assassination Judicial Watch Victory: Records Show Court Restrictions to Protect Omar Judicial Watch Sues…...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Judicial Watch</div>
+                <h3><a href='https://www.judicialwatch.org/in-yet-another-covid-relief-fraud-case-250-mil-to-feed-poor-kids-siphoned-in-minn/' target='_blank' rel='noopener'>In Yet Another COVID Relief Fraud Case $250 Mil to Feed Poor Kids Siphoned in Minn.</a></h3>
+                <p>The costly effects of the Biden administration’s multitrillion-dollar COVID-19 relief program continue to slam American taxpayers with yet…...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Judicial Watch</div>
+                <h3><a href='https://www.judicialwatch.org/sues-homeland-security-body-cam-footage-ilhan-omar-home-search/' target='_blank' rel='noopener'>Judicial Watch Sues Homeland Security for Body-Cam Footage of Ilhan Omar Home Search</a></h3>
+                <p>(Washington, DC) – Judicial Watch announced today that it filed a Freedom of Information Act (FOIA) lawsuit against…...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>American Thinker</div>
+                <h3><a href='https://www.americanthinker.com/articles/2026/12/this-whacko-year-is-almost-over/' target='_blank' rel='noopener'>This Whacko Year is Almost Over</a></h3>
+                <p>Photo Credit: Clarice F By Clarice Feldman This week, Congress, the President, the Department of Justice and the Supreme Court were at odds....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>American Thinker</div>
+                <h3><a href='https://www.americanthinker.com/articles/2026/12/did-george-orwell-forget-a-fourth-slogan/' target='_blank' rel='noopener'>Did George Orwell Forget A Fourth Slogan?</a></h3>
+                <p>Photo Credit: AI for American Thinker By Allan J. Feifer Los Angeles’s new city attorney has appointed a woman who advocates abolishing police departments and prisons to help shape the city’s public s...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>American Thinker</div>
+                <h3><a href='https://www.americanthinker.com/articles/2026/12/education-becomes-more-degraded-every-year/' target='_blank' rel='noopener'>Education Becomes More Degraded Every Year</a></h3>
+                <p>Photo Credit: Image: jarmoluk via Pixabay , Pixabay License . jarmoluk By E. Jeffrey Ludwig And the results for society are disastrous....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Epoch Times</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNk9KRVVCWTFHZ0ZjYVJTeXBJRW1XWVpTYVRCaFVOaV9TWkc4ZXN3a2o3cURSNnRLRXh1LURkQjRFQ0NrSVd2WmZrSXVDWFV5cVluY1pmOGRQdG1yeWJvUnU3OGswWFJkcGk1MzZ1SGhpaHpXckJJSjlvVDQzdXJrU2hzVHMzZHVIUFJvRXNjdm13Qy1DRjhIeVRuWEVCRmdWWUk5QVpGc29XTmFqdWVWc2s5eXE0emJRaEh6X04xUVFONnFPT2JwWDVaMkJ6VzkyZXJlbXpVdw?oc=5' target='_blank' rel='noopener'>Beijing Devised Plan to Exploit Security Channels With US to Target Shen Yun: Internal Document - The Epoch Times</a></h3>
+                <p>Beijing Devised Plan to Exploit Security Channels With US to Target Shen Yun: Internal Document The Epoch Times...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Epoch Times</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMiywFBVV95cUxQeVlhT1J4VWZia0h0My1CaWo4UUE0V1hYNXotS0tjTUpsdTF5bXJ6WWVBaFZKUUVvZHc0YlJLQm5YVWJiQlhpbV9HOVNNd0J1ZW5tOGl4a3dIaDJSZ2R3SFloOFRJdTZqSEVHSzJsZmw4bWlXQ25FMTlYaXk4ZEZNRHRwYzJSTUNGSzRxcVl2RGwtU3padU5ZVHFfSDdtaWtHRDV1Yk94WUd3MEluaUlWLUlxMFJSVjF4cmxodkZaYm53N0xWeFpXYk1Vaw?oc=5' target='_blank' rel='noopener'>Carney Fined by Ethics Commissioner for Failing to Disclose Friendship With Telesat CEO - The Epoch Times</a></h3>
+                <p>Carney Fined by Ethics Commissioner for Failing to Disclose Friendship With Telesat CEO The Epoch Times...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Epoch Times</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMijAFBVV95cUxPUksxRTJnZFVubEFKemtBWXBhZEJacVpzVHhhcU1xUXBBUmIyME5mLVN4TGFuTXpTemRaOVRCbHNwXzJnMUpIME5USG81Q3RZQUR1UHhfVExQb3BXWlQ2SVE1Qm16QXprV3FsU1g2VTdlalNXbjFweUd4MGtSUGpLeXVSdWpOLW9hVlE2UA?oc=5' target='_blank' rel='noopener'>Epstein Bill Becomes Law as Congress Overrides Trump’s Veto - The Epoch Times</a></h3>
+                <p>Epstein Bill Becomes Law as Congress Overrides Trump’s Veto The Epoch Times...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Internet Archive TV News (hourly summary)</div>
+                <h3><a href='https://mastodon.archive.org/@tv/117818299788390694' target='_blank' rel='noopener'>TV news hourly summary · Dec 20, 11:03 UTC</a></h3>
+                <p>Cuba faces fuel shortages and fears possible U.S. military action, with reports alleging U.S. special forces involvement. Congress approved a college sports overhaul and short-term surveillance renewa...</p>
+            </div>
+            </div>
+
+        <footer>
+            Automated Segmented Pipeline powered by HTML Scrapers, 11 Global RSS Feeds &amp; Google Gemini AI &bull; 2026-12-20
+        </footer>
+    </div>
+</body>
+</html>
