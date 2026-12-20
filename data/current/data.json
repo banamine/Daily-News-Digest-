@@ -1,17 +1,17 @@
 {
-  "last_updated": "2026-12-20T11:37:07.104153+00:00",
+  "last_updated": "2026-12-20T13:30:30.225079+00:00",
   "source": "https://www.alexjoneslive.com/",
   "date": "2026-12-20",
-  "stories_hash": "eb200649db5d7a89194ac5a18edcf325",
+  "stories_hash": "84069c79c14a728f00e215c3f97797e6",
   "stories_count": 8,
   "scraped_articles_count": 0,
   "rss_articles_count": 34,
   "scraped_articles": [],
   "rss_feeds_articles": [
     {
-      "id": "3fefbf34ea81",
-      "headline": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
-      "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
+      "id": "9c88b51dfadc",
+      "headline": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
+      "title": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
       "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
       "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
       "excerpt": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
@@ -26,7 +26,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/142f/live/e27483b0-fc61-11f1-857b-116d6e26972c.jpg",
-      "scraped_at": "2026-12-20T11:37:03.519448+00:00"
+      "scraped_at": "2026-12-20T13:30:27.601722+00:00"
     },
     {
       "id": "f358366a0b04",
@@ -46,7 +46,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7944/live/23d48cf0-fc0e-11f1-857b-116d6e26972c.jpg",
-      "scraped_at": "2026-12-20T11:37:03.519501+00:00"
+      "scraped_at": "2026-12-20T13:30:27.601776+00:00"
     },
     {
       "id": "baa806ea6108",
@@ -66,7 +66,27 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8316/live/0ba106a0-fc58-11f1-857b-116d6e26972c.jpg",
-      "scraped_at": "2026-12-20T11:37:03.519535+00:00"
+      "scraped_at": "2026-12-20T13:30:27.601810+00:00"
+    },
+    {
+      "id": "52aeec33e0fc",
+      "headline": "Hezbollah stages largest anti-government rally yet in Beirut - Reuters",
+      "title": "Hezbollah stages largest anti-government rally yet in Beirut - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcTR3SE9oZ3U3cHAyTTBNVkVydDdmdGFiVUFtN2dScnVENUFTNTBIZ21OMEFzcWIxRXJwd1BZY0NCNU5CRExmRFZxOHNQcXhkOE9QM29QSzlKcnJCRTRKWFJheEYzeFVkR3VUMlg3RFU3UGpSRklNR0RSdEIwOXNyQkJIbXR5LWU5bFZzUlFNa2dGVFhiYjZuRWdoSVRkc3lEdnVDSlQtR0N5Qms3YWk1SQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcTR3SE9oZ3U3cHAyTTBNVkVydDdmdGFiVUFtN2dScnVENUFTNTBIZ21OMEFzcWIxRXJwd1BZY0NCNU5CRExmRFZxOHNQcXhkOE9QM29QSzlKcnJCRTRKWFJheEYzeFVkR3VUMlg3RFU3UGpSRklNR0RSdEIwOXNyQkJIbXR5LWU5bFZzUlFNa2dGVFhiYjZuRWdoSVRkc3lEdnVDSlQtR0N5Qms3YWk1SQ?oc=5",
+      "excerpt": "Hezbollah stages largest anti-government rally yet in Beirut Reuters",
+      "summary": "Hezbollah stages largest anti-government rally yet in Beirut Reuters",
+      "relative_time": "Sun, 20 Dec 2026 12:19:07 GMT",
+      "published": "Sun, 20 Dec 2026 12:19:07 GMT",
+      "author": "Reuters Top News",
+      "feed": "Reuters Top News",
+      "feedName": "Reuters Top News",
+      "feedId": "2a73bb6c12bf",
+      "category": "Global",
+      "ingestionType": "rss",
+      "sourceGroup": "rss",
+      "imageUrl": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
+      "scraped_at": "2026-12-20T13:30:27.713479+00:00"
     },
     {
       "id": "c9987fbb2224",
@@ -86,7 +106,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-20T11:37:04.018405+00:00"
+      "scraped_at": "2026-12-20T13:30:27.713527+00:00"
     },
     {
       "id": "4d3dc3299295",
@@ -106,27 +126,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-20T11:37:04.018456+00:00"
-    },
-    {
-      "id": "603194870da0",
-      "headline": "Saudi-led coalition says Houthi drone struck gas company in Jeddah - Reuters",
-      "title": "Saudi-led coalition says Houthi drone struck gas company in Jeddah - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWFN0V21fMG9ITE55eXQ5MEZGSWgwU19ERHFMT3dlVFdQSWFEZVlPMDBPT2dsYnV4MFpGQmhacVpZMFE0X1FESXJwbG9kd1NRZlZlMlZrS0lUSHVwNnoxamNRdGIta2J0akFfMnB3WHk4anBkNkJCSGJYdkRiUDBBVW5ET0Q2bkFPVVFEVURmWTJpeERGVUhlWEQtS3RNTXdaRkwxSmlGUm1oZFJjWWh6ZU5OSTVZSXYz?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWFN0V21fMG9ITE55eXQ5MEZGSWgwU19ERHFMT3dlVFdQSWFEZVlPMDBPT2dsYnV4MFpGQmhacVpZMFE0X1FESXJwbG9kd1NRZlZlMlZrS0lUSHVwNnoxamNRdGIta2J0akFfMnB3WHk4anBkNkJCSGJYdkRiUDBBVW5ET0Q2bkFPVVFEVURmWTJpeERGVUhlWEQtS3RNTXdaRkwxSmlGUm1oZFJjWWh6ZU5OSTVZSXYz?oc=5",
-      "excerpt": "Saudi-led coalition says Houthi drone struck gas company in Jeddah Reuters",
-      "summary": "Saudi-led coalition says Houthi drone struck gas company in Jeddah Reuters",
-      "relative_time": "Sun, 20 Dec 2026 08:14:52 GMT",
-      "published": "Sun, 20 Dec 2026 08:14:52 GMT",
-      "author": "Reuters Top News",
-      "feed": "Reuters Top News",
-      "feedName": "Reuters Top News",
-      "feedId": "2a73bb6c12bf",
-      "category": "Global",
-      "ingestionType": "rss",
-      "sourceGroup": "rss",
-      "imageUrl": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-20T11:37:04.018496+00:00"
+      "scraped_at": "2026-12-20T13:30:27.713565+00:00"
     },
     {
       "id": "586f3b47ae74",
@@ -146,7 +146,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://i.dailymail.com/1s/2026/12/18/12/113165599-0-image-a-3_1797598151697.jpg",
-      "scraped_at": "2026-12-20T11:37:04.505436+00:00"
+      "scraped_at": "2026-12-20T13:30:28.048611+00:00"
     },
     {
       "id": "3f78fa088d3d",
@@ -166,7 +166,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://i.dailymail.com/1s/2026/12/18/13/113166365-0-image-a-11_1797600413231.jpg",
-      "scraped_at": "2026-12-20T11:37:04.505503+00:00"
+      "scraped_at": "2026-12-20T13:30:28.048680+00:00"
     },
     {
       "id": "5be263b40240",
@@ -186,67 +186,87 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://i.dailymail.com/1s/2026/12/18/04/113160529-0-image-a-81_1797567176937.jpg",
-      "scraped_at": "2026-12-20T11:37:04.505557+00:00"
+      "scraped_at": "2026-12-20T13:30:28.048734+00:00"
     },
     {
-      "id": "4ba7574fa76e",
-      "headline": "The Post\u2019s 225 icons: Once a candy shop, Lucali is now one of NYC\u2019s most famous pizzerias",
-      "title": "The Post\u2019s 225 icons: Once a candy shop, Lucali is now one of NYC\u2019s most famous pizzerias",
-      "url": "https://nypost.com/2026/12/20/us-news/the-posts-225-icons-once-a-candy-shop-lucali-is-now-one-of-nycs-most-famous-pizzerias/",
-      "link": "https://nypost.com/2026/12/20/us-news/the-posts-225-icons-once-a-candy-shop-lucali-is-now-one-of-nycs-most-famous-pizzerias/",
-      "excerpt": "Lucali founder Mark Iacono saved a local candy shop and turned it into a celebrity hot-spot along with the restaurant getting a reputation as one of NYC\u2019s top pizza spots.",
-      "summary": "Lucali founder Mark Iacono saved a local candy shop and turned it into a celebrity hot-spot along with the restaurant getting a reputation as one of NYC\u2019s top pizza spots.",
-      "relative_time": "Sun, 20 Dec 2026 06:00:00 -0500",
-      "published": "Sun, 20 Dec 2026 06:00:00 -0500",
-      "author": "Post Staff",
+      "id": "1b4a3a51dfa3",
+      "headline": "Falcons vs. Commanders predictions, best bet: Washington will keep late-season push rolling over lost Atlanta squad",
+      "title": "Falcons vs. Commanders predictions, best bet: Washington will keep late-season push rolling over lost Atlanta squad",
+      "url": "https://nypost.com/2026/12/20/betting/falcons-vs-commanders-predictions-best-bets-nfl-week-15-picks-odds/",
+      "link": "https://nypost.com/2026/12/20/betting/falcons-vs-commanders-predictions-best-bets-nfl-week-15-picks-odds/",
+      "excerpt": "Post sports gambling editor/producer and digital sports editor Matt Ehalt is back for his third season in the NFL Bettor\u2019s Guide. WASHINGTON COMMANDERS (-5.5) over Atlanta Falcons It\u2019s never a good thing when a team has to actively come out and say, \u201cwe\u2019re not quitting\u201d with four weeks left in the season. That\u2019s where the...",
+      "summary": "Post sports gambling editor/producer and digital sports editor Matt Ehalt is back for his third season in the NFL Bettor\u2019s Guide. WASHINGTON COMMANDERS (-5.5) over Atlanta Falcons It\u2019s never a good thing when a team has to actively come out and say, \u201cwe\u2019re not quitting\u201d with four weeks left in the season. That\u2019s where the...",
+      "relative_time": "Sun, 20 Dec 2026 08:30:00 -0500",
+      "published": "Sun, 20 Dec 2026 08:30:00 -0500",
+      "author": "Matt Ehalt",
       "feed": "New York Post",
       "feedName": "New York Post",
       "feedId": "f35f2eec037f",
       "category": "Global",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fmark-iacono-makes-pizza-lucali-43357283.jpg?w%3D683",
-      "scraped_at": "2026-12-20T11:37:04.641704+00:00"
+      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fwashington-commanders-quarterback-jayden-daniels-152042707.jpg?quality%3D90%26strip%3Dall",
+      "scraped_at": "2026-12-20T13:30:28.168310+00:00"
     },
     {
-      "id": "6da0ce5cd4da",
-      "headline": "Stanley Cup champion Antti Niemi dead at 43",
-      "title": "Stanley Cup champion Antti Niemi dead at 43",
-      "url": "https://nypost.com/2026/12/20/sports/antti-niemi-blackhawks-stanley-cup-champion-and-nhl-goalie-dead-at-43/",
-      "link": "https://nypost.com/2026/12/20/sports/antti-niemi-blackhawks-stanley-cup-champion-and-nhl-goalie-dead-at-43/",
-      "excerpt": "Stanley Cup-winning goaltender Antti Niemi has died. He was 43.",
-      "summary": "Stanley Cup-winning goaltender Antti Niemi has died. He was 43.",
-      "relative_time": "Sun, 20 Dec 2026 05:36:47 -0500",
-      "published": "Sun, 20 Dec 2026 05:36:47 -0500",
-      "author": "Nicholas McEntyre",
+      "id": "7834a884b582",
+      "headline": "Browns vs. Giants prediction: Shedeur Sanders, Big Blue clash in high-stakes battle at MetLife",
+      "title": "Browns vs. Giants prediction: Shedeur Sanders, Big Blue clash in high-stakes battle at MetLife",
+      "url": "https://nypost.com/2026/12/20/betting/browns-vs-giants-prediction-odds-best-bets-for-nfl-week-15/",
+      "link": "https://nypost.com/2026/12/20/betting/browns-vs-giants-prediction-odds-best-bets-for-nfl-week-15/",
+      "excerpt": "After two consecutive losses, John Harbaugh and the Giants are in must-win territory.",
+      "summary": "After two consecutive losses, John Harbaugh and the Giants are in must-win territory.",
+      "relative_time": "Sun, 20 Dec 2026 08:00:00 -0500",
+      "published": "Sun, 20 Dec 2026 08:00:00 -0500",
+      "author": "Mike Turay",
       "feed": "New York Post",
       "feedName": "New York Post",
       "feedId": "f35f2eec037f",
       "category": "Global",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F2010-06-10T120000Z_1755597750_GM1E66A0WMF01_RTRMADP_3_NHL.jpg?w%3D1024",
-      "scraped_at": "2026-12-20T11:37:04.641744+00:00"
+      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fnewspress-collage-y70jtyswf-1797711008696.jpg?quality%3D90%26strip%3Dall%261797693049%261797693049",
+      "scraped_at": "2026-12-20T13:30:28.168357+00:00"
     },
     {
-      "id": "e75b9c23af05",
-      "headline": "Son of NYC woman raped, strangled by illegal immigrant recidivist in Chinatown fights for justice: \u2018Punish the perpetrator!\u2019",
-      "title": "Son of NYC woman raped, strangled by illegal immigrant recidivist in Chinatown fights for justice: \u2018Punish the perpetrator!\u2019",
-      "url": "https://nypost.com/2026/12/20/us-news/son-of-nyc-woman-raped-strangled-by-illegal-immigrant-fights-for-justice/",
-      "link": "https://nypost.com/2026/12/20/us-news/son-of-nyc-woman-raped-strangled-by-illegal-immigrant-fights-for-justice/",
-      "excerpt": "Zongzheng Liu is begging for help after his 62-year-old mother, Jinhua Yu, was killed in her Chinatown apartment by a repeat offender illegal immigrant.",
-      "summary": "Zongzheng Liu is begging for help after his 62-year-old mother, Jinhua Yu, was killed in her Chinatown apartment by a repeat offender illegal immigrant.",
-      "relative_time": "Sun, 20 Dec 2026 05:30:00 -0500",
-      "published": "Sun, 20 Dec 2026 05:30:00 -0500",
-      "author": "Jennifer Bain, Tina Moore",
+      "id": "1e9198d00b70",
+      "headline": "Jets coach\u2019s wife offers behind-the-scenes look at game day for her family",
+      "title": "Jets coach\u2019s wife offers behind-the-scenes look at game day for her family",
+      "url": "https://nypost.com/2026/12/20/sports/jets-coachs-wife-offers-behind-the-scenes-look-at-game-day-for-her-family/",
+      "link": "https://nypost.com/2026/12/20/sports/jets-coachs-wife-offers-behind-the-scenes-look-at-game-day-for-her-family/",
+      "excerpt": "The influencer shared some of the behind-the-scenes at MetLife Stadium with her 2-year-old daughter Maya on TikTok.",
+      "summary": "The influencer shared some of the behind-the-scenes at MetLife Stadium with her 2-year-old daughter Maya on TikTok.",
+      "relative_time": "Sun, 20 Dec 2026 08:00:00 -0500",
+      "published": "Sun, 20 Dec 2026 08:00:00 -0500",
+      "author": "Jenna Lemoncelli",
       "feed": "New York Post",
       "feedName": "New York Post",
       "feedId": "f35f2eec037f",
       "category": "Global",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fzongzheng-liu-son-jin-yu-151676260.jpg?w%3D663",
-      "scraped_at": "2026-12-20T11:37:04.641807+00:00"
+      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fjette.jpg?w%3D731",
+      "scraped_at": "2026-12-20T13:30:28.168402+00:00"
+    },
+    {
+      "id": "3cab6dd7f1b3",
+      "headline": "DeSantis Says Democrats Would Win Today, Then Names Five Moves That Could Scare Voters Away",
+      "title": "DeSantis Says Democrats Would Win Today, Then Names Five Moves That Could Scare Voters Away",
+      "url": "https://100percentfedup.com/desantis-says-democrats-would-win-today-then-names/?utm_source=rss&utm_medium=rss&utm_campaign=desantis-says-democrats-would-win-today-then-names",
+      "link": "https://100percentfedup.com/desantis-says-democrats-would-win-today-then-names/?utm_source=rss&utm_medium=rss&utm_campaign=desantis-says-democrats-would-win-today-then-names",
+      "excerpt": "Florida Gov. Ron DeSantis told Margaret Hoover why he thinks Democrats would win a presidential election today and how they could lose that advantage.",
+      "summary": "Florida Gov. Ron DeSantis told Margaret Hoover why he thinks Democrats would win a presidential election today and how they could lose that advantage.",
+      "relative_time": "Sun, 20 Dec 2026 11:39:09 +0000",
+      "published": "Sun, 20 Dec 2026 11:39:09 +0000",
+      "author": "Isaac",
+      "feed": "100% Fed Up",
+      "feedName": "100% Fed Up",
+      "feedId": "fa340e6e9ab1",
+      "category": "Alternative",
+      "ingestionType": "rss",
+      "sourceGroup": "rss",
+      "imageUrl": "https://100percentfedup.com/wp-content/uploads/2026/12/ron-desantis-firing-line-dec20.jpg",
+      "scraped_at": "2026-12-20T13:30:28.573006+00:00"
     },
     {
       "id": "d461b035d86c",
@@ -266,7 +286,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://100percentfedup.com/wp-content/uploads/2026/12/southcom-boat-file.jpg",
-      "scraped_at": "2026-12-20T11:37:05.033090+00:00"
+      "scraped_at": "2026-12-20T13:30:28.573083+00:00"
     },
     {
       "id": "1b57813745fb",
@@ -286,27 +306,27 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://100percentfedup.com/wp-content/uploads/2026/12/donald-trumps-butler.jpg",
-      "scraped_at": "2026-12-20T11:37:05.033157+00:00"
+      "scraped_at": "2026-12-20T13:30:28.573139+00:00"
     },
     {
-      "id": "2b4f764a2e67",
-      "headline": "House Democrats Want ICE to Give Airlines Advance Notice Before Airport Arrests",
-      "title": "House Democrats Want ICE to Give Airlines Advance Notice Before Airport Arrests",
-      "url": "https://100percentfedup.com/house-democrats-want-ice-give-airlines-advance-notice/?utm_source=rss&utm_medium=rss&utm_campaign=house-democrats-want-ice-give-airlines-advance-notice",
-      "link": "https://100percentfedup.com/house-democrats-want-ice-give-airlines-advance-notice/?utm_source=rss&utm_medium=rss&utm_campaign=house-democrats-want-ice-give-airlines-advance-notice",
-      "excerpt": "Two House Democrats want ICE to notify airlines before taking action at airports. A Washington sheriff has a different idea.",
-      "summary": "Two House Democrats want ICE to notify airlines before taking action at airports. A Washington sheriff has a different idea.",
-      "relative_time": "Sun, 20 Dec 2026 04:07:02 +0000",
-      "published": "Sun, 20 Dec 2026 04:07:02 +0000",
-      "author": "Jack",
-      "feed": "100% Fed Up",
-      "feedName": "100% Fed Up",
-      "feedId": "fa340e6e9ab1",
+      "id": "1a8bcdc32207",
+      "headline": "Report: Trump DOJ Slow-Walking Records Of Corrupt Biden-Era Arctic Frost Probe",
+      "title": "Report: Trump DOJ Slow-Walking Records Of Corrupt Biden-Era Arctic Frost Probe",
+      "url": "https://thefederalist.com/2026/12/20/report-trump-doj-slow-walking-records-of-corrupt-biden-era-arctic-frost-probe/?utm_source=rss&utm_medium=rss&utm_campaign=report-trump-doj-slow-walking-records-of-corrupt-biden-era-arctic-frost-probe",
+      "link": "https://thefederalist.com/2026/12/20/report-trump-doj-slow-walking-records-of-corrupt-biden-era-arctic-frost-probe/?utm_source=rss&utm_medium=rss&utm_campaign=report-trump-doj-slow-walking-records-of-corrupt-biden-era-arctic-frost-probe",
+      "excerpt": "A Senate report says requests have gone unfilled and 'some records that have been provided are hampered by improper redactions'.",
+      "summary": "A Senate report says requests have gone unfilled and 'some records that have been provided are hampered by improper redactions'.",
+      "relative_time": "Sun, 20 Dec 2026 12:30:00 +0000",
+      "published": "Sun, 20 Dec 2026 12:30:00 +0000",
+      "author": "M.D. Kittle",
+      "feed": "The Federalist",
+      "feedName": "The Federalist",
+      "feedId": "89a563ceae0b",
       "category": "Alternative",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://100percentfedup.com/wp-content/uploads/2026/12/jayapal-travel.jpg",
-      "scraped_at": "2026-12-20T11:37:05.033208+00:00"
+      "imageUrl": "https://thefederalist.com/wp-content/uploads/2026/12/Screenshot-2026-12-18-at-6.06.28-PM-1200x675.png",
+      "scraped_at": "2026-12-20T13:30:28.680772+00:00"
     },
     {
       "id": "33e8fb6d64d3",
@@ -326,7 +346,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://thefederalist.com/wp-content/uploads/2026/12/53911318596_e0f6ed9b5f_k-e1797637976913-1200x675.jpg",
-      "scraped_at": "2026-12-20T11:37:05.142944+00:00"
+      "scraped_at": "2026-12-20T13:30:28.680866+00:00"
     },
     {
       "id": "5203aa79e7e8",
@@ -346,27 +366,27 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://thefederalist.com/wp-content/uploads/2026/12/smith-testimony-1200x675.jpg",
-      "scraped_at": "2026-12-20T11:37:05.143012+00:00"
+      "scraped_at": "2026-12-20T13:30:28.680924+00:00"
     },
     {
-      "id": "dac16b19821a",
-      "headline": "TMI, Michelle Obama",
-      "title": "TMI, Michelle Obama",
-      "url": "https://thefederalist.com/2026/12/18/tmi-michelle-obama/?utm_source=rss&utm_medium=rss&utm_campaign=tmi-michelle-obama",
-      "link": "https://thefederalist.com/2026/12/18/tmi-michelle-obama/?utm_source=rss&utm_medium=rss&utm_campaign=tmi-michelle-obama",
-      "excerpt": "So Michelle Obama, who was born in 1964, grew up in the Victorian era, when no one ever talked about sex.",
-      "summary": "So Michelle Obama, who was born in 1964, grew up in the Victorian era, when no one ever talked about sex.",
-      "relative_time": "Fri, 18 Dec 2026 22:47:13 +0000",
-      "published": "Fri, 18 Dec 2026 22:47:13 +0000",
-      "author": "Chris Bray",
-      "feed": "The Federalist",
-      "feedName": "The Federalist",
-      "feedId": "89a563ceae0b",
+      "id": "45850c7091e0",
+      "headline": "The best thing for Republicans might be a Democrat who can beat them",
+      "title": "The best thing for Republicans might be a Democrat who can beat them",
+      "url": "https://www.theblaze.com/columns/opinion/the-best-thing-for-republicans-might-be-a-democrat-who-can-beat-them",
+      "link": "https://www.theblaze.com/columns/opinion/the-best-thing-for-republicans-might-be-a-democrat-who-can-beat-them",
+      "excerpt": "I\u2019ve met Harold Ford Jr. twice. The first time was after my wife, Gracie, performed at a Tennessee governor\u2019s inauguration. The second was on an airplane. Ford, then a Tennessee congressman, got up and walked over to us. Gracie uses a wheelchair, and after 40 years together, I\u2019ve noticed how often folks ask me questions she\u2019s better qualified to answer. The man never seems to stop thinking, and he raises the cost of sloppy thinking. Both parties could stand the expense. I stood to greet Ford. He knelt to talk to Gracie. Afterward, she said, \u201cThis is a guy I could vote for.\u201d I\u2019m a conservative. I\u2019ve peeled off the party sticker. Democrats...",
+      "summary": "I\u2019ve met Harold Ford Jr. twice. The first time was after my wife, Gracie, performed at a Tennessee governor\u2019s inauguration. The second was on an airplane. Ford, then a Tennessee congressman, got up and walked over to us. Gracie uses a wheelchair, and after 40 years together, I\u2019ve noticed how often folks ask me questions she\u2019s better qualified to answer. The man never seems to stop thinking, and he raises the cost of sloppy thinking. Both parties could stand the expense. I stood to greet Ford. He knelt to talk to Gracie. Afterward, she said, \u201cThis is a guy I could vote for.\u201d I\u2019m a conservative. I\u2019ve peeled off the party sticker. Democrats...",
+      "relative_time": "Sun, 20 Dec 2026 11:30:00 +0000",
+      "published": "Sun, 20 Dec 2026 11:30:00 +0000",
+      "author": "Peter Rosenberger",
+      "feed": "The Blaze",
+      "feedName": "The Blaze",
+      "feedId": "ebb74cbdeb82",
       "category": "Alternative",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://thefederalist.com/wp-content/uploads/2026/12/Screenshot-2026-12-18-at-4.44.44-PM-e1797634280571-1200x675.png",
-      "scraped_at": "2026-12-20T11:37:05.143043+00:00"
+      "imageUrl": "https://www.theblaze.com/media-library/the-best-thing-for-republicans-might-be-a-democrat-who-can-beat-them.jpg?id=68958210&width=980",
+      "scraped_at": "2026-12-20T13:30:28.891223+00:00"
     },
     {
       "id": "2c402948fc15",
@@ -386,7 +406,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://www.theblaze.com/media-library/image.jpg?id=68927068&width=980",
-      "scraped_at": "2026-12-20T11:37:05.369486+00:00"
+      "scraped_at": "2026-12-20T13:30:28.891728+00:00"
     },
     {
       "id": "7c71848ab3ed",
@@ -406,27 +426,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://www.theblaze.com/media-library/trump-just-broke-the-left-s-grip-on-law-schools-but-the-fight-isn-t-over.jpg?id=68963567&width=980",
-      "scraped_at": "2026-12-20T11:37:05.370755+00:00"
-    },
-    {
-      "id": "90ba211f8bba",
-      "headline": "Disney adults beg strangers to fund luxury vacation after missing their usual MULTIPLE trips a year",
-      "title": "Disney adults beg strangers to fund luxury vacation after missing their usual MULTIPLE trips a year",
-      "url": "https://www.theblaze.com/shows/sara-gonzales-unfiltered/disney-adults-beg-strangers-to-fund-luxury-vacation-after-missing-their-usual-multiple-trips-a-year",
-      "link": "https://www.theblaze.com/shows/sara-gonzales-unfiltered/disney-adults-beg-strangers-to-fund-luxury-vacation-after-missing-their-usual-multiple-trips-a-year",
-      "excerpt": "Apparently, going to Disney World several times a year is a necessity \u2014 and when the money runs dry, strangers are supposed to pick up the tab. A man has launched a GoFundMe to bankroll a return trip to Walt Disney World for himself and his wife after financial troubles put their usual Disney vacations on hold. But this isn't a fundraiser for a medical emergency, a family crisis, or some unforeseen hardship. The couple simply misses the Magic Kingdom \u2014 and would prefer to stay at a deluxe resort while they're at it. BlazeTV host Sara Gonzales has a few thoughts about that. - YouTube youtu.be \u201cOne of the most absurd uses of GoFundMe that I...",
-      "summary": "Apparently, going to Disney World several times a year is a necessity \u2014 and when the money runs dry, strangers are supposed to pick up the tab. A man has launched a GoFundMe to bankroll a return trip to Walt Disney World for himself and his wife after financial troubles put their usual Disney vacations on hold. But this isn't a fundraiser for a medical emergency, a family crisis, or some unforeseen hardship. The couple simply misses the Magic Kingdom \u2014 and would prefer to stay at a deluxe resort while they're at it. BlazeTV host Sara Gonzales has a few thoughts about that. - YouTube youtu.be \u201cOne of the most absurd uses of GoFundMe that I...",
-      "relative_time": "Sat, 19 Dec 2026 19:00:00 +0000",
-      "published": "Sat, 19 Dec 2026 19:00:00 +0000",
-      "author": "BlazeTV Staff",
-      "feed": "The Blaze",
-      "feedName": "The Blaze",
-      "feedId": "ebb74cbdeb82",
-      "category": "Alternative",
-      "ingestionType": "rss",
-      "sourceGroup": "rss",
-      "imageUrl": "https://www.theblaze.com/media-library/image.jpg?id=68952079&width=980",
-      "scraped_at": "2026-12-20T11:37:05.371242+00:00"
+      "scraped_at": "2026-12-20T13:30:28.893032+00:00"
     },
     {
       "id": "232940b3f1a1",
@@ -446,7 +446,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-20T11:37:05.452576+00:00"
+      "scraped_at": "2026-12-20T13:30:28.979742+00:00"
     },
     {
       "id": "e32811b8da6e",
@@ -466,7 +466,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-20T11:37:05.452605+00:00"
+      "scraped_at": "2026-12-20T13:30:28.979766+00:00"
     },
     {
       "id": "2c4ddc231dff",
@@ -486,7 +486,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-20T11:37:05.452626+00:00"
+      "scraped_at": "2026-12-20T13:30:28.979787+00:00"
     },
     {
       "id": "8e70d7dbe0e5",
@@ -506,7 +506,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-20T11:37:05.634834+00:00"
+      "scraped_at": "2026-12-20T13:30:29.172934+00:00"
     },
     {
       "id": "8268a62fb827",
@@ -526,7 +526,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-20T11:37:05.634936+00:00"
+      "scraped_at": "2026-12-20T13:30:29.173006+00:00"
     },
     {
       "id": "9cba648ed7d4",
@@ -546,7 +546,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-20T11:37:05.634997+00:00"
+      "scraped_at": "2026-12-20T13:30:29.173064+00:00"
     },
     {
       "id": "649624094b14",
@@ -566,7 +566,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.americanthinker.com/65/65iw6uyrf4bso7q2hlmk_640.jpg",
-      "scraped_at": "2026-12-20T11:37:05.762605+00:00"
+      "scraped_at": "2026-12-20T13:30:29.290004+00:00"
     },
     {
       "id": "24e873199c2a",
@@ -586,7 +586,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.americanthinker.com/kd/kdufuwz7thaznzwmx9be_640.jpg",
-      "scraped_at": "2026-12-20T11:37:05.762949+00:00"
+      "scraped_at": "2026-12-20T13:30:29.290365+00:00"
     },
     {
       "id": "a5b35331a715",
@@ -606,7 +606,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.americanthinker.com/imported/2023-03/244642_640.jpg",
-      "scraped_at": "2026-12-20T11:37:05.763218+00:00"
+      "scraped_at": "2026-12-20T13:30:29.290657+00:00"
     },
     {
       "id": "615de68d39a4",
@@ -626,7 +626,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-20T11:37:06.202198+00:00"
+      "scraped_at": "2026-12-20T13:30:29.685483+00:00"
     },
     {
       "id": "42cefe9f6a6b",
@@ -646,7 +646,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-20T11:37:06.202259+00:00"
+      "scraped_at": "2026-12-20T13:30:29.685546+00:00"
     },
     {
       "id": "9c70b4c6fd71",
@@ -666,18 +666,18 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-20T11:37:06.202317+00:00"
+      "scraped_at": "2026-12-20T13:30:29.685603+00:00"
     },
     {
-      "id": "342c5af8dc49",
-      "headline": "TV news hourly summary \u00b7 Dec 20, 11:03 UTC",
-      "title": "TV news hourly summary \u00b7 Dec 20, 11:03 UTC",
-      "url": "https://mastodon.archive.org/@tv/117818299788390694",
-      "link": "https://mastodon.archive.org/@tv/117818299788390694",
-      "excerpt": "Cuba faces fuel shortages and fears possible U.S. military action, with reports alleging U.S. special forces involvement. Congress approved a college sports overhaul and short-term surveillance renewal; the Senate blocked a defense authorization bill and confirmed more than 100 Trump nominees. Protests continued in Israel, Lebanon, France and Albania. Romania blamed Russia for attacks on cargo ships; Black Sea and Kerch Bridge incidents were reported.",
-      "summary": "Cuba faces fuel shortages and fears possible U.S. military action, with reports alleging U.S. special forces involvement. Congress approved a college sports overhaul and short-term surveillance renewal; the Senate blocked a defense authorization bill and confirmed more than 100 Trump nominees. Protests continued in Israel, Lebanon, France and Albania. Romania blamed Russia for attacks on cargo ships; Black Sea and Kerch Bridge incidents were reported.",
-      "relative_time": "Sun, 20 Dec 2026 11:03:04 +0000",
-      "published": "Sun, 20 Dec 2026 11:03:04 +0000",
+      "id": "5e7d71b5cd3b",
+      "headline": "TV news hourly summary \u00b7 Dec 20, 13:03 UTC",
+      "title": "TV news hourly summary \u00b7 Dec 20, 13:03 UTC",
+      "url": "https://mastodon.archive.org/@tv/117818771680274403",
+      "link": "https://mastodon.archive.org/@tv/117818771680274403",
+      "excerpt": "The Senate confirmed more than 100 Trump nominees, passed short-term FISA measures and a college sports overhaul, but failed to pass the defense bill. Congress overrode Trump\u2019s veto of the Epstein files bill. Reports cited U.S. discussions of possible action in Cuba as Cuba\u2019s leaders vowed resistance; Cubans face prolonged blackouts and food shortages. JD Vance was booed at a young conservatives\u2019 gathering. Iowa, Texas and Miami advanced in college football playoffs.",
+      "summary": "The Senate confirmed more than 100 Trump nominees, passed short-term FISA measures and a college sports overhaul, but failed to pass the defense bill. Congress overrode Trump\u2019s veto of the Epstein files bill. Reports cited U.S. discussions of possible action in Cuba as Cuba\u2019s leaders vowed resistance; Cubans face prolonged blackouts and food shortages. JD Vance was booed at a young conservatives\u2019 gathering. Iowa, Texas and Miami advanced in college football playoffs.",
+      "relative_time": "Sun, 20 Dec 2026 13:03:04 +0000",
+      "published": "Sun, 20 Dec 2026 13:03:04 +0000",
       "author": "Internet Archive TV News",
       "feed": "Internet Archive TV News (hourly summary)",
       "feedName": "Internet Archive TV News (hourly summary)",
@@ -686,14 +686,14 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "",
-      "scraped_at": "2026-12-20T11:37:06.627770+00:00"
+      "scraped_at": "2026-12-20T13:30:30.224097+00:00"
     }
   ],
   "stories": [
     {
-      "id": "3fefbf34ea81",
-      "headline": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
-      "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
+      "id": "9c88b51dfadc",
+      "headline": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
+      "title": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
       "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
       "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
       "excerpt": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
@@ -708,7 +708,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/142f/live/e27483b0-fc61-11f1-857b-116d6e26972c.jpg",
-      "scraped_at": "2026-12-20T11:37:03.519448+00:00"
+      "scraped_at": "2026-12-20T13:30:27.601722+00:00"
     },
     {
       "id": "f358366a0b04",
@@ -728,7 +728,27 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7944/live/23d48cf0-fc0e-11f1-857b-116d6e26972c.jpg",
-      "scraped_at": "2026-12-20T11:37:03.519501+00:00"
+      "scraped_at": "2026-12-20T13:30:27.601776+00:00"
+    },
+    {
+      "id": "52aeec33e0fc",
+      "headline": "Hezbollah stages largest anti-government rally yet in Beirut - Reuters",
+      "title": "Hezbollah stages largest anti-government rally yet in Beirut - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcTR3SE9oZ3U3cHAyTTBNVkVydDdmdGFiVUFtN2dScnVENUFTNTBIZ21OMEFzcWIxRXJwd1BZY0NCNU5CRExmRFZxOHNQcXhkOE9QM29QSzlKcnJCRTRKWFJheEYzeFVkR3VUMlg3RFU3UGpSRklNR0RSdEIwOXNyQkJIbXR5LWU5bFZzUlFNa2dGVFhiYjZuRWdoSVRkc3lEdnVDSlQtR0N5Qms3YWk1SQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcTR3SE9oZ3U3cHAyTTBNVkVydDdmdGFiVUFtN2dScnVENUFTNTBIZ21OMEFzcWIxRXJwd1BZY0NCNU5CRExmRFZxOHNQcXhkOE9QM29QSzlKcnJCRTRKWFJheEYzeFVkR3VUMlg3RFU3UGpSRklNR0RSdEIwOXNyQkJIbXR5LWU5bFZzUlFNa2dGVFhiYjZuRWdoSVRkc3lEdnVDSlQtR0N5Qms3YWk1SQ?oc=5",
+      "excerpt": "Hezbollah stages largest anti-government rally yet in Beirut Reuters",
+      "summary": "Hezbollah stages largest anti-government rally yet in Beirut Reuters",
+      "relative_time": "Sun, 20 Dec 2026 12:19:07 GMT",
+      "published": "Sun, 20 Dec 2026 12:19:07 GMT",
+      "author": "Reuters Top News",
+      "feed": "Reuters Top News",
+      "feedName": "Reuters Top News",
+      "feedId": "2a73bb6c12bf",
+      "category": "Global",
+      "ingestionType": "rss",
+      "sourceGroup": "rss",
+      "imageUrl": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
+      "scraped_at": "2026-12-20T13:30:27.713479+00:00"
     },
     {
       "id": "c9987fbb2224",
@@ -748,27 +768,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-20T11:37:04.018405+00:00"
-    },
-    {
-      "id": "4d3dc3299295",
-      "headline": "India and Pakistan summon diplomats over border gunfire incident - Reuters",
-      "title": "India and Pakistan summon diplomats over border gunfire incident - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMDNlb3g2LWxiMUFYb3RZV0FSdnFPZWdmM0pCem9HYXZEakFodlhOVTRfREZ0WTRhcTQ0MVhVWi0tTWotVk9Ham5ubFN0TFBRYWwySGRxMmZCdWQ5V2xIVTF4RXVsc294b2VodjY4c3o2RW9uakJNYXVydXN5R0V0d0NFTmxzak5lQk1VR0czVjFERGptakNUS2Z6dDl4M0EwWkE?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMDNlb3g2LWxiMUFYb3RZV0FSdnFPZWdmM0pCem9HYXZEakFodlhOVTRfREZ0WTRhcTQ0MVhVWi0tTWotVk9Ham5ubFN0TFBRYWwySGRxMmZCdWQ5V2xIVTF4RXVsc294b2VodjY4c3o2RW9uakJNYXVydXN5R0V0d0NFTmxzak5lQk1VR0czVjFERGptakNUS2Z6dDl4M0EwWkE?oc=5",
-      "excerpt": "India and Pakistan summon diplomats over border gunfire incident Reuters",
-      "summary": "India and Pakistan summon diplomats over border gunfire incident Reuters",
-      "relative_time": "Sun, 20 Dec 2026 10:17:48 GMT",
-      "published": "Sun, 20 Dec 2026 10:17:48 GMT",
-      "author": "Reuters Top News",
-      "feed": "Reuters Top News",
-      "feedName": "Reuters Top News",
-      "feedId": "2a73bb6c12bf",
-      "category": "Global",
-      "ingestionType": "rss",
-      "sourceGroup": "rss",
-      "imageUrl": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-20T11:37:04.018456+00:00"
+      "scraped_at": "2026-12-20T13:30:27.713527+00:00"
     },
     {
       "id": "586f3b47ae74",
@@ -788,7 +788,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://i.dailymail.com/1s/2026/12/18/12/113165599-0-image-a-3_1797598151697.jpg",
-      "scraped_at": "2026-12-20T11:37:04.505436+00:00"
+      "scraped_at": "2026-12-20T13:30:28.048611+00:00"
     },
     {
       "id": "3f78fa088d3d",
@@ -808,38 +808,38 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://i.dailymail.com/1s/2026/12/18/13/113166365-0-image-a-11_1797600413231.jpg",
-      "scraped_at": "2026-12-20T11:37:04.505503+00:00"
+      "scraped_at": "2026-12-20T13:30:28.048680+00:00"
     },
     {
-      "id": "4ba7574fa76e",
-      "headline": "The Post\u2019s 225 icons: Once a candy shop, Lucali is now one of NYC\u2019s most famous pizzerias",
-      "title": "The Post\u2019s 225 icons: Once a candy shop, Lucali is now one of NYC\u2019s most famous pizzerias",
-      "url": "https://nypost.com/2026/12/20/us-news/the-posts-225-icons-once-a-candy-shop-lucali-is-now-one-of-nycs-most-famous-pizzerias/",
-      "link": "https://nypost.com/2026/12/20/us-news/the-posts-225-icons-once-a-candy-shop-lucali-is-now-one-of-nycs-most-famous-pizzerias/",
-      "excerpt": "Lucali founder Mark Iacono saved a local candy shop and turned it into a celebrity hot-spot along with the restaurant getting a reputation as one of NYC\u2019s top pizza spots.",
-      "summary": "Lucali founder Mark Iacono saved a local candy shop and turned it into a celebrity hot-spot along with the restaurant getting a reputation as one of NYC\u2019s top pizza spots.",
-      "relative_time": "Sun, 20 Dec 2026 06:00:00 -0500",
-      "published": "Sun, 20 Dec 2026 06:00:00 -0500",
-      "author": "Post Staff",
+      "id": "1b4a3a51dfa3",
+      "headline": "Falcons vs. Commanders predictions, best bet: Washington will keep late-season push rolling over lost Atlanta squad",
+      "title": "Falcons vs. Commanders predictions, best bet: Washington will keep late-season push rolling over lost Atlanta squad",
+      "url": "https://nypost.com/2026/12/20/betting/falcons-vs-commanders-predictions-best-bets-nfl-week-15-picks-odds/",
+      "link": "https://nypost.com/2026/12/20/betting/falcons-vs-commanders-predictions-best-bets-nfl-week-15-picks-odds/",
+      "excerpt": "Post sports gambling editor/producer and digital sports editor Matt Ehalt is back for his third season in the NFL Bettor\u2019s Guide. WASHINGTON COMMANDERS (-5.5) over Atlanta Falcons It\u2019s never a good thing when a team has to actively come out and say, \u201cwe\u2019re not quitting\u201d with four weeks left in the season. That\u2019s where the...",
+      "summary": "Post sports gambling editor/producer and digital sports editor Matt Ehalt is back for his third season in the NFL Bettor\u2019s Guide. WASHINGTON COMMANDERS (-5.5) over Atlanta Falcons It\u2019s never a good thing when a team has to actively come out and say, \u201cwe\u2019re not quitting\u201d with four weeks left in the season. That\u2019s where the...",
+      "relative_time": "Sun, 20 Dec 2026 08:30:00 -0500",
+      "published": "Sun, 20 Dec 2026 08:30:00 -0500",
+      "author": "Matt Ehalt",
       "feed": "New York Post",
       "feedName": "New York Post",
       "feedId": "f35f2eec037f",
       "category": "Global",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fmark-iacono-makes-pizza-lucali-43357283.jpg?w%3D683",
-      "scraped_at": "2026-12-20T11:37:04.641704+00:00"
+      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fwashington-commanders-quarterback-jayden-daniels-152042707.jpg?quality%3D90%26strip%3Dall",
+      "scraped_at": "2026-12-20T13:30:28.168310+00:00"
     },
     {
-      "id": "342c5af8dc49",
-      "headline": "TV news hourly summary \u00b7 Dec 20, 11:03 UTC",
-      "title": "TV news hourly summary \u00b7 Dec 20, 11:03 UTC",
-      "url": "https://mastodon.archive.org/@tv/117818299788390694",
-      "link": "https://mastodon.archive.org/@tv/117818299788390694",
-      "excerpt": "Cuba faces fuel shortages and fears possible U.S. military action, with reports alleging U.S. special forces involvement. Congress approved a college sports overhaul and short-term surveillance renewal; the Senate blocked a defense authorization bill and confirmed more than 100 Trump nominees. Protests continued in Israel, Lebanon, France and Albania. Romania blamed Russia for attacks on cargo ships; Black Sea and Kerch Bridge incidents were reported.",
-      "summary": "Cuba faces fuel shortages and fears possible U.S. military action, with reports alleging U.S. special forces involvement. Congress approved a college sports overhaul and short-term surveillance renewal; the Senate blocked a defense authorization bill and confirmed more than 100 Trump nominees. Protests continued in Israel, Lebanon, France and Albania. Romania blamed Russia for attacks on cargo ships; Black Sea and Kerch Bridge incidents were reported.",
-      "relative_time": "Sun, 20 Dec 2026 11:03:04 +0000",
-      "published": "Sun, 20 Dec 2026 11:03:04 +0000",
+      "id": "5e7d71b5cd3b",
+      "headline": "TV news hourly summary \u00b7 Dec 20, 13:03 UTC",
+      "title": "TV news hourly summary \u00b7 Dec 20, 13:03 UTC",
+      "url": "https://mastodon.archive.org/@tv/117818771680274403",
+      "link": "https://mastodon.archive.org/@tv/117818771680274403",
+      "excerpt": "The Senate confirmed more than 100 Trump nominees, passed short-term FISA measures and a college sports overhaul, but failed to pass the defense bill. Congress overrode Trump\u2019s veto of the Epstein files bill. Reports cited U.S. discussions of possible action in Cuba as Cuba\u2019s leaders vowed resistance; Cubans face prolonged blackouts and food shortages. JD Vance was booed at a young conservatives\u2019 gathering. Iowa, Texas and Miami advanced in college football playoffs.",
+      "summary": "The Senate confirmed more than 100 Trump nominees, passed short-term FISA measures and a college sports overhaul, but failed to pass the defense bill. Congress overrode Trump\u2019s veto of the Epstein files bill. Reports cited U.S. discussions of possible action in Cuba as Cuba\u2019s leaders vowed resistance; Cubans face prolonged blackouts and food shortages. JD Vance was booed at a young conservatives\u2019 gathering. Iowa, Texas and Miami advanced in college football playoffs.",
+      "relative_time": "Sun, 20 Dec 2026 13:03:04 +0000",
+      "published": "Sun, 20 Dec 2026 13:03:04 +0000",
       "author": "Internet Archive TV News",
       "feed": "Internet Archive TV News (hourly summary)",
       "feedName": "Internet Archive TV News (hourly summary)",
@@ -848,7 +848,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "",
-      "scraped_at": "2026-12-20T11:37:06.627770+00:00"
+      "scraped_at": "2026-12-20T13:30:30.224097+00:00"
     }
   ],
   "raw_summary": "### Eisenkot says government 'will not surrender' as Israel protests turn violent\n**Source:** BBC World News\n**Summary:** Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu....\n\n### Serbia seeks international help to investigate factory explosion\n**Source:** BBC World News\n**Summary:** Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies....\n\n### US Senate blocks defense policy bill; approves FISA renewal - Reuters\n**Source:** Reuters Top News\n**Summary:** US Senate blocks defense policy bill; approves FISA renewal Reuters...\n\n### India and Pakistan summon diplomats over border gunfire incident - Reuters\n**Source:** Reuters Top News\n**Summary:** India and Pakistan summon diplomats over border gunfire incident Reuters...\n\n### Ukraine strikes Putin's \u00a33billion Crimea bridge in fresh attack weeks after missiles destroyed road arch\n**Source:** Daily Mail UK\n**Summary:** Video footage shows an explosion at the bridge at around 3:30am as a combined missile and drone attack was launched....\n\n### Britain's oldest Indian restaurant will be forced to close as it loses court battle against eviction to make way for offices\n**Source:** Daily Mail UK\n**Summary:** Prestigious Michelin-starred Veeraswamy has served diners at its prime location in Victory House for a century, with Winston Churchill, Marlon Brando and Charlie Chaplin all eating there....\n\n### The Post\u2019s 225 icons: Once a candy shop, Lucali is now one of NYC\u2019s most famous pizzerias\n**Source:** New York Post\n**Summary:** Lucali founder Mark Iacono saved a local candy shop and turned it into a celebrity hot-spot along with the restaurant getting a reputation as one of NYC\u2019s top pizza spots....\n\n### TV news hourly summary \u00b7 Dec 20, 11:03 UTC\n**Source:** Internet Archive TV News (hourly summary)\n**Summary:** Cuba faces fuel shortages and fears possible U.S. military action, with reports alleging U.S. special forces involvement. Congress approved a college sports overhaul and short-term surveillance renewal; the Senate blocked a defense authorization bill...\n",
@@ -857,5 +857,6 @@
   "current_html_path": "output/current/index.html",
   "data_current_html_path": "data/current/index.html",
   "archive_html_path": "output/archive/2026-12-20/index.html",
-  "data_archive_html_path": "data/archive/2026-12-20/index.html"
+  "data_archive_html_path": "data/archive/2026-12-20/index.html",
+  "feed_hash": "d2e082c9d115811c93c78f3d702cb782"
 }
