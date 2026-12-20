@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-20T18:34:20.907671+00:00",
+  "last_updated": "2026-12-20T22:32:11.488274+00:00",
   "source": "https://www.alexjoneslive.com/",
   "date": "2026-12-20",
-  "stories_hash": "4bec4362624ab6e3c32cdff94008be99",
+  "stories_hash": "fdbe625465386a11bf8129fb2b69a801",
   "stories_count": 8,
   "scraped_articles_count": 0,
   "rss_articles_count": 34,
@@ -26,7 +26,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b7b1/live/0cedb9d0-fc77-11f1-857b-116d6e26972c.jpg",
-      "scraped_at": "2026-12-20T18:34:17.157604+00:00"
+      "scraped_at": "2026-12-20T22:32:08.963034+00:00"
     },
     {
       "id": "26da99311f30",
@@ -36,8 +36,8 @@
       "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
       "excerpt": "Services across the bridge have been suspended as officials inspect the structure for damage.",
       "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
-      "relative_time": "Sun, 20 Dec 2026 15:50:30 GMT",
-      "published": "Sun, 20 Dec 2026 15:50:30 GMT",
+      "relative_time": "Sun, 20 Dec 2026 22:19:15 GMT",
+      "published": "Sun, 20 Dec 2026 22:19:15 GMT",
       "author": "BBC World News",
       "feed": "BBC World News",
       "feedName": "BBC World News",
@@ -46,7 +46,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg",
-      "scraped_at": "2026-12-20T18:34:17.157642+00:00"
+      "scraped_at": "2026-12-20T22:32:08.963081+00:00"
     },
     {
       "id": "8885924e9cbc",
@@ -66,18 +66,18 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/142f/live/e27483b0-fc61-11f1-857b-116d6e26972c.jpg",
-      "scraped_at": "2026-12-20T18:34:17.157670+00:00"
+      "scraped_at": "2026-12-20T22:32:08.963122+00:00"
     },
     {
-      "id": "f42c89bd3ccc",
-      "headline": "Pakistan says four nationals killed in Iran - Reuters",
-      "title": "Pakistan says four nationals killed in Iran - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOejJiM2ZJREVSaUJJN3FPZFlwVW5qLTREMWJTTTZqRlM1Si1kSXNFYmJLLUlkSVlFVG00c2NvQ0JHM19JNGZWTlA3Vk5BWVNLYzM2c0hTdnhHNVNUeVY4QjZGQWY2LTRRTnJrU1llUF9WMjRKclhHbEdMSlFjUjhqdkRaX25HQ2xTZlhiS3VDQUo1UHBEc0VyakRWZw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOejJiM2ZJREVSaUJJN3FPZFlwVW5qLTREMWJTTTZqRlM1Si1kSXNFYmJLLUlkSVlFVG00c2NvQ0JHM19JNGZWTlA3Vk5BWVNLYzM2c0hTdnhHNVNUeVY4QjZGQWY2LTRRTnJrU1llUF9WMjRKclhHbEdMSlFjUjhqdkRaX25HQ2xTZlhiS3VDQUo1UHBEc0VyakRWZw?oc=5",
-      "excerpt": "Pakistan says four nationals killed in Iran Reuters",
-      "summary": "Pakistan says four nationals killed in Iran Reuters",
-      "relative_time": "Sun, 20 Dec 2026 15:47:30 GMT",
-      "published": "Sun, 20 Dec 2026 15:47:30 GMT",
+      "id": "02fb940ca1b8",
+      "headline": "SpaceX postpones Starship test flight over launchpad glitch - Reuters",
+      "title": "SpaceX postpones Starship test flight over launchpad glitch - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQb3p1b3ZZb1hDWXRLODNTU2g5dlpPYmlJS09CcFowWEVYU20wb2JJU3BReWRjMmVGNGlIVmw1YTRPUWNFTnI0c0dNbGR1UmhSTkRJdUowYktzTXozV2pVNUszcnpOM2RCSUZLdTc2bGhXSmFOOEk5R09LWl9Da0p4NVR3X3ExeDVBM0pzS25KTFBjam5UVFVVSk9FLUZlWWcwOG9LMEp1SWtKU3ozaTJ2eG16OFVyLU84?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQb3p1b3ZZb1hDWXRLODNTU2g5dlpPYmlJS09CcFowWEVYU20wb2JJU3BReWRjMmVGNGlIVmw1YTRPUWNFTnI0c0dNbGR1UmhSTkRJdUowYktzTXozV2pVNUszcnpOM2RCSUZLdTc2bGhXSmFOOEk5R09LWl9Da0p4NVR3X3ExeDVBM0pzS25KTFBjam5UVFVVSk9FLUZlWWcwOG9LMEp1SWtKU3ozaTJ2eG16OFVyLU84?oc=5",
+      "excerpt": "SpaceX postpones Starship test flight over launchpad glitch Reuters",
+      "summary": "SpaceX postpones Starship test flight over launchpad glitch Reuters",
+      "relative_time": "Sun, 20 Dec 2026 21:36:57 GMT",
+      "published": "Sun, 20 Dec 2026 21:36:57 GMT",
       "author": "Reuters Top News",
       "feed": "Reuters Top News",
       "feedName": "Reuters Top News",
@@ -86,18 +86,18 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-20T18:34:17.275774+00:00"
+      "scraped_at": "2026-12-20T22:32:09.063541+00:00"
     },
     {
-      "id": "207df66b9fb4",
-      "headline": "New Ukrainian strikes fully halt transport across Crimean Bridge, Kyiv says - Reuters",
-      "title": "New Ukrainian strikes fully halt transport across Crimean Bridge, Kyiv says - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMEpXc3FrdVNqZUQ5aWV3STRGTDQ2TWZsRVBZVU5OdHlIZ0Q4R3prSkg0QmN3VUFKNUliZWtwQ0t2dGxxSHF2amNiZnNjc1c2cFFKcHFPNHJRZFJxdVhjLTR5VkFQQ1pnRnVsRlo2WlNoSWw3MjE3MFF4czhnSWJHaHJGT24taUQ4U2UyTG5TeVdldEw1TmtvWDEySUU2M0lCcUFSMUdQNUR3WHdHd1hFTEswbW8wOVJTX0xjZGxWQng?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMEpXc3FrdVNqZUQ5aWV3STRGTDQ2TWZsRVBZVU5OdHlIZ0Q4R3prSkg0QmN3VUFKNUliZWtwQ0t2dGxxSHF2amNiZnNjc1c2cFFKcHFPNHJRZFJxdVhjLTR5VkFQQ1pnRnVsRlo2WlNoSWw3MjE3MFF4czhnSWJHaHJGT24taUQ4U2UyTG5TeVdldEw1TmtvWDEySUU2M0lCcUFSMUdQNUR3WHdHd1hFTEswbW8wOVJTX0xjZGxWQng?oc=5",
-      "excerpt": "New Ukrainian strikes fully halt transport across Crimean Bridge, Kyiv says Reuters",
-      "summary": "New Ukrainian strikes fully halt transport across Crimean Bridge, Kyiv says Reuters",
-      "relative_time": "Sun, 20 Dec 2026 14:30:11 GMT",
-      "published": "Sun, 20 Dec 2026 14:30:11 GMT",
+      "id": "382fb6c9b42c",
+      "headline": "US Senate passes export-control legislation amid Nvidia concerns - Reuters",
+      "title": "US Senate passes export-control legislation amid Nvidia concerns - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5",
+      "excerpt": "US Senate passes export-control legislation amid Nvidia concerns Reuters",
+      "summary": "US Senate passes export-control legislation amid Nvidia concerns Reuters",
+      "relative_time": "Sun, 20 Dec 2026 19:57:59 GMT",
+      "published": "Sun, 20 Dec 2026 19:57:59 GMT",
       "author": "Reuters Top News",
       "feed": "Reuters Top News",
       "feedName": "Reuters Top News",
@@ -106,18 +106,18 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-20T18:34:17.275815+00:00"
+      "scraped_at": "2026-12-20T22:32:09.063588+00:00"
     },
     {
-      "id": "ce38d16c6cfa",
-      "headline": "Two oil tankers struck by drone at Iraq's Basra ports, say sources - Reuters",
-      "title": "Two oil tankers struck by drone at Iraq's Basra ports, say sources - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVlhmNk1pa1ZxNzlUQXlJaXNCQTNJZmJFODlkZ2twVFhQYzdSWG0xX3c3UkJHOWZ3cHhSWEJNU0M4TjZ6dFlhM056dVhKNlRvelZBMC05WVhVYkNSOVZWVkp0TmVrWEtCRFF5VS1RZUpWdW1BUWE0RUc2ZmhRX3RCZG5td0diWXdoWnpyOEhvV24xUm1lVnVwTWdyckR4cXVib3lmQ1Z0OC1oYnhKTk5JenU0Q01WZw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVlhmNk1pa1ZxNzlUQXlJaXNCQTNJZmJFODlkZ2twVFhQYzdSWG0xX3c3UkJHOWZ3cHhSWEJNU0M4TjZ6dFlhM056dVhKNlRvelZBMC05WVhVYkNSOVZWVkp0TmVrWEtCRFF5VS1RZUpWdW1BUWE0RUc2ZmhRX3RCZG5td0diWXdoWnpyOEhvV24xUm1lVnVwTWdyckR4cXVib3lmQ1Z0OC1oYnhKTk5JenU0Q01WZw?oc=5",
-      "excerpt": "Two oil tankers struck by drone at Iraq's Basra ports, say sources Reuters",
-      "summary": "Two oil tankers struck by drone at Iraq's Basra ports, say sources Reuters",
-      "relative_time": "Sun, 20 Dec 2026 15:02:52 GMT",
-      "published": "Sun, 20 Dec 2026 15:02:52 GMT",
+      "id": "3a0a3663feb9",
+      "headline": "'Dunesday' movie battle sets Hollywood record - Reuters",
+      "title": "'Dunesday' movie battle sets Hollywood record - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORHpyUDUwS1J1T0ItejR5bzJHcmxhUDZLYmZWb0ZsblI2UnZUNFNEQU1EWFdYcHd0eVhVVFVxMlBIQjJyTGZMLVF6bnR6M2ZxenhENm82Y09COWhhcV9BWjkwcHI0R0puQnhtcHJ0dFI4ZGl1MW5vRDgzRGNNaTA0d1NKdTRueXRibVVnTlNJWmtnSGs?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORHpyUDUwS1J1T0ItejR5bzJHcmxhUDZLYmZWb0ZsblI2UnZUNFNEQU1EWFdYcHd0eVhVVFVxMlBIQjJyTGZMLVF6bnR6M2ZxenhENm82Y09COWhhcV9BWjkwcHI0R0puQnhtcHJ0dFI4ZGl1MW5vRDgzRGNNaTA0d1NKdTRueXRibVVnTlNJWmtnSGs?oc=5",
+      "excerpt": "'Dunesday' movie battle sets Hollywood record Reuters",
+      "summary": "'Dunesday' movie battle sets Hollywood record Reuters",
+      "relative_time": "Sun, 20 Dec 2026 20:42:18 GMT",
+      "published": "Sun, 20 Dec 2026 20:42:18 GMT",
       "author": "Reuters Top News",
       "feed": "Reuters Top News",
       "feedName": "Reuters Top News",
@@ -126,7 +126,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-20T18:34:17.275844+00:00"
+      "scraped_at": "2026-12-20T22:32:09.063621+00:00"
     },
     {
       "id": "66aabe1a55c3",
@@ -146,7 +146,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://i.dailymail.com/1s/2026/12/17/20/113154987-0-image-a-5_1797538570104.jpg",
-      "scraped_at": "2026-12-20T18:34:18.343250+00:00"
+      "scraped_at": "2026-12-20T22:32:09.318499+00:00"
     },
     {
       "id": "586f3b47ae74",
@@ -166,7 +166,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://i.dailymail.com/1s/2026/12/18/12/113165599-0-image-a-3_1797598151697.jpg",
-      "scraped_at": "2026-12-20T18:34:18.343300+00:00"
+      "scraped_at": "2026-12-20T22:32:09.318559+00:00"
     },
     {
       "id": "3f78fa088d3d",
@@ -186,98 +186,78 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://i.dailymail.com/1s/2026/12/18/13/113166365-0-image-a-11_1797600413231.jpg",
-      "scraped_at": "2026-12-20T18:34:18.343341+00:00"
+      "scraped_at": "2026-12-20T22:32:09.318612+00:00"
     },
     {
-      "id": "a1685e9236a3",
-      "headline": "Broomstick-wielding goon bashes NYC dollar-store worker in head, leaving him with broken tooth",
-      "title": "Broomstick-wielding goon bashes NYC dollar-store worker in head, leaving him with broken tooth",
-      "url": "https://nypost.com/2026/12/20/us-news/broomstick-wielding-goon-bashes-nyc-dollar-store-worker-in-head-leaving-him-with-broken-tooth/",
-      "link": "https://nypost.com/2026/12/20/us-news/broomstick-wielding-goon-bashes-nyc-dollar-store-worker-in-head-leaving-him-with-broken-tooth/",
-      "excerpt": "The suspect was wearing an orange shirt, ripped blue jeans, black and white sneakers, a hat with \"Mexico\" written across it and orange sunglasses at the time of the assault, police said.",
-      "summary": "The suspect was wearing an orange shirt, ripped blue jeans, black and white sneakers, a hat with \"Mexico\" written across it and orange sunglasses at the time of the assault, police said.",
-      "relative_time": "Sun, 20 Dec 2026 13:27:02 -0500",
-      "published": "Sun, 20 Dec 2026 13:27:02 -0500",
-      "author": "Steven Vago",
+      "id": "0de92ab50af4",
+      "headline": "Bullet found outside home of Israeli police minister Yair Golan as protesters block car, torch tree",
+      "title": "Bullet found outside home of Israeli police minister Yair Golan as protesters block car, torch tree",
+      "url": "https://nypost.com/2026/12/20/world-news/bullet-found-outside-home-of-israeli-police-minister-yair-golan-as-protesters-block-car-torch-tree/",
+      "link": "https://nypost.com/2026/12/20/world-news/bullet-found-outside-home-of-israeli-police-minister-yair-golan-as-protesters-block-car-torch-tree/",
+      "excerpt": "Public Security Minister Yair Golan\u2019s security detail found the bullet on the sidewalk outside his residence in Rosh Haayin, a city east of Tel Aviv.",
+      "summary": "Public Security Minister Yair Golan\u2019s security detail found the bullet on the sidewalk outside his residence in Rosh Haayin, a city east of Tel Aviv.",
+      "relative_time": "Sun, 20 Dec 2026 17:31:45 -0500",
+      "published": "Sun, 20 Dec 2026 17:31:45 -0500",
+      "author": "Ariel Zilber",
       "feed": "New York Post",
       "feedName": "New York Post",
       "feedId": "f35f2eec037f",
       "category": "Global",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F1859-nostrand-avenue-unidentified-individual-152762712.jpg?w%3D568",
-      "scraped_at": "2026-12-20T18:34:18.448185+00:00"
+      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fisraeli-national-security-minister-yair-152127879.jpg?quality%3D90%26strip%3Dall",
+      "scraped_at": "2026-12-20T22:32:09.417881+00:00"
     },
     {
-      "id": "245d9874207f",
-      "headline": "Spouses face criminal charges for allegedly using GPS devices to track partners",
-      "title": "Spouses face criminal charges for allegedly using GPS devices to track partners",
-      "url": "https://nypost.com/2026/12/20/tech/spouses-face-charges-for-allegedly-using-gps-to-track-partners/",
-      "link": "https://nypost.com/2026/12/20/tech/spouses-face-charges-for-allegedly-using-gps-to-track-partners/",
-      "excerpt": "Secretly tracking a spouse using devices like Apple AirTags can lead to felony charges as states enact strict laws against digital stalking.",
-      "summary": "Secretly tracking a spouse using devices like Apple AirTags can lead to felony charges as states enact strict laws against digital stalking.",
-      "relative_time": "Sun, 20 Dec 2026 13:25:47 -0500",
-      "published": "Sun, 20 Dec 2026 13:25:47 -0500",
-      "author": "Fox News",
+      "id": "116a00a098c3",
+      "headline": "Senate passes export-control legislation as scandal engulfs Nvidia over CEO, Chinese access",
+      "title": "Senate passes export-control legislation as scandal engulfs Nvidia over CEO, Chinese access",
+      "url": "https://nypost.com/2026/12/20/business/senate-passes-export-control-legislation-as-scandal-engulfs-nvidia-over-ceo-chinese-access/",
+      "link": "https://nypost.com/2026/12/20/business/senate-passes-export-control-legislation-as-scandal-engulfs-nvidia-over-ceo-chinese-access/",
+      "excerpt": "The Senate-passed bill is set to be considered by the US House of Representatives on Monday.",
+      "summary": "The Senate-passed bill is set to be considered by the US House of Representatives on Monday.",
+      "relative_time": "Sun, 20 Dec 2026 17:27:04 -0500",
+      "published": "Sun, 20 Dec 2026 17:27:04 -0500",
+      "author": "Reuters",
       "feed": "New York Post",
       "feedName": "New York Post",
       "feedId": "f35f2eec037f",
       "category": "Global",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fbooked-escambia-county-november-30-152752037.jpg?w%3D1024",
-      "scraped_at": "2026-12-20T18:34:18.448223+00:00"
+      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fnvidia-logo-seen-illustration-created-152321098_3e1c91.jpg?w%3D1024",
+      "scraped_at": "2026-12-20T22:32:09.417926+00:00"
     },
     {
-      "id": "5f5a645bbb3c",
-      "headline": "Timothee Chalamet apologizes to Tina Fey for Knicks \u2018manspreading\u2019 incident during \u2018SNL\u2019",
-      "title": "Timothee Chalamet apologizes to Tina Fey for Knicks \u2018manspreading\u2019 incident during \u2018SNL\u2019",
-      "url": "https://nypost.com/2026/12/20/sports/timothee-chalamet-apologizes-to-tina-fey-for-knicks-manspreading-incident-during-snl/",
-      "link": "https://nypost.com/2026/12/20/sports/timothee-chalamet-apologizes-to-tina-fey-for-knicks-manspreading-incident-during-snl/",
-      "excerpt": "Timoth\u00e9e Chalamet is getting out his apologies before the end of the year, and he didn\u2019t forget this viral moment with Tina Fey during the Knicks\u2019 playoff run.",
-      "summary": "Timoth\u00e9e Chalamet is getting out his apologies before the end of the year, and he didn\u2019t forget this viral moment with Tina Fey during the Knicks\u2019 playoff run.",
-      "relative_time": "Sun, 20 Dec 2026 13:20:56 -0500",
-      "published": "Sun, 20 Dec 2026 13:20:56 -0500",
-      "author": "Bridget Reilly",
+      "id": "beb056f0d4f3",
+      "headline": "Giants takeaways, report card from NFL Week 15 win over Browns",
+      "title": "Giants takeaways, report card from NFL Week 15 win over Browns",
+      "url": "https://nypost.com/2026/12/20/sports/giants-takeaways-report-card-from-nfl-week-15-win-over-browns/",
+      "link": "https://nypost.com/2026/12/20/sports/giants-takeaways-report-card-from-nfl-week-15-win-over-browns/",
+      "excerpt": "Takeaways from Sunday\u2019s 21-13 Giants win over the Browns.",
+      "summary": "Takeaways from Sunday\u2019s 21-13 Giants win over the Browns.",
+      "relative_time": "Sun, 20 Dec 2026 17:23:06 -0500",
+      "published": "Sun, 20 Dec 2026 17:23:06 -0500",
+      "author": "Paul Schwartz",
       "feed": "New York Post",
       "feedName": "New York Post",
       "feedId": "f35f2eec037f",
       "category": "Global",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2FScreenshot-1045.png?w%3D986",
-      "scraped_at": "2026-12-20T18:34:18.448273+00:00"
+      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fcleveland-browns-vs-new-york-152773860_c5a9be.jpg?quality%3D90%26strip%3Dall",
+      "scraped_at": "2026-12-20T22:32:09.417962+00:00"
     },
     {
-      "id": "761e264175a2",
-      "headline": "Erika Kirk\u2019s Issues Warning To The GOP",
-      "title": "Erika Kirk\u2019s Issues Warning To The GOP",
-      "url": "https://100percentfedup.com/erika-kirks-issues-warning-gop/?utm_source=rss&utm_medium=rss&utm_campaign=erika-kirks-issues-warning-gop",
-      "link": "https://100percentfedup.com/erika-kirks-issues-warning-gop/?utm_source=rss&utm_medium=rss&utm_campaign=erika-kirks-issues-warning-gop",
-      "excerpt": "Erika Kirk put Republicans eyeing 2028 on notice about the young voters who helped send President Trump back to the White House.",
-      "summary": "Erika Kirk put Republicans eyeing 2028 on notice about the young voters who helped send President Trump back to the White House.",
-      "relative_time": "Sun, 20 Dec 2026 18:21:04 +0000",
-      "published": "Sun, 20 Dec 2026 18:21:04 +0000",
-      "author": "Isaac",
-      "feed": "100% Fed Up",
-      "feedName": "100% Fed Up",
-      "feedId": "fa340e6e9ab1",
-      "category": "Alternative",
-      "ingestionType": "rss",
-      "sourceGroup": "rss",
-      "imageUrl": "https://100percentfedup.com/wp-content/uploads/2026/12/erika-kirk-dec20.jpg",
-      "scraped_at": "2026-12-20T18:34:18.954711+00:00"
-    },
-    {
-      "id": "f3fa952314e7",
-      "headline": "Top Executives Warn of \u2018DEFCON 1\u2019 Threat as Cyberattacks Hit Major U.S. Banks",
-      "title": "Top Executives Warn of \u2018DEFCON 1\u2019 Threat as Cyberattacks Hit Major U.S. Banks",
-      "url": "https://100percentfedup.com/top-executives-warn-defcon-1-threat-as-cyberattacks/?utm_source=rss&utm_medium=rss&utm_campaign=top-executives-warn-defcon-1-threat-as-cyberattacks",
-      "link": "https://100percentfedup.com/top-executives-warn-defcon-1-threat-as-cyberattacks/?utm_source=rss&utm_medium=rss&utm_campaign=top-executives-warn-defcon-1-threat-as-cyberattacks",
-      "excerpt": "Big banks suspect foreign governments are studying how money moves through the U.S. financial system. Executives fear what could happen in wartime.",
-      "summary": "Big banks suspect foreign governments are studying how money moves through the U.S. financial system. Executives fear what could happen in wartime.",
-      "relative_time": "Sun, 20 Dec 2026 18:20:57 +0000",
-      "published": "Sun, 20 Dec 2026 18:20:57 +0000",
+      "id": "a2bc521afa24",
+      "headline": "Senate Sends FISA Extension to President Trump in 73-25 Vote, Mike Lee Votes NO",
+      "title": "Senate Sends FISA Extension to President Trump in 73-25 Vote, Mike Lee Votes NO",
+      "url": "https://100percentfedup.com/senate-sends-fisa-extension-president-trump-73-25/?utm_source=rss&utm_medium=rss&utm_campaign=senate-sends-fisa-extension-president-trump-73-25",
+      "link": "https://100percentfedup.com/senate-sends-fisa-extension-president-trump-73-25/?utm_source=rss&utm_medium=rss&utm_campaign=senate-sends-fisa-extension-president-trump-73-25",
+      "excerpt": "Mike Lee worked with the Trump administration on access to Americans\u2019 emails. He still voted against the extension at 3:01 a.m. Sunday.",
+      "summary": "Mike Lee worked with the Trump administration on access to Americans\u2019 emails. He still voted against the extension at 3:01 a.m. Sunday.",
+      "relative_time": "Sun, 20 Dec 2026 20:37:45 +0000",
+      "published": "Sun, 20 Dec 2026 20:37:45 +0000",
       "author": "Jack",
       "feed": "100% Fed Up",
       "feedName": "100% Fed Up",
@@ -285,28 +265,48 @@
       "category": "Alternative",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://100percentfedup.com/wp-content/uploads/2026/12/jonathan-gould-occ-debanking-report-20261014.jpg",
-      "scraped_at": "2026-12-20T18:34:18.954765+00:00"
+      "imageUrl": "https://100percentfedup.com/wp-content/uploads/2026/12/mike-lee-fisa-1600x900-1.png",
+      "scraped_at": "2026-12-20T22:32:09.873402+00:00"
     },
     {
-      "id": "aaf7f5fba418",
-      "headline": "Vermont Governor Asks If Critics Would React the Same Way to Five White Men After Burlington Arrests",
-      "title": "Vermont Governor Asks If Critics Would React the Same Way to Five White Men After Burlington Arrests",
-      "url": "https://100percentfedup.com/vermont-governor-resettlement-burlington-arrests/?utm_source=rss&utm_medium=rss&utm_campaign=vermont-governor-resettlement-burlington-arrests",
-      "link": "https://100percentfedup.com/vermont-governor-resettlement-burlington-arrests/?utm_source=rss&utm_medium=rss&utm_campaign=vermont-governor-resettlement-burlington-arrests",
-      "excerpt": "Federal officials are examining possible immigration fraud as Vermont\u2019s governor defends refugee resettlement.",
-      "summary": "Federal officials are examining possible immigration fraud as Vermont\u2019s governor defends refugee resettlement.",
-      "relative_time": "Sun, 20 Dec 2026 16:05:19 +0000",
-      "published": "Sun, 20 Dec 2026 16:05:19 +0000",
-      "author": "Donald",
+      "id": "1a3c67c71074",
+      "headline": "SUNDAY GOSPEL: \u201cWhat Did Jesus Have To Say About Prayer?\u201d",
+      "title": "SUNDAY GOSPEL: \u201cWhat Did Jesus Have To Say About Prayer?\u201d",
+      "url": "https://100percentfedup.com/sunday-gospel-what-did-jesus-have-say-about/?utm_source=rss&utm_medium=rss&utm_campaign=sunday-gospel-what-did-jesus-have-say-about",
+      "link": "https://100percentfedup.com/sunday-gospel-what-did-jesus-have-say-about/?utm_source=rss&utm_medium=rss&utm_campaign=sunday-gospel-what-did-jesus-have-say-about",
+      "excerpt": "Pastor Robb Goodman looks at what Jesus taught about prayer and how He made time to pray Himself.",
+      "summary": "Pastor Robb Goodman looks at what Jesus taught about prayer and how He made time to pray Himself.",
+      "relative_time": "Sun, 20 Dec 2026 20:25:51 +0000",
+      "published": "Sun, 20 Dec 2026 20:25:51 +0000",
+      "author": "Noah",
       "feed": "100% Fed Up",
       "feedName": "100% Fed Up",
       "feedId": "fa340e6e9ab1",
       "category": "Alternative",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://100percentfedup.com/wp-content/uploads/2026/12/vermont-governor-resettlement-burlington-arrests-photo.jpg",
-      "scraped_at": "2026-12-20T18:34:18.954808+00:00"
+      "imageUrl": "https://100percentfedup.com/wp-content/uploads/2026/12/pastor-robb-what-did-jesus-have-to-say-about-prayer-1600x900-1.jpg",
+      "scraped_at": "2026-12-20T22:32:09.873462+00:00"
+    },
+    {
+      "id": "22335e5db364",
+      "headline": "How President Trump Just SET UP Congress \u2014 Military Comes Next?",
+      "title": "How President Trump Just SET UP Congress \u2014 Military Comes Next?",
+      "url": "https://100percentfedup.com/how-president-trump-just-set-up-congress-military/?utm_source=rss&utm_medium=rss&utm_campaign=how-president-trump-just-set-up-congress-military",
+      "link": "https://100percentfedup.com/how-president-trump-just-set-up-congress-military/?utm_source=rss&utm_medium=rss&utm_campaign=how-president-trump-just-set-up-congress-military",
+      "excerpt": "Did President Trump not only just TRAP the Election Riggers but did he also just set up Congress? I can\u2019t [\u2026]",
+      "summary": "Did President Trump not only just TRAP the Election Riggers but did he also just set up Congress? I can\u2019t [\u2026]",
+      "relative_time": "Sun, 20 Dec 2026 20:25:44 +0000",
+      "published": "Sun, 20 Dec 2026 20:25:44 +0000",
+      "author": "Noah",
+      "feed": "100% Fed Up",
+      "feedName": "100% Fed Up",
+      "feedId": "fa340e6e9ab1",
+      "category": "Alternative",
+      "ingestionType": "rss",
+      "sourceGroup": "rss",
+      "imageUrl": "https://100percentfedup.com/wp-content/uploads/2026/12/trump-schumer-schiff-congress.png",
+      "scraped_at": "2026-12-20T22:32:09.873525+00:00"
     },
     {
       "id": "1a8bcdc32207",
@@ -326,7 +326,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://thefederalist.com/wp-content/uploads/2026/12/Screenshot-2026-12-18-at-6.06.28-PM-1200x675.png",
-      "scraped_at": "2026-12-20T18:34:19.076673+00:00"
+      "scraped_at": "2026-12-20T22:32:09.969502+00:00"
     },
     {
       "id": "33e8fb6d64d3",
@@ -346,7 +346,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://thefederalist.com/wp-content/uploads/2026/12/53911318596_e0f6ed9b5f_k-e1797637976913-1200x675.jpg",
-      "scraped_at": "2026-12-20T18:34:19.076749+00:00"
+      "scraped_at": "2026-12-20T22:32:09.969592+00:00"
     },
     {
       "id": "5203aa79e7e8",
@@ -366,7 +366,27 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://thefederalist.com/wp-content/uploads/2026/12/smith-testimony-1200x675.jpg",
-      "scraped_at": "2026-12-20T18:34:19.076793+00:00"
+      "scraped_at": "2026-12-20T22:32:09.969650+00:00"
+    },
+    {
+      "id": "ebf6b0d6e9b9",
+      "headline": "Why the modern system is waging war on fathers: 'The family competes with the state'",
+      "title": "Why the modern system is waging war on fathers: 'The family competes with the state'",
+      "url": "https://www.theblaze.com/shows/the-auron-macintyre-show/why-the-modern-system-is-waging-war-on-fathers-the-family-competes-with-the-state",
+      "link": "https://www.theblaze.com/shows/the-auron-macintyre-show/why-the-modern-system-is-waging-war-on-fathers-the-family-competes-with-the-state",
+      "excerpt": "From the workplace to the dating scene to the family courts, are modern institutions making it harder for men to become and remain fathers? BlazeTV host Auron MacIntyre and Peter St. Onge of the Heritage Foundation believe they are \u2014 and argue that the hostility is intentional. MacIntyre opens by describing a constant \u201cbattle right now between the establishment and young men.\u201d \u201cThere seems to be a real hostility to the idea that young men might be entering leadership, taking authority. But even more importantly, I think this ties back to a larger issue of an assault on male authority in our society in general,\u201d he says. - YouTube \u201cIt seems...",
+      "summary": "From the workplace to the dating scene to the family courts, are modern institutions making it harder for men to become and remain fathers? BlazeTV host Auron MacIntyre and Peter St. Onge of the Heritage Foundation believe they are \u2014 and argue that the hostility is intentional. MacIntyre opens by describing a constant \u201cbattle right now between the establishment and young men.\u201d \u201cThere seems to be a real hostility to the idea that young men might be entering leadership, taking authority. But even more importantly, I think this ties back to a larger issue of an assault on male authority in our society in general,\u201d he says. - YouTube \u201cIt seems...",
+      "relative_time": "Sun, 20 Dec 2026 19:00:00 +0000",
+      "published": "Sun, 20 Dec 2026 19:00:00 +0000",
+      "author": "BlazeTV Staff",
+      "feed": "The Blaze",
+      "feedName": "The Blaze",
+      "feedId": "ebb74cbdeb82",
+      "category": "Alternative",
+      "ingestionType": "rss",
+      "sourceGroup": "rss",
+      "imageUrl": "https://www.theblaze.com/media-library/image.jpg?id=68952167&width=980",
+      "scraped_at": "2026-12-20T22:32:10.144183+00:00"
     },
     {
       "id": "17f572d89e52",
@@ -386,7 +406,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://www.theblaze.com/media-library/image.jpg?id=68969233&width=980",
-      "scraped_at": "2026-12-20T18:34:19.297974+00:00"
+      "scraped_at": "2026-12-20T22:32:10.145350+00:00"
     },
     {
       "id": "73bede6a53cd",
@@ -406,58 +426,18 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://www.theblaze.com/media-library/the-epstein-files-and-the-5-republicans-who-dared-to-vote-no.jpg?id=68967048&width=980",
-      "scraped_at": "2026-12-20T18:34:19.298797+00:00"
+      "scraped_at": "2026-12-20T22:32:10.146283+00:00"
     },
     {
-      "id": "befc4ec885db",
-      "headline": "Is your Christmas tree pagan? Josh Howerton debunks 4 'Christmas was stolen' myths",
-      "title": "Is your Christmas tree pagan? Josh Howerton debunks 4 'Christmas was stolen' myths",
-      "url": "https://www.theblaze.com/shows/live-free-with-josh-howerton/is-your-christmas-tree-pagan-josh-howerton-debunks-4-christmas-was-stolen-myths",
-      "link": "https://www.theblaze.com/shows/live-free-with-josh-howerton/is-your-christmas-tree-pagan-josh-howerton-debunks-4-christmas-was-stolen-myths",
-      "excerpt": "'Tis the season for twinkle lights, ugly sweaters, and Instagram reels claiming that Dec. 25 was a pagan holiday first. Whether it\u2019s the lady at your church who will die on the hill that your Christmas tree is pagan or it\u2019s your nonreligious coworker who insists the winter solstice is the reason for the season, the \"Christmas was stolen\" myths come out every December. But which ones actually hold up? That\u2019s exactly the question BlazeTV host and Lakepointe Church pastor Josh Howerton and his co-hosts addressed on a recent episode of \u201cLive Free.\u201d - YouTube Claim No. 1: Santa Claus is a rebrand of the Norse god Odin According to a social media...",
-      "summary": "'Tis the season for twinkle lights, ugly sweaters, and Instagram reels claiming that Dec. 25 was a pagan holiday first. Whether it\u2019s the lady at your church who will die on the hill that your Christmas tree is pagan or it\u2019s your nonreligious coworker who insists the winter solstice is the reason for the season, the \"Christmas was stolen\" myths come out every December. But which ones actually hold up? That\u2019s exactly the question BlazeTV host and Lakepointe Church pastor Josh Howerton and his co-hosts addressed on a recent episode of \u201cLive Free.\u201d - YouTube Claim No. 1: Santa Claus is a rebrand of the Norse god Odin According to a social media...",
-      "relative_time": "Sun, 20 Dec 2026 16:00:00 +0000",
-      "published": "Sun, 20 Dec 2026 16:00:00 +0000",
-      "author": "BlazeTV Staff",
-      "feed": "The Blaze",
-      "feedName": "The Blaze",
-      "feedId": "ebb74cbdeb82",
-      "category": "Alternative",
-      "ingestionType": "rss",
-      "sourceGroup": "rss",
-      "imageUrl": "https://www.theblaze.com/media-library/image.jpg?id=68936513&width=980",
-      "scraped_at": "2026-12-20T18:34:19.299423+00:00"
-    },
-    {
-      "id": "b011f8c752dc",
-      "headline": "Jacky Liang's Beating Death -- Where Are the Fathers?",
-      "title": "Jacky Liang's Beating Death -- Where Are the Fathers?",
-      "url": "https://hotair.com/larry-elder/2026/12/20/jacky-liangs-beating-death-where-are-the-fathers-n3822031",
-      "link": "https://hotair.com/larry-elder/2026/12/20/jacky-liangs-beating-death-where-are-the-fathers-n3822031",
-      "excerpt": "Jacky Liang's Beating Death -- Where Are the Fathers?",
-      "summary": "Jacky Liang's Beating Death -- Where Are the Fathers?",
-      "relative_time": "Sun, 20 Dec 2026 13:00:00 -0500",
-      "published": "Sun, 20 Dec 2026 13:00:00 -0500",
-      "author": "Hot Air",
-      "feed": "Hot Air",
-      "feedName": "Hot Air",
-      "feedId": "9c153127586e",
-      "category": "Alternative",
-      "ingestionType": "rss",
-      "sourceGroup": "rss",
-      "imageUrl": "https://media.townhall.com/cdn/hodl/2026/349/7592cc62-9a37-4c99-9bd3-8c19ca875df3.jpg",
-      "scraped_at": "2026-12-20T18:34:19.412548+00:00"
-    },
-    {
-      "id": "ae73e6d4e2ec",
-      "headline": "The Truth About \u201cSuper\u201d El Ni\u00f1o That Climate Alarmists Won\u2019t Tell You",
-      "title": "The Truth About \u201cSuper\u201d El Ni\u00f1o That Climate Alarmists Won\u2019t Tell You",
-      "url": "https://hotair.com/headlines/2026/12/20/the-truth-about-super-el-nino-that-climate-alarmists-wont-tell-you-n3822049",
-      "link": "https://hotair.com/headlines/2026/12/20/the-truth-about-super-el-nino-that-climate-alarmists-wont-tell-you-n3822049",
-      "excerpt": "The Truth About \u201cSuper\u201d El Ni\u00f1o That Climate Alarmists Won\u2019t Tell You",
-      "summary": "The Truth About \u201cSuper\u201d El Ni\u00f1o That Climate Alarmists Won\u2019t Tell You",
-      "relative_time": "Sun, 20 Dec 2026 12:20:00 -0500",
-      "published": "Sun, 20 Dec 2026 12:20:00 -0500",
+      "id": "5d2d05aedafa",
+      "headline": "Soaring LNG Prices Are Forcing South Korea to Rethink Its Coal Exit",
+      "title": "Soaring LNG Prices Are Forcing South Korea to Rethink Its Coal Exit",
+      "url": "https://hotair.com/headlines/2026/12/20/soaring-lng-prices-are-forcing-south-korea-to-rethink-its-coal-exit-n3822076",
+      "link": "https://hotair.com/headlines/2026/12/20/soaring-lng-prices-are-forcing-south-korea-to-rethink-its-coal-exit-n3822076",
+      "excerpt": "Soaring LNG Prices Are Forcing South Korea to Rethink Its Coal Exit",
+      "summary": "Soaring LNG Prices Are Forcing South Korea to Rethink Its Coal Exit",
+      "relative_time": "Sun, 20 Dec 2026 17:00:00 -0500",
+      "published": "Sun, 20 Dec 2026 17:00:00 -0500",
       "author": "Hot Air",
       "feed": "Hot Air",
       "feedName": "Hot Air",
@@ -466,18 +446,38 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-20T18:34:19.412584+00:00"
+      "scraped_at": "2026-12-20T22:32:10.225613+00:00"
     },
     {
-      "id": "d4191462eef5",
-      "headline": "France Gives Final Investment Approval for Six New EPR2 Reactors",
-      "title": "France Gives Final Investment Approval for Six New EPR2 Reactors",
-      "url": "https://hotair.com/headlines/2026/12/20/france-gives-final-investment-approval-for-six-new-epr2-reactors-n3822048",
-      "link": "https://hotair.com/headlines/2026/12/20/france-gives-final-investment-approval-for-six-new-epr2-reactors-n3822048",
-      "excerpt": "France Gives Final Investment Approval for Six New EPR2 Reactors",
-      "summary": "France Gives Final Investment Approval for Six New EPR2 Reactors",
-      "relative_time": "Sun, 20 Dec 2026 11:40:00 -0500",
-      "published": "Sun, 20 Dec 2026 11:40:00 -0500",
+      "id": "c519c99047eb",
+      "headline": "New Indictment for Alex Pretti Death Is a Legal Sham and Political Stunt",
+      "title": "New Indictment for Alex Pretti Death Is a Legal Sham and Political Stunt",
+      "url": "https://hotair.com/josh-hammer/2026/12/20/new-indictment-for-alex-pretti-death-is-a-legal-sham-and-political-stunt-n3822032",
+      "link": "https://hotair.com/josh-hammer/2026/12/20/new-indictment-for-alex-pretti-death-is-a-legal-sham-and-political-stunt-n3822032",
+      "excerpt": "New Indictment for Alex Pretti Death Is a Legal Sham and Political Stunt",
+      "summary": "New Indictment for Alex Pretti Death Is a Legal Sham and Political Stunt",
+      "relative_time": "Sun, 20 Dec 2026 17:00:00 -0500",
+      "published": "Sun, 20 Dec 2026 17:00:00 -0500",
+      "author": "Hot Air",
+      "feed": "Hot Air",
+      "feedName": "Hot Air",
+      "feedId": "9c153127586e",
+      "category": "Alternative",
+      "ingestionType": "rss",
+      "sourceGroup": "rss",
+      "imageUrl": "https://media.townhall.com/cdn/hodl/2026/349/48e96ba5-48d3-412c-8866-56ed2b749346.jpg",
+      "scraped_at": "2026-12-20T22:32:10.225644+00:00"
+    },
+    {
+      "id": "9d0e0b5d9bcb",
+      "headline": "Balkan Exodus Exposes Europe\u2019s Underbelly",
+      "title": "Balkan Exodus Exposes Europe\u2019s Underbelly",
+      "url": "https://hotair.com/headlines/2026/12/20/balkan-exodus-exposes-europes-underbelly-n3822075",
+      "link": "https://hotair.com/headlines/2026/12/20/balkan-exodus-exposes-europes-underbelly-n3822075",
+      "excerpt": "Balkan Exodus Exposes Europe\u2019s Underbelly",
+      "summary": "Balkan Exodus Exposes Europe\u2019s Underbelly",
+      "relative_time": "Sun, 20 Dec 2026 16:20:00 -0500",
+      "published": "Sun, 20 Dec 2026 16:20:00 -0500",
       "author": "Hot Air",
       "feed": "Hot Air",
       "feedName": "Hot Air",
@@ -486,7 +486,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-20T18:34:19.412601+00:00"
+      "scraped_at": "2026-12-20T22:32:10.225667+00:00"
     },
     {
       "id": "8e70d7dbe0e5",
@@ -506,7 +506,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-20T18:34:19.609573+00:00"
+      "scraped_at": "2026-12-20T22:32:10.443861+00:00"
     },
     {
       "id": "8268a62fb827",
@@ -526,7 +526,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-20T18:34:19.609629+00:00"
+      "scraped_at": "2026-12-20T22:32:10.443932+00:00"
     },
     {
       "id": "9cba648ed7d4",
@@ -546,7 +546,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-20T18:34:19.609671+00:00"
+      "scraped_at": "2026-12-20T22:32:10.443988+00:00"
     },
     {
       "id": "649624094b14",
@@ -566,7 +566,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.americanthinker.com/65/65iw6uyrf4bso7q2hlmk_640.jpg",
-      "scraped_at": "2026-12-20T18:34:20.001856+00:00"
+      "scraped_at": "2026-12-20T22:32:10.538498+00:00"
     },
     {
       "id": "24e873199c2a",
@@ -586,7 +586,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.americanthinker.com/kd/kdufuwz7thaznzwmx9be_640.jpg",
-      "scraped_at": "2026-12-20T18:34:20.002129+00:00"
+      "scraped_at": "2026-12-20T22:32:10.538830+00:00"
     },
     {
       "id": "a5b35331a715",
@@ -606,7 +606,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.americanthinker.com/imported/2023-03/244642_640.jpg",
-      "scraped_at": "2026-12-20T18:34:20.002350+00:00"
+      "scraped_at": "2026-12-20T22:32:10.539101+00:00"
     },
     {
       "id": "615de68d39a4",
@@ -626,7 +626,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-20T18:34:20.520405+00:00"
+      "scraped_at": "2026-12-20T22:32:10.984395+00:00"
     },
     {
       "id": "983644140dac",
@@ -646,18 +646,18 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-20T18:34:20.520449+00:00"
+      "scraped_at": "2026-12-20T22:32:10.984450+00:00"
     },
     {
-      "id": "9c70b4c6fd71",
-      "headline": "Epstein Bill Becomes Law as Congress Overrides Trump\u2019s Veto - The Epoch Times",
-      "title": "Epstein Bill Becomes Law as Congress Overrides Trump\u2019s Veto - The Epoch Times",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUksxRTJnZFVubEFKemtBWXBhZEJacVpzVHhhcU1xUXBBUmIyME5mLVN4TGFuTXpTemRaOVRCbHNwXzJnMUpIME5USG81Q3RZQUR1UHhfVExQb3BXWlQ2SVE1Qm16QXprV3FsU1g2VTdlalNXbjFweUd4MGtSUGpLeXVSdWpOLW9hVlE2UA?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUksxRTJnZFVubEFKemtBWXBhZEJacVpzVHhhcU1xUXBBUmIyME5mLVN4TGFuTXpTemRaOVRCbHNwXzJnMUpIME5USG81Q3RZQUR1UHhfVExQb3BXWlQ2SVE1Qm16QXprV3FsU1g2VTdlalNXbjFweUd4MGtSUGpLeXVSdWpOLW9hVlE2UA?oc=5",
-      "excerpt": "Epstein Bill Becomes Law as Congress Overrides Trump\u2019s Veto The Epoch Times",
-      "summary": "Epstein Bill Becomes Law as Congress Overrides Trump\u2019s Veto The Epoch Times",
-      "relative_time": "Thu, 17 Dec 2026 16:17:40 GMT",
-      "published": "Thu, 17 Dec 2026 16:17:40 GMT",
+      "id": "373547fec632",
+      "headline": "The Epoch Times | Breaking News, Latest News, World News and Videos - The Epoch Times",
+      "title": "The Epoch Times | Breaking News, Latest News, World News and Videos - The Epoch Times",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBSU2dZLXZaX21HbzlKWGxkWnM1eEQwNEZ3VE4xUkJFWFJWSkJ3d0pSY2c4MTBKZXctUXdyWWdicWJQaklP?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBSU2dZLXZaX21HbzlKWGxkWnM1eEQwNEZ3VE4xUkJFWFJWSkJ3d0pSY2c4MTBKZXctUXdyWWdicWJQaklP?oc=5",
+      "excerpt": "The Epoch Times | Breaking News, Latest News, World News and Videos The Epoch Times",
+      "summary": "The Epoch Times | Breaking News, Latest News, World News and Videos The Epoch Times",
+      "relative_time": "Sun, 07 May 2006 21:22:47 GMT",
+      "published": "Sun, 07 May 2006 21:22:47 GMT",
       "author": "Epoch Times",
       "feed": "Epoch Times",
       "feedName": "Epoch Times",
@@ -666,18 +666,18 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-20T18:34:20.520493+00:00"
+      "scraped_at": "2026-12-20T22:32:10.984494+00:00"
     },
     {
-      "id": "3e050a5f70d8",
-      "headline": "TV news hourly summary \u00b7 Dec 20, 18:03 UTC",
-      "title": "TV news hourly summary \u00b7 Dec 20, 18:03 UTC",
-      "url": "https://mastodon.archive.org/@tv/117819951309051453",
-      "link": "https://mastodon.archive.org/@tv/117819951309051453",
-      "excerpt": "Congress is racing to pass year-end bills; the Senate advanced some measures but failed to pass an annual defense policy bill and extended a spy program temporarily. Outgoing Speaker Mike Johnson discussed his record, Trump and the GOP\u2019s midterm losses. Other stories included protests in Israel and France, a Serbia factory explosion reportedly suspected by U.S. officials to involve Russia, Ukraine\u2019s attack on the Kerch Bridge, and debate over possible U.S. military action in Cuba.",
-      "summary": "Congress is racing to pass year-end bills; the Senate advanced some measures but failed to pass an annual defense policy bill and extended a spy program temporarily. Outgoing Speaker Mike Johnson discussed his record, Trump and the GOP\u2019s midterm losses. Other stories included protests in Israel and France, a Serbia factory explosion reportedly suspected by U.S. officials to involve Russia, Ukraine\u2019s attack on the Kerch Bridge, and debate over possible U.S. military action in Cuba.",
-      "relative_time": "Sun, 20 Dec 2026 18:03:04 +0000",
-      "published": "Sun, 20 Dec 2026 18:03:04 +0000",
+      "id": "32b757cd79ac",
+      "headline": "TV news hourly summary \u00b7 Dec 20, 22:03 UTC",
+      "title": "TV news hourly summary \u00b7 Dec 20, 22:03 UTC",
+      "url": "https://mastodon.archive.org/@tv/117820895040513743",
+      "link": "https://mastodon.archive.org/@tv/117820895040513743",
+      "excerpt": "A major Christmas-week storm may bring snow and disrupt holiday travel; AAA expects nearly 122 million travelers, slightly fewer than last year. The Senate passed several bills, including a college sports overhaul, but failed to pass the annual defense bill. Other stories included Ukraine\u2019s attack on the Kerch Bridge, unrest in Lebanon and Israel, potential U.S. action in Cuba, and calls for AI guardrails.",
+      "summary": "A major Christmas-week storm may bring snow and disrupt holiday travel; AAA expects nearly 122 million travelers, slightly fewer than last year. The Senate passed several bills, including a college sports overhaul, but failed to pass the annual defense bill. Other stories included Ukraine\u2019s attack on the Kerch Bridge, unrest in Lebanon and Israel, potential U.S. action in Cuba, and calls for AI guardrails.",
+      "relative_time": "Sun, 20 Dec 2026 22:03:04 +0000",
+      "published": "Sun, 20 Dec 2026 22:03:04 +0000",
       "author": "Internet Archive TV News",
       "feed": "Internet Archive TV News (hourly summary)",
       "feedName": "Internet Archive TV News (hourly summary)",
@@ -686,7 +686,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "",
-      "scraped_at": "2026-12-20T18:34:20.906938+00:00"
+      "scraped_at": "2026-12-20T22:32:11.487421+00:00"
     }
   ],
   "stories": [
@@ -708,7 +708,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b7b1/live/0cedb9d0-fc77-11f1-857b-116d6e26972c.jpg",
-      "scraped_at": "2026-12-20T18:34:17.157604+00:00"
+      "scraped_at": "2026-12-20T22:32:08.963034+00:00"
     },
     {
       "id": "26da99311f30",
@@ -718,8 +718,8 @@
       "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
       "excerpt": "Services across the bridge have been suspended as officials inspect the structure for damage.",
       "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
-      "relative_time": "Sun, 20 Dec 2026 15:50:30 GMT",
-      "published": "Sun, 20 Dec 2026 15:50:30 GMT",
+      "relative_time": "Sun, 20 Dec 2026 22:19:15 GMT",
+      "published": "Sun, 20 Dec 2026 22:19:15 GMT",
       "author": "BBC World News",
       "feed": "BBC World News",
       "feedName": "BBC World News",
@@ -728,18 +728,18 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg",
-      "scraped_at": "2026-12-20T18:34:17.157642+00:00"
+      "scraped_at": "2026-12-20T22:32:08.963081+00:00"
     },
     {
-      "id": "f42c89bd3ccc",
-      "headline": "Pakistan says four nationals killed in Iran - Reuters",
-      "title": "Pakistan says four nationals killed in Iran - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOejJiM2ZJREVSaUJJN3FPZFlwVW5qLTREMWJTTTZqRlM1Si1kSXNFYmJLLUlkSVlFVG00c2NvQ0JHM19JNGZWTlA3Vk5BWVNLYzM2c0hTdnhHNVNUeVY4QjZGQWY2LTRRTnJrU1llUF9WMjRKclhHbEdMSlFjUjhqdkRaX25HQ2xTZlhiS3VDQUo1UHBEc0VyakRWZw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOejJiM2ZJREVSaUJJN3FPZFlwVW5qLTREMWJTTTZqRlM1Si1kSXNFYmJLLUlkSVlFVG00c2NvQ0JHM19JNGZWTlA3Vk5BWVNLYzM2c0hTdnhHNVNUeVY4QjZGQWY2LTRRTnJrU1llUF9WMjRKclhHbEdMSlFjUjhqdkRaX25HQ2xTZlhiS3VDQUo1UHBEc0VyakRWZw?oc=5",
-      "excerpt": "Pakistan says four nationals killed in Iran Reuters",
-      "summary": "Pakistan says four nationals killed in Iran Reuters",
-      "relative_time": "Sun, 20 Dec 2026 15:47:30 GMT",
-      "published": "Sun, 20 Dec 2026 15:47:30 GMT",
+      "id": "02fb940ca1b8",
+      "headline": "SpaceX postpones Starship test flight over launchpad glitch - Reuters",
+      "title": "SpaceX postpones Starship test flight over launchpad glitch - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQb3p1b3ZZb1hDWXRLODNTU2g5dlpPYmlJS09CcFowWEVYU20wb2JJU3BReWRjMmVGNGlIVmw1YTRPUWNFTnI0c0dNbGR1UmhSTkRJdUowYktzTXozV2pVNUszcnpOM2RCSUZLdTc2bGhXSmFOOEk5R09LWl9Da0p4NVR3X3ExeDVBM0pzS25KTFBjam5UVFVVSk9FLUZlWWcwOG9LMEp1SWtKU3ozaTJ2eG16OFVyLU84?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQb3p1b3ZZb1hDWXRLODNTU2g5dlpPYmlJS09CcFowWEVYU20wb2JJU3BReWRjMmVGNGlIVmw1YTRPUWNFTnI0c0dNbGR1UmhSTkRJdUowYktzTXozV2pVNUszcnpOM2RCSUZLdTc2bGhXSmFOOEk5R09LWl9Da0p4NVR3X3ExeDVBM0pzS25KTFBjam5UVFVVSk9FLUZlWWcwOG9LMEp1SWtKU3ozaTJ2eG16OFVyLU84?oc=5",
+      "excerpt": "SpaceX postpones Starship test flight over launchpad glitch Reuters",
+      "summary": "SpaceX postpones Starship test flight over launchpad glitch Reuters",
+      "relative_time": "Sun, 20 Dec 2026 21:36:57 GMT",
+      "published": "Sun, 20 Dec 2026 21:36:57 GMT",
       "author": "Reuters Top News",
       "feed": "Reuters Top News",
       "feedName": "Reuters Top News",
@@ -748,18 +748,18 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-20T18:34:17.275774+00:00"
+      "scraped_at": "2026-12-20T22:32:09.063541+00:00"
     },
     {
-      "id": "207df66b9fb4",
-      "headline": "New Ukrainian strikes fully halt transport across Crimean Bridge, Kyiv says - Reuters",
-      "title": "New Ukrainian strikes fully halt transport across Crimean Bridge, Kyiv says - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMEpXc3FrdVNqZUQ5aWV3STRGTDQ2TWZsRVBZVU5OdHlIZ0Q4R3prSkg0QmN3VUFKNUliZWtwQ0t2dGxxSHF2amNiZnNjc1c2cFFKcHFPNHJRZFJxdVhjLTR5VkFQQ1pnRnVsRlo2WlNoSWw3MjE3MFF4czhnSWJHaHJGT24taUQ4U2UyTG5TeVdldEw1TmtvWDEySUU2M0lCcUFSMUdQNUR3WHdHd1hFTEswbW8wOVJTX0xjZGxWQng?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMEpXc3FrdVNqZUQ5aWV3STRGTDQ2TWZsRVBZVU5OdHlIZ0Q4R3prSkg0QmN3VUFKNUliZWtwQ0t2dGxxSHF2amNiZnNjc1c2cFFKcHFPNHJRZFJxdVhjLTR5VkFQQ1pnRnVsRlo2WlNoSWw3MjE3MFF4czhnSWJHaHJGT24taUQ4U2UyTG5TeVdldEw1TmtvWDEySUU2M0lCcUFSMUdQNUR3WHdHd1hFTEswbW8wOVJTX0xjZGxWQng?oc=5",
-      "excerpt": "New Ukrainian strikes fully halt transport across Crimean Bridge, Kyiv says Reuters",
-      "summary": "New Ukrainian strikes fully halt transport across Crimean Bridge, Kyiv says Reuters",
-      "relative_time": "Sun, 20 Dec 2026 14:30:11 GMT",
-      "published": "Sun, 20 Dec 2026 14:30:11 GMT",
+      "id": "382fb6c9b42c",
+      "headline": "US Senate passes export-control legislation amid Nvidia concerns - Reuters",
+      "title": "US Senate passes export-control legislation amid Nvidia concerns - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5",
+      "excerpt": "US Senate passes export-control legislation amid Nvidia concerns Reuters",
+      "summary": "US Senate passes export-control legislation amid Nvidia concerns Reuters",
+      "relative_time": "Sun, 20 Dec 2026 19:57:59 GMT",
+      "published": "Sun, 20 Dec 2026 19:57:59 GMT",
       "author": "Reuters Top News",
       "feed": "Reuters Top News",
       "feedName": "Reuters Top News",
@@ -768,7 +768,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-20T18:34:17.275815+00:00"
+      "scraped_at": "2026-12-20T22:32:09.063588+00:00"
     },
     {
       "id": "66aabe1a55c3",
@@ -788,7 +788,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://i.dailymail.com/1s/2026/12/17/20/113154987-0-image-a-5_1797538570104.jpg",
-      "scraped_at": "2026-12-20T18:34:18.343250+00:00"
+      "scraped_at": "2026-12-20T22:32:09.318499+00:00"
     },
     {
       "id": "586f3b47ae74",
@@ -808,38 +808,38 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://i.dailymail.com/1s/2026/12/18/12/113165599-0-image-a-3_1797598151697.jpg",
-      "scraped_at": "2026-12-20T18:34:18.343300+00:00"
+      "scraped_at": "2026-12-20T22:32:09.318559+00:00"
     },
     {
-      "id": "a1685e9236a3",
-      "headline": "Broomstick-wielding goon bashes NYC dollar-store worker in head, leaving him with broken tooth",
-      "title": "Broomstick-wielding goon bashes NYC dollar-store worker in head, leaving him with broken tooth",
-      "url": "https://nypost.com/2026/12/20/us-news/broomstick-wielding-goon-bashes-nyc-dollar-store-worker-in-head-leaving-him-with-broken-tooth/",
-      "link": "https://nypost.com/2026/12/20/us-news/broomstick-wielding-goon-bashes-nyc-dollar-store-worker-in-head-leaving-him-with-broken-tooth/",
-      "excerpt": "The suspect was wearing an orange shirt, ripped blue jeans, black and white sneakers, a hat with \"Mexico\" written across it and orange sunglasses at the time of the assault, police said.",
-      "summary": "The suspect was wearing an orange shirt, ripped blue jeans, black and white sneakers, a hat with \"Mexico\" written across it and orange sunglasses at the time of the assault, police said.",
-      "relative_time": "Sun, 20 Dec 2026 13:27:02 -0500",
-      "published": "Sun, 20 Dec 2026 13:27:02 -0500",
-      "author": "Steven Vago",
+      "id": "0de92ab50af4",
+      "headline": "Bullet found outside home of Israeli police minister Yair Golan as protesters block car, torch tree",
+      "title": "Bullet found outside home of Israeli police minister Yair Golan as protesters block car, torch tree",
+      "url": "https://nypost.com/2026/12/20/world-news/bullet-found-outside-home-of-israeli-police-minister-yair-golan-as-protesters-block-car-torch-tree/",
+      "link": "https://nypost.com/2026/12/20/world-news/bullet-found-outside-home-of-israeli-police-minister-yair-golan-as-protesters-block-car-torch-tree/",
+      "excerpt": "Public Security Minister Yair Golan\u2019s security detail found the bullet on the sidewalk outside his residence in Rosh Haayin, a city east of Tel Aviv.",
+      "summary": "Public Security Minister Yair Golan\u2019s security detail found the bullet on the sidewalk outside his residence in Rosh Haayin, a city east of Tel Aviv.",
+      "relative_time": "Sun, 20 Dec 2026 17:31:45 -0500",
+      "published": "Sun, 20 Dec 2026 17:31:45 -0500",
+      "author": "Ariel Zilber",
       "feed": "New York Post",
       "feedName": "New York Post",
       "feedId": "f35f2eec037f",
       "category": "Global",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F1859-nostrand-avenue-unidentified-individual-152762712.jpg?w%3D568",
-      "scraped_at": "2026-12-20T18:34:18.448185+00:00"
+      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fisraeli-national-security-minister-yair-152127879.jpg?quality%3D90%26strip%3Dall",
+      "scraped_at": "2026-12-20T22:32:09.417881+00:00"
     },
     {
-      "id": "3e050a5f70d8",
-      "headline": "TV news hourly summary \u00b7 Dec 20, 18:03 UTC",
-      "title": "TV news hourly summary \u00b7 Dec 20, 18:03 UTC",
-      "url": "https://mastodon.archive.org/@tv/117819951309051453",
-      "link": "https://mastodon.archive.org/@tv/117819951309051453",
-      "excerpt": "Congress is racing to pass year-end bills; the Senate advanced some measures but failed to pass an annual defense policy bill and extended a spy program temporarily. Outgoing Speaker Mike Johnson discussed his record, Trump and the GOP\u2019s midterm losses. Other stories included protests in Israel and France, a Serbia factory explosion reportedly suspected by U.S. officials to involve Russia, Ukraine\u2019s attack on the Kerch Bridge, and debate over possible U.S. military action in Cuba.",
-      "summary": "Congress is racing to pass year-end bills; the Senate advanced some measures but failed to pass an annual defense policy bill and extended a spy program temporarily. Outgoing Speaker Mike Johnson discussed his record, Trump and the GOP\u2019s midterm losses. Other stories included protests in Israel and France, a Serbia factory explosion reportedly suspected by U.S. officials to involve Russia, Ukraine\u2019s attack on the Kerch Bridge, and debate over possible U.S. military action in Cuba.",
-      "relative_time": "Sun, 20 Dec 2026 18:03:04 +0000",
-      "published": "Sun, 20 Dec 2026 18:03:04 +0000",
+      "id": "32b757cd79ac",
+      "headline": "TV news hourly summary \u00b7 Dec 20, 22:03 UTC",
+      "title": "TV news hourly summary \u00b7 Dec 20, 22:03 UTC",
+      "url": "https://mastodon.archive.org/@tv/117820895040513743",
+      "link": "https://mastodon.archive.org/@tv/117820895040513743",
+      "excerpt": "A major Christmas-week storm may bring snow and disrupt holiday travel; AAA expects nearly 122 million travelers, slightly fewer than last year. The Senate passed several bills, including a college sports overhaul, but failed to pass the annual defense bill. Other stories included Ukraine\u2019s attack on the Kerch Bridge, unrest in Lebanon and Israel, potential U.S. action in Cuba, and calls for AI guardrails.",
+      "summary": "A major Christmas-week storm may bring snow and disrupt holiday travel; AAA expects nearly 122 million travelers, slightly fewer than last year. The Senate passed several bills, including a college sports overhaul, but failed to pass the annual defense bill. Other stories included Ukraine\u2019s attack on the Kerch Bridge, unrest in Lebanon and Israel, potential U.S. action in Cuba, and calls for AI guardrails.",
+      "relative_time": "Sun, 20 Dec 2026 22:03:04 +0000",
+      "published": "Sun, 20 Dec 2026 22:03:04 +0000",
       "author": "Internet Archive TV News",
       "feed": "Internet Archive TV News (hourly summary)",
       "feedName": "Internet Archive TV News (hourly summary)",
@@ -848,7 +848,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "",
-      "scraped_at": "2026-12-20T18:34:20.906938+00:00"
+      "scraped_at": "2026-12-20T22:32:11.487421+00:00"
     }
   ],
   "raw_summary": "### Eisenkot says government 'will not surrender' as Israel protests turn violent\n**Source:** BBC World News\n**Summary:** Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu....\n\n### Serbia seeks international help to investigate factory explosion\n**Source:** BBC World News\n**Summary:** Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies....\n\n### US Senate blocks defense policy bill; approves FISA renewal - Reuters\n**Source:** Reuters Top News\n**Summary:** US Senate blocks defense policy bill; approves FISA renewal Reuters...\n\n### India and Pakistan summon diplomats over border gunfire incident - Reuters\n**Source:** Reuters Top News\n**Summary:** India and Pakistan summon diplomats over border gunfire incident Reuters...\n\n### Ukraine strikes Putin's \u00a33billion Crimea bridge in fresh attack weeks after missiles destroyed road arch\n**Source:** Daily Mail UK\n**Summary:** Video footage shows an explosion at the bridge at around 3:30am as a combined missile and drone attack was launched....\n\n### Britain's oldest Indian restaurant will be forced to close as it loses court battle against eviction to make way for offices\n**Source:** Daily Mail UK\n**Summary:** Prestigious Michelin-starred Veeraswamy has served diners at its prime location in Victory House for a century, with Winston Churchill, Marlon Brando and Charlie Chaplin all eating there....\n\n### The Post\u2019s 225 icons: Once a candy shop, Lucali is now one of NYC\u2019s most famous pizzerias\n**Source:** New York Post\n**Summary:** Lucali founder Mark Iacono saved a local candy shop and turned it into a celebrity hot-spot along with the restaurant getting a reputation as one of NYC\u2019s top pizza spots....\n\n### TV news hourly summary \u00b7 Dec 20, 11:03 UTC\n**Source:** Internet Archive TV News (hourly summary)\n**Summary:** Cuba faces fuel shortages and fears possible U.S. military action, with reports alleging U.S. special forces involvement. Congress approved a college sports overhaul and short-term surveillance renewal; the Senate blocked a defense authorization bill...\n",
@@ -858,5 +858,5 @@
   "data_current_html_path": "data/current/index.html",
   "archive_html_path": "output/archive/2026-12-20/index.html",
   "data_archive_html_path": "data/archive/2026-12-20/index.html",
-  "feed_hash": "66794761ec1c3a5f669b5d9a327f0ee7"
+  "feed_hash": "419a34715fb7751a9f96a23f5d9a61b2"
 }
