@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Intelligence Briefing – 2026-12-21</title>
+    <style>
+        :root {
+            --bg: #0f1115;
+            --card: #1a1d24;
+            --text: #e6e8ec;
+            --muted: #9ba1ad;
+            --accent: #3b82f6;
+            --border: #2a2e38;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; padding: 2rem 1rem; }
+        .container { max-width: 960px; margin: 0 auto; }
+        header { text-align: center; margin-bottom: 2rem; padding-bottom: 1.5rem; border-bottom: 1px solid var(--border); }
+        header h1 { font-size: 2.2rem; font-weight: 800; letter-spacing: -0.5px; margin-bottom: 0.4rem; color: #ffffff; }
+        header .date { color: var(--accent); font-size: 1rem; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; }
+        
+        .hero-image { width: 100%; border-radius: 16px; overflow: hidden; margin-bottom: 2.5rem; box-shadow: 0 16px 40px rgba(0, 0, 0, 0.6); border: 1px solid var(--border); background: #0b0f19; }
+        
+        /* Flexible Photo Collage Component */
+        .collage-wrapper { position: relative; width: 100%; }
+        .collage-header-pill {
+            position: absolute; top: 14px; left: 14px; z-index: 10;
+            background: rgba(15, 23, 42, 0.88); backdrop-filter: blur(8px);
+            border: 1px solid rgba(56, 189, 248, 0.35); color: #38bdf8;
+            padding: 5px 12px; border-radius: 999px; font-size: 11px; font-weight: 800;
+            letter-spacing: 0.5px; display: flex; align-items: center; gap: 6px; box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+        }
+        .collage-container {
+            display: grid; gap: 8px; background: #090d16; padding: 8px; border-radius: 16px; min-height: 280px;
+        }
+        .collage-container.collage-count-1 { grid-template-columns: 1fr; grid-template-rows: 360px; }
+        .collage-container.collage-count-1 .hero-tile { grid-row: auto; }
+
+        .collage-container.collage-count-2 { grid-template-columns: 1fr 1fr; grid-template-rows: 320px; }
+        .collage-container.collage-count-2 .hero-tile { grid-row: auto; }
+
+        .collage-container.collage-count-3 { grid-template-columns: 1.6fr 1fr; grid-template-rows: 170px 170px; }
+        .collage-container.collage-count-3 .hero-tile { grid-row: span 2; }
+
+        .collage-container.collage-count-4 { grid-template-columns: 1.6fr 1fr 1fr; grid-template-rows: 170px 170px; }
+        .collage-container.collage-count-4 .hero-tile { grid-row: span 2; }
+        .collage-container.collage-count-4 .collage-tile:nth-child(4) { grid-column: span 2; }
+
+        .collage-container.collage-count-5 { grid-template-columns: 1.8fr 1fr 1fr; grid-template-rows: 180px 180px; }
+        .collage-container.collage-count-5 .hero-tile { grid-row: span 2; }
+
+        @media (max-width: 768px) {
+            .collage-container,
+            .collage-container.collage-count-2,
+            .collage-container.collage-count-3,
+            .collage-container.collage-count-4,
+            .collage-container.collage-count-5 {
+                grid-template-columns: 1fr; grid-template-rows: auto;
+            }
+            .collage-tile, .hero-tile { min-height: 180px; }
+        }
+        .collage-tile {
+            position: relative; border-radius: 10px; overflow: hidden; background: #131927;
+            border: 1px solid rgba(255, 255, 255, 0.08); transition: transform 0.3s ease;
+        }
+        .collage-tile.hero-tile { grid-row: span 2; }
+        .collage-tile img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.4s ease; }
+        .collage-tile:hover img { transform: scale(1.06); }
+        .collage-overlay {
+            position: absolute; inset: 0;
+            background: linear-gradient(to top, rgba(11, 15, 23, 0.95) 0%, rgba(11, 15, 23, 0.2) 60%, transparent 100%);
+            display: flex; flex-direction: column; justify-content: flex-end; padding: 12px;
+        }
+        .collage-badge {
+            align-self: flex-start; background: rgba(56, 189, 248, 0.2); color: #38bdf8;
+            border: 1px solid rgba(56, 189, 248, 0.4); font-size: 10px; font-weight: 700;
+            text-transform: uppercase; padding: 2px 8px; border-radius: 999px; margin-bottom: 6px;
+        }
+        .collage-badge.hero-badge { background: rgba(16, 185, 129, 0.2); color: #34d399; border-color: rgba(16, 185, 129, 0.4); }
+        .collage-title { color: #ffffff; font-size: 12px; font-weight: 700; line-height: 1.35; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+        .hero-tile .collage-title { font-size: 17px; }
+
+        .stories { display: flex; flex-direction: column; gap: 1.5rem; margin-bottom: 3rem; }
+        .story { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 1.5rem; }
+        .story h2 { font-size: 1.25rem; font-weight: 700; margin-bottom: 0.75rem; color: #f1f3f5; }
+        .story-body { color: var(--muted); font-size: 0.98rem; overflow-wrap: anywhere; word-break: break-word; }
+        .story h2, .mini-card h3, .mini-card p { overflow-wrap: anywhere; }
+        .container { min-width: 0; max-width: 100%; }
+        .section-title { font-size: 1.3rem; font-weight: 800; color: var(--accent); margin: 2rem 0 1rem; border-bottom: 2px solid var(--border); padding-bottom: 0.5rem; }
+        .segmented-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; margin-bottom: 2rem; }
+        .mini-card { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 1rem; }
+        .mini-card.scraped { border-left: 3px solid #8b5cf6; }
+        .mini-card.rss { border-left: 3px solid #3b82f6; }
+        .source-tag { font-size: 0.75rem; font-weight: bold; color: var(--accent); margin-bottom: 0.4rem; }
+        .mini-card h3 { font-size: 0.95rem; font-weight: 700; margin-bottom: 0.4rem; }
+        .mini-card h3 a { color: #f1f3f5; text-decoration: none; }
+        .mini-card h3 a:hover { text-decoration: underline; color: var(--accent); }
+        .mini-card p { font-size: 0.82rem; color: var(--muted); line-height: 1.4; }
+        footer { text-align: center; margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.85rem; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="date">2026-12-21</div>
+            <h1>Daily Intelligence Briefing</h1>
+        </header>
+
+        <div class="hero-image">
+            
+                
+    <div class="collage-wrapper">
+        <div class="collage-header-pill">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7"/><path d="M16 5h5v5"/><path d="m21 5-9 9"/></svg>
+            <span>Parsed Feeds Mixed Photo Collage (5 Photos)</span>
+        </div>
+        <div class="collage-container collage-count-5">
+            <div class="collage-tile hero-tile">
+                <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/afb6/live/2a17c490-fd14-11f1-adc9-23e6e114da34.jpg" alt="China threatens &#x27;measures&#x27; against US laws to restrict AI chip exports" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+                <div class="collage-overlay">
+                    <span class="collage-badge hero-badge">BBC World News</span>
+                    <h3 class="collage-title hero-title">China threatens &#x27;measures&#x27; against US laws to restrict AI chip exports</h3>
+                </div>
+            </div>
+            
+        <div class="collage-tile">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c84d/live/28ba2070-fd00-11f1-83aa-1be806eb3ef7.jpg" alt="Four Seasons singer Frankie Valli dies aged 92" loading="lazy" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+            <div class="collage-overlay">
+                <span class="collage-badge">BBC World News</span>
+                <h4 class="collage-title">Four Seasons singer Frankie Valli dies aged 92</h4>
+            </div>
+        </div>
+        
+        <div class="collage-tile">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c34f/live/db52f7e0-fcf9-11f1-b61f-d373ce0bce68.jpg" alt="European investigators to help Serbia establish cause of deadly explosion" loading="lazy" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+            <div class="collage-overlay">
+                <span class="collage-badge">BBC World News</span>
+                <h4 class="collage-title">European investigators to help Serbia establish cause of deadly explosion</h4>
+            </div>
+        </div>
+        
+        <div class="collage-tile">
+            <img src="https://i.dailymail.com/1s/2026/12/21/00/109302211-0-image-a-38_1797814389910.jpg" alt="Trolls told mother of little Preston Davey he &#x27;deserved to die&#x27; because of her own killer past" loading="lazy" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+            <div class="collage-overlay">
+                <span class="collage-badge">Daily Mail UK</span>
+                <h4 class="collage-title">Trolls told mother of little Preston Davey he &#x27;deserved to die&#x27; because of her own killer past</h4>
+            </div>
+        </div>
+        
+        <div class="collage-tile">
+            <img src="https://i.dailymail.com/1s/2026/12/20/20/113199071-0-image-a-2_1797800389197.jpg" alt="How London&#x27;s Tube became a filthy hellhole crawling with knife-wielding predators and perverts: In a special investigation, ADAM POGRUND reveals how the network went off the rails..." loading="lazy" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+            <div class="collage-overlay">
+                <span class="collage-badge">Daily Mail UK</span>
+                <h4 class="collage-title">How London&#x27;s Tube became a filthy hellhole crawling with knife-wielding predators and perverts: In a special investigation, ADAM POGRUND reveals how the network went off the rails...</h4>
+            </div>
+        </div>
+        
+        </div>
+    </div>
+    
+            
+        </div>
+
+        <main class="stories">
+            
+        <div class="story">
+            <h2>China threatens &#x27;measures&#x27; against US laws to restrict AI chip exports</h2>
+            <div class="story-body"><strong>Source:</strong> BBC World News<br><strong>Summary:</strong> It comes after Nvidia&#x27;s Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China....</div>
+        </div>
+        
+        <div class="story">
+            <h2>Four Seasons singer Frankie Valli dies aged 92</h2>
+            <div class="story-body"><strong>Source:</strong> BBC World News<br><strong>Summary:</strong> The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can&#x27;t Take My Eyes Off You....</div>
+        </div>
+        
+        <div class="story">
+            <h2>Trolls told mother of little Preston Davey he &#x27;deserved to die&#x27; because of her own killer past</h2>
+            <div class="story-body"><strong>Source:</strong> Daily Mail UK<br><strong>Summary:</strong> Preston&#x27;s mother Sarah Davey, 42, was found guilty of murdering 71-year-old Lily Lilley in Failsworth, Oldham, when she was 14 in 1998....</div>
+        </div>
+        
+        <div class="story">
+            <h2>How London&#x27;s Tube became a filthy hellhole crawling with knife-wielding predators and perverts: In a special investigation, ADAM POGRUND reveals how the network went off the rails...</h2>
+            <div class="story-body"><strong>Source:</strong> Daily Mail UK<br><strong>Summary:</strong> Last year, almost 25,500 crimes on the Tube were reported and almost four in ten people admitted to &#x27;feeling worried&#x27; when using it....</div>
+        </div>
+        
+        <div class="story">
+            <h2>St. John’s is perfectly suited for the defensive grinder that is the Big East</h2>
+            <div class="story-body"><strong>Source:</strong> New York Post<br><strong>Summary:</strong> The start to the Big East season played out as expected given the opponent....</div>
+        </div>
+        
+        <div class="story">
+            <h2>How Roberto Martínez landed the USMNT coaching job: ‘I saw a passion’</h2>
+            <div class="story-body"><strong>Source:</strong> New York Post<br><strong>Summary:</strong> The process started long before Mauricio Pochettino even left the job last month....</div>
+        </div>
+        
+        <div class="story">
+            <h2>WATCH: Iranian General Talks Tough About U.S. Warships as Trouble Hits His Own Stage</h2>
+            <div class="story-body"><strong>Source:</strong> 100% Fed Up<br><strong>Summary:</strong> Iranian Gen. Mostafa Izadi questioned the morale of American sailors at the same Tehran event where the lights went out during his speech....</div>
+        </div>
+        
+        <div class="story">
+            <h2>TV news hourly summary · Dec 21, 14:03 UTC</h2>
+            <div class="story-body"><strong>Source:</strong> Internet Archive TV News (hourly summary)<br><strong>Summary:</strong> A winter storm is disrupting West Coast travel ahead of Christmas as the FAA forecasts the busiest holiday travel in 20 years. U.S. officials are reportedly planning for possible military action in Cuba, prompting threats and defense preparations. Th...</div>
+        </div>
+        
+        </main>
+
+        
+        <div class='section-title'>Global &amp; Alternative RSS Feeds</div><div class='segmented-grid'>
+            <div class='mini-card rss'>
+                <div class='source-tag'>BBC World News</div>
+                <h3><a href='https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&amp;at_campaign=rss' target='_blank' rel='noopener'>China threatens &#x27;measures&#x27; against US laws to restrict AI chip exports</a></h3>
+                <p>It comes after Nvidia&#x27;s Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>BBC World News</div>
+                <h3><a href='https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&amp;at_campaign=rss' target='_blank' rel='noopener'>Four Seasons singer Frankie Valli dies aged 92</a></h3>
+                <p>The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can&#x27;t Take My Eyes Off You....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>BBC World News</div>
+                <h3><a href='https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&amp;at_campaign=rss' target='_blank' rel='noopener'>European investigators to help Serbia establish cause of deadly explosion</a></h3>
+                <p>A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Daily Mail UK</div>
+                <h3><a href='https://www.dailymail.com/news/article-16384445/trolls-mother-Preston-Davey-deserved-die-killer-past.html?ns_mchannel=rss&amp;ns_campaign=1490&amp;ito=1490' target='_blank' rel='noopener'>Trolls told mother of little Preston Davey he &#x27;deserved to die&#x27; because of her own killer past</a></h3>
+                <p>Preston&#x27;s mother Sarah Davey, 42, was found guilty of murdering 71-year-old Lily Lilley in Failsworth, Oldham, when she was 14 in 1998....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Daily Mail UK</div>
+                <h3><a href='https://www.dailymail.com/news/article-16384001/London-Tube-hellhole-predators-perverts-ADAM-POGRUND.html?ns_mchannel=rss&amp;ns_campaign=1490&amp;ito=1490' target='_blank' rel='noopener'>How London&#x27;s Tube became a filthy hellhole crawling with knife-wielding predators and perverts: In a special investigation, ADAM POGRUND reveals how the network went off the rails...</a></h3>
+                <p>Last year, almost 25,500 crimes on the Tube were reported and almost four in ten people admitted to &#x27;feeling worried&#x27; when using it....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Daily Mail UK</div>
+                <h3><a href='https://www.dailymail.com/news/article-16383885/Worlds-biggest-Wetherspoon.html?ns_mchannel=rss&amp;ns_campaign=1490&amp;ito=1490' target='_blank' rel='noopener'>Inside the world&#x27;s biggest Wetherspoon pub: Beachfront boozer to seat 1,100 diners and have 114 beers on tap</a></h3>
+                <p>The new beach front venue is expected to span 21,000 square feet and will boast panoramic views of the Solent....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>New York Post</div>
+                <h3><a href='https://nypost.com/2026/12/21/sports/st-johns-is-perfectly-suited-for-the-big-east-defensive-grinder/' target='_blank' rel='noopener'>St. John’s is perfectly suited for the defensive grinder that is the Big East</a></h3>
+                <p>The start to the Big East season played out as expected given the opponent....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>New York Post</div>
+                <h3><a href='https://nypost.com/2026/12/21/sports/how-roberto-martinez-landed-the-usmnt-coaching-job/' target='_blank' rel='noopener'>How Roberto Martínez landed the USMNT coaching job: ‘I saw a passion’</a></h3>
+                <p>The process started long before Mauricio Pochettino even left the job last month....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>New York Post</div>
+                <h3><a href='https://pagesix.com/2026/12/21/royal-family/inside-prince-harry-and-meghan-markles-most-turbulent-year-yet/' target='_blank' rel='noopener'>Inside Prince Harry and Meghan Markle’s most turbulent year yet — from UK move to Thomas Markle’s child porn arrest</a></h3>
+                <p>It has been a roller coaster year for the Sussexes, who recently moved back to the UK with their kids....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>100% Fed Up</div>
+                <h3><a href='https://100percentfedup.com/watch-iranian-general-talks-tough-about-u-s/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=watch-iranian-general-talks-tough-about-u-s' target='_blank' rel='noopener'>WATCH: Iranian General Talks Tough About U.S. Warships as Trouble Hits His Own Stage</a></h3>
+                <p>Iranian Gen. Mostafa Izadi questioned the morale of American sailors at the same Tehran event where the lights went out during his speech....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>100% Fed Up</div>
+                <h3><a href='https://100percentfedup.com/senate-unanimously-passes-chip-crackdown-targeting-communist-china/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=senate-unanimously-passes-chip-crackdown-targeting-communist-china' target='_blank' rel='noopener'>Senate Unanimously Passes Chip Crackdown Targeting Communist China, Defense Bill Falls Four Votes Short</a></h3>
+                <p>Elizabeth Warren and Jim Banks found common ground on China. Four votes made all the difference on the annual defense bill....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>100% Fed Up</div>
+                <h3><a href='https://100percentfedup.com/frankie-valli-voice-sherry-grease-dies-92/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=frankie-valli-voice-sherry-grease-dies-92' target='_blank' rel='noopener'>Frankie Valli, the Voice of “Sherry” and “Grease,” Dies at 92</a></h3>
+                <p>Frankie Valli’s family remembered the weddings, first loves and long drives that made the Four Seasons’ songs part of so many American lives....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Federalist</div>
+                <h3><a href='https://thefederalist.com/2026/12/21/contemporary-art-plagues-catholic-landmarks-as-modern-style-churches-seek-traditional-architecture/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=contemporary-art-plagues-catholic-landmarks-as-modern-style-churches-seek-traditional-architecture' target='_blank' rel='noopener'>Contemporary Art Plagues Catholic Landmarks As Modern-Style Churches Seek Traditional Architecture</a></h3>
+                <p>While some of the most beautiful churches in the world are commissioning ugly art, newly built churches are returning to traditional styles....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Federalist</div>
+                <h3><a href='https://thefederalist.com/2026/12/21/trump-pushes-states-to-end-democrat-policies-protecting-thieves-and-murderers/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=trump-pushes-states-to-end-democrat-policies-protecting-thieves-and-murderers' target='_blank' rel='noopener'>Trump Pushes States To End Democrat Policies Protecting Thieves And Murderers</a></h3>
+                <p>The president challenges Democratic lawmakers to either partner with his administration in combating violent crime or to defend their refusal to do so....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Federalist</div>
+                <h3><a href='https://thefederalist.com/2026/12/21/before-art-became-propaganda-the-ashcan-school-painted-america-as-it-was/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=before-art-became-propaganda-the-ashcan-school-painted-america-as-it-was' target='_blank' rel='noopener'>Before Art Became Propaganda, The Ashcan School Painted America As It Was</a></h3>
+                <p>These American artists saw beauty worth recording on canvas in the everyday life in burgeoning American cities....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Blaze</div>
+                <h3><a href='https://www.theblaze.com/shows/making-the-argument-with-nick-freitas/communist-dismisses-soviet-breadlines-until-konstantin-kisin-reminds-him-i-was-there' target='_blank' rel='noopener'>Communist dismisses Soviet breadlines — until Konstantin Kisin reminds him: &#x27;I was there&#x27;</a></h3>
+                <p>What good are statistics about Soviet prosperity if people couldn&#x27;t reliably get their hands on bread? BlazeTV host Nick Freitas examines a heated Jubilee debate between British commentator Konst...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Blaze</div>
+                <h3><a href='https://www.theblaze.com/columns/opinion/you-can-still-find-bedford-falls-on-a-sunday-morning-in-america' target='_blank' rel='noopener'>You can still find Bedford Falls on a Sunday morning in America</a></h3>
+                <p>Eighty years ago today, Frank Capra’s “It’s a Wonderful Life” opened in New York . We’re still arguing about what George Bailey and Mr. Potter can teach us about capitalism. Ben Shapiro has joked that...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Blaze</div>
+                <h3><a href='https://www.theblaze.com/shows/the-auron-macintyre-show/why-the-modern-system-is-waging-war-on-fathers-the-family-competes-with-the-state' target='_blank' rel='noopener'>Why the modern system is waging war on fathers: &#x27;The family competes with the state&#x27;</a></h3>
+                <p>From the workplace to the dating scene to the family courts, are modern institutions making it harder for men to become and remain fathers? BlazeTV host Auron MacIntyre and Peter St. Onge of the Herit...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Hot Air</div>
+                <h3><a href='https://hotair.com/headlines/2026/12/21/why-brooklyn-parents-like-their-low-performing-school-n3822081' target='_blank' rel='noopener'>Why Brooklyn Parents Like Their Low-Performing School</a></h3>
+                <p>Why Brooklyn Parents Like Their Low-Performing School...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Hot Air</div>
+                <h3><a href='https://hotair.com/headlines/2026/12/21/dems-restore-easter-to-the-calendar-n3822097' target='_blank' rel='noopener'>Dems Restore Easter To The Calendar</a></h3>
+                <p>Dems Restore Easter To The Calendar...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Hot Air</div>
+                <h3><a href='https://hotair.com/david-strom/2026/12/21/anthropic-cripples-ai-research-because-it-knows-best-n3822095' target='_blank' rel='noopener'>Anthropic Hobbles AI Research Because It Knows Best</a></h3>
+                <p>Anthropic Hobbles AI Research Because It Knows Best...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Judicial Watch</div>
+                <h3><a href='https://www.judicialwatch.org/trump-shooter-researched-kennedy-assassination/' target='_blank' rel='noopener'>Trump Shooter Researched Kennedy Assassination</a></h3>
+                <p>Trump Shooter Researched Kennedy Assassination Judicial Watch Victory: Records Show Court Restrictions to Protect Omar Judicial Watch Sues…...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Judicial Watch</div>
+                <h3><a href='https://www.judicialwatch.org/in-yet-another-covid-relief-fraud-case-250-mil-to-feed-poor-kids-siphoned-in-minn/' target='_blank' rel='noopener'>In Yet Another COVID Relief Fraud Case $250 Mil to Feed Poor Kids Siphoned in Minn.</a></h3>
+                <p>The costly effects of the Biden administration’s multitrillion-dollar COVID-19 relief program continue to slam American taxpayers with yet…...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Judicial Watch</div>
+                <h3><a href='https://www.judicialwatch.org/sues-homeland-security-body-cam-footage-ilhan-omar-home-search/' target='_blank' rel='noopener'>Judicial Watch Sues Homeland Security for Body-Cam Footage of Ilhan Omar Home Search</a></h3>
+                <p>(Washington, DC) – Judicial Watch announced today that it filed a Freedom of Information Act (FOIA) lawsuit against…...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>American Thinker</div>
+                <h3><a href='https://www.americanthinker.com/articles/2026/12/ending-the-aba-s-gatekeeping-of-the-jag-corps/' target='_blank' rel='noopener'>Ending The ABA’s Gatekeeping Of The JAG Corps</a></h3>
+                <p>Photo Credit: Tony webster By Don Brown The woke, liberal ABA’s attempted monopoly as the sole standard-bearer for the legal profession for three-quarters of a century should have come to an end long ...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>American Thinker</div>
+                <h3><a href='https://www.americanthinker.com/articles/2026/12/the-hague-puts-pressure-on-gold-and-bitcoin-owners/' target='_blank' rel='noopener'>The Hague Puts Pressure on Gold and Bitcoin Owners</a></h3>
+                <p>Photo Credit: Pixabay By Thomas Kolbe An intrusion into the citizens&#x27; private sphere so grave that this obvious political blow against financial freedom will not simply be allowed to pass without...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>American Thinker</div>
+                <h3><a href='https://www.americanthinker.com/articles/2026/12/marooned-in-the-gulf/' target='_blank' rel='noopener'>Marooned in the Gulf</a></h3>
+                <p>Photo Credit: Alan WIlson By Matthew J. Monnot How three letters, a clueless airline, and an incompetent AI stopped an American traveler in his tracks....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Epoch Times</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMifEFVX3lxTE5sQ3M3ZTFkX19VVEFHSHNEX1BmTmZTZzlkemFnVUZfVjBja010TlFJTmIzaU1IU1BlZVRXRU1vemVIREhQeTNpZktjdEFjeGVCS0R3cXRrYVdkZ3VGRXBteUNHeTZ2UklaaWlpTnk5dEJSbF9wOWJvMFhRVjc?oc=5' target='_blank' rel='noopener'>Spot the Difference Daily- Play Now online &amp; 100% Free - The Epoch Times</a></h3>
+                <p>Spot the Difference Daily- Play Now online &amp; 100% Free The Epoch Times...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Epoch Times</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMijAFBVV95cUxPYVUxZ0lXd3h5eGZybUdvYkJSYThiUHZhcEhrSWZ4TTJ1S3UyTmdfNVZUZmlGalExWFgzcVlhdF9BVDBodHpaN2M0dGx6TnNQZFB3UjdLb3o2ZlJFbUpRZ3BVX3VabFU4b1lXbzdacW9Zc2IxQzhsU3FvSlZBYzVfSVJ1NEgyZnN4c1Z5Mw?oc=5' target='_blank' rel='noopener'>Major Storm Threatens Christmas Week Travel - The Epoch Times</a></h3>
+                <p>Major Storm Threatens Christmas Week Travel The Epoch Times...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Epoch Times</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMiREFVX3lxTFBSU2dZLXZaX21HbzlKWGxkWnM1eEQwNEZ3VE4xUkJFWFJWSkJ3d0pSY2c4MTBKZXctUXdyWWdicWJQaklP?oc=5' target='_blank' rel='noopener'>The Epoch Times | Breaking News, Latest News, World News and Videos - The Epoch Times</a></h3>
+                <p>The Epoch Times | Breaking News, Latest News, World News and Videos The Epoch Times...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Internet Archive TV News (hourly summary)</div>
+                <h3><a href='https://mastodon.archive.org/@tv/117824669886964041' target='_blank' rel='noopener'>TV news hourly summary · Dec 21, 14:03 UTC</a></h3>
+                <p>A winter storm is disrupting West Coast travel ahead of Christmas as the FAA forecasts the busiest holiday travel in 20 years. U.S. officials are reportedly planning for possible military action in Cu...</p>
+            </div>
+            </div>
+
+        <footer>
+            Automated Segmented Pipeline powered by HTML Scrapers, 11 Global RSS Feeds &amp; Google Gemini AI &bull; 2026-12-21
+        </footer>
+    </div>
+</body>
+</html>

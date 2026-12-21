@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-21",
+    "timestamp": "2026-12-21T14:10:54.300827+00:00",
+    "stories_count": 8,
+    "headlines": [
+      "China threatens 'measures' against US laws to restrict AI chip exports",
+      "Four Seasons singer Frankie Valli dies aged 92",
+      "Trolls told mother of little Preston Davey he 'deserved to die' because of her own killer past",
+      "How London's Tube became a filthy hellhole crawling with knife-wielding predators and perverts: In a special investigation, ADAM POGRUND reveals how the network went off the rails...",
+      "St. John\u2019s is perfectly suited for the defensive grinder that is the Big East"
+    ],
+    "archive_html_path": "data/archive/2026-12-21/index.html",
+    "data_json_path": "data/archive/2026-12-21/data.json"
+  },
+  {
     "date": "2026-12-20",
     "timestamp": "2026-12-20T11:37:07.107893+00:00",
     "stories_count": 8,
