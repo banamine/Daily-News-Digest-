@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-23",
+    "timestamp": "2026-12-23T13:05:56.910031+00:00",
+    "stories_count": 8,
+    "headlines": [
+      "Trump confirms deal to sell historic property near White House to his library foundation",
+      "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+      "Russia launches heavy missile attack on Ukraine hours before Christmas ceasefire - Reuters",
+      "EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say - Reuters",
+      "Well-rested Andy Burnham 'living his best life watching Everton' while Louise Haigh 'does the hard yards', say allies of PM's deputy in explosive claims that threaten a rift in Labour"
+    ],
+    "archive_html_path": "data/archive/2026-12-23/index.html",
+    "data_json_path": "data/archive/2026-12-23/data.json"
+  },
+  {
     "date": "2026-12-22",
     "timestamp": "2026-12-22T13:28:10.945646+00:00",
     "stories_count": 8,
