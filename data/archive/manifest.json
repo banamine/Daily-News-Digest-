@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-24",
+    "timestamp": "2026-12-24T13:13:57.877765+00:00",
+    "stories_count": 8,
+    "headlines": [
+      "Ukraine and European allies call for 48-hour truce to extend into January",
+      "US and China agree to extend trade truce by six months",
+      "Dutch court orders Meta to halt sales of smart glasses in the Netherlands - Reuters",
+      "Christmas truce takes hold in war-weary Ukraine, West calls for longer ceasefire - Reuters",
+      "The ultimate Hollywood cowboy who never used ten words when one would do - and kept his last bullet to take a shot at woke, liberal America"
+    ],
+    "archive_html_path": "data/archive/2026-12-24/index.html",
+    "data_json_path": "data/archive/2026-12-24/data.json"
+  },
+  {
     "date": "2026-12-23",
     "timestamp": "2026-12-23T13:05:56.910031+00:00",
     "stories_count": 8,
