@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-24T13:13:57.875151+00:00",
+  "last_updated": "2026-12-24T14:54:57.803631+00:00",
   "source": "https://www.alexjoneslive.com/",
   "date": "2026-12-24",
-  "stories_hash": "3bad1c6de8cb9febb09a778b21aa9612",
+  "stories_hash": "82920e64578c38e706a3f0bfae1cfb87",
   "stories_count": 8,
   "scraped_articles_count": 0,
   "rss_articles_count": 34,
@@ -16,8 +16,8 @@
       "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
       "excerpt": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
       "summary": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
-      "relative_time": "Thu, 24 Dec 2026 12:14:10 GMT",
-      "published": "Thu, 24 Dec 2026 12:14:10 GMT",
+      "relative_time": "Thu, 24 Dec 2026 13:27:00 GMT",
+      "published": "Thu, 24 Dec 2026 13:27:00 GMT",
       "author": "BBC World News",
       "feed": "BBC World News",
       "feedName": "BBC World News",
@@ -26,27 +26,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1971/live/d78ccb80-ff93-11f1-b462-6bbda1ac84cb.jpg",
-      "scraped_at": "2026-12-24T13:13:13.645508+00:00"
-    },
-    {
-      "id": "1557d50df256",
-      "headline": "US and China agree to extend trade truce by six months",
-      "title": "US and China agree to extend trade truce by six months",
-      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-      "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-      "excerpt": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-      "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-      "relative_time": "Thu, 24 Dec 2026 04:50:47 GMT",
-      "published": "Thu, 24 Dec 2026 04:50:47 GMT",
-      "author": "BBC World News",
-      "feed": "BBC World News",
-      "feedName": "BBC World News",
-      "feedId": "dd267a14f6bc",
-      "category": "Global",
-      "ingestionType": "rss",
-      "sourceGroup": "rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
-      "scraped_at": "2026-12-24T13:13:13.645545+00:00"
+      "scraped_at": "2026-12-24T14:54:53.393880+00:00"
     },
     {
       "id": "00515a563454",
@@ -65,8 +45,28 @@
       "category": "Global",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1a33/live/2a8196d0-ff6d-11f1-857b-116d6e26972c.jpg",
-      "scraped_at": "2026-12-24T13:13:13.645572+00:00"
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3022/live/8fa60800-ff9c-11f1-83aa-1be806eb3ef7.jpg",
+      "scraped_at": "2026-12-24T14:54:53.393923+00:00"
+    },
+    {
+      "id": "c36d00ff79a0",
+      "headline": "Sale of Meta smart glasses banned in Netherlands",
+      "title": "Sale of Meta smart glasses banned in Netherlands",
+      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+      "excerpt": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+      "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+      "relative_time": "Thu, 24 Dec 2026 12:32:00 GMT",
+      "published": "Thu, 24 Dec 2026 12:32:00 GMT",
+      "author": "BBC World News",
+      "feed": "BBC World News",
+      "feedName": "BBC World News",
+      "feedId": "dd267a14f6bc",
+      "category": "Global",
+      "ingestionType": "rss",
+      "sourceGroup": "rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a21/live/09aacc20-ff9e-11f1-857b-116d6e26972c.jpg",
+      "scraped_at": "2026-12-24T14:54:53.393948+00:00"
     },
     {
       "id": "3fbd3fc543be",
@@ -76,8 +76,8 @@
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONW16SWxmQ1JLRTJDUE9uOXZnc2xUODVJd0hWS2hUSFBEVXZxYVY2cnE2LVFTRFBPQ0FSSkZPWFFIRk5faFpjdGFzaE9jSEN5dE40Z2FPSW43STQzZk9rY2s0eGtvUm1oYjZ4dXRrVXVDbzVtWi0xUVRsT0lmNlFwM1ZHYnp2WFlLYmZpTmN2VmFrNzFISHE4YUdDcDhwUFdlRUlubw?oc=5",
       "excerpt": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands Reuters",
       "summary": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands Reuters",
-      "relative_time": "Thu, 24 Dec 2026 12:37:42 GMT",
-      "published": "Thu, 24 Dec 2026 12:37:42 GMT",
+      "relative_time": "Thu, 24 Dec 2026 14:15:19 GMT",
+      "published": "Thu, 24 Dec 2026 14:15:19 GMT",
       "author": "Reuters Top News",
       "feed": "Reuters Top News",
       "feedName": "Reuters Top News",
@@ -86,18 +86,18 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-24T13:13:13.741986+00:00"
+      "scraped_at": "2026-12-24T14:54:53.845762+00:00"
     },
     {
-      "id": "15011a3b939d",
-      "headline": "Christmas truce takes hold in war-weary Ukraine, West calls for longer ceasefire - Reuters",
-      "title": "Christmas truce takes hold in war-weary Ukraine, West calls for longer ceasefire - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw?oc=5",
-      "excerpt": "Christmas truce takes hold in war-weary Ukraine, West calls for longer ceasefire Reuters",
-      "summary": "Christmas truce takes hold in war-weary Ukraine, West calls for longer ceasefire Reuters",
-      "relative_time": "Thu, 24 Dec 2026 12:23:49 GMT",
-      "published": "Thu, 24 Dec 2026 12:23:49 GMT",
+      "id": "ddd7a452ed03",
+      "headline": "Cuba on edge as rumors of potential US military action rattle island - Reuters",
+      "title": "Cuba on edge as rumors of potential US military action rattle island - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQVhVM1ROU09iUTJkcVE5c05QZF9QRVFmRU1yVE0wM0dZQWRWNUQ2cWk5Yl9JRXNkSXJYOWVnMm1kV2J0OGlEWEE4WjlkeFpKWVZHZWxILTAzaFg4NFZCTnI4Q0xoei1nNUpxVVkzWnVXNDhFZ0xTekF3aTBfR2pHZFlPN0Q1MVBVd2JqellOYkZaSjE3MXM1LXp1S1JhWFBjYkVJVnNMLXdheF9nSVdr?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQVhVM1ROU09iUTJkcVE5c05QZF9QRVFmRU1yVE0wM0dZQWRWNUQ2cWk5Yl9JRXNkSXJYOWVnMm1kV2J0OGlEWEE4WjlkeFpKWVZHZWxILTAzaFg4NFZCTnI4Q0xoei1nNUpxVVkzWnVXNDhFZ0xTekF3aTBfR2pHZFlPN0Q1MVBVd2JqellOYkZaSjE3MXM1LXp1S1JhWFBjYkVJVnNMLXdheF9nSVdr?oc=5",
+      "excerpt": "Cuba on edge as rumors of potential US military action rattle island Reuters",
+      "summary": "Cuba on edge as rumors of potential US military action rattle island Reuters",
+      "relative_time": "Thu, 24 Dec 2026 14:39:37 GMT",
+      "published": "Thu, 24 Dec 2026 14:39:37 GMT",
       "author": "Reuters Top News",
       "feed": "Reuters Top News",
       "feedName": "Reuters Top News",
@@ -106,18 +106,18 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-24T13:13:13.742028+00:00"
+      "scraped_at": "2026-12-24T14:54:53.845806+00:00"
     },
     {
-      "id": "d2a813abc390",
-      "headline": "Bombing at funeral in northwest Pakistan kills at least 19, police say - Reuters",
-      "title": "Bombing at funeral in northwest Pakistan kills at least 19, police say - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWU50YzRjQl9BcWFTMGhrMTRXXzl3WHVzNmxUZEVuVjQ1TVJaY2I5NFA0R1kwdmtXdDAyX1FUNEJGMjdJd2U2bnIxMTltOXBmUFJMNWREUEp1Ni11U3ZDQ2h1dVBqMFlDRS1UNFRiS1ZCSk90YnktdW55QTh3NFowemlURXBrZVJ3S0Y1UHFBV200aTdJOXR6TEhENTJoOGJoc2tmU2oyeHY2blRDWU0xWk1DODI?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWU50YzRjQl9BcWFTMGhrMTRXXzl3WHVzNmxUZEVuVjQ1TVJaY2I5NFA0R1kwdmtXdDAyX1FUNEJGMjdJd2U2bnIxMTltOXBmUFJMNWREUEp1Ni11U3ZDQ2h1dVBqMFlDRS1UNFRiS1ZCSk90YnktdW55QTh3NFowemlURXBrZVJ3S0Y1UHFBV200aTdJOXR6TEhENTJoOGJoc2tmU2oyeHY2blRDWU0xWk1DODI?oc=5",
-      "excerpt": "Bombing at funeral in northwest Pakistan kills at least 19, police say Reuters",
-      "summary": "Bombing at funeral in northwest Pakistan kills at least 19, police say Reuters",
-      "relative_time": "Thu, 24 Dec 2026 11:43:43 GMT",
-      "published": "Thu, 24 Dec 2026 11:43:43 GMT",
+      "id": "5b49e2b3a94a",
+      "headline": "Potential Democratic US presidential candidate Khanna to float universal healthcare, tax hike on wealthy, sources say - Reuters",
+      "title": "Potential Democratic US presidential candidate Khanna to float universal healthcare, tax hike on wealthy, sources say - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNckpVYjJLWnAxZWdDQktXcTNjMlZqc3c3eGVNamphaEtYOFRxODk4MmRRbS0wckFxNXQ1bDdlLTlucW1zNEdwM0dueHlfZjBfZFEyak9lSnlrZDJmOGV5R25zM28tQS1sYVFCM1BFRDFzLXpzVTFGQVpmeVRNN0lldHJkOXotS2xNR2IwWE5FTDlRTUFiLXpCYkRaMVhxZjNSZklDeW91UkhHUFlCVXVTSkFVd0VEWThPRDhLbnNHOA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNckpVYjJLWnAxZWdDQktXcTNjMlZqc3c3eGVNamphaEtYOFRxODk4MmRRbS0wckFxNXQ1bDdlLTlucW1zNEdwM0dueHlfZjBfZFEyak9lSnlrZDJmOGV5R25zM28tQS1sYVFCM1BFRDFzLXpzVTFGQVpmeVRNN0lldHJkOXotS2xNR2IwWE5FTDlRTUFiLXpCYkRaMVhxZjNSZklDeW91UkhHUFlCVXVTSkFVd0VEWThPRDhLbnNHOA?oc=5",
+      "excerpt": "Potential Democratic US presidential candidate Khanna to float universal healthcare, tax hike on wealthy, sources say Reuters",
+      "summary": "Potential Democratic US presidential candidate Khanna to float universal healthcare, tax hike on wealthy, sources say Reuters",
+      "relative_time": "Thu, 24 Dec 2026 12:29:50 GMT",
+      "published": "Thu, 24 Dec 2026 12:29:50 GMT",
       "author": "Reuters Top News",
       "feed": "Reuters Top News",
       "feedName": "Reuters Top News",
@@ -126,7 +126,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-24T13:13:13.742055+00:00"
+      "scraped_at": "2026-12-24T14:54:53.845844+00:00"
     },
     {
       "id": "63bb1a9ce868",
@@ -146,7 +146,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://i.dailymail.com/1s/2026/12/23/09/113245615-0-image-a-25_1798019791556.jpg",
-      "scraped_at": "2026-12-24T13:13:14.020331+00:00"
+      "scraped_at": "2026-12-24T14:54:54.366669+00:00"
     },
     {
       "id": "2b7fea2bf17f",
@@ -166,7 +166,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://i.dailymail.com/1s/2026/12/23/00/113240397-0-image-a-9_1797984265041.jpg",
-      "scraped_at": "2026-12-24T13:13:14.020375+00:00"
+      "scraped_at": "2026-12-24T14:54:54.366723+00:00"
     },
     {
       "id": "913a18746ac3",
@@ -186,67 +186,67 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://i.dailymail.com/1s/2026/12/23/14/113251603-0-image-a-18_1798036571155.jpg",
-      "scraped_at": "2026-12-24T13:13:14.020410+00:00"
+      "scraped_at": "2026-12-24T14:54:54.366765+00:00"
     },
     {
-      "id": "152c292832f0",
-      "headline": "Micah Parsons goes viral for unusual Santa Claus take",
-      "title": "Micah Parsons goes viral for unusual Santa Claus take",
-      "url": "https://nypost.com/2026/12/24/sports/micah-parsons-goes-viral-for-unusual-santa-claus-take/",
-      "link": "https://nypost.com/2026/12/24/sports/micah-parsons-goes-viral-for-unusual-santa-claus-take/",
-      "excerpt": "The Packers' star pass rusher went viral Wednesday, two days ahead of his team's massive Christmas Day road showdown with the rival Bears, for his polarizing take on Saint Nick.",
-      "summary": "The Packers' star pass rusher went viral Wednesday, two days ahead of his team's massive Christmas Day road showdown with the rival Bears, for his polarizing take on Saint Nick.",
-      "relative_time": "Thu, 24 Dec 2026 08:12:39 -0500",
-      "published": "Thu, 24 Dec 2026 08:12:39 -0500",
-      "author": "Matt Ehalt",
+      "id": "321181c46e23",
+      "headline": "AI billionaire who fathered child with younger lover ordered to pay ex-wife $707M \u2014 plus nearly $100K a day in interest",
+      "title": "AI billionaire who fathered child with younger lover ordered to pay ex-wife $707M \u2014 plus nearly $100K a day in interest",
+      "url": "https://nypost.com/2026/12/24/business/ai-chip-magnate-ordered-to-pay-ex-wife-707m-in-divorce-of-the-century-plus-nearly-100k-a-day-in-interest/",
+      "link": "https://nypost.com/2026/12/24/business/ai-chip-magnate-ordered-to-pay-ex-wife-707m-in-divorce-of-the-century-plus-nearly-100k-a-day-in-interest/",
+      "excerpt": "South Korea\u2019s Supreme Court on Thursday rejected an appeal by Chey Tae-won, the 66-year-old chairman of SK Group.",
+      "summary": "South Korea\u2019s Supreme Court on Thursday rejected an appeal by Chey Tae-won, the 66-year-old chairman of SK Group.",
+      "relative_time": "Thu, 24 Dec 2026 09:44:50 -0500",
+      "published": "Thu, 24 Dec 2026 09:44:50 -0500",
+      "author": "Ariel Zilber",
       "feed": "New York Post",
       "feedName": "New York Post",
       "feedId": "f35f2eec037f",
       "category": "Global",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fgreen-bay-packers-defensive-end-152781632.jpg?w%3D1024",
-      "scraped_at": "2026-12-24T13:13:14.855991+00:00"
+      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F153012703.jpg?quality%3D90%26strip%3Dall",
+      "scraped_at": "2026-12-24T14:54:55.632020+00:00"
     },
     {
-      "id": "41bc6d0a0cb6",
-      "headline": "Chicago stadium cook accused of killing lover sent sinister texts to wife after alleged murder: \u2018I killed the last bitch\u2019",
-      "title": "Chicago stadium cook accused of killing lover sent sinister texts to wife after alleged murder: \u2018I killed the last bitch\u2019",
-      "url": "https://nypost.com/2026/12/24/us-news/chicago-stadium-cook-accused-of-killing-lover-sent-sinister-texts-to-wife-after-alleged-murder-i-killed-the-last-bitch/",
-      "link": "https://nypost.com/2026/12/24/us-news/chicago-stadium-cook-accused-of-killing-lover-sent-sinister-texts-to-wife-after-alleged-murder-i-killed-the-last-bitch/",
-      "excerpt": "A Chicago stadium cook accused of murdering his mistress and then torching her body texted his wife weeks after the alleged murder, telling her he \u201ckilled the last bitch\u201d that caused him marital problems. Melvin Hathorn, a 27-year-old married father of two, allegedly stabbed his lover Jenna Thompson, 23, 19 times before he stuffed her...",
-      "summary": "A Chicago stadium cook accused of murdering his mistress and then torching her body texted his wife weeks after the alleged murder, telling her he \u201ckilled the last bitch\u201d that caused him marital problems. Melvin Hathorn, a 27-year-old married father of two, allegedly stabbed his lover Jenna Thompson, 23, 19 times before he stuffed her...",
-      "relative_time": "Thu, 24 Dec 2026 08:08:47 -0500",
-      "published": "Thu, 24 Dec 2026 08:08:47 -0500",
-      "author": "Patrick Reilly",
+      "id": "37398a26c2c6",
+      "headline": "Man dies after being punched on NYC subway platform \u2014 marking 11th underground homicide of 2026",
+      "title": "Man dies after being punched on NYC subway platform \u2014 marking 11th underground homicide of 2026",
+      "url": "https://nypost.com/2026/12/24/us-news/man-dies-after-being-punched-on-nyc-subway-platform-marking-11th-underground-homicide-of-2026/",
+      "link": "https://nypost.com/2026/12/24/us-news/man-dies-after-being-punched-on-nyc-subway-platform-marking-11th-underground-homicide-of-2026/",
+      "excerpt": "The death of a man who was viciously attacked at a New York City subway station last month has been ruled a homicide \u2014 marking the 11th killing underground in 2026, according to police.",
+      "summary": "The death of a man who was viciously attacked at a New York City subway station last month has been ruled a homicide \u2014 marking the 11th killing underground in 2026, according to police.",
+      "relative_time": "Thu, 24 Dec 2026 09:41:55 -0500",
+      "published": "Thu, 24 Dec 2026 09:41:55 -0500",
+      "author": "Joe Marino, Patrick Reilly",
       "feed": "New York Post",
       "feedName": "New York Post",
       "feedId": "f35f2eec037f",
       "category": "Global",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fmelvin-hathorn-chicago-white-sox-152940856.jpg?w%3D480",
-      "scraped_at": "2026-12-24T13:13:14.856092+00:00"
+      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fpitkin-ave-unknown-injuries-i-15187554.jpg?w%3D1024",
+      "scraped_at": "2026-12-24T14:54:55.632080+00:00"
     },
     {
-      "id": "e9e81b5a6a0d",
-      "headline": "Meghan Markle\u2019s sister launches fundraiser for dad Thomas\u2019 child porn legal battle",
-      "title": "Meghan Markle\u2019s sister launches fundraiser for dad Thomas\u2019 child porn legal battle",
-      "url": "https://pagesix.com/2026/12/24/celebrity-news/meghan-markles-sister-launches-fundraiser-for-dad-thomas-child-porn-legal-battle/",
-      "link": "https://pagesix.com/2026/12/24/celebrity-news/meghan-markles-sister-launches-fundraiser-for-dad-thomas-child-porn-legal-battle/",
-      "excerpt": "\"He has not been tried or convicted, yet he has already lost three months of his life in unjust custody, without any trial or conviction,\" Samantha Markle wrote.",
-      "summary": "\"He has not been tried or convicted, yet he has already lost three months of his life in unjust custody, without any trial or conviction,\" Samantha Markle wrote.",
-      "relative_time": "Thu, 24 Dec 2026 08:00:41 -0500",
-      "published": "Thu, 24 Dec 2026 08:00:41 -0500",
-      "author": "Tamantha Ryan",
+      "id": "62a93c6be742",
+      "headline": "\u2018Pure evil\u2019: Passenger gleefully pours soda on seatmate after he refuses to cover her dry cleaning",
+      "title": "\u2018Pure evil\u2019: Passenger gleefully pours soda on seatmate after he refuses to cover her dry cleaning",
+      "url": "https://nypost.com/2026/12/24/lifestyle/frontier-airlines-passenger-assaulted-with-ginger-ale-for-refusing-to-cover-womans-dry-cleaning/",
+      "link": "https://nypost.com/2026/12/24/lifestyle/frontier-airlines-passenger-assaulted-with-ginger-ale-for-refusing-to-cover-womans-dry-cleaning/",
+      "excerpt": "A-pop-alypse now.",
+      "summary": "A-pop-alypse now.",
+      "relative_time": "Thu, 24 Dec 2026 09:38:42 -0500",
+      "published": "Thu, 24 Dec 2026 09:38:42 -0500",
+      "author": "Ben Cost",
       "feed": "New York Post",
       "feedName": "New York Post",
       "feedId": "f35f2eec037f",
       "category": "Global",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2F7news-australia-spotlight-special-sees-153011202.jpg",
-      "scraped_at": "2026-12-24T13:13:14.856130+00:00"
+      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Ffrontier-passenger-casually-pours-ginger-153012015.png?w%3D576",
+      "scraped_at": "2026-12-24T14:54:55.632110+00:00"
     },
     {
       "id": "5a4a951b50d0",
@@ -266,7 +266,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://100percentfedup.com/wp-content/uploads/2026/12/pete-hegseth-fort-bliss-christmas-1600x900-1.jpg",
-      "scraped_at": "2026-12-24T13:13:15.078236+00:00"
+      "scraped_at": "2026-12-24T14:54:56.043814+00:00"
     },
     {
       "id": "82e8217156a4",
@@ -286,7 +286,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://100percentfedup.com/wp-content/uploads/2026/12/trump-ranchers-farm-dec24.jpg",
-      "scraped_at": "2026-12-24T13:13:15.078285+00:00"
+      "scraped_at": "2026-12-24T14:54:56.043864+00:00"
     },
     {
       "id": "6b9d3a5e75c3",
@@ -306,7 +306,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://100percentfedup.com/wp-content/uploads/2026/12/iowa-airfield-snowplow.jpg",
-      "scraped_at": "2026-12-24T13:13:15.078318+00:00"
+      "scraped_at": "2026-12-24T14:54:56.043899+00:00"
     },
     {
       "id": "f6c82c35ddea",
@@ -326,7 +326,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://thefederalist.com/wp-content/uploads/2026/12/sheng-thao-1200x675.jpg",
-      "scraped_at": "2026-12-24T13:13:15.160542+00:00"
+      "scraped_at": "2026-12-24T14:54:56.190871+00:00"
     },
     {
       "id": "7f7fb5413592",
@@ -346,7 +346,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://thefederalist.com/wp-content/uploads/2026/12/image-from-rawpixel-id-7666609-original-e1797440411934-1200x675.jpg",
-      "scraped_at": "2026-12-24T13:13:15.160591+00:00"
+      "scraped_at": "2026-12-24T14:54:56.190926+00:00"
     },
     {
       "id": "28d5c9f0ee0f",
@@ -366,7 +366,27 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://thefederalist.com/wp-content/uploads/2026/12/Cows-1200x675.jpg",
-      "scraped_at": "2026-12-24T13:13:15.160628+00:00"
+      "scraped_at": "2026-12-24T14:54:56.190970+00:00"
+    },
+    {
+      "id": "76ddbc14e99b",
+      "headline": "Why does \u2018Joy to the World\u2019 have a verse about thorns and curses?",
+      "title": "Why does \u2018Joy to the World\u2019 have a verse about thorns and curses?",
+      "url": "https://www.theblaze.com/why-does-joy-to-the-world-have-a-verse-about-thorns-and-curses",
+      "link": "https://www.theblaze.com/why-does-joy-to-the-world-have-a-verse-about-thorns-and-curses",
+      "excerpt": "As a pianist, I\u2019ve played major scales for most of my life. Yet every time I play a descending major scale, I\u2019m reminded of the Gospel. Play one yourself, and you\u2019ll hear the opening notes of \u201cJoy to the World.\u201d The manger and the crown of thorns belong to the same story. I wish we sang it as readily in July as we do in December. Some of the most comforting words I know are in the third stanza. Isaac Watts didn\u2019t set out to write a Christmas carol. In 1719, he published his rendering of Psalm 98, a hymn about the coming and reign of Christ. More than a century later, Lowell Mason paired Watts\u2019 words with an older tune that echoes Handel\u2019s...",
+      "summary": "As a pianist, I\u2019ve played major scales for most of my life. Yet every time I play a descending major scale, I\u2019m reminded of the Gospel. Play one yourself, and you\u2019ll hear the opening notes of \u201cJoy to the World.\u201d The manger and the crown of thorns belong to the same story. I wish we sang it as readily in July as we do in December. Some of the most comforting words I know are in the third stanza. Isaac Watts didn\u2019t set out to write a Christmas carol. In 1719, he published his rendering of Psalm 98, a hymn about the coming and reign of Christ. More than a century later, Lowell Mason paired Watts\u2019 words with an older tune that echoes Handel\u2019s...",
+      "relative_time": "Thu, 24 Dec 2026 14:30:00 +0000",
+      "published": "Thu, 24 Dec 2026 14:30:00 +0000",
+      "author": "Peter Rosenberger",
+      "feed": "The Blaze",
+      "feedName": "The Blaze",
+      "feedId": "ebb74cbdeb82",
+      "category": "Alternative",
+      "ingestionType": "rss",
+      "sourceGroup": "rss",
+      "imageUrl": "https://www.theblaze.com/media-library/why-does-joy-to-the-world-have-a-verse-about-thorns-and-curses.jpg?id=68996388&width=980",
+      "scraped_at": "2026-12-24T14:54:56.388617+00:00"
     },
     {
       "id": "9e2caa0dc8ae",
@@ -386,7 +406,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://www.theblaze.com/media-library/image.jpg?id=68882957&width=980",
-      "scraped_at": "2026-12-24T13:13:15.316559+00:00"
+      "scraped_at": "2026-12-24T14:54:56.389237+00:00"
     },
     {
       "id": "449e96ca1517",
@@ -406,27 +426,27 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://www.theblaze.com/media-library/elon-musk-s-spacex-has-a-message-for-america-s-college-obsessed-parents.jpg?id=68977461&width=980",
-      "scraped_at": "2026-12-24T13:13:15.317067+00:00"
+      "scraped_at": "2026-12-24T14:54:56.389833+00:00"
     },
     {
-      "id": "dd0a3cd2a808",
-      "headline": "An American Christmas symphony that demands to be played loud",
-      "title": "An American Christmas symphony that demands to be played loud",
-      "url": "https://www.theblaze.com/an-american-christmas-symphony-that-demands-to-be-played-loud",
-      "link": "https://www.theblaze.com/an-american-christmas-symphony-that-demands-to-be-played-loud",
-      "excerpt": "For about 15 years, I\u2019ve observed a Christmas Eve tradition. I post a video of William Henry Fry\u2019s \u201cSanta Claus Symphony\u201d on Facebook, wish my friends a Merry Christmas, and exhort them to PLAY IT LOUD. I take my own advice. Fry wrote for large orchestral forces, and the man positively begs you to rattle the windows. William Henry Fry was looking for a sound that \u2018sounds like democracy.\u2019 I can\u2019t remember precisely how I discovered Fry. Around 2000, I was buying a lot of CDs in the Naxos American Classics series, which introduced me to any number of obscure American composers. At around five bucks a disc, I could afford to be adventurous....",
-      "summary": "For about 15 years, I\u2019ve observed a Christmas Eve tradition. I post a video of William Henry Fry\u2019s \u201cSanta Claus Symphony\u201d on Facebook, wish my friends a Merry Christmas, and exhort them to PLAY IT LOUD. I take my own advice. Fry wrote for large orchestral forces, and the man positively begs you to rattle the windows. William Henry Fry was looking for a sound that \u2018sounds like democracy.\u2019 I can\u2019t remember precisely how I discovered Fry. Around 2000, I was buying a lot of CDs in the Naxos American Classics series, which introduced me to any number of obscure American composers. At around five bucks a disc, I could afford to be adventurous....",
-      "relative_time": "Thu, 24 Dec 2026 11:30:00 +0000",
-      "published": "Thu, 24 Dec 2026 11:30:00 +0000",
-      "author": "Ben Boychuk",
-      "feed": "The Blaze",
-      "feedName": "The Blaze",
-      "feedId": "ebb74cbdeb82",
+      "id": "c4790e490362",
+      "headline": "Mamdani\u2019s \u2018Sorrow\u2019 Rings Hollow \u2014 Until He Stands Up for Victims Like Jacky Liang",
+      "title": "Mamdani\u2019s \u2018Sorrow\u2019 Rings Hollow \u2014 Until He Stands Up for Victims Like Jacky Liang",
+      "url": "https://hotair.com/headlines/2026/12/24/mamdanis-sorrow-rings-hollow-until-he-stands-up-for-victims-like-jacky-liang-n3822173",
+      "link": "https://hotair.com/headlines/2026/12/24/mamdanis-sorrow-rings-hollow-until-he-stands-up-for-victims-like-jacky-liang-n3822173",
+      "excerpt": "Mamdani\u2019s \u2018Sorrow\u2019 Rings Hollow \u2014 Until He Stands Up for Victims Like Jacky Liang",
+      "summary": "Mamdani\u2019s \u2018Sorrow\u2019 Rings Hollow \u2014 Until He Stands Up for Victims Like Jacky Liang",
+      "relative_time": "Thu, 24 Dec 2026 09:00:00 -0500",
+      "published": "Thu, 24 Dec 2026 09:00:00 -0500",
+      "author": "Hot Air",
+      "feed": "Hot Air",
+      "feedName": "Hot Air",
+      "feedId": "9c153127586e",
       "category": "Alternative",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://www.theblaze.com/media-library/an-american-christmas-symphony-that-demands-to-be-played-loud.jpg?id=68995988&width=980",
-      "scraped_at": "2026-12-24T13:13:15.318269+00:00"
+      "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
+      "scraped_at": "2026-12-24T14:54:56.740450+00:00"
     },
     {
       "id": "8345206abfb6",
@@ -446,7 +466,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://media.townhall.com/cdn/hodl/2026/348/e1b80ed3-ec7a-4336-90a5-1ecf72a5e5e0.jpg",
-      "scraped_at": "2026-12-24T13:13:15.388193+00:00"
+      "scraped_at": "2026-12-24T14:54:56.740486+00:00"
     },
     {
       "id": "663c20e66c85",
@@ -466,27 +486,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-24T13:13:15.388217+00:00"
-    },
-    {
-      "id": "88196294c9f6",
-      "headline": "Wednesday's Final Word",
-      "title": "Wednesday's Final Word",
-      "url": "https://hotair.com/ed-morrissey/2026/12/23/wednesdays-final-word-n3822191",
-      "link": "https://hotair.com/ed-morrissey/2026/12/23/wednesdays-final-word-n3822191",
-      "excerpt": "Wednesday's Final Word",
-      "summary": "Wednesday's Final Word",
-      "relative_time": "Wed, 23 Dec 2026 21:00:05 -0500",
-      "published": "Wed, 23 Dec 2026 21:00:05 -0500",
-      "author": "Hot Air",
-      "feed": "Hot Air",
-      "feedName": "Hot Air",
-      "feedId": "9c153127586e",
-      "category": "Alternative",
-      "ingestionType": "rss",
-      "sourceGroup": "rss",
-      "imageUrl": "https://media.townhall.com/cdn/hodl/2019/178/17e022ac-9e73-4e14-9a8f-b562fbcee4ce.png",
-      "scraped_at": "2026-12-24T13:13:15.388225+00:00"
+      "scraped_at": "2026-12-24T14:54:56.740512+00:00"
     },
     {
       "id": "2da3835a397c",
@@ -506,7 +506,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-24T13:13:15.527357+00:00"
+      "scraped_at": "2026-12-24T14:54:56.900818+00:00"
     },
     {
       "id": "6f379ad77f33",
@@ -526,7 +526,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-24T13:13:15.527414+00:00"
+      "scraped_at": "2026-12-24T14:54:56.900886+00:00"
     },
     {
       "id": "ab8f58560757",
@@ -546,7 +546,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-24T13:13:15.527456+00:00"
+      "scraped_at": "2026-12-24T14:54:56.900943+00:00"
     },
     {
       "id": "20352804122c",
@@ -566,7 +566,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.americanthinker.com/a9/a9oozjnvyqegainpv4pc_640.jpg",
-      "scraped_at": "2026-12-24T13:13:15.695202+00:00"
+      "scraped_at": "2026-12-24T14:54:57.082326+00:00"
     },
     {
       "id": "429cf3bfcab0",
@@ -586,7 +586,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.americanthinker.com/bp/bptgwjoht1diqlntzenl_640.jpg",
-      "scraped_at": "2026-12-24T13:13:15.695431+00:00"
+      "scraped_at": "2026-12-24T14:54:57.082607+00:00"
     },
     {
       "id": "eca1ea986a0e",
@@ -606,7 +606,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.americanthinker.com/qw/qweqqgxme0dwzwrky22g_640.jpg",
-      "scraped_at": "2026-12-24T13:13:15.695605+00:00"
+      "scraped_at": "2026-12-24T14:54:57.082824+00:00"
     },
     {
       "id": "615de68d39a4",
@@ -626,7 +626,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-24T13:13:16.100403+00:00"
+      "scraped_at": "2026-12-24T14:54:57.461807+00:00"
     },
     {
       "id": "c2a38e02f769",
@@ -646,7 +646,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-24T13:13:16.100457+00:00"
+      "scraped_at": "2026-12-24T14:54:57.461864+00:00"
     },
     {
       "id": "983644140dac",
@@ -666,18 +666,18 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-24T13:13:16.100485+00:00"
+      "scraped_at": "2026-12-24T14:54:57.461898+00:00"
     },
     {
-      "id": "09faedebb5b9",
-      "headline": "TV news hourly summary \u00b7 Dec 24, 13:03 UTC",
-      "title": "TV news hourly summary \u00b7 Dec 24, 13:03 UTC",
-      "url": "https://mastodon.archive.org/@tv/117841420852515756",
-      "link": "https://mastodon.archive.org/@tv/117841420852515756",
-      "excerpt": "Winter storms disrupted Christmas Eve travel, with Iowa drivers stranded, snowy Minnesota conditions and 45 million people under flood watch in the Northeast. A Russia-Ukraine Christmas ceasefire began, while SpaceX acknowledged limiting Ukraine\u2019s Starlink access. Other headlines included a deadly funeral incident in Pakistan, a U.S.-China tariff pause, DOJ release of remaining Epstein files, and a CDC strategy to reduce measles cases.",
-      "summary": "Winter storms disrupted Christmas Eve travel, with Iowa drivers stranded, snowy Minnesota conditions and 45 million people under flood watch in the Northeast. A Russia-Ukraine Christmas ceasefire began, while SpaceX acknowledged limiting Ukraine\u2019s Starlink access. Other headlines included a deadly funeral incident in Pakistan, a U.S.-China tariff pause, DOJ release of remaining Epstein files, and a CDC strategy to reduce measles cases.",
-      "relative_time": "Thu, 24 Dec 2026 13:03:03 +0000",
-      "published": "Thu, 24 Dec 2026 13:03:03 +0000",
+      "id": "2d28d09e4bc9",
+      "headline": "TV news hourly summary \u00b7 Dec 24, 14:03 UTC",
+      "title": "TV news hourly summary \u00b7 Dec 24, 14:03 UTC",
+      "url": "https://mastodon.archive.org/@tv/117841656852094517",
+      "link": "https://mastodon.archive.org/@tv/117841656852094517",
+      "excerpt": "Trump signed a $1.4 trillion farm bill and spoke with Hakeem Jeffries about bipartisan priorities. A Russia-Ukraine Christmas ceasefire began, while SpaceX acknowledged limiting Ukraine\u2019s Starlink. Flood watches covered 45 million people in the Northeast, and New Jersey declared an emergency; storms caused major travel delays and flight disruptions. NASA astronauts began a spacewalk to address an ISS cooling issue. OpenAI\u2019s Sam Altman called for AI regulation.",
+      "summary": "Trump signed a $1.4 trillion farm bill and spoke with Hakeem Jeffries about bipartisan priorities. A Russia-Ukraine Christmas ceasefire began, while SpaceX acknowledged limiting Ukraine\u2019s Starlink. Flood watches covered 45 million people in the Northeast, and New Jersey declared an emergency; storms caused major travel delays and flight disruptions. NASA astronauts began a spacewalk to address an ISS cooling issue. OpenAI\u2019s Sam Altman called for AI regulation.",
+      "relative_time": "Thu, 24 Dec 2026 14:03:04 +0000",
+      "published": "Thu, 24 Dec 2026 14:03:04 +0000",
       "author": "Internet Archive TV News",
       "feed": "Internet Archive TV News (hourly summary)",
       "feedName": "Internet Archive TV News (hourly summary)",
@@ -686,7 +686,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "",
-      "scraped_at": "2026-12-24T13:13:16.319758+00:00"
+      "scraped_at": "2026-12-24T14:54:57.802857+00:00"
     }
   ],
   "stories": [
@@ -698,8 +698,8 @@
       "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
       "excerpt": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
       "summary": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
-      "relative_time": "Thu, 24 Dec 2026 12:14:10 GMT",
-      "published": "Thu, 24 Dec 2026 12:14:10 GMT",
+      "relative_time": "Thu, 24 Dec 2026 13:27:00 GMT",
+      "published": "Thu, 24 Dec 2026 13:27:00 GMT",
       "author": "BBC World News",
       "feed": "BBC World News",
       "feedName": "BBC World News",
@@ -708,18 +708,18 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1971/live/d78ccb80-ff93-11f1-b462-6bbda1ac84cb.jpg",
-      "scraped_at": "2026-12-24T13:13:13.645508+00:00"
+      "scraped_at": "2026-12-24T14:54:53.393880+00:00"
     },
     {
-      "id": "1557d50df256",
-      "headline": "US and China agree to extend trade truce by six months",
-      "title": "US and China agree to extend trade truce by six months",
-      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-      "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-      "excerpt": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-      "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-      "relative_time": "Thu, 24 Dec 2026 04:50:47 GMT",
-      "published": "Thu, 24 Dec 2026 04:50:47 GMT",
+      "id": "00515a563454",
+      "headline": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+      "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "excerpt": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+      "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+      "relative_time": "Thu, 24 Dec 2026 12:52:12 GMT",
+      "published": "Thu, 24 Dec 2026 12:52:12 GMT",
       "author": "BBC World News",
       "feed": "BBC World News",
       "feedName": "BBC World News",
@@ -727,8 +727,8 @@
       "category": "Global",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
-      "scraped_at": "2026-12-24T13:13:13.645545+00:00"
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3022/live/8fa60800-ff9c-11f1-83aa-1be806eb3ef7.jpg",
+      "scraped_at": "2026-12-24T14:54:53.393923+00:00"
     },
     {
       "id": "3fbd3fc543be",
@@ -738,8 +738,8 @@
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONW16SWxmQ1JLRTJDUE9uOXZnc2xUODVJd0hWS2hUSFBEVXZxYVY2cnE2LVFTRFBPQ0FSSkZPWFFIRk5faFpjdGFzaE9jSEN5dE40Z2FPSW43STQzZk9rY2s0eGtvUm1oYjZ4dXRrVXVDbzVtWi0xUVRsT0lmNlFwM1ZHYnp2WFlLYmZpTmN2VmFrNzFISHE4YUdDcDhwUFdlRUlubw?oc=5",
       "excerpt": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands Reuters",
       "summary": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands Reuters",
-      "relative_time": "Thu, 24 Dec 2026 12:37:42 GMT",
-      "published": "Thu, 24 Dec 2026 12:37:42 GMT",
+      "relative_time": "Thu, 24 Dec 2026 14:15:19 GMT",
+      "published": "Thu, 24 Dec 2026 14:15:19 GMT",
       "author": "Reuters Top News",
       "feed": "Reuters Top News",
       "feedName": "Reuters Top News",
@@ -748,18 +748,18 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-24T13:13:13.741986+00:00"
+      "scraped_at": "2026-12-24T14:54:53.845762+00:00"
     },
     {
-      "id": "15011a3b939d",
-      "headline": "Christmas truce takes hold in war-weary Ukraine, West calls for longer ceasefire - Reuters",
-      "title": "Christmas truce takes hold in war-weary Ukraine, West calls for longer ceasefire - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw?oc=5",
-      "excerpt": "Christmas truce takes hold in war-weary Ukraine, West calls for longer ceasefire Reuters",
-      "summary": "Christmas truce takes hold in war-weary Ukraine, West calls for longer ceasefire Reuters",
-      "relative_time": "Thu, 24 Dec 2026 12:23:49 GMT",
-      "published": "Thu, 24 Dec 2026 12:23:49 GMT",
+      "id": "ddd7a452ed03",
+      "headline": "Cuba on edge as rumors of potential US military action rattle island - Reuters",
+      "title": "Cuba on edge as rumors of potential US military action rattle island - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQVhVM1ROU09iUTJkcVE5c05QZF9QRVFmRU1yVE0wM0dZQWRWNUQ2cWk5Yl9JRXNkSXJYOWVnMm1kV2J0OGlEWEE4WjlkeFpKWVZHZWxILTAzaFg4NFZCTnI4Q0xoei1nNUpxVVkzWnVXNDhFZ0xTekF3aTBfR2pHZFlPN0Q1MVBVd2JqellOYkZaSjE3MXM1LXp1S1JhWFBjYkVJVnNMLXdheF9nSVdr?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQVhVM1ROU09iUTJkcVE5c05QZF9QRVFmRU1yVE0wM0dZQWRWNUQ2cWk5Yl9JRXNkSXJYOWVnMm1kV2J0OGlEWEE4WjlkeFpKWVZHZWxILTAzaFg4NFZCTnI4Q0xoei1nNUpxVVkzWnVXNDhFZ0xTekF3aTBfR2pHZFlPN0Q1MVBVd2JqellOYkZaSjE3MXM1LXp1S1JhWFBjYkVJVnNMLXdheF9nSVdr?oc=5",
+      "excerpt": "Cuba on edge as rumors of potential US military action rattle island Reuters",
+      "summary": "Cuba on edge as rumors of potential US military action rattle island Reuters",
+      "relative_time": "Thu, 24 Dec 2026 14:39:37 GMT",
+      "published": "Thu, 24 Dec 2026 14:39:37 GMT",
       "author": "Reuters Top News",
       "feed": "Reuters Top News",
       "feedName": "Reuters Top News",
@@ -768,7 +768,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-24T13:13:13.742028+00:00"
+      "scraped_at": "2026-12-24T14:54:53.845806+00:00"
     },
     {
       "id": "63bb1a9ce868",
@@ -788,7 +788,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://i.dailymail.com/1s/2026/12/23/09/113245615-0-image-a-25_1798019791556.jpg",
-      "scraped_at": "2026-12-24T13:13:14.020331+00:00"
+      "scraped_at": "2026-12-24T14:54:54.366669+00:00"
     },
     {
       "id": "2b7fea2bf17f",
@@ -808,38 +808,38 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://i.dailymail.com/1s/2026/12/23/00/113240397-0-image-a-9_1797984265041.jpg",
-      "scraped_at": "2026-12-24T13:13:14.020375+00:00"
+      "scraped_at": "2026-12-24T14:54:54.366723+00:00"
     },
     {
-      "id": "152c292832f0",
-      "headline": "Micah Parsons goes viral for unusual Santa Claus take",
-      "title": "Micah Parsons goes viral for unusual Santa Claus take",
-      "url": "https://nypost.com/2026/12/24/sports/micah-parsons-goes-viral-for-unusual-santa-claus-take/",
-      "link": "https://nypost.com/2026/12/24/sports/micah-parsons-goes-viral-for-unusual-santa-claus-take/",
-      "excerpt": "The Packers' star pass rusher went viral Wednesday, two days ahead of his team's massive Christmas Day road showdown with the rival Bears, for his polarizing take on Saint Nick.",
-      "summary": "The Packers' star pass rusher went viral Wednesday, two days ahead of his team's massive Christmas Day road showdown with the rival Bears, for his polarizing take on Saint Nick.",
-      "relative_time": "Thu, 24 Dec 2026 08:12:39 -0500",
-      "published": "Thu, 24 Dec 2026 08:12:39 -0500",
-      "author": "Matt Ehalt",
+      "id": "321181c46e23",
+      "headline": "AI billionaire who fathered child with younger lover ordered to pay ex-wife $707M \u2014 plus nearly $100K a day in interest",
+      "title": "AI billionaire who fathered child with younger lover ordered to pay ex-wife $707M \u2014 plus nearly $100K a day in interest",
+      "url": "https://nypost.com/2026/12/24/business/ai-chip-magnate-ordered-to-pay-ex-wife-707m-in-divorce-of-the-century-plus-nearly-100k-a-day-in-interest/",
+      "link": "https://nypost.com/2026/12/24/business/ai-chip-magnate-ordered-to-pay-ex-wife-707m-in-divorce-of-the-century-plus-nearly-100k-a-day-in-interest/",
+      "excerpt": "South Korea\u2019s Supreme Court on Thursday rejected an appeal by Chey Tae-won, the 66-year-old chairman of SK Group.",
+      "summary": "South Korea\u2019s Supreme Court on Thursday rejected an appeal by Chey Tae-won, the 66-year-old chairman of SK Group.",
+      "relative_time": "Thu, 24 Dec 2026 09:44:50 -0500",
+      "published": "Thu, 24 Dec 2026 09:44:50 -0500",
+      "author": "Ariel Zilber",
       "feed": "New York Post",
       "feedName": "New York Post",
       "feedId": "f35f2eec037f",
       "category": "Global",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fgreen-bay-packers-defensive-end-152781632.jpg?w%3D1024",
-      "scraped_at": "2026-12-24T13:13:14.855991+00:00"
+      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F153012703.jpg?quality%3D90%26strip%3Dall",
+      "scraped_at": "2026-12-24T14:54:55.632020+00:00"
     },
     {
-      "id": "09faedebb5b9",
-      "headline": "TV news hourly summary \u00b7 Dec 24, 13:03 UTC",
-      "title": "TV news hourly summary \u00b7 Dec 24, 13:03 UTC",
-      "url": "https://mastodon.archive.org/@tv/117841420852515756",
-      "link": "https://mastodon.archive.org/@tv/117841420852515756",
-      "excerpt": "Winter storms disrupted Christmas Eve travel, with Iowa drivers stranded, snowy Minnesota conditions and 45 million people under flood watch in the Northeast. A Russia-Ukraine Christmas ceasefire began, while SpaceX acknowledged limiting Ukraine\u2019s Starlink access. Other headlines included a deadly funeral incident in Pakistan, a U.S.-China tariff pause, DOJ release of remaining Epstein files, and a CDC strategy to reduce measles cases.",
-      "summary": "Winter storms disrupted Christmas Eve travel, with Iowa drivers stranded, snowy Minnesota conditions and 45 million people under flood watch in the Northeast. A Russia-Ukraine Christmas ceasefire began, while SpaceX acknowledged limiting Ukraine\u2019s Starlink access. Other headlines included a deadly funeral incident in Pakistan, a U.S.-China tariff pause, DOJ release of remaining Epstein files, and a CDC strategy to reduce measles cases.",
-      "relative_time": "Thu, 24 Dec 2026 13:03:03 +0000",
-      "published": "Thu, 24 Dec 2026 13:03:03 +0000",
+      "id": "2d28d09e4bc9",
+      "headline": "TV news hourly summary \u00b7 Dec 24, 14:03 UTC",
+      "title": "TV news hourly summary \u00b7 Dec 24, 14:03 UTC",
+      "url": "https://mastodon.archive.org/@tv/117841656852094517",
+      "link": "https://mastodon.archive.org/@tv/117841656852094517",
+      "excerpt": "Trump signed a $1.4 trillion farm bill and spoke with Hakeem Jeffries about bipartisan priorities. A Russia-Ukraine Christmas ceasefire began, while SpaceX acknowledged limiting Ukraine\u2019s Starlink. Flood watches covered 45 million people in the Northeast, and New Jersey declared an emergency; storms caused major travel delays and flight disruptions. NASA astronauts began a spacewalk to address an ISS cooling issue. OpenAI\u2019s Sam Altman called for AI regulation.",
+      "summary": "Trump signed a $1.4 trillion farm bill and spoke with Hakeem Jeffries about bipartisan priorities. A Russia-Ukraine Christmas ceasefire began, while SpaceX acknowledged limiting Ukraine\u2019s Starlink. Flood watches covered 45 million people in the Northeast, and New Jersey declared an emergency; storms caused major travel delays and flight disruptions. NASA astronauts began a spacewalk to address an ISS cooling issue. OpenAI\u2019s Sam Altman called for AI regulation.",
+      "relative_time": "Thu, 24 Dec 2026 14:03:04 +0000",
+      "published": "Thu, 24 Dec 2026 14:03:04 +0000",
       "author": "Internet Archive TV News",
       "feed": "Internet Archive TV News (hourly summary)",
       "feedName": "Internet Archive TV News (hourly summary)",
@@ -848,7 +848,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "",
-      "scraped_at": "2026-12-24T13:13:16.319758+00:00"
+      "scraped_at": "2026-12-24T14:54:57.802857+00:00"
     }
   ],
   "raw_summary": "### Ukraine and European allies call for 48-hour truce to extend into January\n**Source:** BBC World News  \n**Summary:** Ukraine alongside European allies, including the UK and France, is advocating to prolong a temporary 48-hour truce into January. The proposal seeks to extend the current pause in military operations for at least two weeks.  \n**Key Theme:** Diplomacy / Conflict\n\n---\n\n### US and China agree to extend trade truce by six months\n**Source:** BBC World News  \n**Summary:** The United States and China have reached an agreement to extend their existing trade truce by an additional six months. The deal comes amid discussions by the U.S. regarding tighter microchip export restrictions, a measure opposed by Beijing.  \n**Key Theme:** International Trade\n\n---\n\n### Dutch court orders Meta to halt sales of smart glasses in the Netherlands\n**Source:** Reuters Top News  \n**Summary:** A court in the Netherlands has issued an order requiring Meta to cease sales of its smart glasses within the country. The ruling legally halts the distribution and commercial sale of the hardware in the Dutch market.  \n**Key Theme:** Tech Law\n\n---\n\n### Christmas truce takes hold in war-weary Ukraine, West calls for longer ceasefire\n**Source:** Reuters Top News  \n**Summary:** A holiday ceasefire has taken effect across Ukraine, temporarily halting active fighting. Following the start of the pause, Western nations have publicly called on both sides to extend the truce beyond the Christmas period.  \n**Key Theme:** Military / Ceasefire\n\n---\n\n### The ultimate Hollywood cowboy who never used ten words when one would do - and kept his last bullet to take a shot at woke, liberal America\n**Source:** Daily Mail UK  \n**Summary:** Actor and filmmaker Clint Eastwood has died at the age of 96. The four-time Academy Award winner was widely known for his defining roles in Western films, as well as his candid political commentary late in life.  \n**Key Theme:** Entertainment / Obituary\n\n---\n\n### Cambridge University's chancellor and vice-chancellor must BOTH quit over saga, students demand\n**Source:** Daily Mail UK  \n**Summary:** Cambridge University students are demanding the resignations of both the school's chancellor and vice-chancellor. The calls follow internal governance friction after Chancellor Lord Smith of Finsbury was asked to resign by the University Council due to misconduct allegations.  \n**Key Theme:** Higher Education\n\n---\n\n### Micah Parsons goes viral for unusual Santa Claus take\n**Source:** New York Post  \n**Summary:** NFL star pass rusher Micah Parsons drew widespread social media attention after publicly sharing a polarizing opinion regarding Santa Claus. The viral moment occurred ahead of his team's scheduled Christmas Day matchup against the Chicago Bears.  \n**Key Theme:** Sports / Culture\n\n---\n\n### TV news hourly summary \u00b7 Dec 24, 13:03 UTC\n**Source:** Internet Archive TV News  \n**Summary:** Heavy winter weather disrupted Christmas Eve travel across parts of the United States, placing millions under weather watches. Internationally, key developments included the start of a Russia-Ukraine holiday ceasefire, SpaceX acknowledging restrictions on Ukraine's Starlink access, and a continuation of the U.S.-China tariff pause.  \n**Key Theme:** News Digest",
@@ -857,5 +857,6 @@
   "current_html_path": "output/current/index.html",
   "data_current_html_path": "data/current/index.html",
   "archive_html_path": "output/archive/2026-12-24/index.html",
-  "data_archive_html_path": "data/archive/2026-12-24/index.html"
+  "data_archive_html_path": "data/archive/2026-12-24/index.html",
+  "feed_hash": "d12075dbfdb3c6898d6a01f65d20a2de"
 }
