@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Intelligence Briefing – 2026-12-25</title>
+    <style>
+        :root {
+            --bg: #0f1115;
+            --card: #1a1d24;
+            --text: #e6e8ec;
+            --muted: #9ba1ad;
+            --accent: #3b82f6;
+            --border: #2a2e38;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; padding: 2rem 1rem; }
+        .container { max-width: 960px; margin: 0 auto; }
+        header { text-align: center; margin-bottom: 2rem; padding-bottom: 1.5rem; border-bottom: 1px solid var(--border); }
+        header h1 { font-size: 2.2rem; font-weight: 800; letter-spacing: -0.5px; margin-bottom: 0.4rem; color: #ffffff; }
+        header .date { color: var(--accent); font-size: 1rem; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; }
+        
+        .hero-image { width: 100%; border-radius: 16px; overflow: hidden; margin-bottom: 2.5rem; box-shadow: 0 16px 40px rgba(0, 0, 0, 0.6); border: 1px solid var(--border); background: #0b0f19; }
+        
+        /* Flexible Photo Collage Component */
+        .collage-wrapper { position: relative; width: 100%; }
+        .collage-header-pill {
+            position: absolute; top: 14px; left: 14px; z-index: 10;
+            background: rgba(15, 23, 42, 0.88); backdrop-filter: blur(8px);
+            border: 1px solid rgba(56, 189, 248, 0.35); color: #38bdf8;
+            padding: 5px 12px; border-radius: 999px; font-size: 11px; font-weight: 800;
+            letter-spacing: 0.5px; display: flex; align-items: center; gap: 6px; box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+        }
+        .collage-container {
+            display: grid; gap: 8px; background: #090d16; padding: 8px; border-radius: 16px; min-height: 280px;
+        }
+        .collage-container.collage-count-1 { grid-template-columns: 1fr; grid-template-rows: 360px; }
+        .collage-container.collage-count-1 .hero-tile { grid-row: auto; }
+
+        .collage-container.collage-count-2 { grid-template-columns: 1fr 1fr; grid-template-rows: 320px; }
+        .collage-container.collage-count-2 .hero-tile { grid-row: auto; }
+
+        .collage-container.collage-count-3 { grid-template-columns: 1.6fr 1fr; grid-template-rows: 170px 170px; }
+        .collage-container.collage-count-3 .hero-tile { grid-row: span 2; }
+
+        .collage-container.collage-count-4 { grid-template-columns: 1.6fr 1fr 1fr; grid-template-rows: 170px 170px; }
+        .collage-container.collage-count-4 .hero-tile { grid-row: span 2; }
+        .collage-container.collage-count-4 .collage-tile:nth-child(4) { grid-column: span 2; }
+
+        .collage-container.collage-count-5 { grid-template-columns: 1.8fr 1fr 1fr; grid-template-rows: 180px 180px; }
+        .collage-container.collage-count-5 .hero-tile { grid-row: span 2; }
+
+        @media (max-width: 768px) {
+            .collage-container,
+            .collage-container.collage-count-2,
+            .collage-container.collage-count-3,
+            .collage-container.collage-count-4,
+            .collage-container.collage-count-5 {
+                grid-template-columns: 1fr; grid-template-rows: auto;
+            }
+            .collage-tile, .hero-tile { min-height: 180px; }
+        }
+        .collage-tile {
+            position: relative; border-radius: 10px; overflow: hidden; background: #131927;
+            border: 1px solid rgba(255, 255, 255, 0.08); transition: transform 0.3s ease;
+        }
+        .collage-tile.hero-tile { grid-row: span 2; }
+        .collage-tile img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.4s ease; }
+        .collage-tile:hover img { transform: scale(1.06); }
+        .collage-overlay {
+            position: absolute; inset: 0;
+            background: linear-gradient(to top, rgba(11, 15, 23, 0.95) 0%, rgba(11, 15, 23, 0.2) 60%, transparent 100%);
+            display: flex; flex-direction: column; justify-content: flex-end; padding: 12px;
+        }
+        .collage-badge {
+            align-self: flex-start; background: rgba(56, 189, 248, 0.2); color: #38bdf8;
+            border: 1px solid rgba(56, 189, 248, 0.4); font-size: 10px; font-weight: 700;
+            text-transform: uppercase; padding: 2px 8px; border-radius: 999px; margin-bottom: 6px;
+        }
+        .collage-badge.hero-badge { background: rgba(16, 185, 129, 0.2); color: #34d399; border-color: rgba(16, 185, 129, 0.4); }
+        .collage-title { color: #ffffff; font-size: 12px; font-weight: 700; line-height: 1.35; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+        .hero-tile .collage-title { font-size: 17px; }
+
+        .stories { display: flex; flex-direction: column; gap: 1.5rem; margin-bottom: 3rem; }
+        .story { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 1.5rem; }
+        .story h2 { font-size: 1.25rem; font-weight: 700; margin-bottom: 0.75rem; color: #f1f3f5; }
+        .story-body { color: var(--muted); font-size: 0.98rem; overflow-wrap: anywhere; word-break: break-word; }
+        .story h2, .mini-card h3, .mini-card p { overflow-wrap: anywhere; }
+        .container { min-width: 0; max-width: 100%; }
+        .section-title { font-size: 1.3rem; font-weight: 800; color: var(--accent); margin: 2rem 0 1rem; border-bottom: 2px solid var(--border); padding-bottom: 0.5rem; }
+        .segmented-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; margin-bottom: 2rem; }
+        .mini-card { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 1rem; }
+        .mini-card.scraped { border-left: 3px solid #8b5cf6; }
+        .mini-card.rss { border-left: 3px solid #3b82f6; }
+        .source-tag { font-size: 0.75rem; font-weight: bold; color: var(--accent); margin-bottom: 0.4rem; }
+        .mini-card h3 { font-size: 0.95rem; font-weight: 700; margin-bottom: 0.4rem; }
+        .mini-card h3 a { color: #f1f3f5; text-decoration: none; }
+        .mini-card h3 a:hover { text-decoration: underline; color: var(--accent); }
+        .mini-card p { font-size: 0.82rem; color: var(--muted); line-height: 1.4; }
+        footer { text-align: center; margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.85rem; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="date">2026-12-25</div>
+            <h1>Daily Intelligence Briefing</h1>
+        </header>
+
+        <div class="hero-image">
+            
+                
+    <div class="collage-wrapper">
+        <div class="collage-header-pill">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7"/><path d="M16 5h5v5"/><path d="m21 5-9 9"/></svg>
+            <span>Parsed Feeds Mixed Photo Collage (5 Photos)</span>
+        </div>
+        <div class="collage-container collage-count-5">
+            <div class="collage-tile hero-tile">
+                <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/972d/live/811d0a00-0059-11f2-a018-bd4753dcd909.png" alt="Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+                <div class="collage-overlay">
+                    <span class="collage-badge hero-badge">BBC World News</span>
+                    <h3 class="collage-title hero-title">Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it</h3>
+                </div>
+            </div>
+            
+        <div class="collage-tile">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3b83/live/71de7e80-ffe0-11f1-857b-116d6e26972c.jpg" alt="&#x27;We&#x27;re on constant combat alert&#x27;: Uneasy Christmas near Ukraine front line as ceasefire begins" loading="lazy" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+            <div class="collage-overlay">
+                <span class="collage-badge">BBC World News</span>
+                <h4 class="collage-title">&#x27;We&#x27;re on constant combat alert&#x27;: Uneasy Christmas near Ukraine front line as ceasefire begins</h4>
+            </div>
+        </div>
+        
+        <div class="collage-tile">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4652/live/ac6a4980-ffe0-11f1-8be5-5f5c379dfdb9.jpg" alt="Christmas Eve storms bring flight chaos and flood warnings to US" loading="lazy" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+            <div class="collage-overlay">
+                <span class="collage-badge">BBC World News</span>
+                <h4 class="collage-title">Christmas Eve storms bring flight chaos and flood warnings to US</h4>
+            </div>
+        </div>
+        
+        <div class="collage-tile">
+            <img src="https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Finland says object it shot down was a Russian cruise missile - Reuters" loading="lazy" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+            <div class="collage-overlay">
+                <span class="collage-badge">Reuters Top News</span>
+                <h4 class="collage-title">Finland says object it shot down was a Russian cruise missile - Reuters</h4>
+            </div>
+        </div>
+        
+        <div class="collage-tile">
+            <img src="https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="King Charles leads royal family to Christmas church service without flu-hit Camilla - Reuters" loading="lazy" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+            <div class="collage-overlay">
+                <span class="collage-badge">Reuters Top News</span>
+                <h4 class="collage-title">King Charles leads royal family to Christmas church service without flu-hit Camilla - Reuters</h4>
+            </div>
+        </div>
+        
+        </div>
+    </div>
+    
+            
+        </div>
+
+        <main class="stories">
+            
+        <div class="story">
+            <h2>Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it</h2>
+            <div class="story-body"><strong>Source:</strong> BBC World News<br><strong>Summary:</strong> A temporary Christmas ceasefire between Russia and Ukraine has largely held despite mutual accusations of minor violations. Neither side reported major military strikes during the second day of the planned three-day pause. Despite calls to prolong the cessation of hostilities, the Kremlin has resisted extending the truce beyond the scheduled timeframe.<br><strong>Key Theme:</strong> Geopolitics</div>
+        </div>
+        
+        <div class="story">
+            <h2>&#x27;We&#x27;re on constant combat alert&#x27;: Uneasy Christmas near Ukraine front line as ceasefire begins</h2>
+            <div class="story-body"><strong>Source:</strong> BBC World News<br><strong>Summary:</strong> Ukrainian soldiers stationed near the Sumy front line remain on high combat alert during the holiday ceasefire. Troops reported that they will not hesitate to respond if Russian forces appear to be preparing for an attack. The atmosphere along the front line remains tense despite the temporary halt in major strikes.<br><strong>Key Theme:</strong> Defense</div>
+        </div>
+        
+        <div class="story">
+            <h2>Finland says object it shot down was a Russian cruise missile</h2>
+            <div class="story-body"><strong>Source:</strong> Reuters Top News<br><strong>Summary:</strong> Finnish authorities confirmed that an airborne object recently intercepted and shot down over their territory was a Russian cruise missile. The defense incident comes amid heightened regional security concerns along Finland&#x27;s shared border with Russia. Further details regarding the missile&#x27;s trajectory or target have not been officially disclosed.<br><strong>Key Theme:</strong> Military</div>
+        </div>
+        
+        <div class="story">
+            <h2>King Charles leads royal family to Christmas church service without flu-hit Camilla</h2>
+            <div class="story-body"><strong>Source:</strong> Reuters Top News<br><strong>Summary:</strong> King Charles led members of the British royal family to their annual Christmas Day church service at Sandringham. Queen Camilla was absent from the tradition while recovering from an illness reported as the flu. Other senior members of the royal family attended the gathering as scheduled.<br><strong>Key Theme:</strong> Royalty</div>
+        </div>
+        
+        <div class="story">
+            <h2>Grandmother, 79, is fined £150 for littering after tissue falls out of her pocket as she tries to give change to rough sleeper</h2>
+            <div class="story-body"><strong>Source:</strong> Daily Mail UK<br><strong>Summary:</strong> A 79-year-old woman in Manchester was issued a £150 fixed penalty notice for littering after a tissue dropped from her pocket. The incident occurred while she was attempting to give spare change to a homeless person in the city centre. The woman explained she was suffering from a cold and carrying multiple tissues when the accidental drop occurred.<br><strong>Key Theme:</strong> Local News</div>
+        </div>
+        
+        <div class="story">
+            <h2>The ultimate Hollywood cowboy who never used ten words when one would do - and kept his last bullet to take a shot at woke, liberal America</h2>
+            <div class="story-body"><strong>Source:</strong> Daily Mail UK<br><strong>Summary:</strong> Legendary actor and four-time Academy Award-winning director Clint Eastwood has passed away at the age of 96. Known for his definitive roles in Westerns and cinema classics, Eastwood maintained a prominent presence in American culture and film for decades. The tribute highlights his extensive career, personal life, and uncompromising public stance.<br><strong>Key Theme:</strong> Obituary</div>
+        </div>
+        
+        <div class="story">
+            <h2>Here’s how to watch Spurs vs. Knicks Finals rematch for free on Christmas Day 2026</h2>
+            <div class="story-body"><strong>Source:</strong> New York Post<br><strong>Summary:</strong> A broadcasting guide outlines options for viewing the Christmas Day 2026 NBA matchup between the San Antonio Spurs and the New York Knicks. The game serves as a highlighted rematch featured in the league&#x27;s holiday slate. The piece detail steps for accessing free streaming options and television coverage for the event.<br><strong>Key Theme:</strong> Sports</div>
+        </div>
+        
+        <div class="story">
+            <h2>TV news hourly summary · Dec 25, 12:03 UTC</h2>
+            <div class="story-body"><strong>Source:</strong> Internet Archive TV News<br><strong>Summary:</strong> International broadasts highlighted Pope Leo XIV’s Christmas address urging peace in Gaza, Sudan, and Ukraine. In North America, severe winter storms caused widespread travel disruptions and power outages, while the UK experienced unusual holiday warmth. Additional news segments covered military aid developments in Ukraine, traditional royal gatherings, and legal updates regarding prediction markets.<br><strong>Key Theme:</strong> World News</div>
+        </div>
+        
+        </main>
+
+        
+        <div class='section-title'>Global &amp; Alternative RSS Feeds</div><div class='segmented-grid'>
+            <div class='mini-card rss'>
+                <div class='source-tag'>BBC World News</div>
+                <h3><a href='https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&amp;at_campaign=rss' target='_blank' rel='noopener'>Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it</a></h3>
+                <p>Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>BBC World News</div>
+                <h3><a href='https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&amp;at_campaign=rss' target='_blank' rel='noopener'>&#x27;We&#x27;re on constant combat alert&#x27;: Uneasy Christmas near Ukraine front line as ceasefire begins</a></h3>
+                <p>Troops near Sumy tell the BBC they won&#x27;t hesitate to act if Russian forces appear to be preparing to attack....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>BBC World News</div>
+                <h3><a href='https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&amp;at_campaign=rss' target='_blank' rel='noopener'>Christmas Eve storms bring flight chaos and flood warnings to US</a></h3>
+                <p>Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Reuters Top News</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5' target='_blank' rel='noopener'>Finland says object it shot down was a Russian cruise missile - Reuters</a></h3>
+                <p>Finland says object it shot down was a Russian cruise missile Reuters...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Reuters Top News</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMitAFBVV95cUxOTE9sNjRRUHZ0RjR3cURnT20wa1ptRGQ0WS1nLUxuQnB4R0wtS21TYlVUb3dBRG5IcDZTWVhTbnBlSHBxQWVjZGFZUVJyckVJaFVHbnRReFBfazk3UldseDBncjFUNzRVemxqbjdKSVdRUi03YnhlcmxzZUt1d3VxWUQ2RVlwc1p5S1FxeHNZTTdIQ3FqWEV0a3BmaGJOaFNJNS1fU19jbTgtTDlMVW5GdjdqMVc?oc=5' target='_blank' rel='noopener'>King Charles leads royal family to Christmas church service without flu-hit Camilla - Reuters</a></h3>
+                <p>King Charles leads royal family to Christmas church service without flu-hit Camilla Reuters...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Reuters Top News</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMinAFBVV95cUxNU2RRZlBoVWt1VllULW5TN1BPNDZXX3RTRjd6eVJyVDRzMl9GMmtwS01XRFlxWi1ESTN1cERFWlFKSFZVdlkyREdKbGlCYVdLV3VIVUcyNTNTLW5Ub2NVZXQ1VWt5VEdyRGVQZWJnbmVKOVVfYmw5VGlDVHVfTXNIWTA4WW1SSTJ1NjZCeThnRVF5V2Z3X0tDejZQMEk?oc=5' target='_blank' rel='noopener'>Pope Leo issues Christmas &#x27;wake-up&#x27; call over AI and global wars - Reuters</a></h3>
+                <p>Pope Leo issues Christmas &#x27;wake-up&#x27; call over AI and global wars Reuters...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Daily Mail UK</div>
+                <h3><a href='https://www.dailymail.com/news/article-16390967/Grandmother-fined-littering-tissue-pocket-change-rough-sleeper.html?ns_mchannel=rss&amp;ns_campaign=1490&amp;ito=1490' target='_blank' rel='noopener'>Grandmother, 79, is fined £150 for littering after tissue falls out of her pocket as she tries to give change to rough sleeper</a></h3>
+                <p>Margaret Little, 79, said she was &#x27;full of a cold&#x27; when she went into Manchester city centre earlier this month to exchange a purchase, so she had a pocket stuffed with tissues....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Daily Mail UK</div>
+                <h3><a href='https://www.dailymail.com/news/article-16390435/Death-Hollywood-colossus-Clint-Eastwood-winner-four-Oscars-father-eight-children-six-different-women-passes-aged-96.html?ns_mchannel=rss&amp;ns_campaign=1490&amp;ito=1490' target='_blank' rel='noopener'>The ultimate Hollywood cowboy who never used ten words when one would do - and kept his last bullet to take a shot at woke, liberal America</a></h3>
+                <p>If any anecdote epitomised Clint Eastwood&#x27;s un-PC approach, it was his response to Marlon Brando&#x27;s decision to appoint an activist to turn down his Oscar at the 1973 Academy Awards....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Daily Mail UK</div>
+                <h3><a href='https://www.dailymail.com/news/article-16389645/Cambridge-Universitys-chancellor-vice-chancellor-quit-students.html?ns_mchannel=rss&amp;ns_campaign=1490&amp;ito=1490' target='_blank' rel='noopener'>Cambridge University&#x27;s chancellor and vice-chancellor must BOTH quit over saga, students demand</a></h3>
+                <p>Lord Smith of Finsbury has been asked to step down as chencellor by the University Council, led by the vice-chancellor, following allegations of misconduct....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>New York Post</div>
+                <h3><a href='https://nypost.com/2026/12/25/sports/how-to-watch-spurs-vs-knicks-for-free-on-christmas-day/' target='_blank' rel='noopener'>Here’s how to watch Spurs vs. Knicks Finals rematch for free on Christmas Day 2026</a></h3>
+                <p>This game might be the best Christmas gift of all....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>New York Post</div>
+                <h3><a href='https://decider.com/2026/12/25/best-new-movies-shows-weekend-netflix-hulu-amazon-prime-hbo-december-25-2026/' target='_blank' rel='noopener'>New shows &amp; movies to watch this weekend: ‘Emily in Paris’ on Netflix and more</a></h3>
+                <p>And catch the premiere of Harry Potter and the Philosopher&#x27;s Stone on HBO Max on Christmas Day, too!...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>New York Post</div>
+                <h3><a href='https://nypost.com/2026/12/25/sports/knicks-turn-from-karl-anthony-towns-to-vengeful-spurs/' target='_blank' rel='noopener'>Karl-Anthony Towns contract gives the Knicks a lift the Spurs will want to crush</a></h3>
+                <p>The backdrop to a holiday NBA Finals rematch changed merrily on Christmas Eve....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>100% Fed Up</div>
+                <h3><a href='https://100percentfedup.com/christmas-mass-bethlehemrdinal-tells-young-christians-he/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=christmas-mass-bethlehemrdinal-tells-young-christians-he' target='_blank' rel='noopener'>At Christmas Mass in Bethlehem, Cardinal Tells Young Christians He Won’t Judge Those Who Leave</a></h3>
+                <p>At Midnight Mass, the Latin patriarch of Jerusalem had a question of his own for families weighing their future in the Holy Land....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>100% Fed Up</div>
+                <h3><a href='https://100percentfedup.com/glenn-youngkin-secured-100-years-public-display-robert/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=glenn-youngkin-secured-100-years-public-display-robert' target='_blank' rel='noopener'>Glenn Youngkin Secured 100 Years Of Public Display For Robert E. Lee Statue On His Last Full Day In Office</a></h3>
+                <p>Virginia took Robert E. Lee’s bronze statue out of its Capitol in 2020. On his last full day as governor, […]...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>100% Fed Up</div>
+                <h3><a href='https://100percentfedup.com/ninth-circuit-denies-christmas-email-request-judge-finds/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=ninth-circuit-denies-christmas-email-request-judge-finds' target='_blank' rel='noopener'>Ninth Circuit Denies Christmas Email Request, Judge Finds a Way to Get the Message to 100,000 Employees</a></h3>
+                <p>Judge Lawrence VanDyke wrote a Christmas message into his dissent and suggested Agriculture Secretary Brooke Rollins send the entire opinion to her staff....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Federalist</div>
+                <h3><a href='https://thefederalist.com/2026/12/25/trumps-education-freedom-tax-credit-is-the-greatest-evangelism-opportunity-of-our-lifetime/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=trumps-education-freedom-tax-credit-is-the-greatest-evangelism-opportunity-of-our-lifetime' target='_blank' rel='noopener'>Trump’s Education Freedom Tax Credit Is The Greatest Evangelism Opportunity Of Our Lifetime</a></h3>
+                <p>America&#x27;s public schools are failing too many children academically and morally. President Trump&#x27;s new tax credit opens the door for Christian education to reach millions more families....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Federalist</div>
+                <h3><a href='https://thefederalist.com/2026/12/25/islams-god-would-never-come-to-humans-like-jesus-did-at-christmas/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=islams-god-would-never-come-to-humans-like-jesus-did-at-christmas' target='_blank' rel='noopener'>Islam’s God Would Never Come To Humans Like Jesus Did At Christmas</a></h3>
+                <p>The modern impulse to equalize Christianity and Islam is fanciful. It isn’t sweet generosity, but hallucinating evasion....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Federalist</div>
+                <h3><a href='https://thefederalist.com/2026/12/24/former-oakland-mayor-convicted-in-latest-california-corruption-scandal/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=former-oakland-mayor-convicted-in-latest-california-corruption-scandal' target='_blank' rel='noopener'>Former Oakland Mayor Convicted In Latest California Corruption Scandal</a></h3>
+                <p>This is California, the land of single-party rule and cronyism....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Blaze</div>
+                <h3><a href='https://www.theblaze.com/fearless/christmas-sports-miracles-list-26' target='_blank' rel='noopener'>The most amazing Christmas sports performances of all time</a></h3>
+                <p>While most Americans are at home opening their presents and taking down stockings with their loved ones, Christmas traditions for athletes include lacing up their sneakers or putting on their pads. Wh...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Blaze</div>
+                <h3><a href='https://www.theblaze.com/250-years-ago-this-christmas-washington-bet-on-americas-future' target='_blank' rel='noopener'>250 years ago this Christmas, Washington bet on America’s future</a></h3>
+                <p>When my wife and I were decorating our home several months ago as newlyweds, there was no debate about enthroning a crucifix above the mantel. Nor hanging just below “Washington Crossing the Delaware”...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Blaze</div>
+                <h3><a href='https://www.theblaze.com/shows/the-glenn-beck-program/youre-not-failing-glenn-becks-christmas-message-to-americans-who-cant-make-ends-meet' target='_blank' rel='noopener'>‘You’re not failing’: Glenn Beck’s Christmas message to Americans who can’t make ends meet</a></h3>
+                <p>The most wonderful day of the year is often the most expensive. And when the economy is struggling, Christmas can feel financially suffocating. Blaze Media co-founder Glenn Beck, however, has an encou...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Hot Air</div>
+                <h3><a href='https://hotair.com/ed-morrissey/2026/12/25/a-blessed-and-merry-christmas-to-all-our-readers-n3822207' target='_blank' rel='noopener'>A Blessed and Merry Christmas to All Our Readers!</a></h3>
+                <p>A Blessed and Merry Christmas to All Our Readers!...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Hot Air</div>
+                <h3><a href='https://hotair.com/headlines/2026/12/24/o-holy-night-n3822186' target='_blank' rel='noopener'>O, Holy Night</a></h3>
+                <p>O, Holy Night...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Hot Air</div>
+                <h3><a href='https://hotair.com/headlines/2026/12/23/how-a-plumbers-son-reinvented-the-mighty-bucket-n3822178' target='_blank' rel='noopener'>How a Plumber&#x27;s Son Reinvented the Mighty Bucket</a></h3>
+                <p>How a Plumber&#x27;s Son Reinvented the Mighty Bucket...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Judicial Watch</div>
+                <h3><a href='https://www.judicialwatch.org/suing-over-nyc-officials-planned-iran-contacts/' target='_blank' rel='noopener'>Suing Over NYC Officials’ Planned Iran Contacts</a></h3>
+                <p>What Did the State Department Know About NYC-Iran Contacts? You deserve to know what your government knew about…...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Judicial Watch</div>
+                <h3><a href='https://www.judicialwatch.org/sues-state-dept-for-records-on-nyc-officials-planned-meeting-with-iranian-diplomat/' target='_blank' rel='noopener'>Judicial Watch Sues State Dept. for Records on NYC Officials’ Planned Meeting with Iranian Diplomat</a></h3>
+                <p>(Washington, DC) – Judicial Watch announced today that it filed a Freedom of Information Act (FOIA) lawsuit against…...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Judicial Watch</div>
+                <h3><a href='https://www.judicialwatch.org/empty-seat-at-their-table-during-christmas-families-victimized-by-alien-criminals-remembered/' target='_blank' rel='noopener'>“Empty Seat at Their Table During Christmas:” Families Victimized by Alien Criminals Remembered</a></h3>
+                <p>Families throughout the United States who have lost loved ones to preventable violence committed by illegal immigrants are…...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>American Thinker</div>
+                <h3><a href='https://www.americanthinker.com/articles/2026/12/the-revolutionary-message-of-christmas/' target='_blank' rel='noopener'>The Revolutionary Message Of Christmas</a></h3>
+                <p>Photo Credit: AI for American Thinker By Arthur Schaper Thirty-seven years ago, a handful of Christians defending their pastor set in motion the events that brought down one of Europe’s most brutal co...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>American Thinker</div>
+                <h3><a href='https://www.americanthinker.com/articles/2026/12/listen-for-the-prince-of-peace/' target='_blank' rel='noopener'>Listen For The Prince Of Peace</a></h3>
+                <p>Photo Credit: Image via PickPik . PickPik By J.B. Shurk There is a harmonic hum that connects us to each other on Christmas Day....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>American Thinker</div>
+                <h3><a href='https://www.americanthinker.com/articles/2026/12/the-two-state-solution-runs-counter-to-american-national-interests/' target='_blank' rel='noopener'>The Two-State Solution Runs Counter To American National Interests</a></h3>
+                <p>Photo Credit: AI for American Thinker By Daniel Winston The two-state solution is a deadly idea for Israel. However, few consider that it’s also a disastrous idea for the United States....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Epoch Times</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMiugFBVV95cUxQV05ucmVmS1F4eFBWblB6T0NXdkROZVZDcFQ0cloyS3M2MmkwcGFrWTFjRnV4TDJPTUE2NjZ3REdmQm5JTzZ1MUI4QW9iTjZZcHNXWmhQbGZsYlNKWGRfT0xwem4wdUFTcVIyRDRLemF4SWg0T2RyVDNJMUFRc3VZQll3TnJ0ZkQ1Z09Zak5lYksyQlpQLVBrS1FVLWswak40Mjh4S3FHTnRnVzkxeHBRTnlyQnNERVlSNEE?oc=5' target='_blank' rel='noopener'>Congress Failed to Pass Defense Bill for First Time in 6 Decades: What to Know - The Epoch Times</a></h3>
+                <p>Congress Failed to Pass Defense Bill for First Time in 6 Decades: What to Know The Epoch Times...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Epoch Times</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMifEFVX3lxTE5sQ3M3ZTFkX19VVEFHSHNEX1BmTmZTZzlkemFnVUZfVjBja010TlFJTmIzaU1IU1BlZVRXRU1vemVIREhQeTNpZktjdEFjeGVCS0R3cXRrYVdkZ3VGRXBteUNHeTZ2UklaaWlpTnk5dEJSbF9wOWJvMFhRVjc?oc=5' target='_blank' rel='noopener'>Spot the Difference Daily- Play Now online &amp; 100% Free - The Epoch Times</a></h3>
+                <p>Spot the Difference Daily- Play Now online &amp; 100% Free The Epoch Times...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Epoch Times</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMirAFBVV95cUxNSHFVVTRIMUhOeXlhOFpnODk5ZU1XdkhSNzFlcXJ1SWVJRU03M29sbjg2eXJpNVdnNUV3cFZiUG1yQUN1YVFWMkY1X2FUYk9iNFMtZkRoSjRyaVlhYmZOVlQwR2VQVXVyOW1xTG9yeTNjblZOODRPNlJQbkc3NXpEUm9EazFDYklkNzhvM2ZpR0I2N2RmVjZKN2lPOTQwZzQ3aVNreDhZdjVTSXBp?oc=5' target='_blank' rel='noopener'>SpaceX Catches Entire Starship, Achieves ‘Holy Grail of Rocketry’ - The Epoch Times</a></h3>
+                <p>SpaceX Catches Entire Starship, Achieves ‘Holy Grail of Rocketry’ The Epoch Times...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Internet Archive TV News (hourly summary)</div>
+                <h3><a href='https://mastodon.archive.org/@tv/117846847363369882' target='_blank' rel='noopener'>TV news hourly summary · Dec 25, 12:03 UTC</a></h3>
+                <p>Pope Leo XIV delivered his Christmas message, calling for hope and peace, including an end to darkness in Gaza, Sudan and Ukraine. Russian strikes killed two in Ukraine despite a holiday truce; Trump ...</p>
+            </div>
+            </div>
+
+        <footer>
+            Automated Segmented Pipeline powered by HTML Scrapers, 11 Global RSS Feeds &amp; Google Gemini AI &bull; 2026-12-25
+        </footer>
+    </div>
+</body>
+</html>

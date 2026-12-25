@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-25",
+    "timestamp": "2026-12-25T13:01:46.018261+00:00",
+    "stories_count": 8,
+    "headlines": [
+      "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
+      "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+      "Finland says object it shot down was a Russian cruise missile - Reuters",
+      "King Charles leads royal family to Christmas church service without flu-hit Camilla - Reuters",
+      "Grandmother, 79, is fined \u00a3150 for littering after tissue falls out of her pocket as she tries to give change to rough sleeper"
+    ],
+    "archive_html_path": "data/archive/2026-12-25/index.html",
+    "data_json_path": "data/archive/2026-12-25/data.json"
+  },
+  {
     "date": "2026-12-24",
     "timestamp": "2026-12-24T13:13:57.877765+00:00",
     "stories_count": 8,
