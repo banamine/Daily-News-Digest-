@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-26",
+    "timestamp": "2026-12-26T12:24:34.913043+00:00",
+    "stories_count": 8,
+    "headlines": [
+      "Russia resumes strikes across Ukraine after ceasefire ends",
+      "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+      "Congo says Ebola outbreak death toll tops 7,000 - Reuters",
+      "Indonesia denies planning to buy S-400 air defence from Turkey - Reuters",
+      "Is Harry here to stay? Duke of Sussex switches his country of residence from US to UK months after shock return with family"
+    ],
+    "archive_html_path": "data/archive/2026-12-26/index.html",
+    "data_json_path": "data/archive/2026-12-26/data.json"
+  },
+  {
     "date": "2026-12-25",
     "timestamp": "2026-12-25T13:01:46.018261+00:00",
     "stories_count": 8,
