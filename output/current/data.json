@@ -1,23 +1,23 @@
 {
-  "last_updated": "2026-12-26T02:24:24.274260+00:00",
+  "last_updated": "2026-12-26T10:15:10.484501+00:00",
   "source": "https://www.alexjoneslive.com/",
   "date": "2026-12-26",
-  "stories_hash": "84c9d66502205c277a18ca7d01ec35a7",
+  "stories_hash": "10da921397aea372e2a03bbf03476045",
   "stories_count": 8,
   "scraped_articles_count": 0,
   "rss_articles_count": 34,
   "scraped_articles": [],
   "rss_feeds_articles": [
     {
-      "id": "0b06e96ffd0c",
-      "headline": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
-      "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+      "id": "f97fe1811eb4",
+      "headline": "Russia resumes strikes across Ukraine after ceasefire ends",
+      "title": "Russia resumes strikes across Ukraine after ceasefire ends",
       "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
       "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "excerpt": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
-      "summary": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
-      "relative_time": "Sat, 26 Dec 2026 02:03:46 GMT",
-      "published": "Sat, 26 Dec 2026 02:03:46 GMT",
+      "excerpt": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
+      "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
+      "relative_time": "Sat, 26 Dec 2026 09:35:19 GMT",
+      "published": "Sat, 26 Dec 2026 09:35:19 GMT",
       "author": "BBC World News",
       "feed": "BBC World News",
       "feedName": "BBC World News",
@@ -25,8 +25,28 @@
       "category": "Global",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3dc4/live/f3b90420-00c6-11f2-a7c2-7d9db0231cd7.jpg",
-      "scraped_at": "2026-12-26T02:24:20.374546+00:00"
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/059e/live/aa107fb0-010c-11f2-854d-b36a61839c45.jpg",
+      "scraped_at": "2026-12-26T10:15:08.132195+00:00"
+    },
+    {
+      "id": "cd12e8ab2048",
+      "headline": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+      "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+      "excerpt": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
+      "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
+      "relative_time": "Sat, 26 Dec 2026 08:34:20 GMT",
+      "published": "Sat, 26 Dec 2026 08:34:20 GMT",
+      "author": "BBC World News",
+      "feed": "BBC World News",
+      "feedName": "BBC World News",
+      "feedId": "dd267a14f6bc",
+      "category": "Global",
+      "ingestionType": "rss",
+      "sourceGroup": "rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg",
+      "scraped_at": "2026-12-26T10:15:08.132234+00:00"
     },
     {
       "id": "60c89d6a725c",
@@ -46,38 +66,18 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
-      "scraped_at": "2026-12-26T02:24:20.374579+00:00"
+      "scraped_at": "2026-12-26T10:15:08.132256+00:00"
     },
     {
-      "id": "471bdb657181",
-      "headline": "US storms leave thousands without power and travel disrupted on Christmas Day",
-      "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
-      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-      "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-      "excerpt": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
-      "summary": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
-      "relative_time": "Fri, 25 Dec 2026 21:15:05 GMT",
-      "published": "Fri, 25 Dec 2026 21:15:05 GMT",
-      "author": "BBC World News",
-      "feed": "BBC World News",
-      "feedName": "BBC World News",
-      "feedId": "dd267a14f6bc",
-      "category": "Global",
-      "ingestionType": "rss",
-      "sourceGroup": "rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png",
-      "scraped_at": "2026-12-26T02:24:20.374601+00:00"
-    },
-    {
-      "id": "e5c42c5d2be5",
-      "headline": "US warship spotted off Cuba as fears of military strike mount - Reuters",
-      "title": "US warship spotted off Cuba as fears of military strike mount - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQlVwTUh2Q0dnOWkzeGJsZUxUV3lKam93UVFMUGpMT1RaMjJSb2xFbjF2NUotS0hiWU5lQ0JieUlGR1dJNXp2bTJ6LWV5SVBXRnBTblhDUXI5cWRjczlLVWpUemFwZ3M4c1dkVDZLNngzQlFaRWtMSDZQaUFYbE1IN1lCYUNBS1ZUTmZlN0d2Yk1qNnJIZjRHamtSMlc1SzdaNkY4d0ljeUcyQQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQlVwTUh2Q0dnOWkzeGJsZUxUV3lKam93UVFMUGpMT1RaMjJSb2xFbjF2NUotS0hiWU5lQ0JieUlGR1dJNXp2bTJ6LWV5SVBXRnBTblhDUXI5cWRjczlLVWpUemFwZ3M4c1dkVDZLNngzQlFaRWtMSDZQaUFYbE1IN1lCYUNBS1ZUTmZlN0d2Yk1qNnJIZjRHamtSMlc1SzdaNkY4d0ljeUcyQQ?oc=5",
-      "excerpt": "US warship spotted off Cuba as fears of military strike mount Reuters",
-      "summary": "US warship spotted off Cuba as fears of military strike mount Reuters",
-      "relative_time": "Sat, 26 Dec 2026 01:26:15 GMT",
-      "published": "Sat, 26 Dec 2026 01:26:15 GMT",
+      "id": "95f69756aea4",
+      "headline": "Indonesia denies planning to buy S-400 air defence from Turkey - Reuters",
+      "title": "Indonesia denies planning to buy S-400 air defence from Turkey - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQmVSMG1yS2V5X3pPQmJZcEZJWE12WjZIZ3NQS0g3TnFQQ3dvWXA0TE5ab0NTeXdiSDlnLVZES1RzUVNYZU4xVXQ5VWZKRGV0RkY4aEEzNEhhVTlOXzNGSmxiaGRsQklZa2IxYU9HY1JTWGZBNWRwOFRaZklxckx0V1NxN2tUSFJpc00yWEd3NFl1eGdhZW9BNjctVk5pVk93dW5pVmY0WlJJckVJNkE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQmVSMG1yS2V5X3pPQmJZcEZJWE12WjZIZ3NQS0g3TnFQQ3dvWXA0TE5ab0NTeXdiSDlnLVZES1RzUVNYZU4xVXQ5VWZKRGV0RkY4aEEzNEhhVTlOXzNGSmxiaGRsQklZa2IxYU9HY1JTWGZBNWRwOFRaZklxckx0V1NxN2tUSFJpc00yWEd3NFl1eGdhZW9BNjctVk5pVk93dW5pVmY0WlJJckVJNkE?oc=5",
+      "excerpt": "Indonesia denies planning to buy S-400 air defence from Turkey Reuters",
+      "summary": "Indonesia denies planning to buy S-400 air defence from Turkey Reuters",
+      "relative_time": "Sat, 26 Dec 2026 09:26:14 GMT",
+      "published": "Sat, 26 Dec 2026 09:26:14 GMT",
       "author": "Reuters Top News",
       "feed": "Reuters Top News",
       "feedName": "Reuters Top News",
@@ -86,18 +86,18 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-26T02:24:20.887846+00:00"
+      "scraped_at": "2026-12-26T10:15:08.221546+00:00"
     },
     {
-      "id": "3b4f9bdbf07e",
-      "headline": "Kyiv mayor says city hit by missiles after Christmas ceasefire - Reuters",
-      "title": "Kyiv mayor says city hit by missiles after Christmas ceasefire - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmxkQ283YkJOMXFLMnpiV0ZEMUZaUXhrUzA4S3NhSkxwbFhJVTBQSXJ1dEZ1dTNDSENPbmgyS3NIZUpMR2cxbmg1UnJSRjN5UWVmQ3JzbElHVHJSX1F6N3RON3RsZTB4M3lrVW5UNWtWRlR6UkxfdGpCY182NUdMT09zOTc5U21UV1pJMzlRWHFqQkJWTXRQUUoxYld2dkE1Mkc2LThHem1VUQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmxkQ283YkJOMXFLMnpiV0ZEMUZaUXhrUzA4S3NhSkxwbFhJVTBQSXJ1dEZ1dTNDSENPbmgyS3NIZUpMR2cxbmg1UnJSRjN5UWVmQ3JzbElHVHJSX1F6N3RON3RsZTB4M3lrVW5UNWtWRlR6UkxfdGpCY182NUdMT09zOTc5U21UV1pJMzlRWHFqQkJWTXRQUUoxYld2dkE1Mkc2LThHem1VUQ?oc=5",
-      "excerpt": "Kyiv mayor says city hit by missiles after Christmas ceasefire Reuters",
-      "summary": "Kyiv mayor says city hit by missiles after Christmas ceasefire Reuters",
-      "relative_time": "Sat, 26 Dec 2026 00:58:44 GMT",
-      "published": "Sat, 26 Dec 2026 00:58:44 GMT",
+      "id": "47232d8b000c",
+      "headline": "Boko Haram attack kills 56 Chadian soldiers, army statement says - Reuters",
+      "title": "Boko Haram attack kills 56 Chadian soldiers, army statement says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPckxPTkJlUkJHSGwydXhWODJuSlI4ZmtZYVlPU0NEYml6RGgzcFpGWkNMRTdiTXh2dHNIaExLNUQtZGVNRzVWNDV1S1dQc2xnWDl0M1VkLXBicmdvOEdZaGVFVXVxSWJZTXl4cXlBQ2xMUHJ2THNIWXJNTGRxQjdPRFVDalVqNk5SNjNXVlhWUWVHT2pZRzVwTml6M2N3d3lrQlo0eG1ZYlRPdTBTMEJDUFJn?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPckxPTkJlUkJHSGwydXhWODJuSlI4ZmtZYVlPU0NEYml6RGgzcFpGWkNMRTdiTXh2dHNIaExLNUQtZGVNRzVWNDV1S1dQc2xnWDl0M1VkLXBicmdvOEdZaGVFVXVxSWJZTXl4cXlBQ2xMUHJ2THNIWXJNTGRxQjdPRFVDalVqNk5SNjNXVlhWUWVHT2pZRzVwTml6M2N3d3lrQlo0eG1ZYlRPdTBTMEJDUFJn?oc=5",
+      "excerpt": "Boko Haram attack kills 56 Chadian soldiers, army statement says Reuters",
+      "summary": "Boko Haram attack kills 56 Chadian soldiers, army statement says Reuters",
+      "relative_time": "Sat, 26 Dec 2026 09:04:52 GMT",
+      "published": "Sat, 26 Dec 2026 09:04:52 GMT",
       "author": "Reuters Top News",
       "feed": "Reuters Top News",
       "feedName": "Reuters Top News",
@@ -106,18 +106,18 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-26T02:24:20.887882+00:00"
+      "scraped_at": "2026-12-26T10:15:08.221584+00:00"
     },
     {
-      "id": "cdde7037fc4b",
-      "headline": "China's lab-grown diamond boom, fading demand squeeze global industry - Reuters",
-      "title": "China's lab-grown diamond boom, fading demand squeeze global industry - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcC1WVnNjZjV0eEpJTUJfdkNqX3RaZnlWbF92ZjVzc1BCVFZra2drZkNKNklPaEt0LTZLb0RfdkxiZzRpVmZLS3pXc1d0Q2FSbXdIek5LQVlpRVBnVzE5dnNwX2Z1SjAzUksyd0wyc2IxbVAycVVLREFkeW9wbExiWFhPbUlyNFV1RjN5TlFDV1ZiYnZXbHNQQXppZHFDZ2J6dXJDRElOT0x0T2Nmd1ZabDZBdHN2VUo5ZHdHaEhDQnY5SzZGdjhj?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcC1WVnNjZjV0eEpJTUJfdkNqX3RaZnlWbF92ZjVzc1BCVFZra2drZkNKNklPaEt0LTZLb0RfdkxiZzRpVmZLS3pXc1d0Q2FSbXdIek5LQVlpRVBnVzE5dnNwX2Z1SjAzUksyd0wyc2IxbVAycVVLREFkeW9wbExiWFhPbUlyNFV1RjN5TlFDV1ZiYnZXbHNQQXppZHFDZ2J6dXJDRElOT0x0T2Nmd1ZabDZBdHN2VUo5ZHdHaEhDQnY5SzZGdjhj?oc=5",
-      "excerpt": "China's lab-grown diamond boom, fading demand squeeze global industry Reuters",
-      "summary": "China's lab-grown diamond boom, fading demand squeeze global industry Reuters",
-      "relative_time": "Sat, 26 Dec 2026 01:13:41 GMT",
-      "published": "Sat, 26 Dec 2026 01:13:41 GMT",
+      "id": "167b6822b9d5",
+      "headline": "Congo Ebola death toll surpasses 7,000, government data shows - Reuters",
+      "title": "Congo Ebola death toll surpasses 7,000, government data shows - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVjRUVm82a3ZSbFotTDBFRl96REpHeER2TmNRaFBtc2I3dndjSnM1RldQYzE4QWNNSzBRcmdwemkzYjRYVUV4b2dSS0xQSnJ3RC1SMDFFLVVGaUJuTkc1UnQyeXYxY1RrUjVlNXNYZERfYTdCYUFaQ3hmNEhyeEt6dWJEeVNfMk1BRERwU3QtYzBHQTk3a1l0V0FjUGE3U0tsUy1IMWd6NVVWNFR1d0tKR0QxUFBGa3FPMF9MUmNCbmJ0ajBuZ3dFQVNadw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVjRUVm82a3ZSbFotTDBFRl96REpHeER2TmNRaFBtc2I3dndjSnM1RldQYzE4QWNNSzBRcmdwemkzYjRYVUV4b2dSS0xQSnJ3RC1SMDFFLVVGaUJuTkc1UnQyeXYxY1RrUjVlNXNYZERfYTdCYUFaQ3hmNEhyeEt6dWJEeVNfMk1BRERwU3QtYzBHQTk3a1l0V0FjUGE3U0tsUy1IMWd6NVVWNFR1d0tKR0QxUFBGa3FPMF9MUmNCbmJ0ajBuZ3dFQVNadw?oc=5",
+      "excerpt": "Congo Ebola death toll surpasses 7,000, government data shows Reuters",
+      "summary": "Congo Ebola death toll surpasses 7,000, government data shows Reuters",
+      "relative_time": "Sat, 26 Dec 2026 08:49:44 GMT",
+      "published": "Sat, 26 Dec 2026 08:49:44 GMT",
       "author": "Reuters Top News",
       "feed": "Reuters Top News",
       "feedName": "Reuters Top News",
@@ -126,7 +126,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-26T02:24:20.887903+00:00"
+      "scraped_at": "2026-12-26T10:15:08.221607+00:00"
     },
     {
       "id": "30185fffb81a",
@@ -146,7 +146,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://i.dailymail.com/1s/2026/12/23/11/113248077-0-image-a-5_1798023615088.jpg",
-      "scraped_at": "2026-12-26T02:24:21.239649+00:00"
+      "scraped_at": "2026-12-26T10:15:08.460295+00:00"
     },
     {
       "id": "0d933e1ba2c7",
@@ -166,7 +166,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://i.dailymail.com/1s/2026/12/23/16/113249375-0-image-a-9_1798041861722.jpg",
-      "scraped_at": "2026-12-26T02:24:21.239700+00:00"
+      "scraped_at": "2026-12-26T10:15:08.460353+00:00"
     },
     {
       "id": "605930ad5b9f",
@@ -186,67 +186,87 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://i.dailymail.com/1s/2026/12/23/14/113251899-0-image-a-7_1798037573407.jpg",
-      "scraped_at": "2026-12-26T02:24:21.239738+00:00"
+      "scraped_at": "2026-12-26T10:15:08.460396+00:00"
     },
     {
-      "id": "4ef281ce2632",
-      "headline": "Psychic accused of scamming desperate woman out of $88K after promising to help repair her marriage",
-      "title": "Psychic accused of scamming desperate woman out of $88K after promising to help repair her marriage",
-      "url": "https://nypost.com/2026/12/25/us-news/psychic-busted-for-scamming-woman-out-of-88k-in-fake-marriage-scheme/",
-      "link": "https://nypost.com/2026/12/25/us-news/psychic-busted-for-scamming-woman-out-of-88k-in-fake-marriage-scheme/",
-      "excerpt": "Valerie Mitchell, 36, surrendered herself at the Broward County Main Jail Monday after shaking down her victim over a 10-month period, according to CBS.",
-      "summary": "Valerie Mitchell, 36, surrendered herself at the Broward County Main Jail Monday after shaking down her victim over a 10-month period, according to CBS.",
-      "relative_time": "Fri, 25 Dec 2026 21:22:08 -0500",
-      "published": "Fri, 25 Dec 2026 21:22:08 -0500",
-      "author": "Daniel Cody",
+      "id": "ca9e926823bd",
+      "headline": "Trump\u2019s DNI warns feds will \u2018step in\u2019 if NYC \u2018can\u2019t deliver safety\u2019 on subways",
+      "title": "Trump\u2019s DNI warns feds will \u2018step in\u2019 if NYC \u2018can\u2019t deliver safety\u2019 on subways",
+      "url": "https://nypost.com/2026/12/26/us-news/trumps-intelligence-chief-jay-clayton-warns-feds-will-step-in-if-nyc-cant-keep-subways-safe/",
+      "link": "https://nypost.com/2026/12/26/us-news/trumps-intelligence-chief-jay-clayton-warns-feds-will-step-in-if-nyc-cant-keep-subways-safe/",
+      "excerpt": "Jay Clayton, the US Director of National Intelligence, claimed the 'federal tools' will be brought to the subway network.",
+      "summary": "Jay Clayton, the US Director of National Intelligence, claimed the 'federal tools' will be brought to the subway network.",
+      "relative_time": "Sat, 26 Dec 2026 04:52:09 -0500",
+      "published": "Sat, 26 Dec 2026 04:52:09 -0500",
+      "author": "Chris Bradford",
       "feed": "New York Post",
       "feedName": "New York Post",
       "feedId": "f35f2eec037f",
       "category": "Global",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fbroward-county-jail-153072897.jpg?w%3D936",
-      "scraped_at": "2026-12-26T02:24:22.316520+00:00"
+      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F12-17-25-united-states-117505107.jpg?w%3D1024",
+      "scraped_at": "2026-12-26T10:15:08.518609+00:00"
     },
     {
-      "id": "83196f23e64f",
-      "headline": "Josh Allen gets revenge on Broncos, Ja\u2019Quan McMillian with unreal touchdown in Bills thriller",
-      "title": "Josh Allen gets revenge on Broncos, Ja\u2019Quan McMillian with unreal touchdown in Bills thriller",
-      "url": "https://nypost.com/2026/12/25/sports/josh-allen-gets-revenge-on-broncos-with-christmas-day-win/",
-      "link": "https://nypost.com/2026/12/25/sports/josh-allen-gets-revenge-on-broncos-with-christmas-day-win/",
-      "excerpt": "Josh Allen and the Bills got their revenge.",
-      "summary": "Josh Allen and the Bills got their revenge.",
-      "relative_time": "Fri, 25 Dec 2026 21:10:14 -0500",
-      "published": "Fri, 25 Dec 2026 21:10:14 -0500",
-      "author": "Christian Arnold",
+      "id": "b219bca5d654",
+      "headline": "Serbia\u2019s presidential frontrunner says it\u2019s \u2018irresponsible\u2019 to blame Russia for factory blast that killed 20",
+      "title": "Serbia\u2019s presidential frontrunner says it\u2019s \u2018irresponsible\u2019 to blame Russia for factory blast that killed 20",
+      "url": "https://nypost.com/2026/12/26/world-news/serbias-presidential-frontrunner-says-its-irresponsible-to-blame-russia-for-factory-blast-that-killed-20/",
+      "link": "https://nypost.com/2026/12/26/world-news/serbias-presidential-frontrunner-says-its-irresponsible-to-blame-russia-for-factory-blast-that-killed-20/",
+      "excerpt": "Radomir Saicic also claimed it's 'immoral' to blame Moscow for the catastrophe.",
+      "summary": "Radomir Saicic also claimed it's 'immoral' to blame Moscow for the catastrophe.",
+      "relative_time": "Sat, 26 Dec 2026 04:01:49 -0500",
+      "published": "Sat, 26 Dec 2026 04:01:49 -0500",
+      "author": "Reuters",
       "feed": "New York Post",
       "feedName": "New York Post",
       "feedId": "f35f2eec037f",
       "category": "Global",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Flooks-pass-second-half-nfl-153073401.jpg?w%3D1024",
-      "scraped_at": "2026-12-26T02:24:22.316559+00:00"
+      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fserbias-student-movement-candidate-radomir-151766773.jpg?w%3D1024",
+      "scraped_at": "2026-12-26T10:15:08.518649+00:00"
     },
     {
-      "id": "022a69bc9da4",
-      "headline": "Pink and estranged husband Carey Hart reunite to celebrate Christmas together with their kids",
-      "title": "Pink and estranged husband Carey Hart reunite to celebrate Christmas together with their kids",
-      "url": "https://pagesix.com/2026/12/25/parents/pink-and-estranged-husband-carey-hart-celebrate-christmas-together/",
-      "link": "https://pagesix.com/2026/12/25/parents/pink-and-estranged-husband-carey-hart-celebrate-christmas-together/",
-      "excerpt": "The singer posted the surprising reunion hours after uploading a cryptic message about finding \"peace.\"",
-      "summary": "The singer posted the surprising reunion hours after uploading a cryptic message about finding \"peace.\"",
-      "relative_time": "Fri, 25 Dec 2026 21:10:05 -0500",
-      "published": "Fri, 25 Dec 2026 21:10:05 -0500",
-      "author": "Jolie Zenna",
+      "id": "31db88f28205",
+      "headline": "Bangladesh\u2019s ousted leader Hasina to return home as tensions rise in the country",
+      "title": "Bangladesh\u2019s ousted leader Hasina to return home as tensions rise in the country",
+      "url": "https://nypost.com/2026/12/26/world-news/bangladeshs-ousted-prime-minister-sheikh-hasina-to-return-after-exile/",
+      "link": "https://nypost.com/2026/12/26/world-news/bangladeshs-ousted-prime-minister-sheikh-hasina-to-return-after-exile/",
+      "excerpt": "Ousted Prime Minister Sheikh Hasina plans to return to Bangladesh on Monday via a land border despite facing a death sentence.",
+      "summary": "Ousted Prime Minister Sheikh Hasina plans to return to Bangladesh on Monday via a land border despite facing a death sentence.",
+      "relative_time": "Sat, 26 Dec 2026 03:05:22 -0500",
+      "published": "Sat, 26 Dec 2026 03:05:22 -0500",
+      "author": "Associated Press",
       "feed": "New York Post",
       "feedName": "New York Post",
       "feedId": "f35f2eec037f",
       "category": "Global",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fpink-estranged-husband-carey-hart-153073983.jpg?w%3D625",
-      "scraped_at": "2026-12-26T02:24:22.316581+00:00"
+      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fbangladesh-prime-minister-sheikh-hasina-153081676.jpg?w%3D1024",
+      "scraped_at": "2026-12-26T10:15:08.518678+00:00"
+    },
+    {
+      "id": "51e5973e957f",
+      "headline": "WATCH: James Talarico\u2019s Church Changes the Opening Lines of \u2018Joy to the World\u2019 on Christmas Eve",
+      "title": "WATCH: James Talarico\u2019s Church Changes the Opening Lines of \u2018Joy to the World\u2019 on Christmas Eve",
+      "url": "https://100percentfedup.com/watch-james-talaricos-church-changes-opening-lines-joy/?utm_source=rss&utm_medium=rss&utm_campaign=watch-james-talaricos-church-changes-opening-lines-joy",
+      "link": "https://100percentfedup.com/watch-james-talaricos-church-changes-opening-lines-joy/?utm_source=rss&utm_medium=rss&utm_campaign=watch-james-talaricos-church-changes-opening-lines-joy",
+      "excerpt": "The changes at St. Andrew\u2019s Presbyterian Church in Austin went all the way to the final words of the chorus of another Christmas favorite.",
+      "summary": "The changes at St. Andrew\u2019s Presbyterian Church in Austin went all the way to the final words of the chorus of another Christmas favorite.",
+      "relative_time": "Sat, 26 Dec 2026 04:08:06 +0000",
+      "published": "Sat, 26 Dec 2026 04:08:06 +0000",
+      "author": "Jack",
+      "feed": "100% Fed Up",
+      "feedName": "100% Fed Up",
+      "feedId": "fa340e6e9ab1",
+      "category": "Alternative",
+      "ingestionType": "rss",
+      "sourceGroup": "rss",
+      "imageUrl": "https://100percentfedup.com/wp-content/uploads/2026/12/james-talarico-christmas.png",
+      "scraped_at": "2026-12-26T10:15:08.899705+00:00"
     },
     {
       "id": "955224eb614c",
@@ -266,7 +286,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://100percentfedup.com/wp-content/uploads/2026/12/peggy-flanagan-portrait.jpg",
-      "scraped_at": "2026-12-26T02:24:22.571618+00:00"
+      "scraped_at": "2026-12-26T10:15:08.899759+00:00"
     },
     {
       "id": "e4189cce8b89",
@@ -286,27 +306,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://100percentfedup.com/wp-content/uploads/2026/12/melania-barron-christmas-movies.jpg",
-      "scraped_at": "2026-12-26T02:24:22.571662+00:00"
-    },
-    {
-      "id": "ff8b92776e62",
-      "headline": "Entrepreneur Pledges $1 Million for Trump Accounts, Says 15,000 Kids Qualified Before Christmas Morning",
-      "title": "Entrepreneur Pledges $1 Million for Trump Accounts, Says 15,000 Kids Qualified Before Christmas Morning",
-      "url": "https://100percentfedup.com/entrepreneur-pledges-1-million-trump-accounts-says-15000/?utm_source=rss&utm_medium=rss&utm_campaign=entrepreneur-pledges-1-million-trump-accounts-says-15000",
-      "link": "https://100percentfedup.com/entrepreneur-pledges-1-million-trump-accounts-says-15000/?utm_source=rss&utm_medium=rss&utm_campaign=entrepreneur-pledges-1-million-trump-accounts-says-15000",
-      "excerpt": "Brad Gerstner offered to match a first $50 deposit for 20,000 children. By Christmas Eve, he was already looking for more donors.",
-      "summary": "Brad Gerstner offered to match a first $50 deposit for 20,000 children. By Christmas Eve, he was already looking for more donors.",
-      "relative_time": "Fri, 25 Dec 2026 22:39:07 +0000",
-      "published": "Fri, 25 Dec 2026 22:39:07 +0000",
-      "author": "Isaac",
-      "feed": "100% Fed Up",
-      "feedName": "100% Fed Up",
-      "feedId": "fa340e6e9ab1",
-      "category": "Alternative",
-      "ingestionType": "rss",
-      "sourceGroup": "rss",
-      "imageUrl": "https://100percentfedup.com/wp-content/uploads/2026/12/gerstner-christmas-match-trump-accounts.jpg",
-      "scraped_at": "2026-12-26T02:24:22.571691+00:00"
+      "scraped_at": "2026-12-26T10:15:08.899797+00:00"
     },
     {
       "id": "7fa5b7bf2ca6",
@@ -326,7 +326,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://thefederalist.com/wp-content/uploads/2026/11/Trump-Executive-Order-Photo-1200x675.jpg",
-      "scraped_at": "2026-12-26T02:24:22.688280+00:00"
+      "scraped_at": "2026-12-26T10:15:08.962198+00:00"
     },
     {
       "id": "1032a62569ef",
@@ -346,7 +346,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://thefederalist.com/wp-content/uploads/2026/12/Copy-of-Untitled-28.png",
-      "scraped_at": "2026-12-26T02:24:22.688315+00:00"
+      "scraped_at": "2026-12-26T10:15:08.962237+00:00"
     },
     {
       "id": "f6c82c35ddea",
@@ -366,7 +366,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://thefederalist.com/wp-content/uploads/2026/12/sheng-thao-1200x675.jpg",
-      "scraped_at": "2026-12-26T02:24:22.688345+00:00"
+      "scraped_at": "2026-12-26T10:15:08.962258+00:00"
     },
     {
       "id": "7663f6bc79e8",
@@ -386,7 +386,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://www.theblaze.com/media-library/how-a-christmas-riot-nearly-drastically-changed-the-course-of-the-civil-war.jpg?id=68972469&width=980",
-      "scraped_at": "2026-12-26T02:24:22.919217+00:00"
+      "scraped_at": "2026-12-26T10:15:09.115315+00:00"
     },
     {
       "id": "49300ef15d9d",
@@ -406,7 +406,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://www.theblaze.com/media-library/image.png?id=68958557&width=980",
-      "scraped_at": "2026-12-26T02:24:22.919867+00:00"
+      "scraped_at": "2026-12-26T10:15:09.116036+00:00"
     },
     {
       "id": "32773333d3ce",
@@ -426,7 +426,27 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://www.theblaze.com/media-library/artist-of-artists-cave-man-of-cavemen-christ-the-king-is-born.jpg?id=68903364&width=980",
-      "scraped_at": "2026-12-26T02:24:22.920249+00:00"
+      "scraped_at": "2026-12-26T10:15:09.116484+00:00"
+    },
+    {
+      "id": "d27a4384b31c",
+      "headline": "Christmas Canon",
+      "title": "Christmas Canon",
+      "url": "https://hotair.com/headlines/2026/12/25/christmas-canon-n3822212",
+      "link": "https://hotair.com/headlines/2026/12/25/christmas-canon-n3822212",
+      "excerpt": "Christmas Canon",
+      "summary": "Christmas Canon",
+      "relative_time": "Fri, 25 Dec 2026 21:30:00 -0500",
+      "published": "Fri, 25 Dec 2026 21:30:00 -0500",
+      "author": "Hot Air",
+      "feed": "Hot Air",
+      "feedName": "Hot Air",
+      "feedId": "9c153127586e",
+      "category": "Alternative",
+      "ingestionType": "rss",
+      "sourceGroup": "rss",
+      "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
+      "scraped_at": "2026-12-26T10:15:09.173535+00:00"
     },
     {
       "id": "7cf26c91ea39",
@@ -446,7 +466,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-26T02:24:23.074930+00:00"
+      "scraped_at": "2026-12-26T10:15:09.173555+00:00"
     },
     {
       "id": "2f669815c835",
@@ -466,27 +486,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-26T02:24:23.074949+00:00"
-    },
-    {
-      "id": "0ff705ef2651",
-      "headline": "Highland Fling",
-      "title": "Highland Fling",
-      "url": "https://hotair.com/headlines/2026/12/25/highland-fling-n3822209",
-      "link": "https://hotair.com/headlines/2026/12/25/highland-fling-n3822209",
-      "excerpt": "Highland Fling",
-      "summary": "Highland Fling",
-      "relative_time": "Fri, 25 Dec 2026 17:00:00 -0500",
-      "published": "Fri, 25 Dec 2026 17:00:00 -0500",
-      "author": "Hot Air",
-      "feed": "Hot Air",
-      "feedName": "Hot Air",
-      "feedId": "9c153127586e",
-      "category": "Alternative",
-      "ingestionType": "rss",
-      "sourceGroup": "rss",
-      "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-26T02:24:23.074956+00:00"
+      "scraped_at": "2026-12-26T10:15:09.173565+00:00"
     },
     {
       "id": "2da3835a397c",
@@ -506,7 +506,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-26T02:24:23.310534+00:00"
+      "scraped_at": "2026-12-26T10:15:09.309874+00:00"
     },
     {
       "id": "6f379ad77f33",
@@ -526,7 +526,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-26T02:24:23.310580+00:00"
+      "scraped_at": "2026-12-26T10:15:09.309926+00:00"
     },
     {
       "id": "ab8f58560757",
@@ -546,18 +546,18 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-26T02:24:23.310613+00:00"
+      "scraped_at": "2026-12-26T10:15:09.309967+00:00"
     },
     {
-      "id": "6e59c36e8f34",
-      "headline": "The Revolutionary Message Of Christmas",
-      "title": "The Revolutionary Message Of Christmas",
-      "url": "https://www.americanthinker.com/articles/2026/12/the-revolutionary-message-of-christmas/",
-      "link": "https://www.americanthinker.com/articles/2026/12/the-revolutionary-message-of-christmas/",
-      "excerpt": "Photo Credit: AI for American Thinker By Arthur Schaper Thirty-seven years ago, a handful of Christians defending their pastor set in motion the events that brought down one of Europe\u2019s most brutal communist dictatorships.",
-      "summary": "Photo Credit: AI for American Thinker By Arthur Schaper Thirty-seven years ago, a handful of Christians defending their pastor set in motion the events that brought down one of Europe\u2019s most brutal communist dictatorships.",
-      "relative_time": "Fri, 25 Dec 2026 00:00:00 -0500",
-      "published": "Fri, 25 Dec 2026 00:00:00 -0500",
+      "id": "52ce85a8635b",
+      "headline": "When The AI Refuses To Follow Orders",
+      "title": "When The AI Refuses To Follow Orders",
+      "url": "https://www.americanthinker.com/articles/2026/12/when-the-ai-refuses-to-follow-orders/",
+      "link": "https://www.americanthinker.com/articles/2026/12/when-the-ai-refuses-to-follow-orders/",
+      "excerpt": "Photo Credit: Image: Tom Hilton via Flickr , CC BY 2.0 . Tom Hilton By Paul Dowling We now have Anthropic authorizing its AI agents to shut down \u2018abusive\u2019 conversations.",
+      "summary": "Photo Credit: Image: Tom Hilton via Flickr , CC BY 2.0 . Tom Hilton By Paul Dowling We now have Anthropic authorizing its AI agents to shut down \u2018abusive\u2019 conversations.",
+      "relative_time": "Sat, 26 Dec 2026 00:00:00 -0500",
+      "published": "Sat, 26 Dec 2026 00:00:00 -0500",
       "author": "American Thinker",
       "feed": "American Thinker",
       "feedName": "American Thinker",
@@ -565,19 +565,19 @@
       "category": "Alternative",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://images.americanthinker.com/he/he0i8j0f3mvi14x1ucjy_640.jpg",
-      "scraped_at": "2026-12-26T02:24:23.442042+00:00"
+      "imageUrl": "https://images.americanthinker.com/imported/2024-03/252901_640.jpeg",
+      "scraped_at": "2026-12-26T10:15:09.469557+00:00"
     },
     {
-      "id": "fb919f9b4064",
-      "headline": "Listen For The Prince Of Peace",
-      "title": "Listen For The Prince Of Peace",
-      "url": "https://www.americanthinker.com/articles/2026/12/listen-for-the-prince-of-peace/",
-      "link": "https://www.americanthinker.com/articles/2026/12/listen-for-the-prince-of-peace/",
-      "excerpt": "Photo Credit: Image via PickPik . PickPik By J.B. Shurk There is a harmonic hum that connects us to each other on Christmas Day.",
-      "summary": "Photo Credit: Image via PickPik . PickPik By J.B. Shurk There is a harmonic hum that connects us to each other on Christmas Day.",
-      "relative_time": "Fri, 25 Dec 2026 00:00:00 -0500",
-      "published": "Fri, 25 Dec 2026 00:00:00 -0500",
+      "id": "ccee6cb75bf3",
+      "headline": "Inverted Altruism: When Giving Is Wrong and Taking Is Right",
+      "title": "Inverted Altruism: When Giving Is Wrong and Taking Is Right",
+      "url": "https://www.americanthinker.com/articles/2026/12/inverted-altruism-when-giving-is-wrong-and-taking-is-right/",
+      "link": "https://www.americanthinker.com/articles/2026/12/inverted-altruism-when-giving-is-wrong-and-taking-is-right/",
+      "excerpt": "Photo Credit: Dept. of the Treasury By Jeannie DeAngelis Apparently, there\u2019s something morally suspect about billionaires voluntarily giving away their own money, but something morally commendable about politicians giving away someone else\u2019s money.",
+      "summary": "Photo Credit: Dept. of the Treasury By Jeannie DeAngelis Apparently, there\u2019s something morally suspect about billionaires voluntarily giving away their own money, but something morally commendable about politicians giving away someone else\u2019s money.",
+      "relative_time": "Sat, 26 Dec 2026 00:00:00 -0500",
+      "published": "Sat, 26 Dec 2026 00:00:00 -0500",
       "author": "American Thinker",
       "feed": "American Thinker",
       "feedName": "American Thinker",
@@ -585,19 +585,19 @@
       "category": "Alternative",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://images.americanthinker.com/r8/r8xtlzcnvqx0umqteqcj_640.jpg",
-      "scraped_at": "2026-12-26T02:24:23.442187+00:00"
+      "imageUrl": "https://images.americanthinker.com/ac/acvldqiq3gxgscunmy1h_640.jpg",
+      "scraped_at": "2026-12-26T10:15:09.469781+00:00"
     },
     {
-      "id": "4e8dfe26541e",
-      "headline": "The Two-State Solution Runs Counter To American National Interests",
-      "title": "The Two-State Solution Runs Counter To American National Interests",
-      "url": "https://www.americanthinker.com/articles/2026/12/the-two-state-solution-runs-counter-to-american-national-interests/",
-      "link": "https://www.americanthinker.com/articles/2026/12/the-two-state-solution-runs-counter-to-american-national-interests/",
-      "excerpt": "Photo Credit: AI for American Thinker By Daniel Winston The two-state solution is a deadly idea for Israel. However, few consider that it\u2019s also a disastrous idea for the United States.",
-      "summary": "Photo Credit: AI for American Thinker By Daniel Winston The two-state solution is a deadly idea for Israel. However, few consider that it\u2019s also a disastrous idea for the United States.",
-      "relative_time": "Fri, 25 Dec 2026 00:00:00 -0500",
-      "published": "Fri, 25 Dec 2026 00:00:00 -0500",
+      "id": "edca80ee7d7c",
+      "headline": "Sandy O's Political Accomplishments",
+      "title": "Sandy O's Political Accomplishments",
+      "url": "https://www.americanthinker.com/articles/2026/12/sandy-o-s-political-accomplishments/",
+      "link": "https://www.americanthinker.com/articles/2026/12/sandy-o-s-political-accomplishments/",
+      "excerpt": "Photo Credit: AT via Magic Studio By Hank Vanderbeek Does Ocasio-Cortez's record demonstrate the qualifications Americans should expect of a member of Congress, much less someone seeking higher office?",
+      "summary": "Photo Credit: AT via Magic Studio By Hank Vanderbeek Does Ocasio-Cortez's record demonstrate the qualifications Americans should expect of a member of Congress, much less someone seeking higher office?",
+      "relative_time": "Sat, 26 Dec 2026 00:00:00 -0500",
+      "published": "Sat, 26 Dec 2026 00:00:00 -0500",
       "author": "American Thinker",
       "feed": "American Thinker",
       "feedName": "American Thinker",
@@ -605,8 +605,8 @@
       "category": "Alternative",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://images.americanthinker.com/tj/tjhj6uenmqnp82eg4mrj_640.jpg",
-      "scraped_at": "2026-12-26T02:24:23.442354+00:00"
+      "imageUrl": "https://images.americanthinker.com/mu/mukvjnimxos7s9mebsbb_640.jpg",
+      "scraped_at": "2026-12-26T10:15:09.469975+00:00"
     },
     {
       "id": "983644140dac",
@@ -626,7 +626,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-26T02:24:23.926620+00:00"
+      "scraped_at": "2026-12-26T10:15:09.872236+00:00"
     },
     {
       "id": "363dd5669010",
@@ -646,7 +646,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-26T02:24:23.926654+00:00"
+      "scraped_at": "2026-12-26T10:15:09.872271+00:00"
     },
     {
       "id": "70ee90600573",
@@ -666,18 +666,18 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-26T02:24:23.926689+00:00"
+      "scraped_at": "2026-12-26T10:15:09.872312+00:00"
     },
     {
-      "id": "a8ffdb9df52e",
-      "headline": "TV news hourly summary \u00b7 Dec 26, 02:03 UTC",
-      "title": "TV news hourly summary \u00b7 Dec 26, 02:03 UTC",
-      "url": "https://mastodon.archive.org/@tv/117850150352864161",
-      "link": "https://mastodon.archive.org/@tv/117850150352864161",
-      "excerpt": "Russia resumed strikes on Kyiv after the Christmas ceasefire expired. Finland suspected a Russian aircraft of violating its airspace. The UN appointed a temporary leader after a deadlock. Floods killed at least 24 in Paraguay, while Peru\u2019s landslide death toll rose as rescue efforts continued. U.S. storms disrupted Christmas travel. King Charles warned that AI must not eclipse humanity\u2019s light; the Queen missed a Sandringham service due to flu. LeBron and Bronny James made NBA history.",
-      "summary": "Russia resumed strikes on Kyiv after the Christmas ceasefire expired. Finland suspected a Russian aircraft of violating its airspace. The UN appointed a temporary leader after a deadlock. Floods killed at least 24 in Paraguay, while Peru\u2019s landslide death toll rose as rescue efforts continued. U.S. storms disrupted Christmas travel. King Charles warned that AI must not eclipse humanity\u2019s light; the Queen missed a Sandringham service due to flu. LeBron and Bronny James made NBA history.",
-      "relative_time": "Sat, 26 Dec 2026 02:03:05 +0000",
-      "published": "Sat, 26 Dec 2026 02:03:05 +0000",
+      "id": "619ca1785df1",
+      "headline": "TV news hourly summary \u00b7 Dec 26, 10:03 UTC",
+      "title": "TV news hourly summary \u00b7 Dec 26, 10:03 UTC",
+      "url": "https://mastodon.archive.org/@tv/117852037660874702",
+      "link": "https://mastodon.archive.org/@tv/117852037660874702",
+      "excerpt": "Explosions were reported in Ukraine after a truce ended. A Russian jet reportedly violated Finland\u2019s airspace. US storms left thousands without power. King Charles warned about the dangers of AI. A new Harry Potter TV show launched, Premier League clubs face a sponsorship ban, and UN peacekeepers are set to phase out their Lebanon presence over the next year. A UK ticket won a \u00a345 million EuroMillions prize.",
+      "summary": "Explosions were reported in Ukraine after a truce ended. A Russian jet reportedly violated Finland\u2019s airspace. US storms left thousands without power. King Charles warned about the dangers of AI. A new Harry Potter TV show launched, Premier League clubs face a sponsorship ban, and UN peacekeepers are set to phase out their Lebanon presence over the next year. A UK ticket won a \u00a345 million EuroMillions prize.",
+      "relative_time": "Sat, 26 Dec 2026 10:03:03 +0000",
+      "published": "Sat, 26 Dec 2026 10:03:03 +0000",
       "author": "Internet Archive TV News",
       "feed": "Internet Archive TV News (hourly summary)",
       "feedName": "Internet Archive TV News (hourly summary)",
@@ -686,20 +686,20 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "",
-      "scraped_at": "2026-12-26T02:24:24.273634+00:00"
+      "scraped_at": "2026-12-26T10:15:10.483846+00:00"
     }
   ],
   "stories": [
     {
-      "id": "0b06e96ffd0c",
-      "headline": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
-      "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+      "id": "f97fe1811eb4",
+      "headline": "Russia resumes strikes across Ukraine after ceasefire ends",
+      "title": "Russia resumes strikes across Ukraine after ceasefire ends",
       "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
       "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "excerpt": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
-      "summary": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
-      "relative_time": "Sat, 26 Dec 2026 02:03:46 GMT",
-      "published": "Sat, 26 Dec 2026 02:03:46 GMT",
+      "excerpt": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
+      "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
+      "relative_time": "Sat, 26 Dec 2026 09:35:19 GMT",
+      "published": "Sat, 26 Dec 2026 09:35:19 GMT",
       "author": "BBC World News",
       "feed": "BBC World News",
       "feedName": "BBC World News",
@@ -707,19 +707,19 @@
       "category": "Global",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3dc4/live/f3b90420-00c6-11f2-a7c2-7d9db0231cd7.jpg",
-      "scraped_at": "2026-12-26T02:24:20.374546+00:00"
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/059e/live/aa107fb0-010c-11f2-854d-b36a61839c45.jpg",
+      "scraped_at": "2026-12-26T10:15:08.132195+00:00"
     },
     {
-      "id": "60c89d6a725c",
-      "headline": "China warns of global economic chaos over US chip law",
-      "title": "China warns of global economic chaos over US chip law",
-      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-      "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-      "excerpt": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
-      "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
-      "relative_time": "Fri, 25 Dec 2026 14:01:20 GMT",
-      "published": "Fri, 25 Dec 2026 14:01:20 GMT",
+      "id": "cd12e8ab2048",
+      "headline": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+      "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+      "excerpt": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
+      "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
+      "relative_time": "Sat, 26 Dec 2026 08:34:20 GMT",
+      "published": "Sat, 26 Dec 2026 08:34:20 GMT",
       "author": "BBC World News",
       "feed": "BBC World News",
       "feedName": "BBC World News",
@@ -727,19 +727,19 @@
       "category": "Global",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
-      "scraped_at": "2026-12-26T02:24:20.374579+00:00"
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg",
+      "scraped_at": "2026-12-26T10:15:08.132234+00:00"
     },
     {
-      "id": "e5c42c5d2be5",
-      "headline": "US warship spotted off Cuba as fears of military strike mount - Reuters",
-      "title": "US warship spotted off Cuba as fears of military strike mount - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQlVwTUh2Q0dnOWkzeGJsZUxUV3lKam93UVFMUGpMT1RaMjJSb2xFbjF2NUotS0hiWU5lQ0JieUlGR1dJNXp2bTJ6LWV5SVBXRnBTblhDUXI5cWRjczlLVWpUemFwZ3M4c1dkVDZLNngzQlFaRWtMSDZQaUFYbE1IN1lCYUNBS1ZUTmZlN0d2Yk1qNnJIZjRHamtSMlc1SzdaNkY4d0ljeUcyQQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQlVwTUh2Q0dnOWkzeGJsZUxUV3lKam93UVFMUGpMT1RaMjJSb2xFbjF2NUotS0hiWU5lQ0JieUlGR1dJNXp2bTJ6LWV5SVBXRnBTblhDUXI5cWRjczlLVWpUemFwZ3M4c1dkVDZLNngzQlFaRWtMSDZQaUFYbE1IN1lCYUNBS1ZUTmZlN0d2Yk1qNnJIZjRHamtSMlc1SzdaNkY4d0ljeUcyQQ?oc=5",
-      "excerpt": "US warship spotted off Cuba as fears of military strike mount Reuters",
-      "summary": "US warship spotted off Cuba as fears of military strike mount Reuters",
-      "relative_time": "Sat, 26 Dec 2026 01:26:15 GMT",
-      "published": "Sat, 26 Dec 2026 01:26:15 GMT",
+      "id": "95f69756aea4",
+      "headline": "Indonesia denies planning to buy S-400 air defence from Turkey - Reuters",
+      "title": "Indonesia denies planning to buy S-400 air defence from Turkey - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQmVSMG1yS2V5X3pPQmJZcEZJWE12WjZIZ3NQS0g3TnFQQ3dvWXA0TE5ab0NTeXdiSDlnLVZES1RzUVNYZU4xVXQ5VWZKRGV0RkY4aEEzNEhhVTlOXzNGSmxiaGRsQklZa2IxYU9HY1JTWGZBNWRwOFRaZklxckx0V1NxN2tUSFJpc00yWEd3NFl1eGdhZW9BNjctVk5pVk93dW5pVmY0WlJJckVJNkE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQmVSMG1yS2V5X3pPQmJZcEZJWE12WjZIZ3NQS0g3TnFQQ3dvWXA0TE5ab0NTeXdiSDlnLVZES1RzUVNYZU4xVXQ5VWZKRGV0RkY4aEEzNEhhVTlOXzNGSmxiaGRsQklZa2IxYU9HY1JTWGZBNWRwOFRaZklxckx0V1NxN2tUSFJpc00yWEd3NFl1eGdhZW9BNjctVk5pVk93dW5pVmY0WlJJckVJNkE?oc=5",
+      "excerpt": "Indonesia denies planning to buy S-400 air defence from Turkey Reuters",
+      "summary": "Indonesia denies planning to buy S-400 air defence from Turkey Reuters",
+      "relative_time": "Sat, 26 Dec 2026 09:26:14 GMT",
+      "published": "Sat, 26 Dec 2026 09:26:14 GMT",
       "author": "Reuters Top News",
       "feed": "Reuters Top News",
       "feedName": "Reuters Top News",
@@ -748,18 +748,18 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-26T02:24:20.887846+00:00"
+      "scraped_at": "2026-12-26T10:15:08.221546+00:00"
     },
     {
-      "id": "3b4f9bdbf07e",
-      "headline": "Kyiv mayor says city hit by missiles after Christmas ceasefire - Reuters",
-      "title": "Kyiv mayor says city hit by missiles after Christmas ceasefire - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmxkQ283YkJOMXFLMnpiV0ZEMUZaUXhrUzA4S3NhSkxwbFhJVTBQSXJ1dEZ1dTNDSENPbmgyS3NIZUpMR2cxbmg1UnJSRjN5UWVmQ3JzbElHVHJSX1F6N3RON3RsZTB4M3lrVW5UNWtWRlR6UkxfdGpCY182NUdMT09zOTc5U21UV1pJMzlRWHFqQkJWTXRQUUoxYld2dkE1Mkc2LThHem1VUQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmxkQ283YkJOMXFLMnpiV0ZEMUZaUXhrUzA4S3NhSkxwbFhJVTBQSXJ1dEZ1dTNDSENPbmgyS3NIZUpMR2cxbmg1UnJSRjN5UWVmQ3JzbElHVHJSX1F6N3RON3RsZTB4M3lrVW5UNWtWRlR6UkxfdGpCY182NUdMT09zOTc5U21UV1pJMzlRWHFqQkJWTXRQUUoxYld2dkE1Mkc2LThHem1VUQ?oc=5",
-      "excerpt": "Kyiv mayor says city hit by missiles after Christmas ceasefire Reuters",
-      "summary": "Kyiv mayor says city hit by missiles after Christmas ceasefire Reuters",
-      "relative_time": "Sat, 26 Dec 2026 00:58:44 GMT",
-      "published": "Sat, 26 Dec 2026 00:58:44 GMT",
+      "id": "47232d8b000c",
+      "headline": "Boko Haram attack kills 56 Chadian soldiers, army statement says - Reuters",
+      "title": "Boko Haram attack kills 56 Chadian soldiers, army statement says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPckxPTkJlUkJHSGwydXhWODJuSlI4ZmtZYVlPU0NEYml6RGgzcFpGWkNMRTdiTXh2dHNIaExLNUQtZGVNRzVWNDV1S1dQc2xnWDl0M1VkLXBicmdvOEdZaGVFVXVxSWJZTXl4cXlBQ2xMUHJ2THNIWXJNTGRxQjdPRFVDalVqNk5SNjNXVlhWUWVHT2pZRzVwTml6M2N3d3lrQlo0eG1ZYlRPdTBTMEJDUFJn?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPckxPTkJlUkJHSGwydXhWODJuSlI4ZmtZYVlPU0NEYml6RGgzcFpGWkNMRTdiTXh2dHNIaExLNUQtZGVNRzVWNDV1S1dQc2xnWDl0M1VkLXBicmdvOEdZaGVFVXVxSWJZTXl4cXlBQ2xMUHJ2THNIWXJNTGRxQjdPRFVDalVqNk5SNjNXVlhWUWVHT2pZRzVwTml6M2N3d3lrQlo0eG1ZYlRPdTBTMEJDUFJn?oc=5",
+      "excerpt": "Boko Haram attack kills 56 Chadian soldiers, army statement says Reuters",
+      "summary": "Boko Haram attack kills 56 Chadian soldiers, army statement says Reuters",
+      "relative_time": "Sat, 26 Dec 2026 09:04:52 GMT",
+      "published": "Sat, 26 Dec 2026 09:04:52 GMT",
       "author": "Reuters Top News",
       "feed": "Reuters Top News",
       "feedName": "Reuters Top News",
@@ -768,7 +768,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-26T02:24:20.887882+00:00"
+      "scraped_at": "2026-12-26T10:15:08.221584+00:00"
     },
     {
       "id": "30185fffb81a",
@@ -788,7 +788,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://i.dailymail.com/1s/2026/12/23/11/113248077-0-image-a-5_1798023615088.jpg",
-      "scraped_at": "2026-12-26T02:24:21.239649+00:00"
+      "scraped_at": "2026-12-26T10:15:08.460295+00:00"
     },
     {
       "id": "0d933e1ba2c7",
@@ -808,38 +808,38 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://i.dailymail.com/1s/2026/12/23/16/113249375-0-image-a-9_1798041861722.jpg",
-      "scraped_at": "2026-12-26T02:24:21.239700+00:00"
+      "scraped_at": "2026-12-26T10:15:08.460353+00:00"
     },
     {
-      "id": "4ef281ce2632",
-      "headline": "Psychic accused of scamming desperate woman out of $88K after promising to help repair her marriage",
-      "title": "Psychic accused of scamming desperate woman out of $88K after promising to help repair her marriage",
-      "url": "https://nypost.com/2026/12/25/us-news/psychic-busted-for-scamming-woman-out-of-88k-in-fake-marriage-scheme/",
-      "link": "https://nypost.com/2026/12/25/us-news/psychic-busted-for-scamming-woman-out-of-88k-in-fake-marriage-scheme/",
-      "excerpt": "Valerie Mitchell, 36, surrendered herself at the Broward County Main Jail Monday after shaking down her victim over a 10-month period, according to CBS.",
-      "summary": "Valerie Mitchell, 36, surrendered herself at the Broward County Main Jail Monday after shaking down her victim over a 10-month period, according to CBS.",
-      "relative_time": "Fri, 25 Dec 2026 21:22:08 -0500",
-      "published": "Fri, 25 Dec 2026 21:22:08 -0500",
-      "author": "Daniel Cody",
+      "id": "ca9e926823bd",
+      "headline": "Trump\u2019s DNI warns feds will \u2018step in\u2019 if NYC \u2018can\u2019t deliver safety\u2019 on subways",
+      "title": "Trump\u2019s DNI warns feds will \u2018step in\u2019 if NYC \u2018can\u2019t deliver safety\u2019 on subways",
+      "url": "https://nypost.com/2026/12/26/us-news/trumps-intelligence-chief-jay-clayton-warns-feds-will-step-in-if-nyc-cant-keep-subways-safe/",
+      "link": "https://nypost.com/2026/12/26/us-news/trumps-intelligence-chief-jay-clayton-warns-feds-will-step-in-if-nyc-cant-keep-subways-safe/",
+      "excerpt": "Jay Clayton, the US Director of National Intelligence, claimed the 'federal tools' will be brought to the subway network.",
+      "summary": "Jay Clayton, the US Director of National Intelligence, claimed the 'federal tools' will be brought to the subway network.",
+      "relative_time": "Sat, 26 Dec 2026 04:52:09 -0500",
+      "published": "Sat, 26 Dec 2026 04:52:09 -0500",
+      "author": "Chris Bradford",
       "feed": "New York Post",
       "feedName": "New York Post",
       "feedId": "f35f2eec037f",
       "category": "Global",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fbroward-county-jail-153072897.jpg?w%3D936",
-      "scraped_at": "2026-12-26T02:24:22.316520+00:00"
+      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F12-17-25-united-states-117505107.jpg?w%3D1024",
+      "scraped_at": "2026-12-26T10:15:08.518609+00:00"
     },
     {
-      "id": "a8ffdb9df52e",
-      "headline": "TV news hourly summary \u00b7 Dec 26, 02:03 UTC",
-      "title": "TV news hourly summary \u00b7 Dec 26, 02:03 UTC",
-      "url": "https://mastodon.archive.org/@tv/117850150352864161",
-      "link": "https://mastodon.archive.org/@tv/117850150352864161",
-      "excerpt": "Russia resumed strikes on Kyiv after the Christmas ceasefire expired. Finland suspected a Russian aircraft of violating its airspace. The UN appointed a temporary leader after a deadlock. Floods killed at least 24 in Paraguay, while Peru\u2019s landslide death toll rose as rescue efforts continued. U.S. storms disrupted Christmas travel. King Charles warned that AI must not eclipse humanity\u2019s light; the Queen missed a Sandringham service due to flu. LeBron and Bronny James made NBA history.",
-      "summary": "Russia resumed strikes on Kyiv after the Christmas ceasefire expired. Finland suspected a Russian aircraft of violating its airspace. The UN appointed a temporary leader after a deadlock. Floods killed at least 24 in Paraguay, while Peru\u2019s landslide death toll rose as rescue efforts continued. U.S. storms disrupted Christmas travel. King Charles warned that AI must not eclipse humanity\u2019s light; the Queen missed a Sandringham service due to flu. LeBron and Bronny James made NBA history.",
-      "relative_time": "Sat, 26 Dec 2026 02:03:05 +0000",
-      "published": "Sat, 26 Dec 2026 02:03:05 +0000",
+      "id": "619ca1785df1",
+      "headline": "TV news hourly summary \u00b7 Dec 26, 10:03 UTC",
+      "title": "TV news hourly summary \u00b7 Dec 26, 10:03 UTC",
+      "url": "https://mastodon.archive.org/@tv/117852037660874702",
+      "link": "https://mastodon.archive.org/@tv/117852037660874702",
+      "excerpt": "Explosions were reported in Ukraine after a truce ended. A Russian jet reportedly violated Finland\u2019s airspace. US storms left thousands without power. King Charles warned about the dangers of AI. A new Harry Potter TV show launched, Premier League clubs face a sponsorship ban, and UN peacekeepers are set to phase out their Lebanon presence over the next year. A UK ticket won a \u00a345 million EuroMillions prize.",
+      "summary": "Explosions were reported in Ukraine after a truce ended. A Russian jet reportedly violated Finland\u2019s airspace. US storms left thousands without power. King Charles warned about the dangers of AI. A new Harry Potter TV show launched, Premier League clubs face a sponsorship ban, and UN peacekeepers are set to phase out their Lebanon presence over the next year. A UK ticket won a \u00a345 million EuroMillions prize.",
+      "relative_time": "Sat, 26 Dec 2026 10:03:03 +0000",
+      "published": "Sat, 26 Dec 2026 10:03:03 +0000",
       "author": "Internet Archive TV News",
       "feed": "Internet Archive TV News (hourly summary)",
       "feedName": "Internet Archive TV News (hourly summary)",
@@ -848,7 +848,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "",
-      "scraped_at": "2026-12-26T02:24:24.273634+00:00"
+      "scraped_at": "2026-12-26T10:15:10.483846+00:00"
     }
   ],
   "raw_summary": "### Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it\n**Source:** BBC World News  \n**Summary:** A temporary Christmas ceasefire between Russia and Ukraine has largely held despite mutual accusations of minor violations. Neither side reported major military strikes during the second day of the planned three-day pause. Despite calls to prolong the cessation of hostilities, the Kremlin has resisted extending the truce beyond the scheduled timeframe.  \n**Key Theme:** Geopolitics\n\n### 'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins\n**Source:** BBC World News  \n**Summary:** Ukrainian soldiers stationed near the Sumy front line remain on high combat alert during the holiday ceasefire. Troops reported that they will not hesitate to respond if Russian forces appear to be preparing for an attack. The atmosphere along the front line remains tense despite the temporary halt in major strikes.  \n**Key Theme:** Defense\n\n### Finland says object it shot down was a Russian cruise missile\n**Source:** Reuters Top News  \n**Summary:** Finnish authorities confirmed that an airborne object recently intercepted and shot down over their territory was a Russian cruise missile. The defense incident comes amid heightened regional security concerns along Finland's shared border with Russia. Further details regarding the missile's trajectory or target have not been officially disclosed.  \n**Key Theme:** Military\n\n### King Charles leads royal family to Christmas church service without flu-hit Camilla\n**Source:** Reuters Top News  \n**Summary:** King Charles led members of the British royal family to their annual Christmas Day church service at Sandringham. Queen Camilla was absent from the tradition while recovering from an illness reported as the flu. Other senior members of the royal family attended the gathering as scheduled.  \n**Key Theme:** Royalty\n\n### Grandmother, 79, is fined \u00a3150 for littering after tissue falls out of her pocket as she tries to give change to rough sleeper\n**Source:** Daily Mail UK  \n**Summary:** A 79-year-old woman in Manchester was issued a \u00a3150 fixed penalty notice for littering after a tissue dropped from her pocket. The incident occurred while she was attempting to give spare change to a homeless person in the city centre. The woman explained she was suffering from a cold and carrying multiple tissues when the accidental drop occurred.  \n**Key Theme:** Local News\n\n### The ultimate Hollywood cowboy who never used ten words when one would do - and kept his last bullet to take a shot at woke, liberal America\n**Source:** Daily Mail UK  \n**Summary:** Legendary actor and four-time Academy Award-winning director Clint Eastwood has passed away at the age of 96. Known for his definitive roles in Westerns and cinema classics, Eastwood maintained a prominent presence in American culture and film for decades. The tribute highlights his extensive career, personal life, and uncompromising public stance.  \n**Key Theme:** Obituary\n\n### Here\u2019s how to watch Spurs vs. Knicks Finals rematch for free on Christmas Day 2026\n**Source:** New York Post  \n**Summary:** A broadcasting guide outlines options for viewing the Christmas Day 2026 NBA matchup between the San Antonio Spurs and the New York Knicks. The game serves as a highlighted rematch featured in the league's holiday slate. The piece detail steps for accessing free streaming options and television coverage for the event.  \n**Key Theme:** Sports\n\n### TV news hourly summary \u00b7 Dec 25, 12:03 UTC\n**Source:** Internet Archive TV News  \n**Summary:** International broadasts highlighted Pope Leo XIV\u2019s Christmas address urging peace in Gaza, Sudan, and Ukraine. In North America, severe winter storms caused widespread travel disruptions and power outages, while the UK experienced unusual holiday warmth. Additional news segments covered military aid developments in Ukraine, traditional royal gatherings, and legal updates regarding prediction markets.  \n**Key Theme:** World News",
@@ -858,5 +858,5 @@
   "data_current_html_path": "data/current/index.html",
   "archive_html_path": "output/archive/2026-12-25/index.html",
   "data_archive_html_path": "data/archive/2026-12-25/index.html",
-  "feed_hash": "b87d53feb161ac8fde183b87282efed3"
+  "feed_hash": "8a54b194cc1279756ea5fdd96a11a1e0"
 }
