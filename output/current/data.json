@@ -1,23 +1,23 @@
 {
-  "last_updated": "2026-12-27T00:54:41.653046+00:00",
+  "last_updated": "2026-12-27T07:21:41.951063+00:00",
   "source": "https://www.alexjoneslive.com/",
   "date": "2026-12-27",
-  "stories_hash": "010a1d1ac2b7affb334c31a498544022",
+  "stories_hash": "fea3a8d3209d2848055d5e056fee6d57",
   "stories_count": 8,
   "scraped_articles_count": 0,
   "rss_articles_count": 34,
   "scraped_articles": [],
   "rss_feeds_articles": [
     {
-      "id": "e76f4ff88a85",
-      "headline": "Hezbollah's top military commander targeted in air strike, Israel says",
-      "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+      "id": "23f93e2f92de",
+      "headline": "Hezbollah's top military commander killed in Israeli air strike",
+      "title": "Hezbollah's top military commander killed in Israeli air strike",
       "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
       "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
       "excerpt": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
       "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-      "relative_time": "Sun, 27 Dec 2026 00:38:41 GMT",
-      "published": "Sun, 27 Dec 2026 00:38:41 GMT",
+      "relative_time": "Sun, 27 Dec 2026 06:48:17 GMT",
+      "published": "Sun, 27 Dec 2026 06:48:17 GMT",
       "author": "BBC World News",
       "feed": "BBC World News",
       "feedName": "BBC World News",
@@ -25,19 +25,19 @@
       "category": "Global",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f5a1/live/602de760-0171-11f2-83aa-1be806eb3ef7.jpg",
-      "scraped_at": "2026-12-27T00:54:37.816187+00:00"
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6cf/live/ce43c980-01a4-11f2-83aa-1be806eb3ef7.jpg",
+      "scraped_at": "2026-12-27T07:21:39.724935+00:00"
     },
     {
-      "id": "75ddb2e91c5a",
-      "headline": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "excerpt": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
-      "summary": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
-      "relative_time": "Sat, 26 Dec 2026 13:05:14 GMT",
-      "published": "Sat, 26 Dec 2026 13:05:14 GMT",
+      "id": "f7c0f2e3def3",
+      "headline": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+      "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+      "excerpt": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+      "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+      "relative_time": "Sun, 27 Dec 2026 00:40:13 GMT",
+      "published": "Sun, 27 Dec 2026 00:40:13 GMT",
       "author": "BBC World News",
       "feed": "BBC World News",
       "feedName": "BBC World News",
@@ -45,19 +45,19 @@
       "category": "Global",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1db7/live/5f52c010-0165-11f2-83aa-1be806eb3ef7.jpg",
-      "scraped_at": "2026-12-27T00:54:37.816230+00:00"
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bbca/live/6a21fa70-01a5-11f2-a80c-658aed1e6a74.jpg",
+      "scraped_at": "2026-12-27T07:21:39.724987+00:00"
     },
     {
-      "id": "8307ab5e0d29",
-      "headline": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-      "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-      "excerpt": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
-      "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
-      "relative_time": "Sat, 26 Dec 2026 16:48:08 GMT",
-      "published": "Sat, 26 Dec 2026 16:48:08 GMT",
+      "id": "c4a37de05d38",
+      "headline": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+      "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+      "excerpt": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+      "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+      "relative_time": "Sun, 27 Dec 2026 02:07:06 GMT",
+      "published": "Sun, 27 Dec 2026 02:07:06 GMT",
       "author": "BBC World News",
       "feed": "BBC World News",
       "feedName": "BBC World News",
@@ -65,19 +65,19 @@
       "category": "Global",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6630/live/dca7bb10-012e-11f2-b23c-992667df8a33.jpg",
-      "scraped_at": "2026-12-27T00:54:37.816261+00:00"
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2a86/live/d0243600-0167-11f2-a655-b7e2774b9899.jpg",
+      "scraped_at": "2026-12-27T07:21:39.725026+00:00"
     },
     {
-      "id": "eb3f571d3ebe",
-      "headline": "Poland says Russian drone crashed on its territory - Reuters",
-      "title": "Poland says Russian drone crashed on its territory - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQXJ1TEZQcmlIQzdIOGc4R1FPN3hJWDRBZ29pYnBNOGFwdUo3ZXl2VThLTG9rZXlyUV90c2lCUGZTckI2eVF2bXZ6V2tyVTA0M3NuMDEwSFU3TmNvcUlhTlR3cnNvX0xvOFlpN3E5NW5aRnFYbWZ0cXR5MEtkVzdBNTNyX3NrSHpCbVd6VkllVVZ1ZXFWWU9CR1BtSGtpd2I4V0xGNkZuOWJHMEhJU0F3?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQXJ1TEZQcmlIQzdIOGc4R1FPN3hJWDRBZ29pYnBNOGFwdUo3ZXl2VThLTG9rZXlyUV90c2lCUGZTckI2eVF2bXZ6V2tyVTA0M3NuMDEwSFU3TmNvcUlhTlR3cnNvX0xvOFlpN3E5NW5aRnFYbWZ0cXR5MEtkVzdBNTNyX3NrSHpCbVd6VkllVVZ1ZXFWWU9CR1BtSGtpd2I4V0xGNkZuOWJHMEhJU0F3?oc=5",
-      "excerpt": "Poland says Russian drone crashed on its territory Reuters",
-      "summary": "Poland says Russian drone crashed on its territory Reuters",
-      "relative_time": "Sat, 26 Dec 2026 21:40:08 GMT",
-      "published": "Sat, 26 Dec 2026 21:40:08 GMT",
+      "id": "71baa005c9e2",
+      "headline": "Musk says SpaceX will transfer two shares to claimed US child accounts - Reuters",
+      "title": "Musk says SpaceX will transfer two shares to claimed US child accounts - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVGZjZzRNbkh2QlVtQTVEX0NlNHBRUGk0VENmRlFnNGxkX3ZHMndVSnNudnFPME9hRzBrNF9vUnBKOXFleGVtMm1jSEJZUWJydHFTX3lfdDRKa2VaM0paY2Nhc01EQUNQTDVIUEl0cWlxUDJlM0wzRjhiR0lXeFYydDQ2bmFHUE5uZHNlRGNBMHJQb1FtR0xYT0ZLY3lIQ2w5STVSbDFZTkd3SUtKd3VQTlRSQklkTjlhb1FqTWNQLXV3cUxz?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVGZjZzRNbkh2QlVtQTVEX0NlNHBRUGk0VENmRlFnNGxkX3ZHMndVSnNudnFPME9hRzBrNF9vUnBKOXFleGVtMm1jSEJZUWJydHFTX3lfdDRKa2VaM0paY2Nhc01EQUNQTDVIUEl0cWlxUDJlM0wzRjhiR0lXeFYydDQ2bmFHUE5uZHNlRGNBMHJQb1FtR0xYT0ZLY3lIQ2w5STVSbDFZTkd3SUtKd3VQTlRSQklkTjlhb1FqTWNQLXV3cUxz?oc=5",
+      "excerpt": "Musk says SpaceX will transfer two shares to claimed US child accounts Reuters",
+      "summary": "Musk says SpaceX will transfer two shares to claimed US child accounts Reuters",
+      "relative_time": "Sun, 27 Dec 2026 02:29:10 GMT",
+      "published": "Sun, 27 Dec 2026 02:29:10 GMT",
       "author": "Reuters Top News",
       "feed": "Reuters Top News",
       "feedName": "Reuters Top News",
@@ -86,18 +86,18 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-27T00:54:38.323012+00:00"
+      "scraped_at": "2026-12-27T07:21:39.818299+00:00"
     },
     {
-      "id": "4f6561995f41",
-      "headline": "Pro-Netanyahu protesters clash with Israeli police, set fires - Reuters",
-      "title": "Pro-Netanyahu protesters clash with Israeli police, set fires - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdHdOZEZwMmJBODVsQk9XalpSd2dWa0pfOVRQM1ZueS1hT3NpU25mQzhQdGEzUDlwbTE2TXlEMDdBRVFkNThmdm55ZkF1MkhOTFZsUk9CNVpjemxsdWFRUGJhSVlCZGZobTRsXzBkX3NsYVZvcmU5MUtYQUlzSXAzYktXcVZkOUczMEtNcDN2dHEzZC1YelFYZnE0dDByejY3dXFxTzJfcHducTNILUt6emtxbWY?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdHdOZEZwMmJBODVsQk9XalpSd2dWa0pfOVRQM1ZueS1hT3NpU25mQzhQdGEzUDlwbTE2TXlEMDdBRVFkNThmdm55ZkF1MkhOTFZsUk9CNVpjemxsdWFRUGJhSVlCZGZobTRsXzBkX3NsYVZvcmU5MUtYQUlzSXAzYktXcVZkOUczMEtNcDN2dHEzZC1YelFYZnE0dDByejY3dXFxTzJfcHducTNILUt6emtxbWY?oc=5",
-      "excerpt": "Pro-Netanyahu protesters clash with Israeli police, set fires Reuters",
-      "summary": "Pro-Netanyahu protesters clash with Israeli police, set fires Reuters",
-      "relative_time": "Sat, 26 Dec 2026 22:04:44 GMT",
-      "published": "Sat, 26 Dec 2026 22:04:44 GMT",
+      "id": "21c6d41bc580",
+      "headline": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies - Reuters",
+      "title": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcDRnUXBKWExrdS1JUGRaTGJrclQyakFiUHFvTVFQYk9XT3Ntd1Q1OGlIR19UcG9xR3B4cHFnMTlhMEdoVGIwdDUyUzcybnVyNG4xT0JKbFdXek5xTkluTVJqeEJuVXRMYXRLYTlzd0NGZkp6bkhZaXBCdGhSN05VamdsWFdyNXNtVTVrUlRMaXdheG1xbHRTVnFyUkM1cDc2TzVidVctN0Q5TWdObDNpS2N2LUhNX3BpOWxDQw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcDRnUXBKWExrdS1JUGRaTGJrclQyakFiUHFvTVFQYk9XT3Ntd1Q1OGlIR19UcG9xR3B4cHFnMTlhMEdoVGIwdDUyUzcybnVyNG4xT0JKbFdXek5xTkluTVJqeEJuVXRMYXRLYTlzd0NGZkp6bkhZaXBCdGhSN05VamdsWFdyNXNtVTVrUlRMaXdheG1xbHRTVnFyUkM1cDc2TzVidVctN0Q5TWdObDNpS2N2LUhNX3BpOWxDQw?oc=5",
+      "excerpt": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies Reuters",
+      "summary": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies Reuters",
+      "relative_time": "Sun, 27 Dec 2026 00:42:33 GMT",
+      "published": "Sun, 27 Dec 2026 00:42:33 GMT",
       "author": "Reuters Top News",
       "feed": "Reuters Top News",
       "feedName": "Reuters Top News",
@@ -106,18 +106,18 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-27T00:54:38.323051+00:00"
+      "scraped_at": "2026-12-27T07:21:39.818350+00:00"
     },
     {
-      "id": "0d821139c512",
-      "headline": "Israeli military says it struck Hezbollah's chief of staff - Reuters",
-      "title": "Israeli military says it struck Hezbollah's chief of staff - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc?oc=5",
-      "excerpt": "Israeli military says it struck Hezbollah's chief of staff Reuters",
-      "summary": "Israeli military says it struck Hezbollah's chief of staff Reuters",
-      "relative_time": "Sat, 26 Dec 2026 21:26:15 GMT",
-      "published": "Sat, 26 Dec 2026 21:26:15 GMT",
+      "id": "086d2b687164",
+      "headline": "China's industrial profit growth slows to 3-month low in November as demand stays weak - Reuters",
+      "title": "China's industrial profit growth slows to 3-month low in November as demand stays weak - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVTlMbGpKQWJxLTFxNkE4Tm93aWgwM0JVdTZ0bzBieHo1WUNvVlBTU25HWC1WWWhyNHFMTlQ1TjZRWEtGQjVOSVQxSVNEOTRlMjRPWnRZTmxRYzU3Q2pYblppTzFYa3RJU2E4N2w2TklvaWtNbl9PVUVCS2UyTm1taGhaSTVHdmNMSGVSZERJaF9EME5JQi1SUWFScUtrSlAwc2c?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVTlMbGpKQWJxLTFxNkE4Tm93aWgwM0JVdTZ0bzBieHo1WUNvVlBTU25HWC1WWWhyNHFMTlQ1TjZRWEtGQjVOSVQxSVNEOTRlMjRPWnRZTmxRYzU3Q2pYblppTzFYa3RJU2E4N2w2TklvaWtNbl9PVUVCS2UyTm1taGhaSTVHdmNMSGVSZERJaF9EME5JQi1SUWFScUtrSlAwc2c?oc=5",
+      "excerpt": "China's industrial profit growth slows to 3-month low in November as demand stays weak Reuters",
+      "summary": "China's industrial profit growth slows to 3-month low in November as demand stays weak Reuters",
+      "relative_time": "Sun, 27 Dec 2026 02:43:15 GMT",
+      "published": "Sun, 27 Dec 2026 02:43:15 GMT",
       "author": "Reuters Top News",
       "feed": "Reuters Top News",
       "feedName": "Reuters Top News",
@@ -126,7 +126,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-27T00:54:38.323077+00:00"
+      "scraped_at": "2026-12-27T07:21:39.818392+00:00"
     },
     {
       "id": "30185fffb81a",
@@ -146,7 +146,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://i.dailymail.com/1s/2026/12/23/11/113248077-0-image-a-5_1798023615088.jpg",
-      "scraped_at": "2026-12-27T00:54:38.759660+00:00"
+      "scraped_at": "2026-12-27T07:21:40.178305+00:00"
     },
     {
       "id": "0d933e1ba2c7",
@@ -166,7 +166,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://i.dailymail.com/1s/2026/12/23/16/113249375-0-image-a-9_1798041861722.jpg",
-      "scraped_at": "2026-12-27T00:54:38.759721+00:00"
+      "scraped_at": "2026-12-27T07:21:40.178385+00:00"
     },
     {
       "id": "605930ad5b9f",
@@ -186,38 +186,38 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://i.dailymail.com/1s/2026/12/23/14/113251899-0-image-a-7_1798037573407.jpg",
-      "scraped_at": "2026-12-27T00:54:38.759774+00:00"
+      "scraped_at": "2026-12-27T07:21:40.178448+00:00"
     },
     {
-      "id": "f927bc00ca77",
-      "headline": "Arvell Reese has only gotten better during rookie season \u2014 now he can really make Giants mark",
-      "title": "Arvell Reese has only gotten better during rookie season \u2014 now he can really make Giants mark",
-      "url": "https://nypost.com/2026/12/26/sports/giants-arvell-reese-has-only-gotten-better-during-rookie-season/",
-      "link": "https://nypost.com/2026/12/26/sports/giants-arvell-reese-has-only-gotten-better-during-rookie-season/",
-      "excerpt": "Arvell Reese is the rookie wall.",
-      "summary": "Arvell Reese is the rookie wall.",
-      "relative_time": "Sat, 26 Dec 2026 19:54:05 -0500",
-      "published": "Sat, 26 Dec 2026 19:54:05 -0500",
-      "author": "Ryan Dunleavy",
+      "id": "b5c666f148e0",
+      "headline": "JD Vance\u2019s \u2018Merry Fraudmas\u2019 puts fraudsters on notice as watchdog calls out government \u2018blind eye\u2019",
+      "title": "JD Vance\u2019s \u2018Merry Fraudmas\u2019 puts fraudsters on notice as watchdog calls out government \u2018blind eye\u2019",
+      "url": "https://nypost.com/2026/12/27/us-news/jd-vances-merry-fraudmas-puts-fraudsters-on-notice-as-watchdog-calls-out-government-blind-eye/",
+      "link": "https://nypost.com/2026/12/27/us-news/jd-vances-merry-fraudmas-puts-fraudsters-on-notice-as-watchdog-calls-out-government-blind-eye/",
+      "excerpt": "In a series of posts on X, Vance showcased some of the Trump administration's biggest busts of the past year.",
+      "summary": "In a series of posts on X, Vance showcased some of the Trump administration's biggest busts of the past year.",
+      "relative_time": "Sun, 27 Dec 2026 02:18:48 -0500",
+      "published": "Sun, 27 Dec 2026 02:18:48 -0500",
+      "author": "Fox News",
       "feed": "New York Post",
       "feedName": "New York Post",
       "feedId": "f35f2eec037f",
       "category": "Global",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Flinebacker-arvell-reese-52-new-148560661.jpg?w%3D1024",
-      "scraped_at": "2026-12-27T00:54:39.620205+00:00"
+      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F2026-phoenix-arizona-vance-delivered-152682398.jpg?w%3D1024",
+      "scraped_at": "2026-12-27T07:21:40.282400+00:00"
     },
     {
-      "id": "9e4c9ccea07b",
-      "headline": "Michael Porter Jr. not holding \u2018any grudges\u2019 against Nets despite being \u2018blindsided\u2019 by trade timeline",
-      "title": "Michael Porter Jr. not holding \u2018any grudges\u2019 against Nets despite being \u2018blindsided\u2019 by trade timeline",
-      "url": "https://nypost.com/2026/12/26/sports/michael-porter-jr-not-holding-any-grudges-or-bitterness-against-nets/",
-      "link": "https://nypost.com/2026/12/26/sports/michael-porter-jr-not-holding-any-grudges-or-bitterness-against-nets/",
-      "excerpt": "Michael Porter Jr. says he holds no bitterness toward the Brooklyn Nets after his sudden trade to the Pelicans, calling it the right move.",
-      "summary": "Michael Porter Jr. says he holds no bitterness toward the Brooklyn Nets after his sudden trade to the Pelicans, calling it the right move.",
-      "relative_time": "Sat, 26 Dec 2026 19:52:11 -0500",
-      "published": "Sat, 26 Dec 2026 19:52:11 -0500",
+      "id": "f475592bcf11",
+      "headline": "Nets\u2019 Trey Murphy III has big night as chemistry with Julius Randle grows",
+      "title": "Nets\u2019 Trey Murphy III has big night as chemistry with Julius Randle grows",
+      "url": "https://nypost.com/2026/12/27/sports/nets-trey-murphy-iii-has-big-night-as-chemistry-with-julius-randle-grows/",
+      "link": "https://nypost.com/2026/12/27/sports/nets-trey-murphy-iii-has-big-night-as-chemistry-with-julius-randle-grows/",
+      "excerpt": "Trey Murphy III had 27 points on 8-of-12 shooting to not only outduel Michael Porter Jr., but help the Nets beat his former team.",
+      "summary": "Trey Murphy III had 27 points on 8-of-12 shooting to not only outduel Michael Porter Jr., but help the Nets beat his former team.",
+      "relative_time": "Sun, 27 Dec 2026 01:13:56 -0500",
+      "published": "Sun, 27 Dec 2026 01:13:56 -0500",
       "author": "Brian Lewis",
       "feed": "New York Post",
       "feedName": "New York Post",
@@ -225,79 +225,39 @@
       "category": "Global",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2FMT1USATODAY30663574-693239711-3.jpg?w%3D1024",
-      "scraped_at": "2026-12-27T00:54:39.620262+00:00"
+      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2FTrey-Murphy-III-2.jpg?w%3D1024",
+      "scraped_at": "2026-12-27T07:21:40.282461+00:00"
     },
     {
-      "id": "886794d07660",
-      "headline": "Tony DeAngelo returns to Islanders\u2019 lineup in unfamiliar position",
-      "title": "Tony DeAngelo returns to Islanders\u2019 lineup in unfamiliar position",
-      "url": "https://nypost.com/2026/12/26/sports/tony-deangelo-returns-to-islanders-lineup-in-unfamiliar-position/",
-      "link": "https://nypost.com/2026/12/26/sports/tony-deangelo-returns-to-islanders-lineup-in-unfamiliar-position/",
-      "excerpt": "Islanders defenseman Tony DeAngelo suited up as a winger for Saturday's matchup against the Bruins.",
-      "summary": "Islanders defenseman Tony DeAngelo suited up as a winger for Saturday's matchup against the Bruins.",
-      "relative_time": "Sat, 26 Dec 2026 19:50:50 -0500",
-      "published": "Sat, 26 Dec 2026 19:50:50 -0500",
-      "author": "Ethan Sears",
+      "id": "7dc8ca14b10c",
+      "headline": "Anti-fox hunting British pol attacked by very animal he\u2019s dedicated decades to protect",
+      "title": "Anti-fox hunting British pol attacked by very animal he\u2019s dedicated decades to protect",
+      "url": "https://nypost.com/2026/12/27/world-news/anti-fox-hunting-british-pol-attacked-by-very-animal-hes-dedicated-decades-to-protect/",
+      "link": "https://nypost.com/2026/12/27/world-news/anti-fox-hunting-british-pol-attacked-by-very-animal-hes-dedicated-decades-to-protect/",
+      "excerpt": "\u201cIt was a bit unfair \u2014 the fox picked the wrong chap,\u201d MP Andrew George quipped. \u201cIt was clearly unaware of my pedigree in this area.\u201d",
+      "summary": "\u201cIt was a bit unfair \u2014 the fox picked the wrong chap,\u201d MP Andrew George quipped. \u201cIt was clearly unaware of my pedigree in this area.\u201d",
+      "relative_time": "Sun, 27 Dec 2026 00:55:00 -0500",
+      "published": "Sun, 27 Dec 2026 00:55:00 -0500",
+      "author": "Ella Morrison",
       "feed": "New York Post",
       "feedName": "New York Post",
       "feedId": "f35f2eec037f",
       "category": "Global",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F77-new-york-islanders-scores-118410342.jpg?w%3D1024",
-      "scraped_at": "2026-12-27T00:54:39.620291+00:00"
+      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F153125110.jpg?w%3D1024",
+      "scraped_at": "2026-12-27T07:21:40.282515+00:00"
     },
     {
-      "id": "ce54d90c52c2",
-      "headline": "Child Opens Door for Florida Police After 911 Call, Officers Find 3 Children and a Woman Stabbed to Death",
-      "title": "Child Opens Door for Florida Police After 911 Call, Officers Find 3 Children and a Woman Stabbed to Death",
-      "url": "https://100percentfedup.com/child-opens-door-florida-police-after-911ll/?utm_source=rss&utm_medium=rss&utm_campaign=child-opens-door-florida-police-after-911ll",
-      "link": "https://100percentfedup.com/child-opens-door-florida-police-after-911ll/?utm_source=rss&utm_medium=rss&utm_campaign=child-opens-door-florida-police-after-911ll",
-      "excerpt": "A 7-year-old boy and a 13-year-old boy survived the attack in St. Petersburg. The younger boy lost his twin brother.",
-      "summary": "A 7-year-old boy and a 13-year-old boy survived the attack in St. Petersburg. The younger boy lost his twin brother.",
-      "relative_time": "Sat, 26 Dec 2026 23:54:08 +0000",
-      "published": "Sat, 26 Dec 2026 23:54:08 +0000",
-      "author": "Isaac",
-      "feed": "100% Fed Up",
-      "feedName": "100% Fed Up",
-      "feedId": "fa340e6e9ab1",
-      "category": "Alternative",
-      "ingestionType": "rss",
-      "sourceGroup": "rss",
-      "imageUrl": "https://100percentfedup.com/wp-content/uploads/2026/12/crime-scene-tape-cc0-featured-1600x900-1-1.jpg",
-      "scraped_at": "2026-12-27T00:54:40.028380+00:00"
-    },
-    {
-      "id": "53edbef9906c",
-      "headline": "Gavin Newsom\u2019s Office Replaces President Trump in \u2018Home Alone 2\u2019 Christmas Spoof",
-      "title": "Gavin Newsom\u2019s Office Replaces President Trump in \u2018Home Alone 2\u2019 Christmas Spoof",
-      "url": "https://100percentfedup.com/gavin-newsoms-office-replaces-president-trump-home-alone/?utm_source=rss&utm_medium=rss&utm_campaign=gavin-newsoms-office-replaces-president-trump-home-alone",
-      "link": "https://100percentfedup.com/gavin-newsoms-office-replaces-president-trump-home-alone/?utm_source=rss&utm_medium=rss&utm_campaign=gavin-newsoms-office-replaces-president-trump-home-alone",
-      "excerpt": "The day after President Trump explained why he prefers the sequel, Gavin Newsom\u2019s office gave Kevin McCallister a new guide to the Plaza Hotel.",
-      "summary": "The day after President Trump explained why he prefers the sequel, Gavin Newsom\u2019s office gave Kevin McCallister a new guide to the Plaza Hotel.",
-      "relative_time": "Sat, 26 Dec 2026 22:52:01 +0000",
-      "published": "Sat, 26 Dec 2026 22:52:01 +0000",
-      "author": "Isaac",
-      "feed": "100% Fed Up",
-      "feedName": "100% Fed Up",
-      "feedId": "fa340e6e9ab1",
-      "category": "Alternative",
-      "ingestionType": "rss",
-      "sourceGroup": "rss",
-      "imageUrl": "https://100percentfedup.com/wp-content/uploads/2026/12/gavin-newsom-lectern.png",
-      "scraped_at": "2026-12-27T00:54:40.028442+00:00"
-    },
-    {
-      "id": "be9ffe3e38c8",
-      "headline": "IT\u2019S A CHRISTMAS MIRACLE! California Democrat Found GUILTY, Faces Up to 95 YEARS In Prison!",
-      "title": "IT\u2019S A CHRISTMAS MIRACLE! California Democrat Found GUILTY, Faces Up to 95 YEARS In Prison!",
-      "url": "https://100percentfedup.com/its-christmas-miraclelifornia-democrat-found-guilty-faces/?utm_source=rss&utm_medium=rss&utm_campaign=its-christmas-miraclelifornia-democrat-found-guilty-faces",
-      "link": "https://100percentfedup.com/its-christmas-miraclelifornia-democrat-found-guilty-faces/?utm_source=rss&utm_medium=rss&utm_campaign=its-christmas-miraclelifornia-democrat-found-guilty-faces",
-      "excerpt": "The businessmen paid Andre Jones. The rent records showed what Oakland\u2019s mayor got out of the deal.",
-      "summary": "The businessmen paid Andre Jones. The rent records showed what Oakland\u2019s mayor got out of the deal.",
-      "relative_time": "Sat, 26 Dec 2026 22:24:01 +0000",
-      "published": "Sat, 26 Dec 2026 22:24:01 +0000",
+      "id": "9a5798b32474",
+      "headline": "Feds Reportedly Issued at Least 80 Subpoenas in Ilhan Omar Probe",
+      "title": "Feds Reportedly Issued at Least 80 Subpoenas in Ilhan Omar Probe",
+      "url": "https://100percentfedup.com/feds-reportedly-issued-least-80-subpoenas-ilhan-omar/?utm_source=rss&utm_medium=rss&utm_campaign=feds-reportedly-issued-least-80-subpoenas-ilhan-omar",
+      "link": "https://100percentfedup.com/feds-reportedly-issued-least-80-subpoenas-ilhan-omar/?utm_source=rss&utm_medium=rss&utm_campaign=feds-reportedly-issued-least-80-subpoenas-ilhan-omar",
+      "excerpt": "A Virginia woman received subpoena No. 80. Her attorney asked prosecutors to withdraw it. Then she got another one.",
+      "summary": "A Virginia woman received subpoena No. 80. Her attorney asked prosecutors to withdraw it. Then she got another one.",
+      "relative_time": "Sun, 27 Dec 2026 04:40:14 +0000",
+      "published": "Sun, 27 Dec 2026 04:40:14 +0000",
       "author": "Jack",
       "feed": "100% Fed Up",
       "feedName": "100% Fed Up",
@@ -305,8 +265,48 @@
       "category": "Alternative",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://100percentfedup.com/wp-content/uploads/2026/12/sheng-thao-oakland.jpg",
-      "scraped_at": "2026-12-27T00:54:40.028487+00:00"
+      "imageUrl": "https://100percentfedup.com/wp-content/uploads/2026/12/ilhan-omar-major-new-development-20261111.jpg",
+      "scraped_at": "2026-12-27T07:21:40.483763+00:00"
+    },
+    {
+      "id": "5f8ae1f1ab11",
+      "headline": "Constitutional Law Professor Fires Back At \u2018National Divorce\u2019 Proposal For Blue States",
+      "title": "Constitutional Law Professor Fires Back At \u2018National Divorce\u2019 Proposal For Blue States",
+      "url": "https://100percentfedup.com/constitutional-law-professor-fires-back-national-divorce-proposal/?utm_source=rss&utm_medium=rss&utm_campaign=constitutional-law-professor-fires-back-national-divorce-proposal",
+      "link": "https://100percentfedup.com/constitutional-law-professor-fires-back-national-divorce-proposal/?utm_source=rss&utm_medium=rss&utm_campaign=constitutional-law-professor-fires-back-national-divorce-proposal",
+      "excerpt": "Jonathan Turley reached back to the Civil War after a Boston College professor urged blue states to negotiate a split and invited Texas along.",
+      "summary": "Jonathan Turley reached back to the Civil War after a Boston College professor urged blue states to negotiate a split and invited Texas along.",
+      "relative_time": "Sun, 27 Dec 2026 04:09:05 +0000",
+      "published": "Sun, 27 Dec 2026 04:09:05 +0000",
+      "author": "Jack",
+      "feed": "100% Fed Up",
+      "feedName": "100% Fed Up",
+      "feedId": "fa340e6e9ab1",
+      "category": "Alternative",
+      "ingestionType": "rss",
+      "sourceGroup": "rss",
+      "imageUrl": "https://100percentfedup.com/wp-content/uploads/2026/12/jonathan-turley-secession.jpg",
+      "scraped_at": "2026-12-27T07:21:40.483844+00:00"
+    },
+    {
+      "id": "87accbb46a67",
+      "headline": "\u201cYou Are Going to Die in Prison\u201d \u2013 Judge Gives Father Life Plus 155 Years for Setting His 3-Year-Old Son on Fire",
+      "title": "\u201cYou Are Going to Die in Prison\u201d \u2013 Judge Gives Father Life Plus 155 Years for Setting His 3-Year-Old Son on Fire",
+      "url": "https://100percentfedup.com/you-are-going-die-prison-judge-gives-father/?utm_source=rss&utm_medium=rss&utm_campaign=you-are-going-die-prison-judge-gives-father",
+      "link": "https://100percentfedup.com/you-are-going-die-prison-judge-gives-father/?utm_source=rss&utm_medium=rss&utm_campaign=you-are-going-die-prison-judge-gives-father",
+      "excerpt": "Troopers put out the fire. Then they heard a little boy whimpering on the floorboard.",
+      "summary": "Troopers put out the fire. Then they heard a little boy whimpering on the floorboard.",
+      "relative_time": "Sun, 27 Dec 2026 03:40:08 +0000",
+      "published": "Sun, 27 Dec 2026 03:40:08 +0000",
+      "author": "Jack",
+      "feed": "100% Fed Up",
+      "feedName": "100% Fed Up",
+      "feedId": "fa340e6e9ab1",
+      "category": "Alternative",
+      "ingestionType": "rss",
+      "sourceGroup": "rss",
+      "imageUrl": "https://100percentfedup.com/wp-content/uploads/2026/12/historic-prison-door-lock.jpg",
+      "scraped_at": "2026-12-27T07:21:40.483907+00:00"
     },
     {
       "id": "7fa5b7bf2ca6",
@@ -326,7 +326,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://thefederalist.com/wp-content/uploads/2026/11/Trump-Executive-Order-Photo-1200x675.jpg",
-      "scraped_at": "2026-12-27T00:54:40.180088+00:00"
+      "scraped_at": "2026-12-27T07:21:40.575848+00:00"
     },
     {
       "id": "1032a62569ef",
@@ -346,7 +346,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://thefederalist.com/wp-content/uploads/2026/12/Copy-of-Untitled-28.png",
-      "scraped_at": "2026-12-27T00:54:40.180132+00:00"
+      "scraped_at": "2026-12-27T07:21:40.575906+00:00"
     },
     {
       "id": "f6c82c35ddea",
@@ -366,7 +366,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://thefederalist.com/wp-content/uploads/2026/12/sheng-thao-1200x675.jpg",
-      "scraped_at": "2026-12-27T00:54:40.180157+00:00"
+      "scraped_at": "2026-12-27T07:21:40.575938+00:00"
     },
     {
       "id": "ad5d467d4e3b",
@@ -386,7 +386,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://www.theblaze.com/media-library/image.jpg?id=69015133&width=980",
-      "scraped_at": "2026-12-27T00:54:40.357735+00:00"
+      "scraped_at": "2026-12-27T07:21:40.744655+00:00"
     },
     {
       "id": "ad8c835cc71b",
@@ -406,7 +406,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://www.theblaze.com/media-library/google-is-about-to-do-to-artificial-intelligence-what-it-did-to-search.jpg?id=69015513&width=980",
-      "scraped_at": "2026-12-27T00:54:40.358550+00:00"
+      "scraped_at": "2026-12-27T07:21:40.745588+00:00"
     },
     {
       "id": "3e86768338e1",
@@ -426,7 +426,27 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://www.theblaze.com/media-library/no-cash-no-banks-no-groceries-we-re-not-ready-for-the-new-cyberwar.jpg?id=68985976&width=980",
-      "scraped_at": "2026-12-27T00:54:40.359472+00:00"
+      "scraped_at": "2026-12-27T07:21:40.746764+00:00"
+    },
+    {
+      "id": "21f8608611a2",
+      "headline": "Hollywood Legends Remember Clint Eastwood",
+      "title": "Hollywood Legends Remember Clint Eastwood",
+      "url": "https://hotair.com/headlines/2026/12/26/hollywood-legends-remember-clint-eastwood-n3822223",
+      "link": "https://hotair.com/headlines/2026/12/26/hollywood-legends-remember-clint-eastwood-n3822223",
+      "excerpt": "Hollywood Legends Remember Clint Eastwood",
+      "summary": "Hollywood Legends Remember Clint Eastwood",
+      "relative_time": "Sat, 26 Dec 2026 20:20:00 -0500",
+      "published": "Sat, 26 Dec 2026 20:20:00 -0500",
+      "author": "Hot Air",
+      "feed": "Hot Air",
+      "feedName": "Hot Air",
+      "feedId": "9c153127586e",
+      "category": "Alternative",
+      "ingestionType": "rss",
+      "sourceGroup": "rss",
+      "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
+      "scraped_at": "2026-12-27T07:21:40.830864+00:00"
     },
     {
       "id": "4d9aec2ba647",
@@ -446,7 +466,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-27T00:54:40.447862+00:00"
+      "scraped_at": "2026-12-27T07:21:40.830895+00:00"
     },
     {
       "id": "fd7decbead90",
@@ -466,27 +486,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-27T00:54:40.447896+00:00"
-    },
-    {
-      "id": "d015dd931e44",
-      "headline": "The \u2018Times\u2019 Is All Lies All the Time on Immigration",
-      "title": "The \u2018Times\u2019 Is All Lies All the Time on Immigration",
-      "url": "https://hotair.com/headlines/2026/12/26/the-times-is-all-lies-all-the-time-on-immigration-n3822220",
-      "link": "https://hotair.com/headlines/2026/12/26/the-times-is-all-lies-all-the-time-on-immigration-n3822220",
-      "excerpt": "The \u2018Times\u2019 Is All Lies All the Time on Immigration",
-      "summary": "The \u2018Times\u2019 Is All Lies All the Time on Immigration",
-      "relative_time": "Sat, 26 Dec 2026 18:20:00 -0500",
-      "published": "Sat, 26 Dec 2026 18:20:00 -0500",
-      "author": "Hot Air",
-      "feed": "Hot Air",
-      "feedName": "Hot Air",
-      "feedId": "9c153127586e",
-      "category": "Alternative",
-      "ingestionType": "rss",
-      "sourceGroup": "rss",
-      "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-27T00:54:40.447915+00:00"
+      "scraped_at": "2026-12-27T07:21:40.830927+00:00"
     },
     {
       "id": "2da3835a397c",
@@ -506,7 +506,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-27T00:54:40.631693+00:00"
+      "scraped_at": "2026-12-27T07:21:41.000882+00:00"
     },
     {
       "id": "6f379ad77f33",
@@ -526,7 +526,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-27T00:54:40.631751+00:00"
+      "scraped_at": "2026-12-27T07:21:41.000959+00:00"
     },
     {
       "id": "ab8f58560757",
@@ -546,7 +546,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-27T00:54:40.631799+00:00"
+      "scraped_at": "2026-12-27T07:21:41.001019+00:00"
     },
     {
       "id": "52ce85a8635b",
@@ -566,7 +566,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.americanthinker.com/imported/2024-03/252901_640.jpeg",
-      "scraped_at": "2026-12-27T00:54:40.966557+00:00"
+      "scraped_at": "2026-12-27T07:21:41.165573+00:00"
     },
     {
       "id": "ccee6cb75bf3",
@@ -586,7 +586,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.americanthinker.com/ac/acvldqiq3gxgscunmy1h_640.jpg",
-      "scraped_at": "2026-12-27T00:54:40.966838+00:00"
+      "scraped_at": "2026-12-27T07:21:41.165934+00:00"
     },
     {
       "id": "edca80ee7d7c",
@@ -606,7 +606,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.americanthinker.com/mu/mukvjnimxos7s9mebsbb_640.jpg",
-      "scraped_at": "2026-12-27T00:54:40.967046+00:00"
+      "scraped_at": "2026-12-27T07:21:41.166208+00:00"
     },
     {
       "id": "983644140dac",
@@ -626,7 +626,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-27T00:54:41.365565+00:00"
+      "scraped_at": "2026-12-27T07:21:41.555462+00:00"
     },
     {
       "id": "c2a38e02f769",
@@ -646,7 +646,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-27T00:54:41.365620+00:00"
+      "scraped_at": "2026-12-27T07:21:41.555536+00:00"
     },
     {
       "id": "373547fec632",
@@ -666,18 +666,18 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-27T00:54:41.365654+00:00"
+      "scraped_at": "2026-12-27T07:21:41.555580+00:00"
     },
     {
-      "id": "513dc160ec8b",
-      "headline": "TV news hourly summary \u00b7 Dec 27, 00:03 UTC",
-      "title": "TV news hourly summary \u00b7 Dec 27, 00:03 UTC",
-      "url": "https://mastodon.archive.org/@tv/117855340758758513",
-      "link": "https://mastodon.archive.org/@tv/117855340758758513",
-      "excerpt": "Russia resumed attacks on Ukraine after a Christmas ceasefire, killing at least four and knocking out power and water in parts of Kyiv. Finland said an object it downed was likely a Russian missile; Poland reported a Russian drone breach. Hezbollah supporters blocked roads to Beirut airport amid protests. Other headlines included U.S. debate over Cuba policy, proposed AI regulation and chip-export controls, and a proposed $9,000-per-child subsidy for married stay-at-home parents.",
-      "summary": "Russia resumed attacks on Ukraine after a Christmas ceasefire, killing at least four and knocking out power and water in parts of Kyiv. Finland said an object it downed was likely a Russian missile; Poland reported a Russian drone breach. Hezbollah supporters blocked roads to Beirut airport amid protests. Other headlines included U.S. debate over Cuba policy, proposed AI regulation and chip-export controls, and a proposed $9,000-per-child subsidy for married stay-at-home parents.",
-      "relative_time": "Sun, 27 Dec 2026 00:03:04 +0000",
-      "published": "Sun, 27 Dec 2026 00:03:04 +0000",
+      "id": "380b8e8a9b00",
+      "headline": "TV news hourly summary \u00b7 Dec 27, 07:03 UTC",
+      "title": "TV news hourly summary \u00b7 Dec 27, 07:03 UTC",
+      "url": "https://mastodon.archive.org/@tv/117856992249135755",
+      "link": "https://mastodon.archive.org/@tv/117856992249135755",
+      "excerpt": "Political focus turns to the 2028 GOP race and Democratic hopes of winning the House after midterm losses. Reports say an Israeli airstrike killed a Hezbollah commander; Russia is targeting Ukraine\u2019s energy supply. Other headlines include protests in Israel, a U.S. warship off Cuba, travel disruption in northern England, likely water restrictions in England, and a second spacewalk to repair the space station.",
+      "summary": "Political focus turns to the 2028 GOP race and Democratic hopes of winning the House after midterm losses. Reports say an Israeli airstrike killed a Hezbollah commander; Russia is targeting Ukraine\u2019s energy supply. Other headlines include protests in Israel, a U.S. warship off Cuba, travel disruption in northern England, likely water restrictions in England, and a second spacewalk to repair the space station.",
+      "relative_time": "Sun, 27 Dec 2026 07:03:04 +0000",
+      "published": "Sun, 27 Dec 2026 07:03:04 +0000",
       "author": "Internet Archive TV News",
       "feed": "Internet Archive TV News (hourly summary)",
       "feedName": "Internet Archive TV News (hourly summary)",
@@ -686,20 +686,20 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "",
-      "scraped_at": "2026-12-27T00:54:41.652302+00:00"
+      "scraped_at": "2026-12-27T07:21:41.950142+00:00"
     }
   ],
   "stories": [
     {
-      "id": "e76f4ff88a85",
-      "headline": "Hezbollah's top military commander targeted in air strike, Israel says",
-      "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+      "id": "23f93e2f92de",
+      "headline": "Hezbollah's top military commander killed in Israeli air strike",
+      "title": "Hezbollah's top military commander killed in Israeli air strike",
       "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
       "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
       "excerpt": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
       "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-      "relative_time": "Sun, 27 Dec 2026 00:38:41 GMT",
-      "published": "Sun, 27 Dec 2026 00:38:41 GMT",
+      "relative_time": "Sun, 27 Dec 2026 06:48:17 GMT",
+      "published": "Sun, 27 Dec 2026 06:48:17 GMT",
       "author": "BBC World News",
       "feed": "BBC World News",
       "feedName": "BBC World News",
@@ -707,19 +707,19 @@
       "category": "Global",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f5a1/live/602de760-0171-11f2-83aa-1be806eb3ef7.jpg",
-      "scraped_at": "2026-12-27T00:54:37.816187+00:00"
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6cf/live/ce43c980-01a4-11f2-83aa-1be806eb3ef7.jpg",
+      "scraped_at": "2026-12-27T07:21:39.724935+00:00"
     },
     {
-      "id": "75ddb2e91c5a",
-      "headline": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "excerpt": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
-      "summary": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
-      "relative_time": "Sat, 26 Dec 2026 13:05:14 GMT",
-      "published": "Sat, 26 Dec 2026 13:05:14 GMT",
+      "id": "f7c0f2e3def3",
+      "headline": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+      "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+      "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+      "excerpt": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+      "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+      "relative_time": "Sun, 27 Dec 2026 00:40:13 GMT",
+      "published": "Sun, 27 Dec 2026 00:40:13 GMT",
       "author": "BBC World News",
       "feed": "BBC World News",
       "feedName": "BBC World News",
@@ -727,19 +727,19 @@
       "category": "Global",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1db7/live/5f52c010-0165-11f2-83aa-1be806eb3ef7.jpg",
-      "scraped_at": "2026-12-27T00:54:37.816230+00:00"
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bbca/live/6a21fa70-01a5-11f2-a80c-658aed1e6a74.jpg",
+      "scraped_at": "2026-12-27T07:21:39.724987+00:00"
     },
     {
-      "id": "eb3f571d3ebe",
-      "headline": "Poland says Russian drone crashed on its territory - Reuters",
-      "title": "Poland says Russian drone crashed on its territory - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQXJ1TEZQcmlIQzdIOGc4R1FPN3hJWDRBZ29pYnBNOGFwdUo3ZXl2VThLTG9rZXlyUV90c2lCUGZTckI2eVF2bXZ6V2tyVTA0M3NuMDEwSFU3TmNvcUlhTlR3cnNvX0xvOFlpN3E5NW5aRnFYbWZ0cXR5MEtkVzdBNTNyX3NrSHpCbVd6VkllVVZ1ZXFWWU9CR1BtSGtpd2I4V0xGNkZuOWJHMEhJU0F3?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQXJ1TEZQcmlIQzdIOGc4R1FPN3hJWDRBZ29pYnBNOGFwdUo3ZXl2VThLTG9rZXlyUV90c2lCUGZTckI2eVF2bXZ6V2tyVTA0M3NuMDEwSFU3TmNvcUlhTlR3cnNvX0xvOFlpN3E5NW5aRnFYbWZ0cXR5MEtkVzdBNTNyX3NrSHpCbVd6VkllVVZ1ZXFWWU9CR1BtSGtpd2I4V0xGNkZuOWJHMEhJU0F3?oc=5",
-      "excerpt": "Poland says Russian drone crashed on its territory Reuters",
-      "summary": "Poland says Russian drone crashed on its territory Reuters",
-      "relative_time": "Sat, 26 Dec 2026 21:40:08 GMT",
-      "published": "Sat, 26 Dec 2026 21:40:08 GMT",
+      "id": "71baa005c9e2",
+      "headline": "Musk says SpaceX will transfer two shares to claimed US child accounts - Reuters",
+      "title": "Musk says SpaceX will transfer two shares to claimed US child accounts - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVGZjZzRNbkh2QlVtQTVEX0NlNHBRUGk0VENmRlFnNGxkX3ZHMndVSnNudnFPME9hRzBrNF9vUnBKOXFleGVtMm1jSEJZUWJydHFTX3lfdDRKa2VaM0paY2Nhc01EQUNQTDVIUEl0cWlxUDJlM0wzRjhiR0lXeFYydDQ2bmFHUE5uZHNlRGNBMHJQb1FtR0xYT0ZLY3lIQ2w5STVSbDFZTkd3SUtKd3VQTlRSQklkTjlhb1FqTWNQLXV3cUxz?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVGZjZzRNbkh2QlVtQTVEX0NlNHBRUGk0VENmRlFnNGxkX3ZHMndVSnNudnFPME9hRzBrNF9vUnBKOXFleGVtMm1jSEJZUWJydHFTX3lfdDRKa2VaM0paY2Nhc01EQUNQTDVIUEl0cWlxUDJlM0wzRjhiR0lXeFYydDQ2bmFHUE5uZHNlRGNBMHJQb1FtR0xYT0ZLY3lIQ2w5STVSbDFZTkd3SUtKd3VQTlRSQklkTjlhb1FqTWNQLXV3cUxz?oc=5",
+      "excerpt": "Musk says SpaceX will transfer two shares to claimed US child accounts Reuters",
+      "summary": "Musk says SpaceX will transfer two shares to claimed US child accounts Reuters",
+      "relative_time": "Sun, 27 Dec 2026 02:29:10 GMT",
+      "published": "Sun, 27 Dec 2026 02:29:10 GMT",
       "author": "Reuters Top News",
       "feed": "Reuters Top News",
       "feedName": "Reuters Top News",
@@ -748,18 +748,18 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-27T00:54:38.323012+00:00"
+      "scraped_at": "2026-12-27T07:21:39.818299+00:00"
     },
     {
-      "id": "4f6561995f41",
-      "headline": "Pro-Netanyahu protesters clash with Israeli police, set fires - Reuters",
-      "title": "Pro-Netanyahu protesters clash with Israeli police, set fires - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdHdOZEZwMmJBODVsQk9XalpSd2dWa0pfOVRQM1ZueS1hT3NpU25mQzhQdGEzUDlwbTE2TXlEMDdBRVFkNThmdm55ZkF1MkhOTFZsUk9CNVpjemxsdWFRUGJhSVlCZGZobTRsXzBkX3NsYVZvcmU5MUtYQUlzSXAzYktXcVZkOUczMEtNcDN2dHEzZC1YelFYZnE0dDByejY3dXFxTzJfcHducTNILUt6emtxbWY?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdHdOZEZwMmJBODVsQk9XalpSd2dWa0pfOVRQM1ZueS1hT3NpU25mQzhQdGEzUDlwbTE2TXlEMDdBRVFkNThmdm55ZkF1MkhOTFZsUk9CNVpjemxsdWFRUGJhSVlCZGZobTRsXzBkX3NsYVZvcmU5MUtYQUlzSXAzYktXcVZkOUczMEtNcDN2dHEzZC1YelFYZnE0dDByejY3dXFxTzJfcHducTNILUt6emtxbWY?oc=5",
-      "excerpt": "Pro-Netanyahu protesters clash with Israeli police, set fires Reuters",
-      "summary": "Pro-Netanyahu protesters clash with Israeli police, set fires Reuters",
-      "relative_time": "Sat, 26 Dec 2026 22:04:44 GMT",
-      "published": "Sat, 26 Dec 2026 22:04:44 GMT",
+      "id": "21c6d41bc580",
+      "headline": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies - Reuters",
+      "title": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcDRnUXBKWExrdS1JUGRaTGJrclQyakFiUHFvTVFQYk9XT3Ntd1Q1OGlIR19UcG9xR3B4cHFnMTlhMEdoVGIwdDUyUzcybnVyNG4xT0JKbFdXek5xTkluTVJqeEJuVXRMYXRLYTlzd0NGZkp6bkhZaXBCdGhSN05VamdsWFdyNXNtVTVrUlRMaXdheG1xbHRTVnFyUkM1cDc2TzVidVctN0Q5TWdObDNpS2N2LUhNX3BpOWxDQw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcDRnUXBKWExrdS1JUGRaTGJrclQyakFiUHFvTVFQYk9XT3Ntd1Q1OGlIR19UcG9xR3B4cHFnMTlhMEdoVGIwdDUyUzcybnVyNG4xT0JKbFdXek5xTkluTVJqeEJuVXRMYXRLYTlzd0NGZkp6bkhZaXBCdGhSN05VamdsWFdyNXNtVTVrUlRMaXdheG1xbHRTVnFyUkM1cDc2TzVidVctN0Q5TWdObDNpS2N2LUhNX3BpOWxDQw?oc=5",
+      "excerpt": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies Reuters",
+      "summary": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies Reuters",
+      "relative_time": "Sun, 27 Dec 2026 00:42:33 GMT",
+      "published": "Sun, 27 Dec 2026 00:42:33 GMT",
       "author": "Reuters Top News",
       "feed": "Reuters Top News",
       "feedName": "Reuters Top News",
@@ -768,7 +768,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-27T00:54:38.323051+00:00"
+      "scraped_at": "2026-12-27T07:21:39.818350+00:00"
     },
     {
       "id": "30185fffb81a",
@@ -788,7 +788,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://i.dailymail.com/1s/2026/12/23/11/113248077-0-image-a-5_1798023615088.jpg",
-      "scraped_at": "2026-12-27T00:54:38.759660+00:00"
+      "scraped_at": "2026-12-27T07:21:40.178305+00:00"
     },
     {
       "id": "0d933e1ba2c7",
@@ -808,38 +808,38 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://i.dailymail.com/1s/2026/12/23/16/113249375-0-image-a-9_1798041861722.jpg",
-      "scraped_at": "2026-12-27T00:54:38.759721+00:00"
+      "scraped_at": "2026-12-27T07:21:40.178385+00:00"
     },
     {
-      "id": "f927bc00ca77",
-      "headline": "Arvell Reese has only gotten better during rookie season \u2014 now he can really make Giants mark",
-      "title": "Arvell Reese has only gotten better during rookie season \u2014 now he can really make Giants mark",
-      "url": "https://nypost.com/2026/12/26/sports/giants-arvell-reese-has-only-gotten-better-during-rookie-season/",
-      "link": "https://nypost.com/2026/12/26/sports/giants-arvell-reese-has-only-gotten-better-during-rookie-season/",
-      "excerpt": "Arvell Reese is the rookie wall.",
-      "summary": "Arvell Reese is the rookie wall.",
-      "relative_time": "Sat, 26 Dec 2026 19:54:05 -0500",
-      "published": "Sat, 26 Dec 2026 19:54:05 -0500",
-      "author": "Ryan Dunleavy",
+      "id": "b5c666f148e0",
+      "headline": "JD Vance\u2019s \u2018Merry Fraudmas\u2019 puts fraudsters on notice as watchdog calls out government \u2018blind eye\u2019",
+      "title": "JD Vance\u2019s \u2018Merry Fraudmas\u2019 puts fraudsters on notice as watchdog calls out government \u2018blind eye\u2019",
+      "url": "https://nypost.com/2026/12/27/us-news/jd-vances-merry-fraudmas-puts-fraudsters-on-notice-as-watchdog-calls-out-government-blind-eye/",
+      "link": "https://nypost.com/2026/12/27/us-news/jd-vances-merry-fraudmas-puts-fraudsters-on-notice-as-watchdog-calls-out-government-blind-eye/",
+      "excerpt": "In a series of posts on X, Vance showcased some of the Trump administration's biggest busts of the past year.",
+      "summary": "In a series of posts on X, Vance showcased some of the Trump administration's biggest busts of the past year.",
+      "relative_time": "Sun, 27 Dec 2026 02:18:48 -0500",
+      "published": "Sun, 27 Dec 2026 02:18:48 -0500",
+      "author": "Fox News",
       "feed": "New York Post",
       "feedName": "New York Post",
       "feedId": "f35f2eec037f",
       "category": "Global",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Flinebacker-arvell-reese-52-new-148560661.jpg?w%3D1024",
-      "scraped_at": "2026-12-27T00:54:39.620205+00:00"
+      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F2026-phoenix-arizona-vance-delivered-152682398.jpg?w%3D1024",
+      "scraped_at": "2026-12-27T07:21:40.282400+00:00"
     },
     {
-      "id": "513dc160ec8b",
-      "headline": "TV news hourly summary \u00b7 Dec 27, 00:03 UTC",
-      "title": "TV news hourly summary \u00b7 Dec 27, 00:03 UTC",
-      "url": "https://mastodon.archive.org/@tv/117855340758758513",
-      "link": "https://mastodon.archive.org/@tv/117855340758758513",
-      "excerpt": "Russia resumed attacks on Ukraine after a Christmas ceasefire, killing at least four and knocking out power and water in parts of Kyiv. Finland said an object it downed was likely a Russian missile; Poland reported a Russian drone breach. Hezbollah supporters blocked roads to Beirut airport amid protests. Other headlines included U.S. debate over Cuba policy, proposed AI regulation and chip-export controls, and a proposed $9,000-per-child subsidy for married stay-at-home parents.",
-      "summary": "Russia resumed attacks on Ukraine after a Christmas ceasefire, killing at least four and knocking out power and water in parts of Kyiv. Finland said an object it downed was likely a Russian missile; Poland reported a Russian drone breach. Hezbollah supporters blocked roads to Beirut airport amid protests. Other headlines included U.S. debate over Cuba policy, proposed AI regulation and chip-export controls, and a proposed $9,000-per-child subsidy for married stay-at-home parents.",
-      "relative_time": "Sun, 27 Dec 2026 00:03:04 +0000",
-      "published": "Sun, 27 Dec 2026 00:03:04 +0000",
+      "id": "380b8e8a9b00",
+      "headline": "TV news hourly summary \u00b7 Dec 27, 07:03 UTC",
+      "title": "TV news hourly summary \u00b7 Dec 27, 07:03 UTC",
+      "url": "https://mastodon.archive.org/@tv/117856992249135755",
+      "link": "https://mastodon.archive.org/@tv/117856992249135755",
+      "excerpt": "Political focus turns to the 2028 GOP race and Democratic hopes of winning the House after midterm losses. Reports say an Israeli airstrike killed a Hezbollah commander; Russia is targeting Ukraine\u2019s energy supply. Other headlines include protests in Israel, a U.S. warship off Cuba, travel disruption in northern England, likely water restrictions in England, and a second spacewalk to repair the space station.",
+      "summary": "Political focus turns to the 2028 GOP race and Democratic hopes of winning the House after midterm losses. Reports say an Israeli airstrike killed a Hezbollah commander; Russia is targeting Ukraine\u2019s energy supply. Other headlines include protests in Israel, a U.S. warship off Cuba, travel disruption in northern England, likely water restrictions in England, and a second spacewalk to repair the space station.",
+      "relative_time": "Sun, 27 Dec 2026 07:03:04 +0000",
+      "published": "Sun, 27 Dec 2026 07:03:04 +0000",
       "author": "Internet Archive TV News",
       "feed": "Internet Archive TV News (hourly summary)",
       "feedName": "Internet Archive TV News (hourly summary)",
@@ -848,7 +848,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "",
-      "scraped_at": "2026-12-27T00:54:41.652302+00:00"
+      "scraped_at": "2026-12-27T07:21:41.950142+00:00"
     }
   ],
   "raw_summary": "### Russia resumes strikes across Ukraine after ceasefire ends\n**Source:** BBC World News\n**Summary:** Russia has resumed missile and drone strikes across Ukraine following the expiration of a short-term ceasefire. Strikes were reported in several cities, including Zaporizhzhia, Odessa, and Kyiv, where local authorities confirmed at least one fatality and 13 injuries.\n**Key Theme:** Military Conflict\n\n---\n\n### Boko Haram kills 56 Chad soldiers near Niger border, army says\n**Source:** BBC World News\n**Summary:** At least 56 Chadian soldiers have been killed in a Boko Haram attack near the border with Niger in the Lake Chad region. The incident highlights an escalating wave of jihadist violence currently impacting several nations across West Africa.\n**Key Theme:** Terrorism / Security\n\n---\n\n### Congo says Ebola outbreak death toll tops 7,000 - Reuters\n**Source:** Reuters Top News\n**Summary:** Official reports from the Democratic Republic of Congo indicate that the death toll from the country's ongoing Ebola outbreak has passed 7,000. Health authorities continue efforts to contain the virus amid ongoing regional humanitarian challenges.\n**Key Theme:** Public Health\n\n---\n\n### Indonesia denies planning to buy S-400 air defence from Turkey - Reuters\n**Source:** Reuters Top News\n**Summary:** The Indonesian government has officially refuted claims that it intends to procure S-400 air defense systems from Turkey. The clarification follows media reports regarding potential international defense hardware acquisitions by the country.\n**Key Theme:** Defense Procurement\n\n---\n\n### Is Harry here to stay? Duke of Sussex switches his country of residence from US to UK months after shock return with family\n**Source:** Daily Mail UK\n**Summary:** Filings lodged with Companies House reveal that Prince Harry has changed his official country of residence from the United States back to the United Kingdom. The documentation update was made for his eco-travel organization, Travalyst, following his recent return to the UK with his family.\n**Key Theme:** Royal Family\n\n---\n\n### Well-rested Andy Burnham 'living his best life watching Everton' while Louise Haigh 'does the hard yards', say allies of PM's deputy in explosive claims that threaten a rift in Labour\n**Source:** Daily Mail UK\n**Summary:** Internal divisions have surfaced within the UK Labour Party following critical comments from allies of First Secretary of State Louise Haigh. Supporters of Haigh accused senior party figures of delegating major workloads while enjoying personal leisure time, signaling growing tensions within the administration.\n**Key Theme:** UK Politics\n\n---\n\n### This is what really happens with the Christmas gifts you return\n**Source:** New York Post\n**Summary:** An overview of the post-holiday retail sector details the process unwanted Christmas presents undergo after being returned by shoppers. Many returned items are sorted, resold to liquidators, and eventually purchased by secondary buyers seeking discounted goods.\n**Key Theme:** Retail / Consumer Trends\n\n---\n\n### TV news hourly summary \u00b7 Dec 26, 12:03 UTC\n**Source:** Internet Archive TV News (hourly summary)\n**Summary:** Recent global broadcasts covered Russia's renewed strikes on Ukraine following a Christmas truce, alongside U.S. plans to supply Patriot missiles to Kyiv and enforce new chip export limits despite threats of Chinese retaliation. Additional reports touched on severe winter weather, holiday gift return trends, and a judicial stay halting the planned deportation of Somali refugees.\n**Key Theme:** News Roundup",
@@ -858,5 +858,5 @@
   "data_current_html_path": "data/current/index.html",
   "archive_html_path": "output/archive/2026-12-26/index.html",
   "data_archive_html_path": "data/archive/2026-12-26/index.html",
-  "feed_hash": "2d832aa8a7d2d6189586c08050d0fdaa"
+  "feed_hash": "e1f1498942e3b8face58beceb6373f7b"
 }
