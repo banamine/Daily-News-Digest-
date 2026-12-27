@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-27",
+    "timestamp": "2026-12-27T12:39:15.360362+00:00",
+    "stories_count": 8,
+    "headlines": [
+      "Hezbollah's top military commander killed in Israeli air strike",
+      "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+      "China completes US trade barrier probes, holds back findings - Reuters",
+      "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander - Reuters",
+      "Is Harry here to stay? Duke of Sussex switches his country of residence from US to UK months after shock return with family"
+    ],
+    "archive_html_path": "data/archive/2026-12-27/index.html",
+    "data_json_path": "data/archive/2026-12-27/data.json"
+  },
+  {
     "date": "2026-12-26",
     "timestamp": "2026-12-26T12:24:34.913043+00:00",
     "stories_count": 8,
