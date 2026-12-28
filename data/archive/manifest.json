@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-28",
+    "timestamp": "2026-12-28T15:32:39.675902+00:00",
+    "stories_count": 8,
+    "headlines": [
+      "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+      "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "US attack on Cuba divides Washington's allies - Reuters",
+      "Cubans jolted out of bed by US military strikes on Havana port - Reuters",
+      "Man and girl dead as out-of-control Jet Ski smashes into holiday crowd swimming at Altona Beach in Melbourne"
+    ],
+    "archive_html_path": "data/archive/2026-12-28/index.html",
+    "data_json_path": "data/archive/2026-12-28/data.json"
+  },
+  {
     "date": "2026-12-27",
     "timestamp": "2026-12-27T12:39:15.360362+00:00",
     "stories_count": 8,
