@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Intelligence Briefing – 2026-12-29</title>
+    <style>
+        :root {
+            --bg: #0f1115;
+            --card: #1a1d24;
+            --text: #e6e8ec;
+            --muted: #9ba1ad;
+            --accent: #3b82f6;
+            --border: #2a2e38;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; padding: 2rem 1rem; }
+        .container { max-width: 960px; margin: 0 auto; }
+        header { text-align: center; margin-bottom: 2rem; padding-bottom: 1.5rem; border-bottom: 1px solid var(--border); }
+        header h1 { font-size: 2.2rem; font-weight: 800; letter-spacing: -0.5px; margin-bottom: 0.4rem; color: #ffffff; }
+        header .date { color: var(--accent); font-size: 1rem; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; }
+        
+        .hero-image { width: 100%; border-radius: 16px; overflow: hidden; margin-bottom: 2.5rem; box-shadow: 0 16px 40px rgba(0, 0, 0, 0.6); border: 1px solid var(--border); background: #0b0f19; }
+        
+        /* Flexible Photo Collage Component */
+        .collage-wrapper { position: relative; width: 100%; }
+        .collage-header-pill {
+            position: absolute; top: 14px; left: 14px; z-index: 10;
+            background: rgba(15, 23, 42, 0.88); backdrop-filter: blur(8px);
+            border: 1px solid rgba(56, 189, 248, 0.35); color: #38bdf8;
+            padding: 5px 12px; border-radius: 999px; font-size: 11px; font-weight: 800;
+            letter-spacing: 0.5px; display: flex; align-items: center; gap: 6px; box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+        }
+        .collage-container {
+            display: grid; gap: 8px; background: #090d16; padding: 8px; border-radius: 16px; min-height: 280px;
+        }
+        .collage-container.collage-count-1 { grid-template-columns: 1fr; grid-template-rows: 360px; }
+        .collage-container.collage-count-1 .hero-tile { grid-row: auto; }
+
+        .collage-container.collage-count-2 { grid-template-columns: 1fr 1fr; grid-template-rows: 320px; }
+        .collage-container.collage-count-2 .hero-tile { grid-row: auto; }
+
+        .collage-container.collage-count-3 { grid-template-columns: 1.6fr 1fr; grid-template-rows: 170px 170px; }
+        .collage-container.collage-count-3 .hero-tile { grid-row: span 2; }
+
+        .collage-container.collage-count-4 { grid-template-columns: 1.6fr 1fr 1fr; grid-template-rows: 170px 170px; }
+        .collage-container.collage-count-4 .hero-tile { grid-row: span 2; }
+        .collage-container.collage-count-4 .collage-tile:nth-child(4) { grid-column: span 2; }
+
+        .collage-container.collage-count-5 { grid-template-columns: 1.8fr 1fr 1fr; grid-template-rows: 180px 180px; }
+        .collage-container.collage-count-5 .hero-tile { grid-row: span 2; }
+
+        @media (max-width: 768px) {
+            .collage-container,
+            .collage-container.collage-count-2,
+            .collage-container.collage-count-3,
+            .collage-container.collage-count-4,
+            .collage-container.collage-count-5 {
+                grid-template-columns: 1fr; grid-template-rows: auto;
+            }
+            .collage-tile, .hero-tile { min-height: 180px; }
+        }
+        .collage-tile {
+            position: relative; border-radius: 10px; overflow: hidden; background: #131927;
+            border: 1px solid rgba(255, 255, 255, 0.08); transition: transform 0.3s ease;
+        }
+        .collage-tile.hero-tile { grid-row: span 2; }
+        .collage-tile img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.4s ease; }
+        .collage-tile:hover img { transform: scale(1.06); }
+        .collage-overlay {
+            position: absolute; inset: 0;
+            background: linear-gradient(to top, rgba(11, 15, 23, 0.95) 0%, rgba(11, 15, 23, 0.2) 60%, transparent 100%);
+            display: flex; flex-direction: column; justify-content: flex-end; padding: 12px;
+        }
+        .collage-badge {
+            align-self: flex-start; background: rgba(56, 189, 248, 0.2); color: #38bdf8;
+            border: 1px solid rgba(56, 189, 248, 0.4); font-size: 10px; font-weight: 700;
+            text-transform: uppercase; padding: 2px 8px; border-radius: 999px; margin-bottom: 6px;
+        }
+        .collage-badge.hero-badge { background: rgba(16, 185, 129, 0.2); color: #34d399; border-color: rgba(16, 185, 129, 0.4); }
+        .collage-title { color: #ffffff; font-size: 12px; font-weight: 700; line-height: 1.35; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+        .hero-tile .collage-title { font-size: 17px; }
+
+        .stories { display: flex; flex-direction: column; gap: 1.5rem; margin-bottom: 3rem; }
+        .story { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 1.5rem; }
+        .story h2 { font-size: 1.25rem; font-weight: 700; margin-bottom: 0.75rem; color: #f1f3f5; }
+        .story-body { color: var(--muted); font-size: 0.98rem; overflow-wrap: anywhere; word-break: break-word; }
+        .story h2, .mini-card h3, .mini-card p { overflow-wrap: anywhere; }
+        .container { min-width: 0; max-width: 100%; }
+        .section-title { font-size: 1.3rem; font-weight: 800; color: var(--accent); margin: 2rem 0 1rem; border-bottom: 2px solid var(--border); padding-bottom: 0.5rem; }
+        .segmented-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; margin-bottom: 2rem; }
+        .mini-card { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 1rem; }
+        .mini-card.scraped { border-left: 3px solid #8b5cf6; }
+        .mini-card.rss { border-left: 3px solid #3b82f6; }
+        .source-tag { font-size: 0.75rem; font-weight: bold; color: var(--accent); margin-bottom: 0.4rem; }
+        .mini-card h3 { font-size: 0.95rem; font-weight: 700; margin-bottom: 0.4rem; }
+        .mini-card h3 a { color: #f1f3f5; text-decoration: none; }
+        .mini-card h3 a:hover { text-decoration: underline; color: var(--accent); }
+        .mini-card p { font-size: 0.82rem; color: var(--muted); line-height: 1.4; }
+        footer { text-align: center; margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.85rem; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="date">2026-12-29</div>
+            <h1>Daily Intelligence Briefing</h1>
+        </header>
+
+        <div class="hero-image">
+            
+                
+    <div class="collage-wrapper">
+        <div class="collage-header-pill">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7"/><path d="M16 5h5v5"/><path d="m21 5-9 9"/></svg>
+            <span>Parsed Feeds Mixed Photo Collage (5 Photos)</span>
+        </div>
+        <div class="collage-container collage-count-5">
+            <div class="collage-tile hero-tile">
+                <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e046/live/4a9dc1c0-0326-11f2-a1dd-dbf9f6fdb878.jpg" alt="Democrats push war powers measure after Trump&#x27;s strikes on Cuba" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+                <div class="collage-overlay">
+                    <span class="collage-badge hero-badge">BBC World News</span>
+                    <h3 class="collage-title hero-title">Democrats push war powers measure after Trump&#x27;s strikes on Cuba</h3>
+                </div>
+            </div>
+            
+        <div class="collage-tile">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1268/live/8bb72370-0332-11f2-8a55-734c9608dc39.jpg" alt="Hasina&#x27;s foiled homecoming tests India&#x27;s gamble on Bangladesh" loading="lazy" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+            <div class="collage-overlay">
+                <span class="collage-badge">BBC World News</span>
+                <h4 class="collage-title">Hasina&#x27;s foiled homecoming tests India&#x27;s gamble on Bangladesh</h4>
+            </div>
+        </div>
+        
+        <div class="collage-tile">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2999/live/2ef568d0-02e8-11f2-b462-6bbda1ac84cb.jpg" alt="Putin admits Russian cruise missile entered Finnish airspace" loading="lazy" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+            <div class="collage-overlay">
+                <span class="collage-badge">BBC World News</span>
+                <h4 class="collage-title">Putin admits Russian cruise missile entered Finnish airspace</h4>
+            </div>
+        </div>
+        
+        <div class="collage-tile">
+            <img src="https://i.dailymail.com/1s/2026/12/29/14/113325039-0-image-a-33_1798553820811.jpg" alt="Pictured: Tennis chairman found dead in Dulwich Village - as man, 43, arrested over her &#x27;murder&#x27;" loading="lazy" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+            <div class="collage-overlay">
+                <span class="collage-badge">Daily Mail UK</span>
+                <h4 class="collage-title">Pictured: Tennis chairman found dead in Dulwich Village - as man, 43, arrested over her &#x27;murder&#x27;</h4>
+            </div>
+        </div>
+        
+        <div class="collage-tile">
+            <img src="https://i.dailymail.com/1s/2026/12/29/10/113321799-0-image-a-25_1798538906026.jpg" alt="The &#x27;unbelievably sophisticated&#x27; drones Trump claims Cuba has developed to attack US... which you can buy online for £150" loading="lazy" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+            <div class="collage-overlay">
+                <span class="collage-badge">Daily Mail UK</span>
+                <h4 class="collage-title">The &#x27;unbelievably sophisticated&#x27; drones Trump claims Cuba has developed to attack US... which you can buy online for £150</h4>
+            </div>
+        </div>
+        
+        </div>
+    </div>
+    
+            
+        </div>
+
+        <main class="stories">
+            
+        <div class="story">
+            <h2>Democrats push war powers measure after Trump&#x27;s strikes on Cuba</h2>
+            <div class="story-body"><strong>Source:</strong> BBC World News<br><strong>Summary:</strong> Top Democratic lawmakers are challenging the Trump administration&#x27;s justification for recent military strikes against Cuba. In response to the executive action, party leaders threatened to curb military funding and are pushing a war powers resolution to limit further unauthorized actions.<br><strong>Key Theme:</strong> US Politics</div>
+        </div>
+        
+        <div class="story">
+            <h2>Hasina&#x27;s foiled homecoming tests India&#x27;s gamble on Bangladesh</h2>
+            <div class="story-body"><strong>Source:</strong> BBC World News<br><strong>Summary:</strong> Former Bangladeshi Prime Minister Sheikh Hasina&#x27;s failed attempt to return home has exposed the vulnerabilities of India&#x27;s long-standing diplomatic alliance with the Awami League. The failed homecoming has intensified political friction between New Delhi and the current administration in Dhaka.<br><strong>Key Theme:</strong> International Diplomacy</div>
+        </div>
+        
+        <div class="story">
+            <h2>Pictured: Tennis chairman found dead in Dulwich Village - as man, 43, arrested over her &#x27;murder&#x27;</h2>
+            <div class="story-body"><strong>Source:</strong> Daily Mail UK<br><strong>Summary:</strong> Melanie Carew, a 69-year-old local tennis club chairman, was found dead at a residential property in Dulwich Village, London. Authorities have arrested a 43-year-old man on suspicion of murder as the investigation proceeds.<br><strong>Key Theme:</strong> UK Crime</div>
+        </div>
+        
+        <div class="story">
+            <h2>The &#x27;unbelievably sophisticated&#x27; drones Trump claims Cuba has developed to attack US... which you can buy online for £150</h2>
+            <div class="story-body"><strong>Source:</strong> Daily Mail UK<br><strong>Summary:</strong> President Trump authorized military strikes on Havana after claiming Cuba had accumulated sophisticated weapons capable of striking the United States. Scrutiny has emerged following reports that the drones highlighted in the threat assessment resemble commercially available models purchasable online for £150.<br><strong>Key Theme:</strong> Military / Defense</div>
+        </div>
+        
+        <div class="story">
+            <h2>World Cup hero Julián Quiñones’ wife’s final post before shocking death</h2>
+            <div class="story-body"><strong>Source:</strong> New York Post<br><strong>Summary:</strong> Model Ana Gabriela Amato, the wife of Mexican soccer player Julián Quiñones, has passed away unexpectedly. Her death occurred just days after she posted her final holiday message on social media.<br><strong>Key Theme:</strong> Sports / Obituary</div>
+        </div>
+        
+        <div class="story">
+            <h2>Dem Rep. Haley Stevens backs Trump’s Cuba strikes, calls on Havana to ‘disarm and stand down’</h2>
+            <div class="story-body"><strong>Source:</strong> New York Post<br><strong>Summary:</strong> Outgoing Democratic Congresswoman Haley Stevens of Michigan has publicly backed President Trump&#x27;s military strikes in Cuba, urging the Cuban government to disarm. Stevens&#x27; support comes alongside reports of her potential interest in joining the incoming administration.<br><strong>Key Theme:</strong> US Politics</div>
+        </div>
+        
+        <div class="story">
+            <h2>Cuba Cuts Ties With U.S. After Trump Strike, Suspends Deportation Flights</h2>
+            <div class="story-body"><strong>Source:</strong> 100% Fed Up<br><strong>Summary:</strong> Following targeted U.S. airstrikes, the Cuban government formally severed diplomatic relations with the United States and ordered American diplomatic staff to exit the country. Additionally, Havana suspended bilateral deportation flights for Cuban nationals previously established under migration agreements.<br><strong>Key Theme:</strong> Foreign Affairs</div>
+        </div>
+        
+        <div class="story">
+            <h2>TV news hourly summary · Dec 29, 14:03 UTC</h2>
+            <div class="story-body"><strong>Source:</strong> Internet Archive TV News (hourly summary)<br><strong>Summary:</strong> The U.S. initiated strikes targeting Cuba&#x27;s missile and drone infrastructure, causing Havana to sever diplomatic ties and order out U.S. diplomats. Globally, the military action sparked widespread protests, though some Cuban-American communities celebrated the news in Miami. Concurrently, a severe storm system impacted the U.S. East Coast, resulting in at least four deaths and over 650,000 power outages.<br><strong>Key Theme:</strong> World News</div>
+        </div>
+        
+        </main>
+
+        
+        <div class='section-title'>Global &amp; Alternative RSS Feeds</div><div class='segmented-grid'>
+            <div class='mini-card rss'>
+                <div class='source-tag'>BBC World News</div>
+                <h3><a href='https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&amp;at_campaign=rss' target='_blank' rel='noopener'>Democrats push war powers measure after Trump&#x27;s strikes on Cuba</a></h3>
+                <p>Top Democrats say they are unsatisfied with the Trump administration&#x27;s justification for the strikes and threatened to curb military funding....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>BBC World News</div>
+                <h3><a href='https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&amp;at_campaign=rss' target='_blank' rel='noopener'>Hasina&#x27;s foiled homecoming tests India&#x27;s gamble on Bangladesh</a></h3>
+                <p>Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>BBC World News</div>
+                <h3><a href='https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&amp;at_campaign=rss' target='_blank' rel='noopener'>Putin admits Russian cruise missile entered Finnish airspace</a></h3>
+                <p>The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Daily Mail UK</div>
+                <h3><a href='https://www.dailymail.com/news/article-16399151/Pensioner-dead-property-London-village-Man-arrested-murder.html?ns_mchannel=rss&amp;ns_campaign=1490&amp;ito=1490' target='_blank' rel='noopener'>Pictured: Tennis chairman found dead in Dulwich Village - as man, 43, arrested over her &#x27;murder&#x27;</a></h3>
+                <p>Melanie Carew, 69, has been named locally as the victim in the suspected murder case....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Daily Mail UK</div>
+                <h3><a href='https://www.dailymail.com/news/article-16399041/The-unbelievably-sophisticated-drones-Trump-claims-Cuba-developed-attack-US-you-buy-Amazon-50.html?ns_mchannel=rss&amp;ns_campaign=1490&amp;ito=1490' target='_blank' rel='noopener'>The &#x27;unbelievably sophisticated&#x27; drones Trump claims Cuba has developed to attack US... which you can buy online for £150</a></h3>
+                <p>President Trump ordered airstrikes on Havana on Monday after accusing Cuba of &#x27;building and storing up powerful weapons&#x27; that could &#x27;directly threaten the United States.&#x27;...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Daily Mail UK</div>
+                <h3><a href='https://www.dailymail.com/news/royals/article-16399087/chelsy-davy-hardest-year-life-frightening-diagnoses.html?ns_mchannel=rss&amp;ns_campaign=1490&amp;ito=1490' target='_blank' rel='noopener'>Chelsy Davy&#x27;s annus horribilis: Prince Harry&#x27;s ex-girlfriend reveals she&#x27;s had the &#x27;hardest year of my life&#x27; after &#x27;frightening diagnoses, uncertainty and heartbreak&#x27;</a></h3>
+                <p>Chelsy and husband, Sam Cutmore-Scott have three children - Leo, four, Chloe, two and nine-month-old Finn - and last December decided to relocate to Mauritius, where they also tied the knot....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>New York Post</div>
+                <h3><a href='https://nypost.com/2026/12/29/sports/world-cup-hero-julian-quinones-wifes-final-post-before-shocking-death/' target='_blank' rel='noopener'>World Cup hero Julián Quiñones’ wife’s final post before shocking death</a></h3>
+                <p>Ana Gabriela Amato, model and wife of Mexico soccer star Julián Quiñones, died just days after sharing her final Christmas post....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>New York Post</div>
+                <h3><a href='https://nypost.com/2026/12/29/us-news/haley-stevens-backs-trumps-cuba-strikes-calls-on-havana-to-disarm-and-stand-down/' target='_blank' rel='noopener'>Dem Rep. Haley Stevens backs Trump’s Cuba strikes, calls on Havana to ‘disarm and stand down’</a></h3>
+                <p>The outgoing Michigan congresswoman has expressed openness to serving in the Trump administration....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>New York Post</div>
+                <h3><a href='https://nypost.com/video/watch-marco-rubios-mic-drop-moment-on-military-strikes-against-cuba/' target='_blank' rel='noopener'>Watch Marco Rubio’s mic drop moment on military strikes against Cuba</a></h3>
+                <p>Secretary of State Marco Rubio described it as “intolerable” for Cuba to possess offensive weapons capable of threatening American interests, citing the island’s proximity to US shores. He also called...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>100% Fed Up</div>
+                <h3><a href='https://100percentfedup.com/cuba-cuts-ties-u-s-after-trump-strike/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=cuba-cuts-ties-u-s-after-trump-strike' target='_blank' rel='noopener'>Cuba Cuts Ties With U.S. After Trump Strike, Suspends Deportation Flights</a></h3>
+                <p>Havana told American diplomats to leave and suspended the flights that return Cuban nationals under migration agreements with the United States....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>100% Fed Up</div>
+                <h3><a href='https://100percentfedup.com/south-american-president-gives-one-word-response-after/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=south-american-president-gives-one-word-response-after' target='_blank' rel='noopener'>South American President Gives One-Word Response After President Trump’s Cuba Strike</a></h3>
+                <p>Colombia openly backed President Trump’s military action. Peru had a specific demand for Havana involving a detained opposition leader....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>100% Fed Up</div>
+                <h3><a href='https://100percentfedup.com/execute-him-elon-musk-respondsse-repeat-child/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=execute-him-elon-musk-respondsse-repeat-child' target='_blank' rel='noopener'>“Execute Him” — Elon Musk Responds to Case of Repeat Child Sex Offender Britain Ordered Deported in 2015</a></h3>
+                <p>Britain ordered him deported in 2015. Three years later, a British judge was sentencing him for another sex crime involving a young girl....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Federalist</div>
+                <h3><a href='https://thefederalist.com/2026/12/29/here-are-the-top-10-most-insufferable-people-of-2026/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=here-are-the-top-10-most-insufferable-people-of-2026' target='_blank' rel='noopener'>Here Are The Top 10 Most Insufferable People Of 2026</a></h3>
+                <p>From AOC to Talafreako, 2026 was filled with nauseatingly insufferable people, many who will come back to haunt in 2027....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Federalist</div>
+                <h3><a href='https://thefederalist.com/2026/12/29/those-massacring-nigerian-christians-are-obeying-dominant-islamic-teachings/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=those-massacring-nigerian-christians-are-obeying-dominant-islamic-teachings' target='_blank' rel='noopener'>Those Massacring Nigerian Christians Are Obeying Dominant Islamic Teachings</a></h3>
+                <p>Boko Haram and Lakurawa’s attacks suggest that Christianity is their primary target, as they view it as a Western ideology, and the West should take note....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Federalist</div>
+                <h3><a href='https://thefederalist.com/2026/12/28/fast-tracking-epstein-lawsuits-could-delay-justice-for-thousands-of-others/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=fast-tracking-epstein-lawsuits-could-delay-justice-for-thousands-of-others' target='_blank' rel='noopener'>Fast-Tracking Epstein Lawsuits Could Delay Justice For Thousands Of Others</a></h3>
+                <p>Congress’s new Epstein files law could increase litigation costs, worsen federal court backlogs, and delay justice for other crime victims....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Blaze</div>
+                <h3><a href='https://www.theblaze.com/tech/microsoft-ai-regulation' target='_blank' rel='noopener'>Another Big Tech giant joins Anthropic to urge government control over their AI</a></h3>
+                <p>Artificial intelligence has graduated from a novel piece of tech to an ongoing cyberthreat that has rocked our digital systems throughout 2026. Many AI companies have urged lawmakers to intervene, and...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Blaze</div>
+                <h3><a href='https://www.theblaze.com/shows/live-free-with-josh-howerton/why-did-paul-compare-getting-drunk-to-being-filled-with-the-holy-spirit-most-christians-miss-the-reason' target='_blank' rel='noopener'>Why did Paul compare getting drunk to being filled with the Holy Spirit? Most Christians miss the reason</a></h3>
+                <p>There’s a reason we call alcohol a “spirit” and say drunk people are “under the influence.” The apostle Paul made the connection between drunkenness and the supernatural 2,000 years ago. “There&#x27;s...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Blaze</div>
+                <h3><a href='https://www.theblaze.com/i-grew-up-on-a-dairy-farm-here-s-why-i-won-t-drink-raw-milk' target='_blank' rel='noopener'>I grew up on a dairy farm. Here&#x27;s why I won&#x27;t drink raw milk.</a></h3>
+                <p>Having grown up on a dairy farm, I find the idea of drinking unpasteurized milk, all thick and tangy with a faint aftertaste of bovine excrement, utterly revolting. Yet for millions of Americans, drin...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Hot Air</div>
+                <h3><a href='https://hotair.com/headlines/2026/12/29/air-force-drops-record-300-christmas-bundles-to-pacific-islands-n3822276' target='_blank' rel='noopener'>Air Force Drops Record 300 Christmas Bundles to Pacific Islands</a></h3>
+                <p>Air Force Drops Record 300 Christmas Bundles to Pacific Islands...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Hot Air</div>
+                <h3><a href='https://hotair.com/headlines/2026/12/29/socals-oldest-steam-powered-locomotive-relocates-to-santa-fe-n3822293' target='_blank' rel='noopener'>SoCal’s Oldest Steam-Powered Locomotive Relocates to Santa Fe</a></h3>
+                <p>SoCal’s Oldest Steam-Powered Locomotive Relocates to Santa Fe...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Hot Air</div>
+                <h3><a href='https://hotair.com/david-strom/2026/12/29/the-left-would-rather-have-elon-n3822285' target='_blank' rel='noopener'>The Left Would Rather Have Elon</a></h3>
+                <p>The Left Would Rather Have Elon...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Judicial Watch</div>
+                <h3><a href='https://www.judicialwatch.org/sues-records-democrats-participation-in-munich-security-conference/' target='_blank' rel='noopener'>Judicial Watch Sues for Records on Democrats’ Participation in Munich Security Conference</a></h3>
+                <p>(Washington, DC) – Judicial Watch announced today that it filed a Freedom of Information Act (FOIA) lawsuit against…...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Judicial Watch</div>
+                <h3><a href='https://www.judicialwatch.org/suing-over-nyc-officials-planned-iran-contacts/' target='_blank' rel='noopener'>Suing Over NYC Officials’ Planned Iran Contacts</a></h3>
+                <p>What Did the State Department Know About NYC-Iran Contacts? You deserve to know what your government knew about…...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Judicial Watch</div>
+                <h3><a href='https://www.judicialwatch.org/sues-state-dept-for-records-on-nyc-officials-planned-meeting-with-iranian-diplomat/' target='_blank' rel='noopener'>Judicial Watch Sues State Dept. for Records on NYC Officials’ Planned Meeting with Iranian Diplomat</a></h3>
+                <p>(Washington, DC) – Judicial Watch announced today that it filed a Freedom of Information Act (FOIA) lawsuit against…...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>American Thinker</div>
+                <h3><a href='https://www.americanthinker.com/articles/2026/12/are-universities-paying-a-premium-for-ideological-conformity/' target='_blank' rel='noopener'>Are Universities Paying A Premium For Ideological Conformity?</a></h3>
+                <p>Photo Credit: AI for American Thinker By Paul C. Binotto Universities complain about a shortage of qualified administrators. Perhaps they should expand their definition of diversity....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>American Thinker</div>
+                <h3><a href='https://www.americanthinker.com/articles/2026/12/globalist-elites-support-cuba-s-communist-dictatorship/' target='_blank' rel='noopener'>Globalist Elites Support Cuba’s Communist Dictatorship</a></h3>
+                <p>Photo Credit: AI for American Thinker By J.B. Shurk When globalists are mad, America is winning....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>American Thinker</div>
+                <h3><a href='https://www.americanthinker.com/articles/2026/12/yesterday-s-strike-feels-like-closure-on-some-of-cuba-s-murderous-history/' target='_blank' rel='noopener'>Yesterday’s Strike Feels Like Closure On Some of Cuba’s Murderous History</a></h3>
+                <p>Photo Credit: AI by Luis Gonzalez By Luis Gonzalez The strike was not retaliatory, but someone in Washington finally recognized that Cuba will kill Americans given the chance....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Internet Archive TV News (hourly summary)</div>
+                <h3><a href='https://mastodon.archive.org/@tv/117869968574658752' target='_blank' rel='noopener'>TV news hourly summary · Dec 29, 14:03 UTC</a></h3>
+                <p>The U.S. struck Cuba’s drone and missile program; Trump called the attacks “phase one” and said further action was possible. Cuba severed diplomatic ties and ordered U.S. diplomats out. Critics, inclu...</p>
+            </div>
+            </div>
+
+        <footer>
+            Automated Segmented Pipeline powered by HTML Scrapers, 11 Global RSS Feeds &amp; Google Gemini AI &bull; 2026-12-29
+        </footer>
+    </div>
+</body>
+</html>

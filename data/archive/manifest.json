@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-29",
+    "timestamp": "2026-12-29T14:32:38.426146+00:00",
+    "stories_count": 8,
+    "headlines": [
+      "Democrats push war powers measure after Trump's strikes on Cuba",
+      "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+      "Pictured: Tennis chairman found dead in Dulwich Village - as man, 43, arrested over her 'murder'",
+      "The 'unbelievably sophisticated' drones Trump claims Cuba has developed to attack US... which you can buy online for \u00a3150",
+      "World Cup hero Julia\u0301n Quin\u0303ones\u2019 wife\u2019s final post before shocking death"
+    ],
+    "archive_html_path": "data/archive/2026-12-29/index.html",
+    "data_json_path": "data/archive/2026-12-29/data.json"
+  },
+  {
     "date": "2026-12-28",
     "timestamp": "2026-12-28T15:32:39.675902+00:00",
     "stories_count": 8,
