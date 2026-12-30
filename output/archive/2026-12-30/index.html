@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Intelligence Briefing – 2026-12-30</title>
+    <style>
+        :root {
+            --bg: #0f1115;
+            --card: #1a1d24;
+            --text: #e6e8ec;
+            --muted: #9ba1ad;
+            --accent: #3b82f6;
+            --border: #2a2e38;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; padding: 2rem 1rem; }
+        .container { max-width: 960px; margin: 0 auto; }
+        header { text-align: center; margin-bottom: 2rem; padding-bottom: 1.5rem; border-bottom: 1px solid var(--border); }
+        header h1 { font-size: 2.2rem; font-weight: 800; letter-spacing: -0.5px; margin-bottom: 0.4rem; color: #ffffff; }
+        header .date { color: var(--accent); font-size: 1rem; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; }
+        
+        .hero-image { width: 100%; border-radius: 16px; overflow: hidden; margin-bottom: 2.5rem; box-shadow: 0 16px 40px rgba(0, 0, 0, 0.6); border: 1px solid var(--border); background: #0b0f19; }
+        
+        /* Flexible Photo Collage Component */
+        .collage-wrapper { position: relative; width: 100%; }
+        .collage-header-pill {
+            position: absolute; top: 14px; left: 14px; z-index: 10;
+            background: rgba(15, 23, 42, 0.88); backdrop-filter: blur(8px);
+            border: 1px solid rgba(56, 189, 248, 0.35); color: #38bdf8;
+            padding: 5px 12px; border-radius: 999px; font-size: 11px; font-weight: 800;
+            letter-spacing: 0.5px; display: flex; align-items: center; gap: 6px; box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+        }
+        .collage-container {
+            display: grid; gap: 8px; background: #090d16; padding: 8px; border-radius: 16px; min-height: 280px;
+        }
+        .collage-container.collage-count-1 { grid-template-columns: 1fr; grid-template-rows: 360px; }
+        .collage-container.collage-count-1 .hero-tile { grid-row: auto; }
+
+        .collage-container.collage-count-2 { grid-template-columns: 1fr 1fr; grid-template-rows: 320px; }
+        .collage-container.collage-count-2 .hero-tile { grid-row: auto; }
+
+        .collage-container.collage-count-3 { grid-template-columns: 1.6fr 1fr; grid-template-rows: 170px 170px; }
+        .collage-container.collage-count-3 .hero-tile { grid-row: span 2; }
+
+        .collage-container.collage-count-4 { grid-template-columns: 1.6fr 1fr 1fr; grid-template-rows: 170px 170px; }
+        .collage-container.collage-count-4 .hero-tile { grid-row: span 2; }
+        .collage-container.collage-count-4 .collage-tile:nth-child(4) { grid-column: span 2; }
+
+        .collage-container.collage-count-5 { grid-template-columns: 1.8fr 1fr 1fr; grid-template-rows: 180px 180px; }
+        .collage-container.collage-count-5 .hero-tile { grid-row: span 2; }
+
+        @media (max-width: 768px) {
+            .collage-container,
+            .collage-container.collage-count-2,
+            .collage-container.collage-count-3,
+            .collage-container.collage-count-4,
+            .collage-container.collage-count-5 {
+                grid-template-columns: 1fr; grid-template-rows: auto;
+            }
+            .collage-tile, .hero-tile { min-height: 180px; }
+        }
+        .collage-tile {
+            position: relative; border-radius: 10px; overflow: hidden; background: #131927;
+            border: 1px solid rgba(255, 255, 255, 0.08); transition: transform 0.3s ease;
+        }
+        .collage-tile.hero-tile { grid-row: span 2; }
+        .collage-tile img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.4s ease; }
+        .collage-tile:hover img { transform: scale(1.06); }
+        .collage-overlay {
+            position: absolute; inset: 0;
+            background: linear-gradient(to top, rgba(11, 15, 23, 0.95) 0%, rgba(11, 15, 23, 0.2) 60%, transparent 100%);
+            display: flex; flex-direction: column; justify-content: flex-end; padding: 12px;
+        }
+        .collage-badge {
+            align-self: flex-start; background: rgba(56, 189, 248, 0.2); color: #38bdf8;
+            border: 1px solid rgba(56, 189, 248, 0.4); font-size: 10px; font-weight: 700;
+            text-transform: uppercase; padding: 2px 8px; border-radius: 999px; margin-bottom: 6px;
+        }
+        .collage-badge.hero-badge { background: rgba(16, 185, 129, 0.2); color: #34d399; border-color: rgba(16, 185, 129, 0.4); }
+        .collage-title { color: #ffffff; font-size: 12px; font-weight: 700; line-height: 1.35; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+        .hero-tile .collage-title { font-size: 17px; }
+
+        .stories { display: flex; flex-direction: column; gap: 1.5rem; margin-bottom: 3rem; }
+        .story { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 1.5rem; }
+        .story h2 { font-size: 1.25rem; font-weight: 700; margin-bottom: 0.75rem; color: #f1f3f5; }
+        .story-body { color: var(--muted); font-size: 0.98rem; overflow-wrap: anywhere; word-break: break-word; }
+        .story h2, .mini-card h3, .mini-card p { overflow-wrap: anywhere; }
+        .container { min-width: 0; max-width: 100%; }
+        .section-title { font-size: 1.3rem; font-weight: 800; color: var(--accent); margin: 2rem 0 1rem; border-bottom: 2px solid var(--border); padding-bottom: 0.5rem; }
+        .segmented-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; margin-bottom: 2rem; }
+        .mini-card { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 1rem; }
+        .mini-card.scraped { border-left: 3px solid #8b5cf6; }
+        .mini-card.rss { border-left: 3px solid #3b82f6; }
+        .source-tag { font-size: 0.75rem; font-weight: bold; color: var(--accent); margin-bottom: 0.4rem; }
+        .mini-card h3 { font-size: 0.95rem; font-weight: 700; margin-bottom: 0.4rem; }
+        .mini-card h3 a { color: #f1f3f5; text-decoration: none; }
+        .mini-card h3 a:hover { text-decoration: underline; color: var(--accent); }
+        .mini-card p { font-size: 0.82rem; color: var(--muted); line-height: 1.4; }
+        footer { text-align: center; margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.85rem; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="date">2026-12-30</div>
+            <h1>Daily Intelligence Briefing</h1>
+        </header>
+
+        <div class="hero-image">
+            
+                
+    <div class="collage-wrapper">
+        <div class="collage-header-pill">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7"/><path d="M16 5h5v5"/><path d="m21 5-9 9"/></svg>
+            <span>Parsed Feeds Mixed Photo Collage (5 Photos)</span>
+        </div>
+        <div class="collage-container collage-count-5">
+            <div class="collage-tile hero-tile">
+                <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4135/live/e883eea0-044d-11f2-857b-116d6e26972c.jpg" alt="Trump says US talking to Cuba &#x27;on daily basis&#x27; after strikes" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+                <div class="collage-overlay">
+                    <span class="collage-badge hero-badge">BBC World News</span>
+                    <h3 class="collage-title hero-title">Trump says US talking to Cuba &#x27;on daily basis&#x27; after strikes</h3>
+                </div>
+            </div>
+            
+        <div class="collage-tile">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/47a5/live/194ac520-03d3-11f2-9789-d34d7df2383c.jpg" alt="Cubans tell of anxiety and fears over what could follow US strikes" loading="lazy" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+            <div class="collage-overlay">
+                <span class="collage-badge">BBC World News</span>
+                <h4 class="collage-title">Cubans tell of anxiety and fears over what could follow US strikes</h4>
+            </div>
+        </div>
+        
+        <div class="collage-tile">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a5e/live/7e0d7a90-043f-11f2-867a-3f6d23f2a099.jpg" alt="Russia and Ukraine carry out deadly strikes ahead of new year ceasefire" loading="lazy" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+            <div class="collage-overlay">
+                <span class="collage-badge">BBC World News</span>
+                <h4 class="collage-title">Russia and Ukraine carry out deadly strikes ahead of new year ceasefire</h4>
+            </div>
+        </div>
+        
+        <div class="collage-tile">
+            <img src="https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Pope Leo calls for &#x27;sincere and constructive&#x27; US-Cuba talks after airstrikes - Reuters" loading="lazy" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+            <div class="collage-overlay">
+                <span class="collage-badge">Reuters Top News</span>
+                <h4 class="collage-title">Pope Leo calls for &#x27;sincere and constructive&#x27; US-Cuba talks after airstrikes - Reuters</h4>
+            </div>
+        </div>
+        
+        <div class="collage-tile">
+            <img src="https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Turkey says its Russian S-400 defence systems have left the country - Reuters" loading="lazy" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+            <div class="collage-overlay">
+                <span class="collage-badge">Reuters Top News</span>
+                <h4 class="collage-title">Turkey says its Russian S-400 defence systems have left the country - Reuters</h4>
+            </div>
+        </div>
+        
+        </div>
+    </div>
+    
+            
+        </div>
+
+        <main class="stories">
+            
+        <div class="story">
+            <h2>Trump says US talking to Cuba &#x27;on daily basis&#x27; after strikes</h2>
+            <div class="story-body"><strong>Source:</strong> BBC World News<br><strong>Summary:</strong> Following recent U.S. military strikes on Cuba, President Donald Trump stated that discussions between Washington and Havana are occurring daily. The action has generated widespread international criticism, including from UN Secretary-General António Guterres, who stated the strikes violated international law. The U.S. continues to defend its military actions amid rising diplomatic backlash.<br><strong>Key Theme:</strong> International Relations</div>
+        </div>
+        
+        <div class="story">
+            <h2>Cubans tell of anxiety and fears over what could follow US strikes</h2>
+            <div class="story-body"><strong>Source:</strong> BBC World News<br><strong>Summary:</strong> Residents across Cuba are expressing intense worry and uncertainty following a U.S. airstrike targeting a shipyard in Havana. Citizens fear the potential for escalating military conflict, economic fallout, or further instability. The attack has heightened tension throughout the island nation as locals wait to see how both governments respond.<br><strong>Key Theme:</strong> Public Crisis</div>
+        </div>
+        
+        <div class="story">
+            <h2>Pope Leo calls for &#x27;sincere and constructive&#x27; US-Cuba talks after airstrikes</h2>
+            <div class="story-body"><strong>Source:</strong> Reuters Top News<br><strong>Summary:</strong> Pope Leo has urged leaders from the United States and Cuba to engage in &quot;sincere and constructive&quot; dialogue following recent U.S. airstrikes. The Vatican expressed deep concern over the sudden escalation in hostilities in the region. The Pope called on both nations to prioritize diplomatic solutions to prevent further military action.<br><strong>Key Theme:</strong> Vatican Diplomacy</div>
+        </div>
+        
+        <div class="story">
+            <h2>Turkey says its Russian S-400 defence systems have left the country</h2>
+            <div class="story-body"><strong>Source:</strong> Reuters Top News<br><strong>Summary:</strong> Turkish officials confirmed that Russian-made S-400 missile defense systems previously deployed in the country have departed. The acquisition of these defense systems had long been a major point of friction between Turkey and its NATO allies, particularly the United States. Further details regarding the relocation or ultimate destination of the hardware were not immediately disclosed.<br><strong>Key Theme:</strong> Defense / Military</div>
+        </div>
+        
+        <div class="story">
+            <h2>Girl, 15, who bravely refused to marry 70-year-old Taliban commander is seriously ill after two years in hell-hole Afghanistan prison</h2>
+            <div class="story-body"><strong>Source:</strong> Daily Mail UK<br><strong>Summary:</strong> Bibi Sediqa, a 15-year-old Afghan girl imprisoned for refusing a forced marriage to a 70-year-old Taliban commander, is reportedly gravely ill. She was handed a five-year prison sentence in 2024 after defying the commander&#x27;s orders. Her situation highlights growing international distress over human rights abuses and the treatment of women under Taliban rule.<br><strong>Key Theme:</strong> Human Rights</div>
+        </div>
+        
+        <div class="story">
+            <h2>Brazilian footballer is confirmed dead by police: Neymar&#x27;s team-mate killed in tragic speedboat accident which also claimed the lives of his baby son, mother and nanny</h2>
+            <div class="story-body"><strong>Source:</strong> Daily Mail UK<br><strong>Summary:</strong> Police in Brazil have confirmed the death of 25-year-old professional footballer Diógenes Vinícius da Silva after a fatal speedboat accident. The crash also claimed the lives of his infant son, his mother, and a family nanny. The news prompted widespread mourning and tributes from teammates and the global sports community.<br><strong>Key Theme:</strong> Tragedy / Sports</div>
+        </div>
+        
+        <div class="story">
+            <h2>Brazilian soccer star Diógenes Vinicius dead at 25 after boating accident that killed his infant, mom</h2>
+            <div class="story-body"><strong>Source:</strong> New York Post<br><strong>Summary:</strong> Santos goalkeeper Diógenes Vinícius, aged 25, has died following a boating accident off the coast of Brazil. The disaster resulted in four total fatalities, including the player&#x27;s young child and mother. Authorities confirmed the deaths after search and recovery operations concluded.<br><strong>Key Theme:</strong> Tragedy / Sports</div>
+        </div>
+        
+        <div class="story">
+            <h2>TV news hourly summary · Dec 30, 13:03 UTC</h2>
+            <div class="story-body"><strong>Source:</strong> Internet Archive TV News<br><strong>Summary:</strong> The Trump administration continues to defend military strikes on Cuba despite international condemnation, prompting Cuba to declare combat readiness and U.S. Democrats to plan a War Powers vote. Separately, Russian strikes targeting Ukraine cut power across regions ahead of a proposed ceasefire, while severe storms in California forced localized evacuations. Authorities in major U.S. cities have also heightened security protocols leading into New Year’s Eve.<br><strong>Key Theme:</strong> World News</div>
+        </div>
+        
+        </main>
+
+        
+        <div class='section-title'>Global &amp; Alternative RSS Feeds</div><div class='segmented-grid'>
+            <div class='mini-card rss'>
+                <div class='source-tag'>BBC World News</div>
+                <h3><a href='https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&amp;at_campaign=rss' target='_blank' rel='noopener'>Trump says US talking to Cuba &#x27;on daily basis&#x27; after strikes</a></h3>
+                <p>The attack has drawn international criticism, with UN chief Guterres saying it was in &quot;violation of international law&quot;....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>BBC World News</div>
+                <h3><a href='https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&amp;at_campaign=rss' target='_blank' rel='noopener'>Cubans tell of anxiety and fears over what could follow US strikes</a></h3>
+                <p>The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>BBC World News</div>
+                <h3><a href='https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&amp;at_campaign=rss' target='_blank' rel='noopener'>Russia and Ukraine carry out deadly strikes ahead of new year ceasefire</a></h3>
+                <p>The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Reuters Top News</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMiuAFBVV95cUxQLUVCWFNfVlV5bDJOX1lyQ3ZpU2dTX0J3ZFZ0Z2I5cVc0SFFROHdfYUxuNWp2RFB5RFJ3R1I0VkJ2UmU2aWZrV1liRWhBNnlpb2JnNEhNcTlhNlJzRHpKQjZ1bGI4VC1lVFYwc2RCdHZ2MkhCQTZ2VzU3bFh1UU9qR2drVW1GWFVZZW5lNVRQeGw0Z0FmU3NpQjhXcTQ1RFNLcUVHYnJSS1l5V0dKQ0JYMHQ0NVpPZ05C?oc=5' target='_blank' rel='noopener'>Pope Leo calls for &#x27;sincere and constructive&#x27; US-Cuba talks after airstrikes - Reuters</a></h3>
+                <p>Pope Leo calls for &#x27;sincere and constructive&#x27; US-Cuba talks after airstrikes Reuters...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Reuters Top News</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM1VoRVRwMmNGX0U4ZVhSTy1YelUzcUN0ajN6WndZemNvWEdLQzdlU1g5anlMOEVmSjItRDRlTDVXTzZ0dHhnR1A0OFAxWDRjaVJqRGdmelQwWnI0RFJ3eUFNR0RFdm8zQWt5VzlOQm1fX3hTSVBIeU4zbGYxb3cyMzE3Qm5XNVFkWjRySFJoTU1iLTR3MmwtS1JDUHUzQWNVRk9RT2lLVUw3Yy16NV9kcmhYbENKZ1lD?oc=5' target='_blank' rel='noopener'>Turkey says its Russian S-400 defence systems have left the country - Reuters</a></h3>
+                <p>Turkey says its Russian S-400 defence systems have left the country Reuters...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Reuters Top News</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMiwAFBVV95cUxONTc4dkRfNFN5N2h4cDR2WjQ3MWg3WEk4cVBKaFZFYWM5RTktVzNrWDE5d2l3bjlhdWlhM1hETmN0OGNvRElma0pOZFFVamJOUlRIS1VqUlMxbVFhNnlON0hOYXdzSjExRjVNU2lQR2tpTW5GaU1TRTFoVnRKX3V4N3dLOU82V08wRkVsdzctVGxaVVJ5SmVxU3RrenBrYk1aYTdKRTNGaGNYeGt4RExCWXNqa2Zsd3dtbXFDTkVIeG4?oc=5' target='_blank' rel='noopener'>UAE orders trial of flydubai co-pilot over suicide crash plan in Israel - Reuters</a></h3>
+                <p>UAE orders trial of flydubai co-pilot over suicide crash plan in Israel Reuters...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Daily Mail UK</div>
+                <h3><a href='https://www.dailymail.com/news/article-16399743/Girl-marry-Taliban-commander-ill-hell-Afghanistan-prison.html?ns_mchannel=rss&amp;ns_campaign=1490&amp;ito=1490' target='_blank' rel='noopener'>Girl, 15, who bravely refused to marry 70-year-old Taliban commander is seriously ill after two years in hell-hole Afghanistan prison</a></h3>
+                <p>Bibi Sediqa (pictured) was handed a brutal five-year sentence in 2024 for defying orders to marry 70-year-old Mawlawi Khodai Nazar, an influential commander in Afghanistan....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Daily Mail UK</div>
+                <h3><a href='https://www.dailymail.com/sport/football/article-16401027/Brazilian-soccer-star-Diogenes-missing-horrifying-boat-accident-teammate-Neymar-pleads-miracle.html?ns_mchannel=rss&amp;ns_campaign=1490&amp;ito=1490' target='_blank' rel='noopener'>Brazilian footballer is confirmed dead by police: Neymar&#x27;s team-mate killed in tragic speedboat accident which also claimed the lives of his baby son, mother and nanny</a></h3>
+                <p>Police in Brazil have confirmed the death of footballer Diogenes Vinicius da Silva, aged 25, after the speedboat accident which also killed his baby, mother and a nanny....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Daily Mail UK</div>
+                <h3><a href='https://www.dailymail.com/news/article-16401447/Kremlin-threatens-destroy-Elon-Musk-Starlink-satellites.html?ns_mchannel=rss&amp;ns_campaign=1490&amp;ito=1490' target='_blank' rel='noopener'>Kremlin &#x27;threatens to destroy Elon Musk&#x27;s Starlink satellites if Ukraine continues to use them to strike Russian troops&#x27;</a></h3>
+                <p>Earlier this year Moscow officials are said to have warned the billionaire that if Kyiv continued to launch strikes using Starlink&#x27;s technology, they could become legitimate targets....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>New York Post</div>
+                <h3><a href='https://nypost.com/2026/12/30/sports/brazilian-soccer-star-diogenes-vinicius-dead-at-25-after-boating-accident-that-killed-his-infant-mom/' target='_blank' rel='noopener'>Brazilian soccer star Diógenes Vinicius dead at 25 after boating accident that killed his infant, mom</a></h3>
+                <p>Santos goalkeeper Diógenes Vinicius has died following a boating accident that killed three other people....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>New York Post</div>
+                <h3><a href='https://nypost.com/2026/12/30/lifestyle/table-for-none-the-seven-iconic-restaurant-chains-shutting-down-in-2026/' target='_blank' rel='noopener'>Table for none! These 7 iconic restaurant chains shut down in 2026</a></h3>
+                <p>Pizza Hut, Hooters, and more beloved food chains were hit hard this year....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>New York Post</div>
+                <h3><a href='https://pagesix.com/2026/12/30/celebrity-news/clint-eastwoods-ex-wife-dina-ruiz-reflects-on-18-year-marriage-to-late-actor-in-emotional-tribute/' target='_blank' rel='noopener'>Clint Eastwood’s ex-wife Dina Ruiz reflects on ‘magical’ 18-year marriage to late actor in emotional tribute: ‘You’ll live on forever’</a></h3>
+                <p>&quot;I think a lot of us thought Clint would never leave. I’m one of them,&quot; the &quot;Gran Torino&quot; star&#x27;s second ex-wife wrote on Instagram....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>100% Fed Up</div>
+                <h3><a href='https://100percentfedup.com/watch-president-trump-delivers-blunt-message-world-leaders/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=watch-president-trump-delivers-blunt-message-world-leaders' target='_blank' rel='noopener'>WATCH: President Trump Delivers a Blunt Message to World Leaders After U.N. Showdown Over Cuba</a></h3>
+                <p>Hours after Cuba took its case to the U.N. Security Council, President Trump addressed leaders from across the hemisphere at Mar-a-Lago....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>100% Fed Up</div>
+                <h3><a href='https://100percentfedup.com/cnns-dana-bash-takes-aim-white-house-reporters/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=cnns-dana-bash-takes-aim-white-house-reporters' target='_blank' rel='noopener'>CNN’s Dana Bash Takes Aim At White House Reporters In Interview With Ana Navarro</a></h3>
+                <p>Ana Navarro suggested reporters walk out of the Oval Office. Dana Bash explained why she doubts the whole press pool would follow....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>100% Fed Up</div>
+                <h3><a href='https://100percentfedup.com/watch-colombias-ambassador-delivers-warning-directly-cuba-u/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=watch-colombias-ambassador-delivers-warning-directly-cuba-u' target='_blank' rel='noopener'>WATCH: Colombia’s Ambassador Delivers A Warning Directly To Cuba At The U.N.</a></h3>
+                <p>Colombia’s Mauricio Gaona took the floor at the U.N. Security Council and challenged Cuba’s ambassador. Mike Waltz thanked him for speaking up....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Federalist</div>
+                <h3><a href='https://thefederalist.com/2026/12/30/report-smuggling-identity-theft-and-fraud-are-routine-for-illegal-aliens/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=report-smuggling-identity-theft-and-fraud-are-routine-for-illegal-aliens' target='_blank' rel='noopener'>Report: Smuggling, Identity Theft, And Fraud Are Routine For Illegal Aliens</a></h3>
+                <p>The idea that offenses associated with illegal immigration are nonexistent or relatively harmless is false....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Federalist</div>
+                <h3><a href='https://thefederalist.com/2026/12/30/the-federalist-staffs-2026-winners-and-losers-of-the-year/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=the-federalist-staffs-2026-winners-and-losers-of-the-year' target='_blank' rel='noopener'>The Federalist Staff’s 2026 Winners And Losers Of The Year</a></h3>
+                <p>From winners like Justice Alito and Ella Langley to losers like John Cornyn and the rest of the Senate GOP, here are The Federalist Staff’s picks for 2026....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Federalist</div>
+                <h3><a href='https://thefederalist.com/2026/12/29/here-are-the-top-10-most-insufferable-people-of-2026/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=here-are-the-top-10-most-insufferable-people-of-2026' target='_blank' rel='noopener'>Here Are The Top 10 Most Insufferable People Of 2026</a></h3>
+                <p>From AOC to Talafreako, 2026 was filled with nauseatingly insufferable people, many who will come back to haunt in 2027....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Blaze</div>
+                <h3><a href='https://www.theblaze.com/news/epa-methane-repeal-deaths' target='_blank' rel='noopener'>New study says thousands will die due to EPA’s proposed oil and gas policy — but don&#x27;t be fooled</a></h3>
+                <p>The Environmental Protection Agency in October proposed to roll back restrictive Biden-era regulations on methane gas and other air pollutants that cause “climate change.” Naturally, the left isn’t ha...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Blaze</div>
+                <h3><a href='https://www.theblaze.com/shows/making-the-argument-with-nick-freitas/socialism-promises-a-better-life-so-why-are-canada-s-euthanasia-deaths-soaring-nick-freitas-has-a-disturbing-theory' target='_blank' rel='noopener'>​Socialism promises a better life, so why are Canada&#x27;s euthanasia deaths soaring? Nick Freitas has a disturbing theory​</a></h3>
+                <p>Proponents of socialism swear up and down that the system is both morally and economically superior by making basic needs accessible to all people regardless of socioeconomic status while cutting cost...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Blaze</div>
+                <h3><a href='https://www.theblaze.com/congress-just-failed-to-save-am-radio-in-your-car' target='_blank' rel='noopener'>Congress just failed to save AM radio in your car</a></h3>
+                <p>The Senate went home for Christmas without voting on a bipartisan bill that would have kept AM radio in American cars. The House passed the AM Radio for Every Vehicle Act by voice vote on Sept. 15. Th...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Hot Air</div>
+                <h3><a href='https://hotair.com/headlines/2026/12/30/resurfaced-report-exposes-cubas-decades-long-us-espionage-links-to-terror-guerrilla-warfare-n3822327' target='_blank' rel='noopener'>Resurfaced Report Exposes Cuba&#x27;s Decades-Long US Espionage, Links to Terror, Guerrilla Warfare</a></h3>
+                <p>Resurfaced Report Exposes Cuba&#x27;s Decades-Long US Espionage, Links to Terror, Guerrilla Warfare...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Hot Air</div>
+                <h3><a href='https://hotair.com/david-strom/2026/12/30/the-globalists-vs-the-realists-on-cuba-n3822322' target='_blank' rel='noopener'>The Globalists vs the Realists on Cuba</a></h3>
+                <p>The Globalists vs the Realists on Cuba...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Hot Air</div>
+                <h3><a href='https://hotair.com/ed-morrissey/2026/12/29/tuesdays-final-word-n3822309' target='_blank' rel='noopener'>Tuesday&#x27;s Final Word</a></h3>
+                <p>Tuesday&#x27;s Final Word...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Judicial Watch</div>
+                <h3><a href='https://www.judicialwatch.org/sues-records-cia-briefing-hunter-bidens-financial-backer/' target='_blank' rel='noopener'>Judicial Watch Sues for Records of CIA Briefing on Hunter Biden’s Financial Backer</a></h3>
+                <p>(Washington, DC) – Judicial Watch announced today that it filed a Freedom of Information Act (FOIA) lawsuit against…...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Judicial Watch</div>
+                <h3><a href='https://www.judicialwatch.org/sues-records-democrats-participation-in-munich-security-conference/' target='_blank' rel='noopener'>Judicial Watch Sues for Records on Democrats’ Participation in Munich Security Conference</a></h3>
+                <p>(Washington, DC) – Judicial Watch announced today that it filed a Freedom of Information Act (FOIA) lawsuit against…...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Judicial Watch</div>
+                <h3><a href='https://www.judicialwatch.org/suing-over-nyc-officials-planned-iran-contacts/' target='_blank' rel='noopener'>Suing Over NYC Officials’ Planned Iran Contacts</a></h3>
+                <p>What Did the State Department Know About NYC-Iran Contacts? You deserve to know what your government knew about…...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>American Thinker</div>
+                <h3><a href='https://www.americanthinker.com/articles/2026/12/the-dems-favorite-red-herring-swims-to-havana/' target='_blank' rel='noopener'>The Dems’ Favorite Red Herring Swims To Havana</a></h3>
+                <p>Photo Credit: AI for American Thinker By Daniel Winston Strangely, over the last several decades, the actionable risk to the United States from foreign countries only exists when a Democrat is in the ...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>American Thinker</div>
+                <h3><a href='https://www.americanthinker.com/articles/2026/12/these-days-in-europe-work-depends-on-the-weather/' target='_blank' rel='noopener'>These Days In Europe, Work Depends On The Weather</a></h3>
+                <p>Photo Credit: AI for American Thinker By Allan J. Feifer Europe spent thousands of years freeing mankind from Nature’s whims. Today, a German steelworker is again as subject to those whims as a mediev...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>American Thinker</div>
+                <h3><a href='https://www.americanthinker.com/articles/2026/12/america-s-first-salute/' target='_blank' rel='noopener'>America’s First Salute</a></h3>
+                <p>Photo Credit: Waving American flag against light blue sky pixabay video screenshot By Sloan Oliver Everyone knows about the Declaration of Independence. But even history buffs might have overlooked wh...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Epoch Times</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMifEFVX3lxTE5sQ3M3ZTFkX19VVEFHSHNEX1BmTmZTZzlkemFnVUZfVjBja010TlFJTmIzaU1IU1BlZVRXRU1vemVIREhQeTNpZktjdEFjeGVCS0R3cXRrYVdkZ3VGRXBteUNHeTZ2UklaaWlpTnk5dEJSbF9wOWJvMFhRVjc?oc=5' target='_blank' rel='noopener'>Spot the Difference Daily- Play Now online &amp; 100% Free - The Epoch Times</a></h3>
+                <p>Spot the Difference Daily- Play Now online &amp; 100% Free The Epoch Times...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Epoch Times</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ZWFMxWlpDRlozcDR3T0RMNV94THJQbmRtYjAwY3JfSTZzZnAyZE5YU2lsQVczRHVvcUFOeng2ZktFa1RjeTlUVEJkOGoyUVFoY3YySFpmZXdBOXo4MU40NE9kUW8?oc=5' target='_blank' rel='noopener'>Subscribe to The Epoch Times - The Epoch Times</a></h3>
+                <p>Subscribe to The Epoch Times The Epoch Times...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Epoch Times</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMiREFVX3lxTFBSU2dZLXZaX21HbzlKWGxkWnM1eEQwNEZ3VE4xUkJFWFJWSkJ3d0pSY2c4MTBKZXctUXdyWWdicWJQaklP?oc=5' target='_blank' rel='noopener'>The Epoch Times | Breaking News, Latest News, World News and Videos - The Epoch Times</a></h3>
+                <p>The Epoch Times | Breaking News, Latest News, World News and Videos The Epoch Times...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Internet Archive TV News (hourly summary)</div>
+                <h3><a href='https://mastodon.archive.org/@tv/117875394860754902' target='_blank' rel='noopener'>TV news hourly summary · Dec 30, 13:03 UTC</a></h3>
+                <p>The Trump administration defended U.S. strikes on Cuba as global backlash grew; the U.N. called them illegal, Cuba declared combat readiness, and Democrats planned a war-powers vote. Trump said talks ...</p>
+            </div>
+            </div>
+
+        <footer>
+            Automated Segmented Pipeline powered by HTML Scrapers, 11 Global RSS Feeds &amp; Google Gemini AI &bull; 2026-12-30
+        </footer>
+    </div>
+</body>
+</html>
