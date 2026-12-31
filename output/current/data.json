@@ -1,11 +1,11 @@
 {
-  "last_updated": "2026-12-31T13:53:04.012207+00:00",
+  "last_updated": "2026-12-31T15:25:20.748693+00:00",
   "source": "https://www.alexjoneslive.com/",
   "date": "2026-12-31",
-  "stories_hash": "f9cd4469a9be48645304b2063e136b43",
+  "stories_hash": "8a81a40c111dc619897926866d162af7",
   "stories_count": 8,
   "scraped_articles_count": 0,
-  "rss_articles_count": 33,
+  "rss_articles_count": 34,
   "scraped_articles": [],
   "rss_feeds_articles": [
     {
@@ -25,8 +25,8 @@
       "category": "Global",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c89f/live/504ecea0-04f4-11f2-b114-f7f97bf34b2c.jpg",
-      "scraped_at": "2026-12-31T13:52:54.496665+00:00"
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f470/live/ad91b410-0526-11f2-857b-116d6e26972c.jpg",
+      "scraped_at": "2026-12-31T15:25:16.660380+00:00"
     },
     {
       "id": "05988d986158",
@@ -46,18 +46,18 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a4f0/live/76616030-0512-11f2-857b-116d6e26972c.jpg",
-      "scraped_at": "2026-12-31T13:52:54.496723+00:00"
+      "scraped_at": "2026-12-31T15:25:16.660433+00:00"
     },
     {
-      "id": "3157ef43a8e6",
-      "headline": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
-      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
+      "id": "b8fc7ffca667",
+      "headline": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
       "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
       "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "excerpt": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
-      "summary": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
-      "relative_time": "Thu, 31 Dec 2026 11:25:36 GMT",
-      "published": "Thu, 31 Dec 2026 11:25:36 GMT",
+      "excerpt": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
+      "summary": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
+      "relative_time": "Thu, 31 Dec 2026 14:55:56 GMT",
+      "published": "Thu, 31 Dec 2026 14:55:56 GMT",
       "author": "BBC World News",
       "feed": "BBC World News",
       "feedName": "BBC World News",
@@ -66,7 +66,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
-      "scraped_at": "2026-12-31T13:52:54.496765+00:00"
+      "scraped_at": "2026-12-31T15:25:16.660475+00:00"
     },
     {
       "id": "d46a6c44b01c",
@@ -86,18 +86,18 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-31T13:52:54.984870+00:00"
+      "scraped_at": "2026-12-31T15:25:16.809207+00:00"
     },
     {
-      "id": "e4e0c5d10295",
-      "headline": "BMW, Toyota and Mercedes-Benz set to recall over 900,000 vehicles in China over safety risks - Reuters",
-      "title": "BMW, Toyota and Mercedes-Benz set to recall over 900,000 vehicles in China over safety risks - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVHB5T0FRTm4zYXJpdHY4d3FZcGh1N2E0SC1FV2FCZXk3N0VHYkNVWmlGS0taVWNTWUx5WmxmZGlWemwwbVZyYjdBNTN1cnZHeFRZRVB2SkloVi1BaFBUUFM4NFNHTzdJOVFTVm51bUdBb3JNUWkySld6OEwtbFJHaW16V0xZcGd1ZWxub3AxcHNnRnNGLVpQRVpjLS1vaXY2eVowak1Mc1lxWi04clowdTNyeDJiTTM4YlM2RTh1NWFMZjF0MXNuek5wSF9Vdw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVHB5T0FRTm4zYXJpdHY4d3FZcGh1N2E0SC1FV2FCZXk3N0VHYkNVWmlGS0taVWNTWUx5WmxmZGlWemwwbVZyYjdBNTN1cnZHeFRZRVB2SkloVi1BaFBUUFM4NFNHTzdJOVFTVm51bUdBb3JNUWkySld6OEwtbFJHaW16V0xZcGd1ZWxub3AxcHNnRnNGLVpQRVpjLS1vaXY2eVowak1Mc1lxWi04clowdTNyeDJiTTM4YlM2RTh1NWFMZjF0MXNuek5wSF9Vdw?oc=5",
-      "excerpt": "BMW, Toyota and Mercedes-Benz set to recall over 900,000 vehicles in China over safety risks Reuters",
-      "summary": "BMW, Toyota and Mercedes-Benz set to recall over 900,000 vehicles in China over safety risks Reuters",
-      "relative_time": "Thu, 31 Dec 2026 10:41:43 GMT",
-      "published": "Thu, 31 Dec 2026 10:41:43 GMT",
+      "id": "54240b2ee751",
+      "headline": "World to welcome 2027 with fireworks and hopes for peace - Reuters",
+      "title": "World to welcome 2027 with fireworks and hopes for peace - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc0RpUWRZQnFYUTN5ckNGdElDWGREaFFYUy1KZnJiS1JCTlBpSlJoR2Z0MUpaU2FiQnloMjFYZ0FZY2ZZbkVPQ1RfQmJOdmU0NU1SWjRibXR1a3pJYXNLYVdNcHdrZXk2amMwWWJTVXFWUmZGVS1FczRKWG1wSGowNkhXRkY3NzI5UldxVThwM0s5cVV5ajFfeA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc0RpUWRZQnFYUTN5ckNGdElDWGREaFFYUy1KZnJiS1JCTlBpSlJoR2Z0MUpaU2FiQnloMjFYZ0FZY2ZZbkVPQ1RfQmJOdmU0NU1SWjRibXR1a3pJYXNLYVdNcHdrZXk2amMwWWJTVXFWUmZGVS1FczRKWG1wSGowNkhXRkY3NzI5UldxVThwM0s5cVV5ajFfeA?oc=5",
+      "excerpt": "World to welcome 2027 with fireworks and hopes for peace Reuters",
+      "summary": "World to welcome 2027 with fireworks and hopes for peace Reuters",
+      "relative_time": "Thu, 31 Dec 2026 14:31:27 GMT",
+      "published": "Thu, 31 Dec 2026 14:31:27 GMT",
       "author": "Reuters Top News",
       "feed": "Reuters Top News",
       "feedName": "Reuters Top News",
@@ -106,18 +106,18 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-31T13:52:54.984933+00:00"
+      "scraped_at": "2026-12-31T15:25:16.809252+00:00"
     },
     {
-      "id": "eb149f873264",
-      "headline": "Xi says China attains year's major economic goals, expects growth of about 4.6% - Reuters",
-      "title": "Xi says China attains year's major economic goals, expects growth of about 4.6% - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUWZtNlV1eHgtcUhneGxSdzRmNnRnRkNGdHZKUjMwUGUzU2lKMHFWLXMwdFRvZWN3cEpsMm5nREhyVklGcmd2dHFYcGhBSWFBenktMGNxQnlWV213M1M3YkY1SzJ1bVNCMmNiUE11TG1pOTBka3NyN0xMVUp2SFF5U3paR08xcXl6STBYdnhpamJ4ZzZSeThDZHZueWNUVUlCazVtOHZmaDEzaVZNUjM5UTJRZGJfanRhOUlZMw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUWZtNlV1eHgtcUhneGxSdzRmNnRnRkNGdHZKUjMwUGUzU2lKMHFWLXMwdFRvZWN3cEpsMm5nREhyVklGcmd2dHFYcGhBSWFBenktMGNxQnlWV213M1M3YkY1SzJ1bVNCMmNiUE11TG1pOTBka3NyN0xMVUp2SFF5U3paR08xcXl6STBYdnhpamJ4ZzZSeThDZHZueWNUVUlCazVtOHZmaDEzaVZNUjM5UTJRZGJfanRhOUlZMw?oc=5",
-      "excerpt": "Xi says China attains year's major economic goals, expects growth of about 4.6% Reuters",
-      "summary": "Xi says China attains year's major economic goals, expects growth of about 4.6% Reuters",
-      "relative_time": "Thu, 31 Dec 2026 12:55:03 GMT",
-      "published": "Thu, 31 Dec 2026 12:55:03 GMT",
+      "id": "f8e1b060a3da",
+      "headline": "Trump's Washington makeover faces New Year's Eve showdown - Reuters",
+      "title": "Trump's Washington makeover faces New Year's Eve showdown - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcFFqM0RSVkJtN1lzaE96UE91QVBwd1BScWUyRE9XR09NNkhsUlpnZElzWmFBa3NwcHpUUzMzd0hUZDRiSmx6RHVidEkzMXpqSmk0NVVTQkdHUHp6empVeTVFeHZnTi1UX3BST1FtTnpxaV9aR05uSEZ2VGFFWVpjSmNEU3dXRldqUHk3R2dJNlJuUkE1MzRIUkI4R0lWNUV4LXc?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcFFqM0RSVkJtN1lzaE96UE91QVBwd1BScWUyRE9XR09NNkhsUlpnZElzWmFBa3NwcHpUUzMzd0hUZDRiSmx6RHVidEkzMXpqSmk0NVVTQkdHUHp6empVeTVFeHZnTi1UX3BST1FtTnpxaV9aR05uSEZ2VGFFWVpjSmNEU3dXRldqUHk3R2dJNlJuUkE1MzRIUkI4R0lWNUV4LXc?oc=5",
+      "excerpt": "Trump's Washington makeover faces New Year's Eve showdown Reuters",
+      "summary": "Trump's Washington makeover faces New Year's Eve showdown Reuters",
+      "relative_time": "Thu, 31 Dec 2026 11:07:47 GMT",
+      "published": "Thu, 31 Dec 2026 11:07:47 GMT",
       "author": "Reuters Top News",
       "feed": "Reuters Top News",
       "feedName": "Reuters Top News",
@@ -126,18 +126,18 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-31T13:52:54.984978+00:00"
+      "scraped_at": "2026-12-31T15:25:16.809286+00:00"
     },
     {
-      "id": "9b6f429d1eab",
-      "headline": "Trump rushes Vance, Rubio and Hegseth to Mar-a-Lago for emergency Iran war meeting as president weighs fresh strikes",
-      "title": "Trump rushes Vance, Rubio and Hegseth to Mar-a-Lago for emergency Iran war meeting as president weighs fresh strikes",
-      "url": "https://www.dailymail.com/news/article-16402833/Trump-Vance-Rubio-Hegseth-Mar-Lago.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "link": "https://www.dailymail.com/news/article-16402833/Trump-Vance-Rubio-Hegseth-Mar-Lago.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "excerpt": "President Donald Trump is summoning his inner circle of national security leaders to Mar-a-Lago on Wednesday night for urgent talks.",
-      "summary": "President Donald Trump is summoning his inner circle of national security leaders to Mar-a-Lago on Wednesday night for urgent talks.",
-      "relative_time": "Thu, 31 Dec 2026 13:19:35 GMT",
-      "published": "Thu, 31 Dec 2026 13:19:35 GMT",
+      "id": "a5c6dd4b8106",
+      "headline": "Deputy head teacher, 40, is charged as part of international drug trafficking probe",
+      "title": "Deputy head teacher, 40, is charged as part of international drug trafficking probe",
+      "url": "https://www.dailymail.com/news/article-16402679/Deputy-head-teacher-charged-international-drug-trafficking-probe.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "link": "https://www.dailymail.com/news/article-16402679/Deputy-head-teacher-charged-international-drug-trafficking-probe.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "excerpt": "Danielle Fox, 40, of Anfield, previously worked at Faith Primary Academy in Everton until January 2026.",
+      "summary": "Danielle Fox, 40, of Anfield, previously worked at Faith Primary Academy in Everton until January 2026.",
+      "relative_time": "Thu, 31 Dec 2026 15:15:41 GMT",
+      "published": "Thu, 31 Dec 2026 15:15:41 GMT",
       "author": "Daily Mail UK",
       "feed": "Daily Mail UK",
       "feedName": "Daily Mail UK",
@@ -145,19 +145,19 @@
       "category": "Global",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://i.dailymail.com/1s/2026/12/30/22/113353697-0-image-a-6_1798668319603.jpg",
-      "scraped_at": "2026-12-31T13:52:55.593494+00:00"
+      "imageUrl": "https://i.dailymail.com/1s/2026/12/30/20/113351677-0-image-a-13_1798661160519.jpg",
+      "scraped_at": "2026-12-31T15:25:17.256011+00:00"
     },
     {
-      "id": "d12646a81cd2",
-      "headline": "Bill Clinton named in disturbing new Jeffrey Epstein government report by woman who claims the former president abused her at notorious Zorro Ranch",
-      "title": "Bill Clinton named in disturbing new Jeffrey Epstein government report by woman who claims the former president abused her at notorious Zorro Ranch",
-      "url": "https://www.dailymail.com/news/article-16400327/Bill-Clinton-Jeffrey-Epstein-Zorro-Ranch.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "link": "https://www.dailymail.com/news/article-16400327/Bill-Clinton-Jeffrey-Epstein-Zorro-Ranch.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "excerpt": "Bill Clinton was named in a bombshell report released on Wednesday into the dark history of Jeffrey Epstein's notorious Zorro Ranch.",
-      "summary": "Bill Clinton was named in a bombshell report released on Wednesday into the dark history of Jeffrey Epstein's notorious Zorro Ranch.",
-      "relative_time": "Thu, 31 Dec 2026 13:19:29 GMT",
-      "published": "Thu, 31 Dec 2026 13:19:29 GMT",
+      "id": "22262ec475eb",
+      "headline": "Backlash against Meta chief who called humans 'retards' and said they would be eclipsed by technology",
+      "title": "Backlash against Meta chief who called humans 'retards' and said they would be eclipsed by technology",
+      "url": "https://www.dailymail.com/sciencetech/article-16402871/Backlash-Meta-chief-humans-retards-eclipsed-technology.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "link": "https://www.dailymail.com/sciencetech/article-16402871/Backlash-Meta-chief-humans-retards-eclipsed-technology.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "excerpt": "Meta's AI chief has been accused of showing 'utter contempt for humanity' after he said humans were 'retards' and would soon be eclipsed by the technology.",
+      "summary": "Meta's AI chief has been accused of showing 'utter contempt for humanity' after he said humans were 'retards' and would soon be eclipsed by the technology.",
+      "relative_time": "Thu, 31 Dec 2026 15:01:13 GMT",
+      "published": "Thu, 31 Dec 2026 15:01:13 GMT",
       "author": "Daily Mail UK",
       "feed": "Daily Mail UK",
       "feedName": "Daily Mail UK",
@@ -165,19 +165,19 @@
       "category": "Global",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://i.dailymail.com/1s/2026/12/30/20/113352137-0-image-a-50_1798661958217.jpg",
-      "scraped_at": "2026-12-31T13:52:55.593570+00:00"
+      "imageUrl": "https://i.dailymail.com/1s/2026/12/30/23/113355425-0-image-a-13_1798674132524.jpg",
+      "scraped_at": "2026-12-31T15:25:17.256066+00:00"
     },
     {
-      "id": "71f95df3764a",
-      "headline": "US military 'is concerned Cuba will miscalculate response' to strikes, says official\u2026 as State Department tells Americans to consider fleeing",
-      "title": "US military 'is concerned Cuba will miscalculate response' to strikes, says official\u2026 as State Department tells Americans to consider fleeing",
-      "url": "https://www.dailymail.com/news/article-16403437/US-military-concerned-Cuba-retaliation.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "link": "https://www.dailymail.com/news/article-16403437/US-military-concerned-Cuba-retaliation.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "excerpt": "The US military is said to be concerned that Cuba will 'miscalculate' its response to Monday's strikes on the Port of Havana.",
-      "summary": "The US military is said to be concerned that Cuba will 'miscalculate' its response to Monday's strikes on the Port of Havana.",
-      "relative_time": "Thu, 31 Dec 2026 13:00:07 GMT",
-      "published": "Thu, 31 Dec 2026 13:00:07 GMT",
+      "id": "a956c2f35e34",
+      "headline": "More than 60 people killed as avalanche buries village in Indian Kashmir",
+      "title": "More than 60 people killed as avalanche buries village in Indian Kashmir",
+      "url": "https://www.dailymail.com/news/article-16403729/More-60-people-killed-avalanche-buries-village-Indian-Kashmir.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "link": "https://www.dailymail.com/news/article-16403729/More-60-people-killed-avalanche-buries-village-Indian-Kashmir.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "excerpt": "More than 60 people are feared dead after an avalanche buried a remote village in Indian-administered Kashmir, the region's chief minister said on Thursday.",
+      "summary": "More than 60 people are feared dead after an avalanche buried a remote village in Indian-administered Kashmir, the region's chief minister said on Thursday.",
+      "relative_time": "Thu, 31 Dec 2026 14:57:28 GMT",
+      "published": "Thu, 31 Dec 2026 14:57:28 GMT",
       "author": "Daily Mail UK",
       "feed": "Daily Mail UK",
       "feedName": "Daily Mail UK",
@@ -185,48 +185,68 @@
       "category": "Global",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://i.dailymail.com/1s/2026/12/31/07/113359129-0-image-a-11_1798702009875.jpg",
-      "scraped_at": "2026-12-31T13:52:55.593639+00:00"
+      "imageUrl": "https://i.dailymail.com/1s/2026/12/31/10/113361193-0-image-a-29_1798712272862.jpg",
+      "scraped_at": "2026-12-31T15:25:17.256107+00:00"
     },
     {
-      "id": "03479e2ab588",
-      "headline": "\u2018Harry Potter\u2019 viewers call out major \u2018issue\u2019 in debut episode of HBO show",
-      "title": "\u2018Harry Potter\u2019 viewers call out major \u2018issue\u2019 in debut episode of HBO show",
-      "url": "https://pagesix.com/2026/12/31/entertainment/harry-potter-viewers-call-out-major-issue-in-debut-episode-of-hbo-show/",
-      "link": "https://pagesix.com/2026/12/31/entertainment/harry-potter-viewers-call-out-major-issue-in-debut-episode-of-hbo-show/",
-      "excerpt": "Eagle-eyed fans lambasted a scene in the reboot involving Potter and Rubeus Hagrid, played by Dominic McLaughlin and Nick Frost, respectively.",
-      "summary": "Eagle-eyed fans lambasted a scene in the reboot involving Potter and Rubeus Hagrid, played by Dominic McLaughlin and Nick Frost, respectively.",
-      "relative_time": "Thu, 31 Dec 2026 08:42:14 -0500",
-      "published": "Thu, 31 Dec 2026 08:42:14 -0500",
-      "author": "Riley Cardoza",
+      "id": "f6401292fa9f",
+      "headline": "Popular supermarket chain with NYC locations cutting prices up to 50% next year \u2014 get $1.49 peanut butter",
+      "title": "Popular supermarket chain with NYC locations cutting prices up to 50% next year \u2014 get $1.49 peanut butter",
+      "url": "https://nypost.com/2026/12/31/lifestyle/lidl-us-launches-massive-price-drop-campaign-on-over-1500-grocery-items/",
+      "link": "https://nypost.com/2026/12/31/lifestyle/lidl-us-launches-massive-price-drop-campaign-on-over-1500-grocery-items/",
+      "excerpt": "Grocery bills are getting a whole lot cheaper \u2014 if you know where to shop.",
+      "summary": "Grocery bills are getting a whole lot cheaper \u2014 if you know where to shop.",
+      "relative_time": "Thu, 31 Dec 2026 10:23:47 -0500",
+      "published": "Thu, 31 Dec 2026 10:23:47 -0500",
+      "author": "Andrea Palladino",
       "feed": "New York Post",
       "feedName": "New York Post",
       "feedId": "f35f2eec037f",
       "category": "Global",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fharry-potter-153378719.jpg",
-      "scraped_at": "2026-12-31T13:52:56.617848+00:00"
+      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F2026-crown-heights-neighborhood-brooklyn-153382617.jpg?w%3D1024",
+      "scraped_at": "2026-12-31T15:25:18.247255+00:00"
     },
     {
-      "id": "e3bf1699fad0",
-      "headline": "California town\u2019s socialist takeover hits new stage with drastic proposal as restaurants close at alarming rates",
-      "title": "California town\u2019s socialist takeover hits new stage with drastic proposal as restaurants close at alarming rates",
-      "url": "https://nypost.com/2026/12/31/us-news/burbank-socialist-council-member-pitches-taxpayer-funded-restaurants-as-local-eateries-struggle/",
-      "link": "https://nypost.com/2026/12/31/us-news/burbank-socialist-council-member-pitches-taxpayer-funded-restaurants-as-local-eateries-struggle/",
-      "excerpt": "City Treasurer Krystle Palmer floated the idea shortly after taking office, pitching the concept as a \u201cpersonal dream.\u201d",
-      "summary": "City Treasurer Krystle Palmer floated the idea shortly after taking office, pitching the concept as a \u201cpersonal dream.\u201d",
-      "relative_time": "Thu, 31 Dec 2026 08:30:00 -0500",
-      "published": "Thu, 31 Dec 2026 08:30:00 -0500",
-      "author": "Georgia Clelland",
+      "id": "52184ff5f8b5",
+      "headline": "NYC\u2019s hottest New Year\u2019s Eve reservation? A babysitter \u2014 and it\u2019ll cost more than dinner",
+      "title": "NYC\u2019s hottest New Year\u2019s Eve reservation? A babysitter \u2014 and it\u2019ll cost more than dinner",
+      "url": "https://nypost.com/2026/12/31/lifestyle/nyc-new-years-eve-babysitters-could-cost-parents-200-an-hour/",
+      "link": "https://nypost.com/2026/12/31/lifestyle/nyc-new-years-eve-babysitters-could-cost-parents-200-an-hour/",
+      "excerpt": "Ubers aren't the only thing surge-pricing tonight.",
+      "summary": "Ubers aren't the only thing surge-pricing tonight.",
+      "relative_time": "Thu, 31 Dec 2026 10:21:20 -0500",
+      "published": "Thu, 31 Dec 2026 10:21:20 -0500",
+      "author": "Kyra Breslin",
       "feed": "New York Post",
       "feedName": "New York Post",
       "feedId": "f35f2eec037f",
       "category": "Global",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F2026-california-town-s-socialist-153360695.png?w%3D1024",
-      "scraped_at": "2026-12-31T13:52:56.617960+00:00"
+      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fchildren-help-dismantle-christmas-tree-153323059.jpg?w%3D1024",
+      "scraped_at": "2026-12-31T15:25:18.247306+00:00"
+    },
+    {
+      "id": "d69cee4dc216",
+      "headline": "Trump signs ROTOR Act aimed at preventing mid-air collisions 2 years after Reagan National crash killed 67",
+      "title": "Trump signs ROTOR Act aimed at preventing mid-air collisions 2 years after Reagan National crash killed 67",
+      "url": "https://nypost.com/2026/12/31/us-news/trump-signs-rotor-act-aimed-at-preventing-mid-air-collisions-2-years-after-reagan-national-crash-killed-67/",
+      "link": "https://nypost.com/2026/12/31/us-news/trump-signs-rotor-act-aimed-at-preventing-mid-air-collisions-2-years-after-reagan-national-crash-killed-67/",
+      "excerpt": "The legislation enacts recommendations made by the National Transportation Safety Board in the wake of the accident.",
+      "summary": "The legislation enacts recommendations made by the National Transportation Safety Board in the wake of the accident.",
+      "relative_time": "Thu, 31 Dec 2026 10:17:37 -0500",
+      "published": "Thu, 31 Dec 2026 10:17:37 -0500",
+      "author": "Josh Christenson",
+      "feed": "New York Post",
+      "feedName": "New York Post",
+      "feedId": "f35f2eec037f",
+      "category": "Global",
+      "ingestionType": "rss",
+      "sourceGroup": "rss",
+      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fnational-capital-region-command-center-97635193.jpg?w%3D1024",
+      "scraped_at": "2026-12-31T15:25:18.247353+00:00"
     },
     {
       "id": "6d017b4f9977",
@@ -246,7 +266,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://100percentfedup.com/wp-content/uploads/2026/12/xi-cuba-briefing.jpg",
-      "scraped_at": "2026-12-31T13:52:56.916091+00:00"
+      "scraped_at": "2026-12-31T15:25:18.694924+00:00"
     },
     {
       "id": "0dec94309a8d",
@@ -266,7 +286,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://100percentfedup.com/wp-content/uploads/2026/12/rubio-cuba-poll.jpg",
-      "scraped_at": "2026-12-31T13:52:56.916163+00:00"
+      "scraped_at": "2026-12-31T15:25:18.694994+00:00"
     },
     {
       "id": "eefac490ddcc",
@@ -286,7 +306,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://100percentfedup.com/wp-content/uploads/2026/12/pasadena-rose-parade-marine-band.jpg",
-      "scraped_at": "2026-12-31T13:52:56.916220+00:00"
+      "scraped_at": "2026-12-31T15:25:18.695051+00:00"
     },
     {
       "id": "20a004174185",
@@ -306,7 +326,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://thefederalist.com/wp-content/uploads/2026/12/robin-worrall-FPt10LXK0cg-unsplash-1200x675.jpg",
-      "scraped_at": "2026-12-31T13:52:57.031681+00:00"
+      "scraped_at": "2026-12-31T15:25:18.813734+00:00"
     },
     {
       "id": "c5a2794349bc",
@@ -326,7 +346,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://thefederalist.com/wp-content/uploads/2026/12/1280px-A_single_mother_reading_a_book_to_her_two_children_P055043-925678-1200x675.jpg",
-      "scraped_at": "2026-12-31T13:52:57.031727+00:00"
+      "scraped_at": "2026-12-31T15:25:18.813779+00:00"
     },
     {
       "id": "e6d5d0c190c0",
@@ -346,7 +366,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://thefederalist.com/wp-content/uploads/2026/12/55358668883_d083f37934_k-1200x675.jpg",
-      "scraped_at": "2026-12-31T13:52:57.031768+00:00"
+      "scraped_at": "2026-12-31T15:25:18.813818+00:00"
     },
     {
       "id": "cb2b47a60169",
@@ -366,7 +386,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://www.theblaze.com/media-library/take-your-oura-ring-and-shove-it.jpg?id=68958734&width=980",
-      "scraped_at": "2026-12-31T13:52:57.219370+00:00"
+      "scraped_at": "2026-12-31T15:25:19.038744+00:00"
     },
     {
       "id": "cd4b018c88fb",
@@ -386,7 +406,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://www.theblaze.com/media-library/image.jpg?id=69050246&width=980",
-      "scraped_at": "2026-12-31T13:52:57.219987+00:00"
+      "scraped_at": "2026-12-31T15:25:19.039321+00:00"
     },
     {
       "id": "87310f32bea1",
@@ -406,38 +426,18 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://www.theblaze.com/media-library/image.jpg?id=69052176&width=980",
-      "scraped_at": "2026-12-31T13:52:57.220750+00:00"
+      "scraped_at": "2026-12-31T15:25:19.040089+00:00"
     },
     {
-      "id": "4f2831e1feb4",
-      "headline": "Is Getting Government Out of Education Desirable, and If So, Even Possible?",
-      "title": "Is Getting Government Out of Education Desirable, and If So, Even Possible?",
-      "url": "https://hotair.com/david-strom/2026/12/31/is-getting-government-out-of-education-desirable-and-if-so-even-possible-n3822349",
-      "link": "https://hotair.com/david-strom/2026/12/31/is-getting-government-out-of-education-desirable-and-if-so-even-possible-n3822349",
-      "excerpt": "Is Getting Government Out of Education Desirable, and If So, Even Possible?",
-      "summary": "Is Getting Government Out of Education Desirable, and If So, Even Possible?",
-      "relative_time": "Thu, 31 Dec 2026 08:30:00 -0500",
-      "published": "Thu, 31 Dec 2026 08:30:00 -0500",
-      "author": "Hot Air",
-      "feed": "Hot Air",
-      "feedName": "Hot Air",
-      "feedId": "9c153127586e",
-      "category": "Alternative",
-      "ingestionType": "rss",
-      "sourceGroup": "rss",
-      "imageUrl": "https://media.townhall.com/cdn/hodl/2014/269/4c1cdfa0-1ce1-40a6-9199-fdeb1acef19d.jpg",
-      "scraped_at": "2026-12-31T13:52:57.354155+00:00"
-    },
-    {
-      "id": "30597530c83c",
-      "headline": "Communist Regime Insiders Fed Intel To Trump Admin Ahead Of Cuba Strikes",
-      "title": "Communist Regime Insiders Fed Intel To Trump Admin Ahead Of Cuba Strikes",
-      "url": "https://hotair.com/headlines/2026/12/31/communist-regime-insiders-fed-intel-to-trump-admin-ahead-of-cuba-strikes-n3822361",
-      "link": "https://hotair.com/headlines/2026/12/31/communist-regime-insiders-fed-intel-to-trump-admin-ahead-of-cuba-strikes-n3822361",
-      "excerpt": "Communist Regime Insiders Fed Intel To Trump Admin Ahead Of Cuba Strikes",
-      "summary": "Communist Regime Insiders Fed Intel To Trump Admin Ahead Of Cuba Strikes",
-      "relative_time": "Thu, 31 Dec 2026 08:00:00 -0500",
-      "published": "Thu, 31 Dec 2026 08:00:00 -0500",
+      "id": "8e3a1901ad30",
+      "headline": "Break the College Clock Habit: A New Year's Resolution for Two- and Four-Year Degrees",
+      "title": "Break the College Clock Habit: A New Year's Resolution for Two- and Four-Year Degrees",
+      "url": "https://hotair.com/headlines/2026/12/31/break-the-college-clock-habit-a-new-years-resolution-for-two-and-four-year-degrees-n3822336",
+      "link": "https://hotair.com/headlines/2026/12/31/break-the-college-clock-habit-a-new-years-resolution-for-two-and-four-year-degrees-n3822336",
+      "excerpt": "Break the College Clock Habit: A New Year's Resolution for Two- and Four-Year Degrees",
+      "summary": "Break the College Clock Habit: A New Year's Resolution for Two- and Four-Year Degrees",
+      "relative_time": "Thu, 31 Dec 2026 10:00:00 -0500",
+      "published": "Thu, 31 Dec 2026 10:00:00 -0500",
       "author": "Hot Air",
       "feed": "Hot Air",
       "feedName": "Hot Air",
@@ -446,18 +446,18 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-31T13:52:57.354188+00:00"
+      "scraped_at": "2026-12-31T15:25:19.144918+00:00"
     },
     {
-      "id": "a577db6a7ef8",
-      "headline": "A Win for America's Veterans Heading Into 2027",
-      "title": "A Win for America's Veterans Heading Into 2027",
-      "url": "https://hotair.com/videos/2026/12/31/a-win-for-americas-veterans-heading-into-2027-n3822358",
-      "link": "https://hotair.com/videos/2026/12/31/a-win-for-americas-veterans-heading-into-2027-n3822358",
-      "excerpt": "As the year comes to a close, Americans for Prosperity and its sister organization, Concerned Veterans for America, secured another legislative victory when President Trump signed the Take Care of America's Veterans Act into law on December 28. AFP's Katelyn Bledsoe recently joined Mike Gallagher to discuss the bill's importance and what it accomplishes, share her grade for the 119th Congress, and explain how AFP will continue its fight for free-market, conservative policies as Democrats take control of Congress.",
-      "summary": "As the year comes to a close, Americans for Prosperity and its sister organization, Concerned Veterans for America, secured another legislative victory when President Trump signed the Take Care of America's Veterans Act into law on December 28. AFP's Katelyn Bledsoe recently joined Mike Gallagher to discuss the bill's importance and what it accomplishes, share her grade for the 119th Congress, and explain how AFP will continue its fight for free-market, conservative policies as Democrats take control of Congress.",
-      "relative_time": "Thu, 31 Dec 2026 00:34:05 -0500",
-      "published": "Thu, 31 Dec 2026 00:34:05 -0500",
+      "id": "58d1915db7f6",
+      "headline": "A Legislative Win More Than a Decade in the Making",
+      "title": "A Legislative Win More Than a Decade in the Making",
+      "url": "https://hotair.com/videos/2026/12/31/a-legislative-win-more-than-a-decade-in-the-making-n3822375",
+      "link": "https://hotair.com/videos/2026/12/31/a-legislative-win-more-than-a-decade-in-the-making-n3822375",
+      "excerpt": "It's not getting all the headlines, but the Take Care of America's Veterans Act is now law thanks to the hard work and advocacy from Americans for Prosperity and Concerned Veterans for America. More than a decade in the making, AFP's Katelyn Bledsoe recently joined The Scott Jennings Show to discuss this monumental, bipartisan legislative win for America's veterans and how, in the new year, AFP will focus on fighting gridlock and holding a Democrat-controlled Congress accountable if it refuses to prioritize affordability.",
+      "summary": "It's not getting all the headlines, but the Take Care of America's Veterans Act is now law thanks to the hard work and advocacy from Americans for Prosperity and Concerned Veterans for America. More than a decade in the making, AFP's Katelyn Bledsoe recently joined The Scott Jennings Show to discuss this monumental, bipartisan legislative win for America's veterans and how, in the new year, AFP will focus on fighting gridlock and holding a Democrat-controlled Congress accountable if it refuses to prioritize affordability.",
+      "relative_time": "Thu, 31 Dec 2026 09:49:05 -0500",
+      "published": "Thu, 31 Dec 2026 09:49:05 -0500",
       "author": "Hot Air",
       "feed": "Hot Air",
       "feedName": "Hot Air",
@@ -465,8 +465,28 @@
       "category": "Alternative",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://media.townhall.com/cdn/hodl/video/brid/2945605_sd_6b35ea5fc9e5c_1798695519.jpg",
-      "scraped_at": "2026-12-31T13:52:57.354261+00:00"
+      "imageUrl": "https://media.townhall.com/cdn/hodl/video/brid/2945911_sd_6b36716e773de_1798730094.jpg",
+      "scraped_at": "2026-12-31T15:25:19.144999+00:00"
+    },
+    {
+      "id": "dc66dc4b583e",
+      "headline": "How Much Water and Electricity Does AI Use?",
+      "title": "How Much Water and Electricity Does AI Use?",
+      "url": "https://hotair.com/headlines/2026/12/31/how-much-water-and-electricity-does-ai-use-n3822334",
+      "link": "https://hotair.com/headlines/2026/12/31/how-much-water-and-electricity-does-ai-use-n3822334",
+      "excerpt": "How Much Water and Electricity Does AI Use?",
+      "summary": "How Much Water and Electricity Does AI Use?",
+      "relative_time": "Thu, 31 Dec 2026 09:00:00 -0500",
+      "published": "Thu, 31 Dec 2026 09:00:00 -0500",
+      "author": "Hot Air",
+      "feed": "Hot Air",
+      "feedName": "Hot Air",
+      "feedId": "9c153127586e",
+      "category": "Alternative",
+      "ingestionType": "rss",
+      "sourceGroup": "rss",
+      "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
+      "scraped_at": "2026-12-31T15:25:19.145019+00:00"
     },
     {
       "id": "f6328e5210ec",
@@ -486,7 +506,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-31T13:52:57.657560+00:00"
+      "scraped_at": "2026-12-31T15:25:19.373748+00:00"
     },
     {
       "id": "b2d5e7f639f0",
@@ -506,7 +526,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-31T13:52:57.657630+00:00"
+      "scraped_at": "2026-12-31T15:25:19.373816+00:00"
     },
     {
       "id": "7bb313e98a7e",
@@ -526,7 +546,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-31T13:52:57.657687+00:00"
+      "scraped_at": "2026-12-31T15:25:19.373908+00:00"
     },
     {
       "id": "26558a15c3e3",
@@ -546,7 +566,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.americanthinker.com/48/48kmudptahu5hgalzjac_640.jpg",
-      "scraped_at": "2026-12-31T13:52:58.133156+00:00"
+      "scraped_at": "2026-12-31T15:25:19.755755+00:00"
     },
     {
       "id": "498782eb6e23",
@@ -566,7 +586,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.americanthinker.com/ou/ouwfpehkh9cjkzs6viyu_640.jpg",
-      "scraped_at": "2026-12-31T13:52:58.133453+00:00"
+      "scraped_at": "2026-12-31T15:25:19.756045+00:00"
     },
     {
       "id": "1f7f8c2c4670",
@@ -586,7 +606,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.americanthinker.com/9w/9wwvpijxs6z4oyqachb3_640.jpg",
-      "scraped_at": "2026-12-31T13:52:58.133744+00:00"
+      "scraped_at": "2026-12-31T15:25:19.756312+00:00"
     },
     {
       "id": "4d9e2afd0a76",
@@ -606,7 +626,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-31T13:52:58.581428+00:00"
+      "scraped_at": "2026-12-31T15:25:20.230992+00:00"
     },
     {
       "id": "8d16cb947f22",
@@ -626,7 +646,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-31T13:52:58.581529+00:00"
+      "scraped_at": "2026-12-31T15:25:20.231062+00:00"
     },
     {
       "id": "50ddd2d0839c",
@@ -646,18 +666,18 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-31T13:52:58.581590+00:00"
+      "scraped_at": "2026-12-31T15:25:20.231116+00:00"
     },
     {
-      "id": "743c204da765",
-      "headline": "TV news hourly summary \u00b7 Dec 31, 13:03 UTC",
-      "title": "TV news hourly summary \u00b7 Dec 31, 13:03 UTC",
-      "url": "https://mastodon.archive.org/@tv/117881057112767326",
-      "link": "https://mastodon.archive.org/@tv/117881057112767326",
-      "excerpt": "Dozens were reported dead in an avalanche in Indian-administered Kashmir; India\u2019s prime minister expressed condolences. Russia and Ukraine exchanged 350 prisoners each, and the ceasefire appeared to be holding. Other headlines included U.S. concerns over Cuba\u2019s drone program and strikes, DHS admitting it detained U.S. citizens, and a lawyer accused of using sex to target U.S. diplomats. Countries welcomed 2027.",
-      "summary": "Dozens were reported dead in an avalanche in Indian-administered Kashmir; India\u2019s prime minister expressed condolences. Russia and Ukraine exchanged 350 prisoners each, and the ceasefire appeared to be holding. Other headlines included U.S. concerns over Cuba\u2019s drone program and strikes, DHS admitting it detained U.S. citizens, and a lawyer accused of using sex to target U.S. diplomats. Countries welcomed 2027.",
-      "relative_time": "Thu, 31 Dec 2026 13:03:04 +0000",
-      "published": "Thu, 31 Dec 2026 13:03:04 +0000",
+      "id": "835ffe8f1016",
+      "headline": "TV news hourly summary \u00b7 Dec 31, 15:03 UTC",
+      "title": "TV news hourly summary \u00b7 Dec 31, 15:03 UTC",
+      "url": "https://mastodon.archive.org/@tv/117881528970810163",
+      "link": "https://mastodon.archive.org/@tv/117881528970810163",
+      "excerpt": "World celebrations usher in 2027. Trump is weighing further strikes on Iran after strikes on Cuba and has notified Congress; Democrats prepare for a showdown. Reports say Ukrainians, including people with disabilities, were taken to Russia. A Russia-Ukraine ceasefire appears to be holding. Dozens died in an avalanche in Indian-administered Kashmir. Southern California faces severe storms and flooding.",
+      "summary": "World celebrations usher in 2027. Trump is weighing further strikes on Iran after strikes on Cuba and has notified Congress; Democrats prepare for a showdown. Reports say Ukrainians, including people with disabilities, were taken to Russia. A Russia-Ukraine ceasefire appears to be holding. Dozens died in an avalanche in Indian-administered Kashmir. Southern California faces severe storms and flooding.",
+      "relative_time": "Thu, 31 Dec 2026 15:03:04 +0000",
+      "published": "Thu, 31 Dec 2026 15:03:04 +0000",
       "author": "Internet Archive TV News",
       "feed": "Internet Archive TV News (hourly summary)",
       "feedName": "Internet Archive TV News (hourly summary)",
@@ -666,7 +686,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "",
-      "scraped_at": "2026-12-31T13:52:59.167771+00:00"
+      "scraped_at": "2026-12-31T15:25:20.747840+00:00"
     }
   ],
   "stories": [
@@ -687,8 +707,8 @@
       "category": "Global",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c89f/live/504ecea0-04f4-11f2-b114-f7f97bf34b2c.jpg",
-      "scraped_at": "2026-12-31T13:52:54.496665+00:00"
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f470/live/ad91b410-0526-11f2-857b-116d6e26972c.jpg",
+      "scraped_at": "2026-12-31T15:25:16.660380+00:00"
     },
     {
       "id": "05988d986158",
@@ -708,7 +728,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a4f0/live/76616030-0512-11f2-857b-116d6e26972c.jpg",
-      "scraped_at": "2026-12-31T13:52:54.496723+00:00"
+      "scraped_at": "2026-12-31T15:25:16.660433+00:00"
     },
     {
       "id": "d46a6c44b01c",
@@ -728,18 +748,18 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-31T13:52:54.984870+00:00"
+      "scraped_at": "2026-12-31T15:25:16.809207+00:00"
     },
     {
-      "id": "e4e0c5d10295",
-      "headline": "BMW, Toyota and Mercedes-Benz set to recall over 900,000 vehicles in China over safety risks - Reuters",
-      "title": "BMW, Toyota and Mercedes-Benz set to recall over 900,000 vehicles in China over safety risks - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVHB5T0FRTm4zYXJpdHY4d3FZcGh1N2E0SC1FV2FCZXk3N0VHYkNVWmlGS0taVWNTWUx5WmxmZGlWemwwbVZyYjdBNTN1cnZHeFRZRVB2SkloVi1BaFBUUFM4NFNHTzdJOVFTVm51bUdBb3JNUWkySld6OEwtbFJHaW16V0xZcGd1ZWxub3AxcHNnRnNGLVpQRVpjLS1vaXY2eVowak1Mc1lxWi04clowdTNyeDJiTTM4YlM2RTh1NWFMZjF0MXNuek5wSF9Vdw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVHB5T0FRTm4zYXJpdHY4d3FZcGh1N2E0SC1FV2FCZXk3N0VHYkNVWmlGS0taVWNTWUx5WmxmZGlWemwwbVZyYjdBNTN1cnZHeFRZRVB2SkloVi1BaFBUUFM4NFNHTzdJOVFTVm51bUdBb3JNUWkySld6OEwtbFJHaW16V0xZcGd1ZWxub3AxcHNnRnNGLVpQRVpjLS1vaXY2eVowak1Mc1lxWi04clowdTNyeDJiTTM4YlM2RTh1NWFMZjF0MXNuek5wSF9Vdw?oc=5",
-      "excerpt": "BMW, Toyota and Mercedes-Benz set to recall over 900,000 vehicles in China over safety risks Reuters",
-      "summary": "BMW, Toyota and Mercedes-Benz set to recall over 900,000 vehicles in China over safety risks Reuters",
-      "relative_time": "Thu, 31 Dec 2026 10:41:43 GMT",
-      "published": "Thu, 31 Dec 2026 10:41:43 GMT",
+      "id": "54240b2ee751",
+      "headline": "World to welcome 2027 with fireworks and hopes for peace - Reuters",
+      "title": "World to welcome 2027 with fireworks and hopes for peace - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc0RpUWRZQnFYUTN5ckNGdElDWGREaFFYUy1KZnJiS1JCTlBpSlJoR2Z0MUpaU2FiQnloMjFYZ0FZY2ZZbkVPQ1RfQmJOdmU0NU1SWjRibXR1a3pJYXNLYVdNcHdrZXk2amMwWWJTVXFWUmZGVS1FczRKWG1wSGowNkhXRkY3NzI5UldxVThwM0s5cVV5ajFfeA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc0RpUWRZQnFYUTN5ckNGdElDWGREaFFYUy1KZnJiS1JCTlBpSlJoR2Z0MUpaU2FiQnloMjFYZ0FZY2ZZbkVPQ1RfQmJOdmU0NU1SWjRibXR1a3pJYXNLYVdNcHdrZXk2amMwWWJTVXFWUmZGVS1FczRKWG1wSGowNkhXRkY3NzI5UldxVThwM0s5cVV5ajFfeA?oc=5",
+      "excerpt": "World to welcome 2027 with fireworks and hopes for peace Reuters",
+      "summary": "World to welcome 2027 with fireworks and hopes for peace Reuters",
+      "relative_time": "Thu, 31 Dec 2026 14:31:27 GMT",
+      "published": "Thu, 31 Dec 2026 14:31:27 GMT",
       "author": "Reuters Top News",
       "feed": "Reuters Top News",
       "feedName": "Reuters Top News",
@@ -748,18 +768,18 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80",
-      "scraped_at": "2026-12-31T13:52:54.984933+00:00"
+      "scraped_at": "2026-12-31T15:25:16.809252+00:00"
     },
     {
-      "id": "9b6f429d1eab",
-      "headline": "Trump rushes Vance, Rubio and Hegseth to Mar-a-Lago for emergency Iran war meeting as president weighs fresh strikes",
-      "title": "Trump rushes Vance, Rubio and Hegseth to Mar-a-Lago for emergency Iran war meeting as president weighs fresh strikes",
-      "url": "https://www.dailymail.com/news/article-16402833/Trump-Vance-Rubio-Hegseth-Mar-Lago.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "link": "https://www.dailymail.com/news/article-16402833/Trump-Vance-Rubio-Hegseth-Mar-Lago.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "excerpt": "President Donald Trump is summoning his inner circle of national security leaders to Mar-a-Lago on Wednesday night for urgent talks.",
-      "summary": "President Donald Trump is summoning his inner circle of national security leaders to Mar-a-Lago on Wednesday night for urgent talks.",
-      "relative_time": "Thu, 31 Dec 2026 13:19:35 GMT",
-      "published": "Thu, 31 Dec 2026 13:19:35 GMT",
+      "id": "a5c6dd4b8106",
+      "headline": "Deputy head teacher, 40, is charged as part of international drug trafficking probe",
+      "title": "Deputy head teacher, 40, is charged as part of international drug trafficking probe",
+      "url": "https://www.dailymail.com/news/article-16402679/Deputy-head-teacher-charged-international-drug-trafficking-probe.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "link": "https://www.dailymail.com/news/article-16402679/Deputy-head-teacher-charged-international-drug-trafficking-probe.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "excerpt": "Danielle Fox, 40, of Anfield, previously worked at Faith Primary Academy in Everton until January 2026.",
+      "summary": "Danielle Fox, 40, of Anfield, previously worked at Faith Primary Academy in Everton until January 2026.",
+      "relative_time": "Thu, 31 Dec 2026 15:15:41 GMT",
+      "published": "Thu, 31 Dec 2026 15:15:41 GMT",
       "author": "Daily Mail UK",
       "feed": "Daily Mail UK",
       "feedName": "Daily Mail UK",
@@ -767,19 +787,19 @@
       "category": "Global",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://i.dailymail.com/1s/2026/12/30/22/113353697-0-image-a-6_1798668319603.jpg",
-      "scraped_at": "2026-12-31T13:52:55.593494+00:00"
+      "imageUrl": "https://i.dailymail.com/1s/2026/12/30/20/113351677-0-image-a-13_1798661160519.jpg",
+      "scraped_at": "2026-12-31T15:25:17.256011+00:00"
     },
     {
-      "id": "d12646a81cd2",
-      "headline": "Bill Clinton named in disturbing new Jeffrey Epstein government report by woman who claims the former president abused her at notorious Zorro Ranch",
-      "title": "Bill Clinton named in disturbing new Jeffrey Epstein government report by woman who claims the former president abused her at notorious Zorro Ranch",
-      "url": "https://www.dailymail.com/news/article-16400327/Bill-Clinton-Jeffrey-Epstein-Zorro-Ranch.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "link": "https://www.dailymail.com/news/article-16400327/Bill-Clinton-Jeffrey-Epstein-Zorro-Ranch.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-      "excerpt": "Bill Clinton was named in a bombshell report released on Wednesday into the dark history of Jeffrey Epstein's notorious Zorro Ranch.",
-      "summary": "Bill Clinton was named in a bombshell report released on Wednesday into the dark history of Jeffrey Epstein's notorious Zorro Ranch.",
-      "relative_time": "Thu, 31 Dec 2026 13:19:29 GMT",
-      "published": "Thu, 31 Dec 2026 13:19:29 GMT",
+      "id": "22262ec475eb",
+      "headline": "Backlash against Meta chief who called humans 'retards' and said they would be eclipsed by technology",
+      "title": "Backlash against Meta chief who called humans 'retards' and said they would be eclipsed by technology",
+      "url": "https://www.dailymail.com/sciencetech/article-16402871/Backlash-Meta-chief-humans-retards-eclipsed-technology.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "link": "https://www.dailymail.com/sciencetech/article-16402871/Backlash-Meta-chief-humans-retards-eclipsed-technology.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+      "excerpt": "Meta's AI chief has been accused of showing 'utter contempt for humanity' after he said humans were 'retards' and would soon be eclipsed by the technology.",
+      "summary": "Meta's AI chief has been accused of showing 'utter contempt for humanity' after he said humans were 'retards' and would soon be eclipsed by the technology.",
+      "relative_time": "Thu, 31 Dec 2026 15:01:13 GMT",
+      "published": "Thu, 31 Dec 2026 15:01:13 GMT",
       "author": "Daily Mail UK",
       "feed": "Daily Mail UK",
       "feedName": "Daily Mail UK",
@@ -787,39 +807,39 @@
       "category": "Global",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://i.dailymail.com/1s/2026/12/30/20/113352137-0-image-a-50_1798661958217.jpg",
-      "scraped_at": "2026-12-31T13:52:55.593570+00:00"
+      "imageUrl": "https://i.dailymail.com/1s/2026/12/30/23/113355425-0-image-a-13_1798674132524.jpg",
+      "scraped_at": "2026-12-31T15:25:17.256066+00:00"
     },
     {
-      "id": "03479e2ab588",
-      "headline": "\u2018Harry Potter\u2019 viewers call out major \u2018issue\u2019 in debut episode of HBO show",
-      "title": "\u2018Harry Potter\u2019 viewers call out major \u2018issue\u2019 in debut episode of HBO show",
-      "url": "https://pagesix.com/2026/12/31/entertainment/harry-potter-viewers-call-out-major-issue-in-debut-episode-of-hbo-show/",
-      "link": "https://pagesix.com/2026/12/31/entertainment/harry-potter-viewers-call-out-major-issue-in-debut-episode-of-hbo-show/",
-      "excerpt": "Eagle-eyed fans lambasted a scene in the reboot involving Potter and Rubeus Hagrid, played by Dominic McLaughlin and Nick Frost, respectively.",
-      "summary": "Eagle-eyed fans lambasted a scene in the reboot involving Potter and Rubeus Hagrid, played by Dominic McLaughlin and Nick Frost, respectively.",
-      "relative_time": "Thu, 31 Dec 2026 08:42:14 -0500",
-      "published": "Thu, 31 Dec 2026 08:42:14 -0500",
-      "author": "Riley Cardoza",
+      "id": "f6401292fa9f",
+      "headline": "Popular supermarket chain with NYC locations cutting prices up to 50% next year \u2014 get $1.49 peanut butter",
+      "title": "Popular supermarket chain with NYC locations cutting prices up to 50% next year \u2014 get $1.49 peanut butter",
+      "url": "https://nypost.com/2026/12/31/lifestyle/lidl-us-launches-massive-price-drop-campaign-on-over-1500-grocery-items/",
+      "link": "https://nypost.com/2026/12/31/lifestyle/lidl-us-launches-massive-price-drop-campaign-on-over-1500-grocery-items/",
+      "excerpt": "Grocery bills are getting a whole lot cheaper \u2014 if you know where to shop.",
+      "summary": "Grocery bills are getting a whole lot cheaper \u2014 if you know where to shop.",
+      "relative_time": "Thu, 31 Dec 2026 10:23:47 -0500",
+      "published": "Thu, 31 Dec 2026 10:23:47 -0500",
+      "author": "Andrea Palladino",
       "feed": "New York Post",
       "feedName": "New York Post",
       "feedId": "f35f2eec037f",
       "category": "Global",
       "ingestionType": "rss",
       "sourceGroup": "rss",
-      "imageUrl": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fharry-potter-153378719.jpg",
-      "scraped_at": "2026-12-31T13:52:56.617848+00:00"
+      "imageUrl": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F2026-crown-heights-neighborhood-brooklyn-153382617.jpg?w%3D1024",
+      "scraped_at": "2026-12-31T15:25:18.247255+00:00"
     },
     {
-      "id": "743c204da765",
-      "headline": "TV news hourly summary \u00b7 Dec 31, 13:03 UTC",
-      "title": "TV news hourly summary \u00b7 Dec 31, 13:03 UTC",
-      "url": "https://mastodon.archive.org/@tv/117881057112767326",
-      "link": "https://mastodon.archive.org/@tv/117881057112767326",
-      "excerpt": "Dozens were reported dead in an avalanche in Indian-administered Kashmir; India\u2019s prime minister expressed condolences. Russia and Ukraine exchanged 350 prisoners each, and the ceasefire appeared to be holding. Other headlines included U.S. concerns over Cuba\u2019s drone program and strikes, DHS admitting it detained U.S. citizens, and a lawyer accused of using sex to target U.S. diplomats. Countries welcomed 2027.",
-      "summary": "Dozens were reported dead in an avalanche in Indian-administered Kashmir; India\u2019s prime minister expressed condolences. Russia and Ukraine exchanged 350 prisoners each, and the ceasefire appeared to be holding. Other headlines included U.S. concerns over Cuba\u2019s drone program and strikes, DHS admitting it detained U.S. citizens, and a lawyer accused of using sex to target U.S. diplomats. Countries welcomed 2027.",
-      "relative_time": "Thu, 31 Dec 2026 13:03:04 +0000",
-      "published": "Thu, 31 Dec 2026 13:03:04 +0000",
+      "id": "835ffe8f1016",
+      "headline": "TV news hourly summary \u00b7 Dec 31, 15:03 UTC",
+      "title": "TV news hourly summary \u00b7 Dec 31, 15:03 UTC",
+      "url": "https://mastodon.archive.org/@tv/117881528970810163",
+      "link": "https://mastodon.archive.org/@tv/117881528970810163",
+      "excerpt": "World celebrations usher in 2027. Trump is weighing further strikes on Iran after strikes on Cuba and has notified Congress; Democrats prepare for a showdown. Reports say Ukrainians, including people with disabilities, were taken to Russia. A Russia-Ukraine ceasefire appears to be holding. Dozens died in an avalanche in Indian-administered Kashmir. Southern California faces severe storms and flooding.",
+      "summary": "World celebrations usher in 2027. Trump is weighing further strikes on Iran after strikes on Cuba and has notified Congress; Democrats prepare for a showdown. Reports say Ukrainians, including people with disabilities, were taken to Russia. A Russia-Ukraine ceasefire appears to be holding. Dozens died in an avalanche in Indian-administered Kashmir. Southern California faces severe storms and flooding.",
+      "relative_time": "Thu, 31 Dec 2026 15:03:04 +0000",
+      "published": "Thu, 31 Dec 2026 15:03:04 +0000",
       "author": "Internet Archive TV News",
       "feed": "Internet Archive TV News (hourly summary)",
       "feedName": "Internet Archive TV News (hourly summary)",
@@ -828,7 +848,7 @@
       "ingestionType": "rss",
       "sourceGroup": "rss",
       "imageUrl": "",
-      "scraped_at": "2026-12-31T13:52:59.167771+00:00"
+      "scraped_at": "2026-12-31T15:25:20.747840+00:00"
     }
   ],
   "raw_summary": "### At least 31 dead and dozens missing after avalanche buries Kashmir village\n**Source:** BBC World News\n**Summary:** Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley....\n\n### Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes\n**Source:** BBC World News\n**Summary:** Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday....\n\n### Trump signs US aviation safety bill after fatal air collision - Reuters\n**Source:** Reuters Top News\n**Summary:** Trump signs US aviation safety bill after fatal air collision Reuters...\n\n### BMW, Toyota and Mercedes-Benz set to recall over 900,000 vehicles in China over safety risks - Reuters\n**Source:** Reuters Top News\n**Summary:** BMW, Toyota and Mercedes-Benz set to recall over 900,000 vehicles in China over safety risks Reuters...\n\n### Trump rushes Vance, Rubio and Hegseth to Mar-a-Lago for emergency Iran war meeting as president weighs fresh strikes\n**Source:** Daily Mail UK\n**Summary:** President Donald Trump is summoning his inner circle of national security leaders to Mar-a-Lago on Wednesday night for urgent talks....\n\n### Bill Clinton named in disturbing new Jeffrey Epstein government report by woman who claims the former president abused her at notorious Zorro Ranch\n**Source:** Daily Mail UK\n**Summary:** Bill Clinton was named in a bombshell report released on Wednesday into the dark history of Jeffrey Epstein's notorious Zorro Ranch....\n\n### \u2018Harry Potter\u2019 viewers call out major \u2018issue\u2019 in debut episode of HBO show\n**Source:** New York Post\n**Summary:** Eagle-eyed fans lambasted a scene in the reboot involving Potter and Rubeus Hagrid, played by Dominic McLaughlin and Nick Frost, respectively....\n\n### TV news hourly summary \u00b7 Dec 31, 13:03 UTC\n**Source:** Internet Archive TV News (hourly summary)\n**Summary:** Dozens were reported dead in an avalanche in Indian-administered Kashmir; India\u2019s prime minister expressed condolences. Russia and Ukraine exchanged 350 prisoners each, and the ceasefire appeared to be holding. Other headlines included U.S. concerns ...\n",
@@ -837,5 +857,6 @@
   "current_html_path": "output/current/index.html",
   "data_current_html_path": "data/current/index.html",
   "archive_html_path": "output/archive/2026-12-31/index.html",
-  "data_archive_html_path": "data/archive/2026-12-31/index.html"
+  "data_archive_html_path": "data/archive/2026-12-31/index.html",
+  "feed_hash": "26856156e74ca3cda97f85b8db000af3"
 }
