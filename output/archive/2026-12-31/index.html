@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Intelligence Briefing – 2026-12-31</title>
+    <style>
+        :root {
+            --bg: #0f1115;
+            --card: #1a1d24;
+            --text: #e6e8ec;
+            --muted: #9ba1ad;
+            --accent: #3b82f6;
+            --border: #2a2e38;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; padding: 2rem 1rem; }
+        .container { max-width: 960px; margin: 0 auto; }
+        header { text-align: center; margin-bottom: 2rem; padding-bottom: 1.5rem; border-bottom: 1px solid var(--border); }
+        header h1 { font-size: 2.2rem; font-weight: 800; letter-spacing: -0.5px; margin-bottom: 0.4rem; color: #ffffff; }
+        header .date { color: var(--accent); font-size: 1rem; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; }
+        
+        .hero-image { width: 100%; border-radius: 16px; overflow: hidden; margin-bottom: 2.5rem; box-shadow: 0 16px 40px rgba(0, 0, 0, 0.6); border: 1px solid var(--border); background: #0b0f19; }
+        
+        /* Flexible Photo Collage Component */
+        .collage-wrapper { position: relative; width: 100%; }
+        .collage-header-pill {
+            position: absolute; top: 14px; left: 14px; z-index: 10;
+            background: rgba(15, 23, 42, 0.88); backdrop-filter: blur(8px);
+            border: 1px solid rgba(56, 189, 248, 0.35); color: #38bdf8;
+            padding: 5px 12px; border-radius: 999px; font-size: 11px; font-weight: 800;
+            letter-spacing: 0.5px; display: flex; align-items: center; gap: 6px; box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+        }
+        .collage-container {
+            display: grid; gap: 8px; background: #090d16; padding: 8px; border-radius: 16px; min-height: 280px;
+        }
+        .collage-container.collage-count-1 { grid-template-columns: 1fr; grid-template-rows: 360px; }
+        .collage-container.collage-count-1 .hero-tile { grid-row: auto; }
+
+        .collage-container.collage-count-2 { grid-template-columns: 1fr 1fr; grid-template-rows: 320px; }
+        .collage-container.collage-count-2 .hero-tile { grid-row: auto; }
+
+        .collage-container.collage-count-3 { grid-template-columns: 1.6fr 1fr; grid-template-rows: 170px 170px; }
+        .collage-container.collage-count-3 .hero-tile { grid-row: span 2; }
+
+        .collage-container.collage-count-4 { grid-template-columns: 1.6fr 1fr 1fr; grid-template-rows: 170px 170px; }
+        .collage-container.collage-count-4 .hero-tile { grid-row: span 2; }
+        .collage-container.collage-count-4 .collage-tile:nth-child(4) { grid-column: span 2; }
+
+        .collage-container.collage-count-5 { grid-template-columns: 1.8fr 1fr 1fr; grid-template-rows: 180px 180px; }
+        .collage-container.collage-count-5 .hero-tile { grid-row: span 2; }
+
+        @media (max-width: 768px) {
+            .collage-container,
+            .collage-container.collage-count-2,
+            .collage-container.collage-count-3,
+            .collage-container.collage-count-4,
+            .collage-container.collage-count-5 {
+                grid-template-columns: 1fr; grid-template-rows: auto;
+            }
+            .collage-tile, .hero-tile { min-height: 180px; }
+        }
+        .collage-tile {
+            position: relative; border-radius: 10px; overflow: hidden; background: #131927;
+            border: 1px solid rgba(255, 255, 255, 0.08); transition: transform 0.3s ease;
+        }
+        .collage-tile.hero-tile { grid-row: span 2; }
+        .collage-tile img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.4s ease; }
+        .collage-tile:hover img { transform: scale(1.06); }
+        .collage-overlay {
+            position: absolute; inset: 0;
+            background: linear-gradient(to top, rgba(11, 15, 23, 0.95) 0%, rgba(11, 15, 23, 0.2) 60%, transparent 100%);
+            display: flex; flex-direction: column; justify-content: flex-end; padding: 12px;
+        }
+        .collage-badge {
+            align-self: flex-start; background: rgba(56, 189, 248, 0.2); color: #38bdf8;
+            border: 1px solid rgba(56, 189, 248, 0.4); font-size: 10px; font-weight: 700;
+            text-transform: uppercase; padding: 2px 8px; border-radius: 999px; margin-bottom: 6px;
+        }
+        .collage-badge.hero-badge { background: rgba(16, 185, 129, 0.2); color: #34d399; border-color: rgba(16, 185, 129, 0.4); }
+        .collage-title { color: #ffffff; font-size: 12px; font-weight: 700; line-height: 1.35; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+        .hero-tile .collage-title { font-size: 17px; }
+
+        .stories { display: flex; flex-direction: column; gap: 1.5rem; margin-bottom: 3rem; }
+        .story { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 1.5rem; }
+        .story h2 { font-size: 1.25rem; font-weight: 700; margin-bottom: 0.75rem; color: #f1f3f5; }
+        .story-body { color: var(--muted); font-size: 0.98rem; overflow-wrap: anywhere; word-break: break-word; }
+        .story h2, .mini-card h3, .mini-card p { overflow-wrap: anywhere; }
+        .container { min-width: 0; max-width: 100%; }
+        .section-title { font-size: 1.3rem; font-weight: 800; color: var(--accent); margin: 2rem 0 1rem; border-bottom: 2px solid var(--border); padding-bottom: 0.5rem; }
+        .segmented-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; margin-bottom: 2rem; }
+        .mini-card { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 1rem; }
+        .mini-card.scraped { border-left: 3px solid #8b5cf6; }
+        .mini-card.rss { border-left: 3px solid #3b82f6; }
+        .source-tag { font-size: 0.75rem; font-weight: bold; color: var(--accent); margin-bottom: 0.4rem; }
+        .mini-card h3 { font-size: 0.95rem; font-weight: 700; margin-bottom: 0.4rem; }
+        .mini-card h3 a { color: #f1f3f5; text-decoration: none; }
+        .mini-card h3 a:hover { text-decoration: underline; color: var(--accent); }
+        .mini-card p { font-size: 0.82rem; color: var(--muted); line-height: 1.4; }
+        footer { text-align: center; margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.85rem; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="date">2026-12-31</div>
+            <h1>Daily Intelligence Briefing</h1>
+        </header>
+
+        <div class="hero-image">
+            
+                
+    <div class="collage-wrapper">
+        <div class="collage-header-pill">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7"/><path d="M16 5h5v5"/><path d="m21 5-9 9"/></svg>
+            <span>Parsed Feeds Mixed Photo Collage (5 Photos)</span>
+        </div>
+        <div class="collage-container collage-count-5">
+            <div class="collage-tile hero-tile">
+                <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c89f/live/504ecea0-04f4-11f2-b114-f7f97bf34b2c.jpg" alt="At least 31 dead and dozens missing after avalanche buries Kashmir village" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+                <div class="collage-overlay">
+                    <span class="collage-badge hero-badge">BBC World News</span>
+                    <h3 class="collage-title hero-title">At least 31 dead and dozens missing after avalanche buries Kashmir village</h3>
+                </div>
+            </div>
+            
+        <div class="collage-tile">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a4f0/live/76616030-0512-11f2-857b-116d6e26972c.jpg" alt="Iran warns it is &#x27;locked and loaded&#x27;, as Trump reportedly weighs major US strikes" loading="lazy" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+            <div class="collage-overlay">
+                <span class="collage-badge">BBC World News</span>
+                <h4 class="collage-title">Iran warns it is &#x27;locked and loaded&#x27;, as Trump reportedly weighs major US strikes</h4>
+            </div>
+        </div>
+        
+        <div class="collage-tile">
+            <img src="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg" alt="Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold" loading="lazy" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+            <div class="collage-overlay">
+                <span class="collage-badge">BBC World News</span>
+                <h4 class="collage-title">Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold</h4>
+            </div>
+        </div>
+        
+        <div class="collage-tile">
+            <img src="https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Trump signs US aviation safety bill after fatal air collision - Reuters" loading="lazy" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+            <div class="collage-overlay">
+                <span class="collage-badge">Reuters Top News</span>
+                <h4 class="collage-title">Trump signs US aviation safety bill after fatal air collision - Reuters</h4>
+            </div>
+        </div>
+        
+        <div class="collage-tile">
+            <img src="https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="BMW, Toyota and Mercedes-Benz set to recall over 900,000 vehicles in China over safety risks - Reuters" loading="lazy" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1585829365295-ab7cd400c167?auto=format&fit=crop&w=800&q=80';" />
+            <div class="collage-overlay">
+                <span class="collage-badge">Reuters Top News</span>
+                <h4 class="collage-title">BMW, Toyota and Mercedes-Benz set to recall over 900,000 vehicles in China over safety risks - Reuters</h4>
+            </div>
+        </div>
+        
+        </div>
+    </div>
+    
+            
+        </div>
+
+        <main class="stories">
+            
+        <div class="story">
+            <h2>At least 31 dead and dozens missing after avalanche buries Kashmir village</h2>
+            <div class="story-body"><strong>Source:</strong> BBC World News<br><strong>Summary:</strong> Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley....</div>
+        </div>
+        
+        <div class="story">
+            <h2>Iran warns it is &#x27;locked and loaded&#x27;, as Trump reportedly weighs major US strikes</h2>
+            <div class="story-body"><strong>Source:</strong> BBC World News<br><strong>Summary:</strong> Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday....</div>
+        </div>
+        
+        <div class="story">
+            <h2>Trump signs US aviation safety bill after fatal air collision - Reuters</h2>
+            <div class="story-body"><strong>Source:</strong> Reuters Top News<br><strong>Summary:</strong> Trump signs US aviation safety bill after fatal air collision Reuters...</div>
+        </div>
+        
+        <div class="story">
+            <h2>BMW, Toyota and Mercedes-Benz set to recall over 900,000 vehicles in China over safety risks - Reuters</h2>
+            <div class="story-body"><strong>Source:</strong> Reuters Top News<br><strong>Summary:</strong> BMW, Toyota and Mercedes-Benz set to recall over 900,000 vehicles in China over safety risks Reuters...</div>
+        </div>
+        
+        <div class="story">
+            <h2>Trump rushes Vance, Rubio and Hegseth to Mar-a-Lago for emergency Iran war meeting as president weighs fresh strikes</h2>
+            <div class="story-body"><strong>Source:</strong> Daily Mail UK<br><strong>Summary:</strong> President Donald Trump is summoning his inner circle of national security leaders to Mar-a-Lago on Wednesday night for urgent talks....</div>
+        </div>
+        
+        <div class="story">
+            <h2>Bill Clinton named in disturbing new Jeffrey Epstein government report by woman who claims the former president abused her at notorious Zorro Ranch</h2>
+            <div class="story-body"><strong>Source:</strong> Daily Mail UK<br><strong>Summary:</strong> Bill Clinton was named in a bombshell report released on Wednesday into the dark history of Jeffrey Epstein&#x27;s notorious Zorro Ranch....</div>
+        </div>
+        
+        <div class="story">
+            <h2>‘Harry Potter’ viewers call out major ‘issue’ in debut episode of HBO show</h2>
+            <div class="story-body"><strong>Source:</strong> New York Post<br><strong>Summary:</strong> Eagle-eyed fans lambasted a scene in the reboot involving Potter and Rubeus Hagrid, played by Dominic McLaughlin and Nick Frost, respectively....</div>
+        </div>
+        
+        <div class="story">
+            <h2>TV news hourly summary · Dec 31, 13:03 UTC</h2>
+            <div class="story-body"><strong>Source:</strong> Internet Archive TV News (hourly summary)<br><strong>Summary:</strong> Dozens were reported dead in an avalanche in Indian-administered Kashmir; India’s prime minister expressed condolences. Russia and Ukraine exchanged 350 prisoners each, and the ceasefire appeared to be holding. Other headlines included U.S. concerns ...</div>
+        </div>
+        
+        </main>
+
+        
+        <div class='section-title'>Global &amp; Alternative RSS Feeds</div><div class='segmented-grid'>
+            <div class='mini-card rss'>
+                <div class='source-tag'>BBC World News</div>
+                <h3><a href='https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&amp;at_campaign=rss' target='_blank' rel='noopener'>At least 31 dead and dozens missing after avalanche buries Kashmir village</a></h3>
+                <p>Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>BBC World News</div>
+                <h3><a href='https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&amp;at_campaign=rss' target='_blank' rel='noopener'>Iran warns it is &#x27;locked and loaded&#x27;, as Trump reportedly weighs major US strikes</a></h3>
+                <p>Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>BBC World News</div>
+                <h3><a href='https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&amp;at_campaign=rss' target='_blank' rel='noopener'>Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold</a></h3>
+                <p>The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Reuters Top News</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMitAFBVV95cUxNRHI1TzZ5YzdBdXh3ZnVEdnZQZ1NnMjJCY0VRdWloNWZNaWx5Z20wSUlqLWNVQWlUOVQ0Mmo5X0tKV2QxQnhFbVlnVEthRjhFRTZIa2VkYmI5Y1dsaE1sYm1jMzd0dlg1dUNZQUdELU1uLXlVd3p1SjRxVkQ2d2xaRUV6ZmZrWFBWNFRQODA4TEw0c3dKMU9Rdm5pOGdnb0IyVGdWZHBNV21vaGNsWUFyOUdaQ1g?oc=5' target='_blank' rel='noopener'>Trump signs US aviation safety bill after fatal air collision - Reuters</a></h3>
+                <p>Trump signs US aviation safety bill after fatal air collision Reuters...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Reuters Top News</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMizgFBVV95cUxPVHB5T0FRTm4zYXJpdHY4d3FZcGh1N2E0SC1FV2FCZXk3N0VHYkNVWmlGS0taVWNTWUx5WmxmZGlWemwwbVZyYjdBNTN1cnZHeFRZRVB2SkloVi1BaFBUUFM4NFNHTzdJOVFTVm51bUdBb3JNUWkySld6OEwtbFJHaW16V0xZcGd1ZWxub3AxcHNnRnNGLVpQRVpjLS1vaXY2eVowak1Mc1lxWi04clowdTNyeDJiTTM4YlM2RTh1NWFMZjF0MXNuek5wSF9Vdw?oc=5' target='_blank' rel='noopener'>BMW, Toyota and Mercedes-Benz set to recall over 900,000 vehicles in China over safety risks - Reuters</a></h3>
+                <p>BMW, Toyota and Mercedes-Benz set to recall over 900,000 vehicles in China over safety risks Reuters...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Reuters Top News</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMivAFBVV95cUxNUWZtNlV1eHgtcUhneGxSdzRmNnRnRkNGdHZKUjMwUGUzU2lKMHFWLXMwdFRvZWN3cEpsMm5nREhyVklGcmd2dHFYcGhBSWFBenktMGNxQnlWV213M1M3YkY1SzJ1bVNCMmNiUE11TG1pOTBka3NyN0xMVUp2SFF5U3paR08xcXl6STBYdnhpamJ4ZzZSeThDZHZueWNUVUlCazVtOHZmaDEzaVZNUjM5UTJRZGJfanRhOUlZMw?oc=5' target='_blank' rel='noopener'>Xi says China attains year&#x27;s major economic goals, expects growth of about 4.6% - Reuters</a></h3>
+                <p>Xi says China attains year&#x27;s major economic goals, expects growth of about 4.6% Reuters...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Daily Mail UK</div>
+                <h3><a href='https://www.dailymail.com/news/article-16402833/Trump-Vance-Rubio-Hegseth-Mar-Lago.html?ns_mchannel=rss&amp;ns_campaign=1490&amp;ito=1490' target='_blank' rel='noopener'>Trump rushes Vance, Rubio and Hegseth to Mar-a-Lago for emergency Iran war meeting as president weighs fresh strikes</a></h3>
+                <p>President Donald Trump is summoning his inner circle of national security leaders to Mar-a-Lago on Wednesday night for urgent talks....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Daily Mail UK</div>
+                <h3><a href='https://www.dailymail.com/news/article-16400327/Bill-Clinton-Jeffrey-Epstein-Zorro-Ranch.html?ns_mchannel=rss&amp;ns_campaign=1490&amp;ito=1490' target='_blank' rel='noopener'>Bill Clinton named in disturbing new Jeffrey Epstein government report by woman who claims the former president abused her at notorious Zorro Ranch</a></h3>
+                <p>Bill Clinton was named in a bombshell report released on Wednesday into the dark history of Jeffrey Epstein&#x27;s notorious Zorro Ranch....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Daily Mail UK</div>
+                <h3><a href='https://www.dailymail.com/news/article-16403437/US-military-concerned-Cuba-retaliation.html?ns_mchannel=rss&amp;ns_campaign=1490&amp;ito=1490' target='_blank' rel='noopener'>US military &#x27;is concerned Cuba will miscalculate response&#x27; to strikes, says official… as State Department tells Americans to consider fleeing</a></h3>
+                <p>The US military is said to be concerned that Cuba will &#x27;miscalculate&#x27; its response to Monday&#x27;s strikes on the Port of Havana....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>New York Post</div>
+                <h3><a href='https://pagesix.com/2026/12/31/entertainment/harry-potter-viewers-call-out-major-issue-in-debut-episode-of-hbo-show/' target='_blank' rel='noopener'>‘Harry Potter’ viewers call out major ‘issue’ in debut episode of HBO show</a></h3>
+                <p>Eagle-eyed fans lambasted a scene in the reboot involving Potter and Rubeus Hagrid, played by Dominic McLaughlin and Nick Frost, respectively....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>New York Post</div>
+                <h3><a href='https://nypost.com/2026/12/31/us-news/burbank-socialist-council-member-pitches-taxpayer-funded-restaurants-as-local-eateries-struggle/' target='_blank' rel='noopener'>California town’s socialist takeover hits new stage with drastic proposal as restaurants close at alarming rates</a></h3>
+                <p>City Treasurer Krystle Palmer floated the idea shortly after taking office, pitching the concept as a “personal dream.”...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>100% Fed Up</div>
+                <h3><a href='https://100percentfedup.com/trump-white-house-flags-chinese-operations-cuba-after/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=trump-white-house-flags-chinese-operations-cuba-after' target='_blank' rel='noopener'>Trump White House Flags Chinese Operations In Cuba After Strike On Havana Shipyard</a></h3>
+                <p>The Trump administration’s account of the Havana strike includes a warning about Beijing. Satellite photos help explain why American commanders should pay attention....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>100% Fed Up</div>
+                <h3><a href='https://100percentfedup.com/president-trump-notifies-congress-cuba-strikes-how-many/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=president-trump-notifies-congress-cuba-strikes-how-many' target='_blank' rel='noopener'>President Trump Notifies Congress Of Cuba Strikes. How Many Republicans Back Another Round?</a></h3>
+                <p>President Trump formally notified Congress of the U.S. strikes on a naval shipyard in Havana. Now here’s a question for […]...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>100% Fed Up</div>
+                <h3><a href='https://100percentfedup.com/rose-parade-postponed-first-time-due-weather-what/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=rose-parade-postponed-first-time-due-weather-what' target='_blank' rel='noopener'>Rose Parade Postponed for the First Time Due to Weather. What Happens to the Rose Bowl?</a></h3>
+                <p>A powerful storm forced Pasadena to postpone the Rose Parade. What does that mean for fans headed to the Rose Bowl on New Year’s Day?...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Federalist</div>
+                <h3><a href='https://thefederalist.com/2026/12/31/why-gop-consultants-are-losing-the-social-media-generation-and-how-to-fix-it/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=why-gop-consultants-are-losing-the-social-media-generation-and-how-to-fix-it' target='_blank' rel='noopener'>Why GOP Consultants Are Losing The Social Media Generation And How To Fix It</a></h3>
+                <p>Politicians considered perfect by the consultant class won’t beat the ones who can consistently film 30-second videos that go viral....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Federalist</div>
+                <h3><a href='https://thefederalist.com/2026/12/31/more-moms-are-choosing-intentional-single-motherhood/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=more-moms-are-choosing-intentional-single-motherhood' target='_blank' rel='noopener'>More Moms Are Choosing Intentional Single Motherhood</a></h3>
+                <p>There is growing support in the media and the entertainment industry for single women choosing &quot;empowerment&quot; by being single moms....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Federalist</div>
+                <h3><a href='https://thefederalist.com/2026/12/30/report-smuggling-identity-theft-and-fraud-are-routine-for-illegal-aliens/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=report-smuggling-identity-theft-and-fraud-are-routine-for-illegal-aliens' target='_blank' rel='noopener'>Report: Smuggling, Identity Theft, And Fraud Are Routine For Illegal Aliens</a></h3>
+                <p>The idea that offenses associated with illegal immigration are nonexistent or relatively harmless is false....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Blaze</div>
+                <h3><a href='https://www.theblaze.com/columns/take-your-oura-ring-and-shove-it' target='_blank' rel='noopener'>Take your Oura ring and shove it</a></h3>
+                <p>The West has an unhealthy obsession with health. There is, of course, nothing wrong with healthy living and healthy choices — hitting the gym, quitting smoking, avoiding processed foods, and protectin...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Blaze</div>
+                <h3><a href='https://www.theblaze.com/news/state-funded-org-pushes-rubbish-study-tying-rural-british-prosperity-to-white-displacement' target='_blank' rel='noopener'>State-funded study claims the countryside causes economic woes, PTSD for minorities</a></h3>
+                <p>Demographers anticipate that indigenous Britons will be a minority in their native lands by the 2060s. Apparently whites aren&#x27;t disappearing fast enough for some radicals&#x27; liking. A recent s...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>The Blaze</div>
+                <h3><a href='https://www.theblaze.com/mans-best-friend-and-its-not-even-close' target='_blank' rel='noopener'>Man’s best friend — and it’s not even close</a></h3>
+                <p>Brando’s entire existence seemed predicated on making it abundantly clear to everyone around him how deeply, fundamentally, and endlessly exasperated he was. Brando was my pug. Last week, he died at t...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Hot Air</div>
+                <h3><a href='https://hotair.com/david-strom/2026/12/31/is-getting-government-out-of-education-desirable-and-if-so-even-possible-n3822349' target='_blank' rel='noopener'>Is Getting Government Out of Education Desirable, and If So, Even Possible?</a></h3>
+                <p>Is Getting Government Out of Education Desirable, and If So, Even Possible?...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Hot Air</div>
+                <h3><a href='https://hotair.com/headlines/2026/12/31/communist-regime-insiders-fed-intel-to-trump-admin-ahead-of-cuba-strikes-n3822361' target='_blank' rel='noopener'>Communist Regime Insiders Fed Intel To Trump Admin Ahead Of Cuba Strikes</a></h3>
+                <p>Communist Regime Insiders Fed Intel To Trump Admin Ahead Of Cuba Strikes...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Hot Air</div>
+                <h3><a href='https://hotair.com/videos/2026/12/31/a-win-for-americas-veterans-heading-into-2027-n3822358' target='_blank' rel='noopener'>A Win for America&#x27;s Veterans Heading Into 2027</a></h3>
+                <p>As the year comes to a close, Americans for Prosperity and its sister organization, Concerned Veterans for America, secured another legislative victory when President Trump signed the Take Care of Ame...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Judicial Watch</div>
+                <h3><a href='https://www.judicialwatch.org/sues-justice-dept-over-biden-era-contract-that-raises-national-gun-registry-concerns/' target='_blank' rel='noopener'>Judicial Watch Sues Justice Dept over Biden-Era Contract that Raises National Gun Registry Concerns</a></h3>
+                <p>(Washington, DC) – Judicial Watch announced today that it filed a Freedom of Information Act (FOIA) lawsuit against…...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Judicial Watch</div>
+                <h3><a href='https://www.judicialwatch.org/sues-records-cia-briefing-hunter-bidens-financial-backer/' target='_blank' rel='noopener'>Judicial Watch Sues for Records of CIA Briefing on Hunter Biden’s Financial Backer</a></h3>
+                <p>(Washington, DC) – Judicial Watch announced today that it filed a Freedom of Information Act (FOIA) lawsuit against…...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Judicial Watch</div>
+                <h3><a href='https://www.judicialwatch.org/sues-records-democrats-participation-in-munich-security-conference/' target='_blank' rel='noopener'>Judicial Watch Sues for Records on Democrats’ Participation in Munich Security Conference</a></h3>
+                <p>(Washington, DC) – Judicial Watch announced today that it filed a Freedom of Information Act (FOIA) lawsuit against…...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>American Thinker</div>
+                <h3><a href='https://www.americanthinker.com/articles/2026/12/the-u-s-supreme-court-will-soon-look-at-magazine-capacity/' target='_blank' rel='noopener'>The U.S. Supreme Court Will Soon Look At Magazine Capacity</a></h3>
+                <p>Photo Credit: AI for American Thinker By John Petrolino Although the case is theoretically limited to New Jersey, the holding may affect gun rights across America....</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>American Thinker</div>
+                <h3><a href='https://www.americanthinker.com/articles/2026/12/from-nuclear-annihilation-to-environmental-poisoning-the-psychology-behind-silent-spring/' target='_blank' rel='noopener'>From Nuclear Annihilation To Environmental Poisoning: The Psychology Behind Silent Spring</a></h3>
+                <p>Photo Credit: ChatGPT for American Thinker By Bill Ponton The environmental movement that emerged in the wake of Silent Spring may be understood, in part, as the redirection of existential anxiety tow...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>American Thinker</div>
+                <h3><a href='https://www.americanthinker.com/articles/2026/12/paralysis-in-brussels/' target='_blank' rel='noopener'>Paralysis In Brussels</a></h3>
+                <p>Photo Credit: PxHere By Thomas Kolbe As the year turns, the EU looks stuck. The sham U-turn on the combustion-engine ban is failing, just like the &quot;Made in Europe&quot; subsidy initiative. The Fr...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Epoch Times</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMitAFBVV95cUxQY09xME9RT3pqN05zOEZISnVSdUZwTzVyQlp2ZXlqTnJhNVg0MGlab3JYQkFYYWhJZVJWY29WUndmcFZJYnlIM1FVR2lXWUgyQlV0OXJORVY5WWxRN1NCSHBISktQUWFpenpadjVhNTdweEJOWEVEZW05Skc5R2lTVUdaZzAxQTRzV0xOc25GRXlEVHdkUkZlSHlRa1FpVWVYdWlpdlU0ZUNSMi1iVGp1cGV0djU?oc=5' target='_blank' rel='noopener'>AI Shook the World in 2026. Brace Yourselves for 2027, the Experts Say. - The Epoch Times</a></h3>
+                <p>AI Shook the World in 2026. Brace Yourselves for 2027, the Experts Say. The Epoch Times...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Epoch Times</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMivgFBVV95cUxPUzhodTJ6bThoMmFmWlVnelRnSWFkajZBbmlJcEFfcXBLQkZJV2htOEE1RjhvWXJiWFBuX01PUkpId250aFpRMUpEYTAwMnB3bHl0dFZsQ0UtNklmQlRLSnVuUUJSa1lhb1pkMTNvSVFGbjZLOEY1VjdvamFoX3BQSFpoSG9WXzdkYWMzVWw4dm5hZC1DMkZ6c0UwZ1dPUHNFX3A0LXBrZ3lfNHlPTFRTSWlicjByb2gwMHB3cER3?oc=5' target='_blank' rel='noopener'>Trump Signs Bill to Protect Falun Gong, Sanction Beijing’s Forced Organ Harvesting - The Epoch Times</a></h3>
+                <p>Trump Signs Bill to Protect Falun Gong, Sanction Beijing’s Forced Organ Harvesting The Epoch Times...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Epoch Times</div>
+                <h3><a href='https://news.google.com/rss/articles/CBMitgFBVV95cUxNeXhYdDZHZDBtRS1lWWVxNUxldnpwWFF1QmxZMlVMb2pycWRGTnhqS3hjUW1XQTdKeG9pTlpjN3hBSUhxVHl1N3lEZHMtczVLd0ctb0xXVDBYTW5SY3pJZ1JVTVU2eGNYVU9FcjhxS2hHOGo0TDFTUHdhYThGd1ZCRElFNnpNVGh5aEFPQUJZaVRsdkE5ei1odFEwdkkzaWdEdkNEeWVLbXVuTlh2SEpNd3FQdnB5UQ?oc=5' target='_blank' rel='noopener'>Fidel Castro’s Daughter Urges Cuban Leaders to Step Down After US Strike - The Epoch Times</a></h3>
+                <p>Fidel Castro’s Daughter Urges Cuban Leaders to Step Down After US Strike The Epoch Times...</p>
+            </div>
+            
+            <div class='mini-card rss'>
+                <div class='source-tag'>Internet Archive TV News (hourly summary)</div>
+                <h3><a href='https://mastodon.archive.org/@tv/117881057112767326' target='_blank' rel='noopener'>TV news hourly summary · Dec 31, 13:03 UTC</a></h3>
+                <p>Dozens were reported dead in an avalanche in Indian-administered Kashmir; India’s prime minister expressed condolences. Russia and Ukraine exchanged 350 prisoners each, and the ceasefire appeared to b...</p>
+            </div>
+            </div>
+
+        <footer>
+            Automated Segmented Pipeline powered by HTML Scrapers, 11 Global RSS Feeds &amp; Google Gemini AI &bull; 2026-12-31
+        </footer>
+    </div>
+</body>
+</html>

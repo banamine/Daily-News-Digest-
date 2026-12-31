@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-31",
+    "timestamp": "2026-12-31T13:53:04.016050+00:00",
+    "stories_count": 8,
+    "headlines": [
+      "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+      "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+      "Trump signs US aviation safety bill after fatal air collision - Reuters",
+      "BMW, Toyota and Mercedes-Benz set to recall over 900,000 vehicles in China over safety risks - Reuters",
+      "Trump rushes Vance, Rubio and Hegseth to Mar-a-Lago for emergency Iran war meeting as president weighs fresh strikes"
+    ],
+    "archive_html_path": "data/archive/2026-12-31/index.html",
+    "data_json_path": "data/archive/2026-12-31/data.json"
+  },
+  {
     "date": "2026-12-30",
     "timestamp": "2026-12-30T13:39:57.193720+00:00",
     "stories_count": 8,
