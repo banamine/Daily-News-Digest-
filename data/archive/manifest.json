@@ -1,5 +1,19 @@
 [
   {
+    "date": "2027-01-01",
+    "timestamp": "2027-01-01T14:29:36.484942+00:00",
+    "stories_count": 8,
+    "headlines": [
+      "Ra\u00fal Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
+      "News of Kashmir avalanche did not reach outside world for days, locals tell BBC",
+      "Prolonged winter storm drenches California on New Year's Day - Reuters",
+      "Binance Wallet suspends crypto relay services after security incident - Reuters",
+      "Number of small-boat migrants claiming modern slavery surges 54 per cent in a year - amid fears thousands are trying to derail deportation flights"
+    ],
+    "archive_html_path": "data/archive/2027-01-01/index.html",
+    "data_json_path": "data/archive/2027-01-01/data.json"
+  },
+  {
     "date": "2026-12-31",
     "timestamp": "2026-12-31T13:53:04.016050+00:00",
     "stories_count": 8,
